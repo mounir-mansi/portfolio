@@ -7,3 +7,5 @@ export const CONTACT_WHATSAPP_HREF = "https://wa.me/33766099912";
 export const GITHUB_URL = "https://github.com/mounir-mansi";
 export const INSTAGRAM_URL = "https://www.instagram.com/mandev.web/";
 export const LINKEDIN_URL = "https://www.linkedin.com/company/mandevweb";
+// Page Facebook ManDev Web (adresse technique : à remplacer par facebook.com/mandevweb si Facebook accorde un nom d'utilisateur)
+export const FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61596733965006";
