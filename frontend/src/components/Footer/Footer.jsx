@@ -8,6 +8,7 @@ import {
   GITHUB_URL,
   INSTAGRAM_URL,
   LINKEDIN_URL,
+  FACEBOOK_URL,
 } from "../../utils/contactInfo";
 import { ACTIVITES, VILLES } from "../../data/metiers";
 import { SERVICE_PAGES } from "../../data/services";
@@ -91,6 +92,9 @@ export default function Footer({ hideCta = false }) {
               </li>
               <li>
                 <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </li>
+              <li>
+                <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">Facebook</a>
               </li>
               <li>
                 <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
