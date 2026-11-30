@@ -165,6 +165,28 @@
   line-height: 1.55;
 }
 
+/* Guide local : texte de fond, colonne de lecture confortable */
+.metier-guide-body {
+  display: grid;
+  gap: clamp(1.25rem, 2.4vw, 1.75rem);
+  max-width: 46rem;
+}
+
+.metier-guide-part h3 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+
+.metier-guide-part p {
+  margin: 0;
+  color: var(--fg-muted);
+  line-height: 1.65;
+}
+
 /* Liens vers les autres pages par ville */
 .metier-villes-title {
   margin: 0 0 0.9rem;

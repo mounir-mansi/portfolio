@@ -27,7 +27,8 @@ function MetierContent({ metier }) {
   // Un métier peut avoir sa propre version d'un texte commun (ex. l'offre) ; sinon on prend celle du bloc commun
   const pick = (path, options) => (i18n.exists(`metiers.${metier.key}.${path}`) ? m(path, options) : c(path, options));
 
-  usePageTitle(m("meta_title"));
+  // Onglet et résultat Google : un métier peut avoir un titre plus complet (« seo_title », avec le prix) ; le fil d'Ariane et le pied de page gardent « meta_title »
+  usePageTitle(i18n.exists(`metiers.${metier.key}.seo_title`) ? m("seo_title") : m("meta_title"));
   useReveal([i18n.language]);
 
   // Le lien #devis mène au formulaire du hero sur grand écran (la section du dessous n'apparaît qu'après l'envoi)
@@ -48,6 +49,7 @@ function MetierContent({ metier }) {
 
   const points = m("points", { returnObjects: true });
   const faq = m("faq", { returnObjects: true });
+  const guide = i18n.exists(`metiers.${metier.key}.guide`) ? m("guide", { returnObjects: true }) : null;
   const commonOffer = pick("offer", { returnObjects: true });
   // Chaque activité peut adapter la phrase du pack Vitrine + (réservation de table, devis…) ; les autres lignes restent communes
   const offerPlus = i18n.exists(`metiers.${metier.key}.offer_plus`) ? m("offer_plus") : null;
@@ -137,6 +139,36 @@ function MetierContent({ metier }) {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+      )}
+
+      {/* GUIDE LOCAL : texte de fond de la page (pages par ville), avec liens vers les pages et articles liés */}
+      {guide && Array.isArray(guide.sections) && (
+        <section className="block metier-guide" aria-labelledby="metier-guide-title">
+          <div className="container">
+            <header className="block-head reveal">
+              <p className="eyebrow">{guide.eyebrow}</p>
+              <h2 id="metier-guide-title" className="block-title">{guide.title}</h2>
+            </header>
+            <div className="metier-guide-body reveal" style={{ "--delay": "80ms" }}>
+              {guide.sections.map((s) => (
+                <div key={s.h} className="metier-guide-part">
+                  <h3>{s.h}</h3>
+                  <p>{s.p}</p>
+                </div>
+              ))}
+              {Array.isArray(guide.links) && guide.links.length > 0 && (
+                <div className="metier-guide-part">
+                  <h3>{guide.links_title}</h3>
+                  <ul className="metier-villes-list">
+                    {guide.links.map((l) => (
+                      <li key={l.to}><Link to={l.to}>{l.label}</Link></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
           </div>
         </section>
       )}
