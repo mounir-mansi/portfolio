@@ -892,6 +892,7 @@
     },
     "toulouse": {
       "meta_title": "Création de site internet à Toulouse",
+      "seo_title": "Création de site internet à Toulouse dès 490 €",
       "eyebrow": "Création de site internet à Toulouse",
       "title_a": "Un site internet clé en main pour les commerces et les entreprises de",
       "title_em": "Toulouse",
@@ -927,6 +928,40 @@
         }
       ],
       "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Toulouse : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site local compte à Toulouse",
+            "p": "À Toulouse, vos clients cherchent près de chez eux : « coiffeur Toulouse », « boulangerie Saint-Cyprien », « garage Blagnac ». Un site qui indique clairement votre activité, votre quartier ou votre commune, vos horaires et un moyen de vous joindre est plus facile à trouver pour Google, et plus rassurant pour la personne qui hésite entre trois adresses. Un site lent sur téléphone, ou sans horaires, fait perdre ce client avant même l'appel."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine",
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants toulousains pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance dès 49 € par mois, sans engagement. Je travaille seul, à distance d'abord, sans local ni équipe commerciale."
+          },
+          {
+            "h": "Comment se passe le projet",
+            "p": "Nous échangeons d'abord par téléphone pour parler de votre activité et de vos clients. Je vous envoie ensuite, gratuitement et sous 48 h, la maquette de votre page d'accueil. Si elle vous convient, vous me transmettez vos textes et vos photos, ou je vous aide à les préparer. Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Je vous forme ensuite une heure en visioconférence pour modifier vos contenus vous-même."
+          },
+          {
+            "h": "Ce que vous gardez",
+            "p": "Votre nom de domaine est enregistré à votre nom : si un jour vous changez de prestataire, vous gardez votre adresse. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Et si la maquette ne vous convient pas, vous ne payez rien."
+          },
+          {
+            "h": "Pour quelles activités",
+            "p": "J'ai construit des exemples pour les pizzerias, les restaurants, les coiffeurs et barbiers, les boulangeries, les artisans du bâtiment et les garages. Si votre activité n'est pas dans la liste, la méthode est la même : un site clair, rapide sur mobile, avec vos prix, vos horaires et un moyen de vous contacter."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          { "to": "/fr/blog/cout-site-internet-toulouse", "label": "Combien coûte un site internet à Toulouse" },
+          { "to": "/fr/blog/agence-web-ou-freelance-toulouse", "label": "Agence web ou freelance à Toulouse" },
+          { "to": "/fr/services", "label": "Mes services" },
+          { "to": "/fr/maintenance-site-internet", "label": "La maintenance" },
+          { "to": "/fr/refonte-site-internet", "label": "La refonte de site" }
+        ]
+      },
       "demo_title": "Un exemple de site pour un commerce toulousain",
       "demo_text": "{{name}}, un coiffeur et barbier à Toulouse : les prestations avec leurs prix, une galerie, et la prise de rendez-vous en ligne sur des créneaux que le patron gère lui-même.",
       "demo_points": [
@@ -953,6 +988,22 @@
         {
           "q": "En combien de temps mon site est-il en ligne ?",
           "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Un site vitrine suffit-il pour mon commerce à Toulouse ?",
+          "a": "Pour la plupart des commerces, restaurants, coiffeurs et artisans, oui : présenter l'activité, les prix, les horaires et permettre d'être contacté ou de prendre rendez-vous. Une boutique en ligne n'est utile que si vous voulez vendre vos produits à distance. Nous en parlons lors du premier échange, avant tout engagement."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google à Toulouse ?",
+          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car Toulouse est une ville où la concurrence est forte et le classement prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
+        },
+        {
+          "q": "Mon nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
         }
       ],
       "final_title": "Recevez la maquette de votre site",
@@ -960,6 +1011,7 @@
     },
     "muret": {
       "meta_title": "Création de site internet à Muret",
+      "seo_title": "Création de site internet à Muret dès 490 €",
       "eyebrow": "Création de site internet à Muret",
       "title_a": "Votre site internet à",
       "title_em": "Muret",
@@ -995,6 +1047,40 @@
         }
       ],
       "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Muret : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site local compte à Muret",
+            "p": "Les habitants de Muret et du Muretain cherchent d'abord près de chez eux : « boulangerie Muret », « plombier Muret », « coiffeur Muret ». Quand la fiche d'un commerce renvoie vers un site clair, avec les horaires, les prix et un bouton pour appeler, c'est celui-là qu'on choisit. Quand il n'y a rien, ou un site qui s'affiche mal sur téléphone, on passe au suivant."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine",
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance dès 49 € par mois, sans engagement. Je travaille seul, à distance d'abord, sans local ni équipe commerciale."
+          },
+          {
+            "h": "Comment se passe le projet",
+            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Muret si vous préférez qu'on se voie. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours, un site Vitrine + en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
+          },
+          {
+            "h": "Ce que vous gardez",
+            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
+          },
+          {
+            "h": "Pour quels commerces et métiers",
+            "p": "Commerces du centre ancien, artisans installés en zone d'activités, restaurants, coiffeurs, boulangeries, garages : j'ai construit des exemples pour ces activités. Chaque site met en avant ce qui compte pour votre métier : un plan d'accès et des horaires pour un commerce, vos réalisations et une demande de devis pour un artisan."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          { "to": "/fr/blog/cout-site-internet-toulouse", "label": "Combien coûte un site internet à Toulouse" },
+          { "to": "/fr/blog/agence-web-ou-freelance-toulouse", "label": "Agence web ou freelance" },
+          { "to": "/fr/creation-site-internet-toulouse", "label": "Création de site à Toulouse" },
+          { "to": "/fr/site-artisan-batiment", "label": "Site pour artisan du bâtiment" },
+          { "to": "/fr/site-garage", "label": "Site pour garage" }
+        ]
+      },
       "demo_title": "Un exemple de site pour un garage ou un artisan",
       "demo_text": "{{name}}, un garage automobile : les prestations avec leurs prix de départ, la prise de rendez-vous en ligne sur des créneaux que le patron gère lui-même, une demande de devis et une galerie photos. La même logique convient à un artisan du bâtiment installé en zone d'activités.",
       "demo_points": [
@@ -1025,6 +1111,22 @@
         {
           "q": "En combien de temps mon site est-il en ligne ?",
           "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Un site vitrine suffit-il pour mon commerce ou mon entreprise à Muret ?",
+          "a": "Pour la plupart des commerces, artisans et professions de proximité, oui : présenter l'activité, les prix, les horaires et permettre d'être contacté ou de demander un devis. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google à Muret ?",
+          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
+        },
+        {
+          "q": "Mon nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
         }
       ],
       "final_title": "Recevez la maquette de votre site à Muret",
@@ -1032,6 +1134,7 @@
     },
     "colomiers": {
       "meta_title": "Création de site internet à Colomiers",
+      "seo_title": "Création de site internet à Colomiers dès 490 €",
       "eyebrow": "Création de site internet à Colomiers",
       "title_a": "Commerçants et artisans de",
       "title_em": "Colomiers",
@@ -1104,6 +1207,7 @@
     },
     "blagnac": {
       "meta_title": "Création de site internet à Blagnac",
+      "seo_title": "Création de site internet à Blagnac dès 490 €",
       "eyebrow": "Création de site internet à Blagnac",
       "title_a": "À",
       "title_em": "Blagnac",

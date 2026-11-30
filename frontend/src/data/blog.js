@@ -80,6 +80,22 @@ export const BLOG_ARTICLES = [
     "description": "Ne lancez pas votre site sans vérifier ces 10 points essentiels : la checklist complète (SEO, sécurité, mobile, légal) pour un lancement sans faute.",
     "keyword": "checklist lancement site internet",
     "date": "2026-11-21"
+  },
+  {
+    "slug": "cout-site-internet-toulouse",
+    "title": "Combien coûte un site internet à Toulouse en 2026 ?",
+    "metaTitle": "Prix d'un site internet à Toulouse en 2026",
+    "description": "Quel budget prévoir pour un site vitrine à Toulouse ? Repères de prix relevés en novembre 2026, ce qui fait varier le devis et comment comparer.",
+    "keyword": "prix création site internet Toulouse",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "agence-web-ou-freelance-toulouse",
+    "title": "Agence web ou freelance à Toulouse : comment choisir ?",
+    "metaTitle": "Agence web ou freelance à Toulouse ?",
+    "description": "Agence web ou développeur freelance à Toulouse ? Les différences de prix, de suivi et de risques, et les questions à poser avant de choisir.",
+    "keyword": "agence web ou freelance Toulouse",
+    "date": "2026-11-30"
   }
 ];
 
