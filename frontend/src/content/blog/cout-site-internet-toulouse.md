@@ -20,7 +20,7 @@ Ces chiffres ne sont pas des prix du marché au sens strict : ce sont les prix d
 
 ### Mes tarifs
 
-Je travaille seul, à distance d'abord, sans local ni équipe commerciale, et je les affiche avant tout échange :
+Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère. Mes tarifs sont affichés avant tout échange :
 
 - **Pack Vitrine, dès 490 €** : un site clair pour présenter votre activité et être contacté.
 - **Pack Vitrine +, dès 990 €** : jusqu'à 5 pages, avec prise de rendez-vous ou réservation en ligne, paiement en ligne et un espace d'administration pour modifier vos contenus vous-même.
