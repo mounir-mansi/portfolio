@@ -145,7 +145,7 @@ Notez-les dans un petit tableau le même jour chaque mois. L'important n'est pas
 
 **Jours 22 à 30 : la première campagne.** Envoyez un premier message court à votre liste, avec une seule idée et un lien de désinscription. Relevez vos quatre chiffres et notez-les : ce sera votre point de départ.
 
-Ensuite, répétez : un message par mois, quelques avis par semaine, une publication de temps en temps, et la mesure mensuelle.
+Ensuite, répétez : une demande d'avis à chaque client, une réponse à chaque nouvel avis, un message par mois, une publication de temps en temps, et la mesure mensuelle.
 
 ### Questions fréquentes
 
@@ -159,4 +159,4 @@ Ensuite, répétez : un message par mois, quelques avis par semaine, une publica
 
 **Dois-je faire tout cela moi-même ?** Vous pouvez. Le plus utile est d'automatiser ce qui se répète : un lien d'avis toujours à portée de main, un formulaire de collecte sur le site, un modèle d'e-mail prêt à envoyer.
 
-Par où commencer ? Par la base : un site clair et une fiche complète. Si vous voulez en parler pour votre commerce, [contactez-moi](/fr/contact) : je vous dirai ce qui manque en priorité. Vous pouvez aussi consulter la page [référencement local](/fr/referencement-local).
+Par où commencer ? Par la base : un site clair et une fiche complète. Si vous voulez en parler pour votre commerce, [contactez-moi](/fr/contact) : je vous dirai ce qui manque en priorité.
