@@ -1871,6 +1871,18 @@
           ]
         },
         {
+          "name": "Suivi mensuel des avis",
+          "price": "29 €",
+          "unit": "/ mois",
+          "tagline": "Chaque avis reçoit une réponse, sans que vous ayez à y penser.",
+          "items": [
+            "Réponses rédigées pour vos nouveaux avis, jusqu'à 10 par mois (25 € les 10 en plus)",
+            "Rapport mensuel : nombre d'avis, note moyenne, avis sans réponse",
+            "Je vous préviens en cas d'avis négatif, et je signale à Google les avis abusifs",
+            "Sans engagement, préavis d'un mois. Compris dans la maintenance Complet"
+          ]
+        },
+        {
           "name": "Prise de rendez-vous",
           "price": "dès 290 €",
           "unit": "",
