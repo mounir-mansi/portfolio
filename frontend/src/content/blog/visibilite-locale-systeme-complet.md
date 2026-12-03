@@ -92,7 +92,7 @@ Faire revenir un client coûte généralement moins cher que d'en trouver un nou
 - **Une offre de bienvenue** pour la première visite, qui donne envie de passer la porte.
 - **Un merci personnel** : un mot, un petit geste, le prénom retenu. Cela ne coûte rien et se remarque.
 
-Pour aller plus loin, je peux ajouter à votre site une **carte de fidélité numérique** à tampons ou à points, aux couleurs de votre commerce, avec la base de vos clients et la gestion de vos offres depuis votre espace, dès 490 € : voir les [fonctions sur mesure](/fr/fonctions-sur-mesure).
+Pour aller plus loin, je peux ajouter à votre site une **carte de fidélité numérique** à tampons ou à points, aux couleurs de votre commerce, avec une base de données de vos clients et la gestion de vos offres depuis votre espace, dès 490 € : voir les [fonctions sur mesure](/fr/fonctions-sur-mesure).
 
 ### Étape 6. Les campagnes : écrire à vos clients sans les agacer
 
