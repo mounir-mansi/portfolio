@@ -1381,7 +1381,7 @@
       "Délai de réponse",
       "Rapport mensuel (visites, vitesse)",
       "Suivi Search Console",
-      "Fiche Google : 1 publication par mois et réponses aux avis (jusqu'à 5 par mois)",
+      "Fiche Google : 1 publication par mois et réponses aux avis (jusqu'à 10 par mois)",
       "Point trimestriel par téléphone",
       "Restauration prioritaire en cas de panne"
     ],
@@ -1722,7 +1722,7 @@
           "items": [
             "Rapport chiffré : visites, apparitions dans Google, appels",
             "Ajustements de la fiche et du site",
-            "Réponses à vos avis, rédigées pour vous (jusqu'à 5 par mois)",
+            "Réponses à vos avis, rédigées pour vous (jusqu'à 10 par mois)",
             "Compris dans la maintenance Complet"
           ]
         }
@@ -1738,7 +1738,7 @@
         },
         {
           "q": "Comment se passent les réponses à mes avis ?",
-          "a": "Vous m'ajoutez comme gestionnaire de votre fiche Google : vous gardez la main et pouvez me retirer à tout moment, sans me donner de mot de passe. Je rédige une réponse à chaque nouvel avis, jusqu'à 5 par mois, sous 2 à 3 jours. Pour un avis positif, je publie directement ; pour un avis négatif ou délicat, je vous envoie ma réponse avant de la publier. Si vous souhaitez davantage de réponses, c'est possible : chaque réponse au-delà de 5 par mois est facturée 5 €, ou 40 € les 10."
+          "a": "Vous m'ajoutez comme gestionnaire de votre fiche Google : vous gardez la main et pouvez me retirer à tout moment, sans me donner de mot de passe. Je rédige une réponse à chaque nouvel avis, jusqu'à 10 par mois, sous 2 à 3 jours. Pour un avis positif, je publie directement ; pour un avis négatif ou délicat, je vous envoie ma réponse avant de la publier. Si vous souhaitez davantage de réponses, c'est possible : au-delà de 10 réponses par mois, chaque lot de 10 réponses supplémentaires est facturé 25 €."
         },
         {
           "q": "Pouvez-vous m'obtenir des avis ?",
@@ -1856,6 +1856,29 @@
             "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
             "Espace de gestion : vous ajoutez, modifiez ou retirez vos avis vous-même",
             "Seulement de vrais avis, jamais inventés"
+          ]
+        },
+        {
+          "name": "Kit de collecte d'avis",
+          "price": "119 €",
+          "unit": "",
+          "tagline": "Vos clients contents n'y pensent pas. Je leur donne l'occasion de laisser un avis.",
+          "items": [
+            "Un chevalet pour le comptoir avec puce NFC et QR code, lien vers votre fiche Google testé",
+            "Affichettes et autocollants prêts à imprimer, à vos couleurs",
+            "Modèles de SMS, d'e-mail et de réponses aux avis, et un mémo d'une page pour votre équipe"
+          ]
+        },
+        {
+          "name": "Suivi mensuel des avis",
+          "price": "29 €",
+          "unit": "/ mois",
+          "tagline": "Chaque avis reçoit une réponse, sans que vous ayez à y penser.",
+          "items": [
+            "Réponses rédigées pour vos nouveaux avis, jusqu'à 10 par mois (25 € les 10 en plus)",
+            "Rapport mensuel : nombre d'avis, note moyenne, avis sans réponse",
+            "Je vous préviens en cas d'avis négatif, et je signale à Google les avis abusifs",
+            "Sans engagement, préavis d'un mois. Compris dans la maintenance Complet"
           ]
         },
         {
