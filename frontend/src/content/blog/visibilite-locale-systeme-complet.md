@@ -6,9 +6,10 @@ Cet article met bout à bout les huit étapes qui font la différence, dans l'or
 
 Une visibilité locale solide repose sur trois mouvements :
 
-- **Être trouvé** : votre commerce apparaît quand quelqu'un cherche ce que vous faites, près de chez lui.
-- **Être choisi** : en quelques secondes, la fiche, les avis et le site disent « vous pouvez venir ici ».
-- **Être gardé** : le client revient, et il parle de vous.
+{frise}
+- **Être trouvé.** Votre commerce apparaît quand quelqu'un cherche ce que vous faites, près de chez lui.
+- **Être choisi.** En quelques secondes, la fiche, les avis et le site disent « vous pouvez venir ici ».
+- **Être gardé.** Le client revient, et il parle de vous.
 
 La plupart des commerçants s'arrêtent au premier mouvement. Les étapes ci-dessous couvrent les trois.
 
@@ -64,24 +65,29 @@ Demandez à tout le monde, avec le même message. Au-delà du risque de voir des
 
 ### Étape 4. Les données clients : les collecter
 
-Un client qui vous connaît déjà est le plus facile à faire revenir. Pour cela, il faut pouvoir le recontacter, avec son accord. Cette collecte est un geste à part : les avis se demandent à la caisse, avec le chevalet, et les coordonnées se collectent ailleurs, à des moments où le client laisse déjà son e-mail ou son téléphone.
+> **En bref.** Un client qui vous connaît est le plus facile à faire revenir. Demandez-lui ses coordonnées, avec son accord, à un moment où il les laisse déjà.
+
+Cette collecte est un geste à part : les avis se demandent à la caisse, avec le chevalet. Les coordonnées se collectent ailleurs, quand le client laisse déjà son e-mail ou son téléphone.
 
 **Six façons de les collecter.** Choisissez-en une ou deux, selon votre métier :
 
-- **Le formulaire de contact de votre site** : sous le formulaire, une case « Je souhaite recevoir vos nouveautés et offres promotionnelles ».
-- **La commande en ligne** : la même case, placée à part de l'acceptation des conditions de vente.
-- **La réservation ou la prise de rendez-vous en ligne** : le client y laisse déjà son e-mail et son téléphone, il suffit de lui proposer la case.
-- **Un QR code ou une puce NFC posé sur les tables ou sur le comptoir**, qui ouvre un petit formulaire (prénom, e-mail, case d'accord). Il est distinct du chevalet des avis, pour que les deux demandes ne se mélangent pas.
-- **Une carte de fidélité avec inscription** : le client donne son e-mail ou son téléphone pour obtenir sa carte ou son compte.
-- **Un QR code sur la vitrine ou sur le ticket de caisse** : « Scannez pour être prévenu de nos nouveautés ». Il fonctionne même quand le commerce est fermé.
+| Méthode | Comment ça marche |
+|---|---|
+| **Formulaire de contact** | Sous le formulaire, une case « Je souhaite recevoir vos nouveautés et offres promotionnelles ». |
+| **Commande en ligne** | La même case, placée à part de l'acceptation des conditions de vente. |
+| **Réservation ou rendez-vous en ligne** | Le client y laisse déjà son e-mail et son téléphone : il suffit de lui proposer la case. |
+| **QR code ou NFC sur les tables ou le comptoir** | Il ouvre un petit formulaire (prénom, e-mail, case d'accord). Il est distinct du chevalet des avis. |
+| **Carte de fidélité** | Le client donne son e-mail ou son téléphone pour obtenir sa carte ou son compte. |
+| **QR code sur la vitrine ou le ticket de caisse** | « Scannez pour être prévenu de nos nouveautés. » Il fonctionne même quand le commerce est fermé. |
 
 **Les règles à respecter :**
 
 - **Collectez le minimum** : prénom, adresse e-mail ou numéro de téléphone, et rien de plus tant que ça ne vous sert pas.
 - **Demandez l'accord clairement**, avec une case non cochée d'avance et distincte de celle des conditions de vente.
 - **Dites à quoi ça sert et comment se désinscrire**, en une phrase courte.
-- **N'achetez jamais de fichiers** : n'utilisez que les contacts que vous avez collectés vous-même.
 - **Gardez une trace** : une liste simple avec la date et la manière dont l'accord a été donné.
+
+> **Attention.** N'achetez jamais de fichiers de contacts : n'utilisez que ceux que vous avez collectés vous-même.
 
 ### Étape 5. La fidélisation : donner une raison de revenir
 
@@ -137,13 +143,11 @@ Notez-les dans un petit tableau le même jour chaque mois. L'important n'est pas
 
 ### Plan d'action sur 30 jours
 
-**Jours 1 à 7 : la base.** Vérifiez votre fiche Google (horaires, catégorie, téléphone, lien du site) et uniformisez nom, adresse et téléphone partout. Ajoutez au moins cinq vraies photos.
-
-**Jours 8 à 14 : les avis.** Récupérez le lien d'avis de votre fiche, créez un QR code, et demandez un avis à chaque client pendant ces sept jours. Répondez à tous les avis existants.
-
-**Jours 15 à 21 : les contacts.** Mettez en place une façon simple de collecter les adresses ou numéros, avec l'accord du client : une feuille au comptoir, un formulaire sur le site. Choisissez un ou deux réseaux et publiez une première fois.
-
-**Jours 22 à 30 : la première campagne.** Envoyez un premier message court à votre liste, avec une seule idée et un lien de désinscription. Relevez vos quatre chiffres et notez-les : ce sera votre point de départ.
+{frise}
+- **Jours 1 à 7 : la base.** Vérifiez votre fiche Google (horaires, catégorie, téléphone, lien du site) et uniformisez nom, adresse et téléphone partout. Ajoutez au moins cinq vraies photos.
+- **Jours 8 à 14 : les avis.** Récupérez le lien d'avis de votre fiche, créez un QR code, et demandez un avis à chaque client pendant ces sept jours. Répondez à tous les avis existants.
+- **Jours 15 à 21 : les contacts.** Mettez en place une façon simple de collecter les adresses ou numéros, avec l'accord du client : une feuille au comptoir, un formulaire sur le site. Choisissez un ou deux réseaux et publiez une première fois.
+- **Jours 22 à 30 : la première campagne.** Envoyez un premier message court à votre liste, avec une seule idée et un lien de désinscription. Relevez vos quatre chiffres et notez-les : ce sera votre point de départ.
 
 Ensuite, répétez : une demande d'avis à chaque client, une réponse à chaque nouvel avis, un message par mois, une publication de temps en temps, et la mesure mensuelle.
 

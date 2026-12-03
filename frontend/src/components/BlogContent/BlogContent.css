@@ -16,11 +16,20 @@
   scroll-margin-top: 6.5rem; /* sous la barre de navigation et la barre de progression quand on arrive par le sommaire */
 }
 
+/* Chaque section commence par un filet fin et beaucoup d'air : on voit où l'on change de sujet */
 .blog-body h2 {
-  margin-top: 3rem;
+  margin-top: 4rem;
+  padding-top: 2.25rem;
   font-size: var(--step-2);
   font-weight: 300;
   line-height: 1.12;
+  border-top: 1px solid var(--line);
+  text-wrap: balance;
+}
+
+.blog-sommaire + h2 {
+  padding-top: 0;
+  border-top: 0;
 }
 
 .blog-body h3 {
@@ -135,4 +144,224 @@
 .blog-table tbody th {
   font-weight: 500;
   white-space: nowrap;
+}
+
+/* Tableau à deux colonnes : il tient dans la largeur, même sur téléphone */
+.blog-table--court table {
+  min-width: 0;
+}
+
+.blog-table--court tbody th {
+  width: 34%;
+  white-space: normal;
+}
+
+/* Titre d'étape : le numéro dans une pastille, le titre à côté */
+.blog-body .blog-etape {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.blog-etape-n {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-top: 0.05em;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent-text);
+  border: 1.5px solid var(--accent-text);
+  border-radius: 50%;
+}
+
+/* Sommaire : en haut de l'article, avant la première section */
+.blog-body .blog-sommaire {
+  padding: 1.25rem 1.5rem 1.4rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.blog-sommaire-titre {
+  margin: 0 0 0.85rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.blog-body .blog-sommaire ol {
+  display: block;
+  padding: 0;
+  list-style: none;
+  column-gap: 2rem;
+}
+
+@media (min-width: 900px) {
+  .blog-body .blog-sommaire ol {
+    columns: 2;
+  }
+}
+
+.blog-body .blog-sommaire li {
+  break-inside: avoid;
+  margin-bottom: 0.5rem;
+}
+
+.blog-body .blog-sommaire a {
+  display: grid;
+  grid-template-columns: 1.7rem 1fr;
+  align-items: baseline;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.blog-body .blog-sommaire a:hover,
+.blog-body .blog-sommaire a:focus-visible {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.blog-som-n {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  color: var(--accent-text);
+}
+
+/* Titre sans numéro : un petit point dessiné à la place du chiffre */
+.blog-som-n--point::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-left: 0.25rem;
+  vertical-align: middle;
+  background: var(--fg-muted);
+  border-radius: 50%;
+}
+
+/* Encadré « À retenir » / « Attention » : fond légèrement relevé, filet de 1 px, icône dessinée */
+.blog-encadre {
+  --enc: var(--accent-text);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.9rem;
+  padding: 1.1rem 1.3rem;
+  font-size: 0.97em;
+  line-height: 1.65;
+  background: color-mix(in srgb, var(--enc) 7%, var(--bg-raised));
+  border: 1px solid color-mix(in srgb, var(--enc) 40%, var(--line));
+  border-radius: 14px;
+}
+
+.blog-encadre--attention {
+  --enc: #f0a64a;
+}
+
+:root[data-theme="light"] .blog-encadre--attention {
+  --enc: #9a5300;
+}
+
+.blog-encadre--note {
+  --enc: var(--fg-muted);
+}
+
+.blog-encadre-icone {
+  margin-top: 0.15rem;
+  color: var(--enc);
+}
+
+.blog-body .blog-encadre-texte > p {
+  margin: 0;
+}
+
+.blog-body .blog-encadre-texte > p + p {
+  margin-top: 0.6rem;
+}
+
+/* Frise : des étapes qui se suivent. Colonnes sur grand écran, rail vertical sur téléphone. Pas de cartes, juste un trait et un point. */
+.blog-body .blog-frise {
+  display: grid;
+  gap: 1.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-frise li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.blog-frise li::before {
+  content: "";
+  position: absolute;
+  top: 0.55rem;
+  bottom: -1.6rem;
+  left: 3px;
+  width: 1px;
+  background: var(--line);
+}
+
+.blog-frise li:last-child::before {
+  display: none;
+}
+
+.blog-frise li::after {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  background: var(--accent-text);
+  border-radius: 50%;
+}
+
+.blog-frise li strong:first-child {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 1.05em;
+}
+
+@media (min-width: 900px) {
+  .blog-body .blog-frise {
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  /* Quatre étapes ou plus : deux par ligne, pour garder des colonnes lisibles */
+  .blog-body .blog-frise:has(> li:nth-child(4)) {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 2.25rem;
+  }
+
+  .blog-frise li {
+    padding: 1.4rem 0 0;
+  }
+
+  .blog-frise li::before,
+  .blog-frise li:last-child::before {
+    display: block;
+    top: 3px;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: 1px;
+  }
+
+  .blog-frise li::after {
+    top: 0;
+    left: 0;
+  }
 }

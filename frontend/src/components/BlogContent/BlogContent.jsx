@@ -19,19 +19,88 @@ function Inline({ jetons }) {
 
 const T = ({ texte }) => <Inline jetons={parseInline(typoFr(texte))} />;
 
+// « Étape 4. Les données clients » → { n: "4", titre: "Les données clients" } ; null pour un titre ordinaire
+const decouperEtape = (texte) => {
+  const m = texte.match(/^Étape (\d+)\.\s*(.+)$/);
+  return m ? { n: m[1], titre: m[2] } : null;
+};
+
+// Icônes d'encadré : tracés simples, même épaisseur, couleur du texte
+const ICONES = {
+  retenir: (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" /><path d="m8.5 12.5 2.5 2.5 4.5-5" />
+    </svg>
+  ),
+  attention: (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 3.5 21 19.5H3z" /><path d="M12 10v4.5M12 17.2v.1" />
+    </svg>
+  ),
+  note: (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8v.1" />
+    </svg>
+  ),
+};
+
+// Sommaire intégré au texte, juste avant la première section : une liste de liens vers les titres de l'article
+function Sommaire({ titres }) {
+  return (
+    <nav className="blog-sommaire" aria-labelledby="blog-sommaire-titre">
+      <p id="blog-sommaire-titre" className="blog-sommaire-titre">Dans cet article</p>
+      <ol>
+        {titres.map((t) => {
+          const etape = decouperEtape(t.texte);
+          return (
+            <li key={t.id}>
+              <a href={`#${t.id}`}>
+                <span className={`blog-som-n${etape ? "" : " blog-som-n--point"}`} aria-hidden="true">{etape ? etape.n : ""}</span>
+                <span><T texte={etape ? etape.titre : t.texte} /></span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </nav>
+  );
+}
+
 // Corps d'un article : le titre de la page est le seul H1, les titres « ### » du texte deviennent des H2, « #### » des H3
 export default function BlogContent({ blocs }) {
+  const titres = blocs.filter((b) => b.type === "titre" && b.niveau === 3);
+  const premier = blocs.findIndex((b) => b.type === "titre");
+
   return blocs.map((b, i) => {
+    const sommaire = i === premier && titres.length >= 4 ? <Sommaire key="sommaire" titres={titres} /> : null;
+    let bloc = null;
+
     if (b.type === "titre") {
       const Tag = `h${Math.min(6, Math.max(2, b.niveau - 1))}`;
-      return <Tag key={i} id={b.id}><T texte={b.texte} /></Tag>;
-    }
-    if (b.type === "paragraphe") return <p key={i}><T texte={b.texte} /></p>;
-    if (b.type === "liste") {
+      const etape = b.niveau === 3 ? decouperEtape(b.texte) : null;
+      bloc = etape ? (
+        <Tag key={i} id={b.id} className="blog-etape">
+          <span className="blog-etape-n" aria-hidden="true">{etape.n}</span>
+          <span><span className="sr-only">Étape {etape.n}. </span><T texte={etape.titre} /></span>
+        </Tag>
+      ) : <Tag key={i} id={b.id}><T texte={b.texte} /></Tag>;
+    } else if (b.type === "paragraphe") {
+      bloc = <p key={i}><T texte={b.texte} /></p>;
+    } else if (b.type === "encadre") {
+      bloc = (
+        <aside key={i} className={`blog-encadre blog-encadre--${b.variante}`} role="note">
+          <span className="blog-encadre-icone">{ICONES[b.variante] || ICONES.note}</span>
+          <div className="blog-encadre-texte">
+            {b.paragraphes.map((p, j) => <p key={j}><T texte={p} /></p>)}
+          </div>
+        </aside>
+      );
+    } else if (b.type === "liste") {
       const avecCases = b.items.some((it) => it.coche !== null);
       const Tag = b.ordonnee ? "ol" : "ul";
-      return (
-        <Tag key={i} className={avecCases ? "blog-checklist" : undefined}>
+      const classe = avecCases ? "blog-checklist" : b.variante === "frise" ? "blog-frise" : undefined;
+      bloc = (
+        <Tag key={i} className={classe}>
           {b.items.map((it, j) => (
             <li key={j}>
               {avecCases && <span className="blog-box" aria-hidden="true" />}
@@ -40,10 +109,9 @@ export default function BlogContent({ blocs }) {
           ))}
         </Tag>
       );
-    }
-    if (b.type === "tableau") {
-      return (
-        <div key={i} className="blog-table" role="region" aria-label="Tableau comparatif" tabIndex={0}>
+    } else if (b.type === "tableau") {
+      bloc = (
+        <div key={i} className={`blog-table${b.entetes.length <= 2 ? " blog-table--court" : ""}`} role="region" aria-label="Tableau comparatif" tabIndex={0}>
           <table>
             <thead>
               <tr>{b.entetes.map((h, j) => <th key={j} scope="col"><T texte={h || "Critère"} /></th>)}</tr>
@@ -59,6 +127,7 @@ export default function BlogContent({ blocs }) {
         </div>
       );
     }
-    return null;
+
+    return sommaire ? [sommaire, bloc] : bloc;
   });
 }
