@@ -13,7 +13,7 @@ const texteArticle = (slug) => readFileSync(new URL(`${slug}.md`, DOSSIER), "utf
 test("blog : chaque article de la liste a son fichier de texte, et inversement", () => {
   const fichiers = readdirSync(DOSSIER).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, "")).sort();
   assert.deepEqual(fichiers, BLOG_ARTICLES.map((a) => a.slug).sort());
-  assert.equal(BLOG_ARTICLES.length, 10);
+  assert.equal(BLOG_ARTICLES.length, 11);
 });
 
 test("blog : titres, descriptions et dates des articles sont corrects et uniques", () => {
