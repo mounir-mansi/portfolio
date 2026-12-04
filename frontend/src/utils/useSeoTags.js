@@ -2,11 +2,11 @@ import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { collecterSeo } from "./ssrHead";
 import { blogDescription } from "../data/blog";
+import { LANGS, alternatesPour } from "./langues";
 
 const SITE = "https://mandev.fr";
-const LANGS = ["fr", "en", "it", "es"];
 
-// Balises SEO propres à chaque page et langue : canonical, hreflang (4 langues) et description.
+// Balises SEO propres à chaque page et langue : canonical, hreflang (langues où la page existe) et description.
 export default function useSeoTags(lang, route) {
   const { t, i18n } = useTranslation();
 
@@ -19,7 +19,7 @@ export default function useSeoTags(lang, route) {
     const path = route ? `/${route}` : "";
     collecterSeo({
       canonical: `${SITE}/${lang}${path}`,
-      alternates: [...LANGS.map((l) => [l, `${SITE}/${l}${path}`]), ["x-default", `${SITE}/fr${path}`]],
+      alternates: alternatesPour(SITE, route),
       description: description !== "meta.description" ? description : null,
     });
   }
@@ -38,8 +38,8 @@ export default function useSeoTags(lang, route) {
 
     // Les pages prérendues ont déjà leurs hreflang : on les remplace pour éviter les doublons
     document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => link.remove());
-    const alternates = [...LANGS.map((l) => [l, `${SITE}/${l}${path}`]), ["x-default", `${SITE}/fr${path}`]];
-    const created = alternates.map(([hreflang, href]) => {
+    // Seulement les langues où la page existe vraiment (aucune balise pour une page française seule)
+    const created = alternatesPour(SITE, route).map(([hreflang, href]) => {
       const link = document.createElement("link");
       link.rel = "alternate";
       link.hreflang = hreflang;
