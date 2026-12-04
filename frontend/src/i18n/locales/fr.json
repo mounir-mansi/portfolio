@@ -121,6 +121,7 @@
       "garage": "Garage"
     },
     "strip_chips_label": "Choisir votre métier",
+    "demo_alt": "Capture d’écran de la page d’accueil du site de démonstration {{name}} ({{trade}})",
     "strip_other": "Autre métier",
     "work_all": "Tous les projets",
     "process_eyebrow": "Méthode",

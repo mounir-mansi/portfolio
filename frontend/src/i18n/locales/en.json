@@ -120,6 +120,7 @@
       "garage": "Garage"
     },
     "strip_chips_label": "Pick your trade",
+    "demo_alt": "Screenshot of the home page of the {{name}} demo website ({{trade}})",
     "strip_other": "Other trade",
     "work_all": "All projects",
     "process_eyebrow": "Method",

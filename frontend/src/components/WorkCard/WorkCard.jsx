@@ -13,7 +13,7 @@ export default function WorkCard({ m, delay = 0 }) {
   const inner = (
     <>
       <span className="project-card-media">
-        <HoverVideo poster={`${base}.webp`} src={`${base}-hero.webm`} axis="y" />
+        <HoverVideo poster={`${base}.webp`} src={`${base}-hero.webm`} axis="y" alt={t("home.demo_alt", { name: m.demo.name, trade: t(`home.strip_trades.${m.key}`) })} />
       </span>
       <span className="project-card-title">{m.demo.name}</span>
       <span className="project-card-desc">{t(`home.work_demos.${m.key}`)}</span>

@@ -16,7 +16,7 @@ const abonnerMouvement = (rappel) => {
   return () => mq.removeEventListener("change", rappel);
 };
 
-export default function HoverVideo({ poster, src, axis = "y" }) {
+export default function HoverVideo({ poster, src, axis = "y", alt = "" }) {
   const racine = useRef(null);
   const video = useRef(null);
   const pret = useSyncExternalStore(abonnerMouvement, mouvementAutorise, () => false);
@@ -67,7 +67,7 @@ export default function HoverVideo({ poster, src, axis = "y" }) {
 
   return (
     <span ref={racine} className={`hover-video${enLecture ? " is-playing" : ""}`}>
-      <img src={poster} alt="" loading="lazy" width="960" height="600" draggable="false" />
+      <img src={poster} alt={alt} loading="lazy" width="960" height="600" draggable="false" />
       {pret && (
         <video
           ref={video}
