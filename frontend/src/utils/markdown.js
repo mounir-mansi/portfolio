@@ -2,6 +2,7 @@
 // Blocs : titres (#), paragraphes, listes à puces, listes numérotées, cases à cocher, tableaux,
 // encadrés (lignes commençant par « > » ; le premier mot en gras donne le type : « À retenir »/« En bref », « Attention »).
 // Une ligne « {frise} » seule avant une liste l'affiche en frise (colonnes côte à côte sur grand écran).
+// « {fiche-google} » et « {carte-fidelite} » insèrent une illustration dessinée (components/BlogContent/Illustrations.jsx).
 // En ligne : **gras**, *italique*, `code`, [texte](adresse). Tout le reste est du texte brut.
 // Le résultat est une liste de blocs simples (objets) : l'affichage se fait dans components/BlogContent.
 
@@ -29,10 +30,12 @@ const estLigneTableau = (l) => /^\|.*\|\s*$/.test(l);
 const estSeparateurTableau = (l) => /^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(l);
 const estRegle = (l) => /^---+\s*$/.test(l);
 const estCitation = (l) => /^>/.test(l);
-const estDirective = (l) => /^\{frise\}\s*$/.test(l);
+const RE_DIRECTIVE = /^\{(frise|fiche-google|carte-fidelite)\}\s*$/;
+const estDirective = (l) => RE_DIRECTIVE.test(l);
 const varianteEncadre = (texte) => {
   if (/^\*\*(à retenir|en bref)/i.test(texte)) return "retenir";
   if (/^\*\*(attention|à éviter|à ne pas)/i.test(texte)) return "attention";
+  if (/^\*\*(réponse à|un sms|un e-mail)/i.test(texte)) return "exemple"; // modèle de message à copier
   return "note";
 };
 const decouperLigne = (l) => l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
@@ -56,7 +59,13 @@ export function parseMarkdown(md) {
   while (i < lignes.length) {
     const l = lignes[i];
     if (!l.trim() || estRegle(l)) { i++; continue; }
-    if (estDirective(l)) { frise = true; i++; continue; }
+    if (estDirective(l)) {
+      const nom = l.match(RE_DIRECTIVE)[1];
+      if (nom === "frise") frise = true;
+      else blocs.push({ type: "illustration", nom }); // schéma dessiné à la main : voir components/BlogContent
+      i++;
+      continue;
+    }
 
     if (estCitation(l)) {
       const paragraphes = [];

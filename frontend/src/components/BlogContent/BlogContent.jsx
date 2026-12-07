@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { parseInline, typoFr } from "../../utils/markdown";
+import { CarteFidelite, FicheGoogle } from "./Illustrations";
 import "./BlogContent.css";
 
 // Texte avec mise en forme (gras, italique, code, liens). Les liens commençant par « / » restent dans le site.
@@ -40,6 +41,11 @@ const ICONES = {
   note: (
     <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8v.1" />
+    </svg>
+  ),
+  exemple: (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 5.5h16v10.5H9.5L5.5 20v-4H4z" /><path d="M8 10h8M8 13h5" />
     </svg>
   ),
 };
@@ -86,6 +92,8 @@ export default function BlogContent({ blocs }) {
       ) : <Tag key={i} id={b.id}><T texte={b.texte} /></Tag>;
     } else if (b.type === "paragraphe") {
       bloc = <p key={i}><T texte={b.texte} /></p>;
+    } else if (b.type === "illustration") {
+      bloc = b.nom === "fiche-google" ? <FicheGoogle key={i} /> : <CarteFidelite key={i} />;
     } else if (b.type === "encadre") {
       bloc = (
         <aside key={i} className={`blog-encadre blog-encadre--${b.variante}`} role="note">

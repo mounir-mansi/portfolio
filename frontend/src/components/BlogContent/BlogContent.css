@@ -365,3 +365,264 @@
     left: 0;
   }
 }
+
+/* Largeur de lecture : le texte courant reste dans une colonne d'environ 75 caractères ;
+   le sommaire, les tableaux, les frises et les schémas gardent toute la largeur */
+.blog-body {
+  --mesure: 40rem;
+}
+
+.blog-body > p,
+.blog-body > ul:not(.blog-frise),
+.blog-body > ol,
+.blog-body > h3,
+.blog-body > .blog-encadre {
+  max-width: var(--mesure);
+}
+
+/* Modèle de message (réponse à un avis, SMS, e-mail) : même encadré, ton neutre */
+.blog-encadre--exemple {
+  --enc: var(--fg-muted);
+}
+
+/* Illustrations dessinées (fiche Google, carte de fidélité) */
+.blog-body .blog-fig {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.blog-fig figcaption {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--fg-muted);
+}
+
+@media (min-width: 760px) {
+  .blog-body .blog-fiche {
+    grid-template-columns: minmax(0, 21rem) 1fr;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .blog-body .blog-carte {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .blog-fig figcaption {
+    grid-column: 1 / -1;
+  }
+}
+
+.fig-etoiles {
+  display: inline-flex;
+  gap: 1px;
+  color: var(--accent-text);
+}
+
+.fiche-badge {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--bg);
+  background: var(--accent-text);
+  border-radius: 50%;
+}
+
+.fiche {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.fiche-tete,
+.fiche-photos,
+.fiche-actions,
+.fiche-ligne {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.fiche-nom {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.fiche-sous {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+
+.fiche-photo {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  height: 4.2rem;
+  color: var(--fg-muted);
+  background: color-mix(in srgb, var(--fg) 6%, var(--bg));
+  border-radius: 10px;
+}
+
+.fiche-actions {
+  flex-wrap: wrap;
+}
+
+.fiche-actions > span:not(.fiche-badge) {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.fiche-ligne {
+  padding-top: 0.9rem;
+  font-size: 0.88rem;
+  border-top: 1px solid var(--line);
+}
+
+.fiche-ligne > svg {
+  flex: none;
+  color: var(--accent-text);
+}
+
+.fiche-ligne p {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.fiche-ouvert {
+  font-weight: 500;
+  color: var(--accent-text);
+}
+
+.blog-body .fiche-legende {
+  display: grid;
+  gap: 0.8rem;
+  padding: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  list-style: none;
+}
+
+.fiche-legende li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+
+.fiche-legende .fiche-badge {
+  margin: 0.1rem 0 0;
+}
+
+.telephone {
+  width: min(16rem, 100%);
+  padding: 0.7rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: 0 14px 32px -16px rgb(0 0 0 / 0.55);
+}
+
+.carte {
+  display: grid;
+  gap: 1rem;
+  padding: 1.1rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.carte-tete {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.carte-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  font-weight: 700;
+  color: var(--bg);
+  background: var(--accent-text);
+  border-radius: 50%;
+}
+
+.carte-nom {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.carte-sous {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+
+.blog-body .tampons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.tampon {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1.5px dashed var(--fg-muted);
+  border-radius: 50%;
+}
+
+.tampon--plein {
+  color: var(--bg);
+  background: var(--accent-text);
+  border: 1.5px solid var(--accent-text);
+}
+
+.carte-reste {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--fg-muted);
+}
+
+.carte-legende-titre {
+  margin: 0 0 0.6rem;
+  font-weight: 600;
+}
+
+.blog-body .carte-legende ul {
+  gap: 0.5rem;
+  padding-left: 1.2rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}

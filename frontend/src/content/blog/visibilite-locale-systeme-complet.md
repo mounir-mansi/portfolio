@@ -15,17 +15,21 @@ La plupart des commerçants s'arrêtent au premier mouvement. Les étapes ci-des
 
 ### Étape 1. La base : un site clair et une fiche complète
 
-C'est le socle, et tout le reste s'appuie dessus.
+> **En bref.** C'est le socle : un site clair, une fiche Google complète et les mêmes informations partout.
 
 - **Un site rapide, lisible sur téléphone**, qui dit en une phrase ce que vous faites, où, et comment vous joindre. Si ce n'est pas le cas, je détaille les causes dans l'article [pourquoi vos visiteurs quittent votre site sans vous contacter](/fr/blog/visiteurs-quittent-site-sans-contact).
 - **Une fiche Google complète** : catégorie principale juste, horaires à jour (y compris les jours fériés), téléphone, adresse, lien vers votre site, description de votre activité.
 - **Les mêmes informations partout** : nom, adresse et téléphone écrits de la même façon sur votre site, votre fiche, vos réseaux et les annuaires. Une adresse différente d'un endroit à l'autre sème le doute, chez les clients comme chez Google.
 
+{fiche-google}
+
 Si votre site n'apparaît pas du tout, commencez par l'article [pourquoi votre site n'apparaît pas sur Google](/fr/blog/site-internet-invisible-google).
 
 ### Étape 2. Se faire trouver : une fiche qui vit
 
-Une fiche remplie une fois puis oubliée vieillit vite. Quelques gestes réguliers suffisent :
+> **En bref.** Une fiche remplie une fois puis oubliée vieillit vite : quelques gestes réguliers la gardent vivante.
+
+Quelques gestes suffisent :
 
 - **Des photos réelles** : la devanture, l'intérieur, l'équipe, vos réalisations. Ajoutez-en régulièrement : les clients regardent d'abord les photos.
 - **Vos services et produits listés** un par un, avec une courte description.
@@ -36,7 +40,9 @@ Pour comprendre comment Google choisit les commerces affichés près d'un client
 
 ### Étape 3. Les avis : demander, recevoir, répondre
 
-Les avis sont ce qui rassure un inconnu en quelques secondes. Avant de venir, votre client compare les étoiles, lit les commentaires et choisit vite. Un commerce qui a peu d'avis n'est pas forcément moins bon : ses clients contents n'y pensent pas, et personne ne leur demande. Le client mécontent, lui, n'attend pas qu'on le lui demande.
+> **En bref.** Les avis rassurent un inconnu en quelques secondes : demandez-en à chaque client, sans jamais en acheter, et répondez à chacun.
+
+Avant de venir, votre client compare les étoiles, lit les commentaires et choisit vite. Un commerce qui a peu d'avis n'est pas forcément moins bon : ses clients contents n'y pensent pas, et personne ne leur demande. Le client mécontent, lui, n'attend pas qu'on le lui demande.
 
 **Demander, avec une méthode.** Une carte oubliée près de la caisse ne suffit pas. Choisissez le ou les supports qui vont avec votre métier :
 
@@ -55,13 +61,17 @@ Le lien et le QR code viennent de votre fiche : Google fournit un lien pour dema
 - les avis achetés ou offerts en échange d'un cadeau ;
 - le tri qui consiste à ne solliciter que les clients contents.
 
-Demandez à tout le monde, avec le même message. Au-delà du risque de voir des avis supprimés, un faux avis se repère souvent, et il abîme la confiance.
+> **Attention.** Demandez à tout le monde, avec le même message. Au-delà du risque de voir des avis supprimés, un faux avis se repère souvent, et il abîme la confiance.
 
 **Répondre à chaque avis.** Le prochain client lit tout : les réponses comptent autant que les avis.
 
 - **Avis positif** : un remerciement personnalisé. Citez en une phrase ce que la personne a aimé, sans copier-coller le même texte à chaque fois.
 - **Avis négatif** : répondez calmement, sans vous justifier à outrance, pour montrer que vous vous en occupez. Reconnaissez le problème, proposez de le régler et invitez à poursuivre en privé (téléphone ou e-mail). Ne donnez jamais de détails sur la personne ou sur sa commande. Vous répondez à un client, mais votre réponse est lue par tous les autres.
 - **Délai** : dans les quelques jours, pas dans les trois mois.
+
+> **Réponse à un avis positif.** « Merci beaucoup Camille ! Nous sommes ravis que la visite vous ait plu et que l'accueil de l'équipe ait compté pour vous. À très bientôt. »
+
+> **Réponse à un avis négatif.** « Bonjour Marc, merci d'avoir pris le temps de nous écrire. Nous sommes désolés que l'attente ait été longue lors de votre venue : ce n'est pas le service que nous voulons offrir. Pouvez-vous nous appeler ou nous écrire par e-mail ? Nous aimerions comprendre ce qui s'est passé et trouver une solution avec vous. »
 
 ### Étape 4. Les données clients : les collecter
 
@@ -91,6 +101,8 @@ Cette collecte est un geste à part : les avis se demandent à la caisse, avec l
 
 ### Étape 5. La fidélisation : donner une raison de revenir
 
+> **En bref.** Une carte, un parrainage, une offre de bienvenue, un merci personnel : des gestes simples pour donner envie de revenir.
+
 Faire revenir un client coûte généralement moins cher que d'en trouver un nouveau. Quelques idées simples :
 
 - **Une carte de fidélité** (papier ou numérique) : la dixième prestation ou un produit offert.
@@ -98,9 +110,13 @@ Faire revenir un client coûte généralement moins cher que d'en trouver un nou
 - **Une offre de bienvenue** pour la première visite, qui donne envie de passer la porte.
 - **Un merci personnel** : un mot, un petit geste, le prénom retenu. Cela ne coûte rien et se remarque.
 
+{carte-fidelite}
+
 Pour aller plus loin, je peux ajouter à votre site une **carte de fidélité numérique** à tampons ou à points, aux couleurs de votre commerce, avec une base de données de vos clients et la gestion de vos offres depuis votre espace, dès 490 € : voir les [fonctions sur mesure](/fr/fonctions-sur-mesure).
 
 ### Étape 6. Les campagnes : écrire à vos clients sans les agacer
+
+> **En bref.** Un message court par mois, avec une seule idée et un lien de désinscription, suffit pour faire revenir des clients.
 
 Une fois la liste constituée, un simple e-mail ou SMS peut rapporter des visites sans dépenser en publicité.
 
@@ -119,9 +135,15 @@ Une fois la liste constituée, un simple e-mail ou SMS peut rapporter des visite
 - **Toujours un lien de désinscription** simple dans l'e-mail, et une mention « STOP » pour un SMS.
 - **Un objet clair** qui annonce le contenu, sans exagération.
 
+> **Un SMS pour une offre.** « Bonjour Léa, ce vendredi soir, -15 % sur le menu du soir pour nos clients. Réservez en répondant à ce message. STOP pour ne plus recevoir nos messages. »
+
+> **Un e-mail de rappel.** Objet : il est temps de prévoir votre entretien. « Bonjour Paul, votre dernier passage date de l'an dernier. Prenez rendez-vous en un clic, nous gardons un créneau pour vous cette semaine. Pour ne plus recevoir nos messages, cliquez sur le lien de désinscription en bas de cet e-mail. »
+
 Un outil d'envoi gratuit ou peu coûteux suffit pour débuter. Ce qui compte, c'est la régularité et le respect de la personne qui vous lit.
 
 ### Étape 7. Les réseaux sociaux : peu, mais régulièrement
+
+> **En bref.** Deux réseaux au plus, tenus régulièrement, valent mieux que cinq abandonnés.
 
 Inutile d'être partout. Choisissez **un ou deux réseaux** où se trouvent vos clients, et tenez-les.
 
@@ -132,12 +154,16 @@ Publiez ce qui rassure et donne envie : un avant-après, les coulisses, un produ
 
 ### Étape 8. Mesurer : quatre chiffres à regarder chaque mois
 
+> **En bref.** Quatre chiffres relevés le même jour chaque mois : c'est la tendance qui compte, pas le chiffre d'un seul mois.
+
 Sans mesure, on ne sait pas ce qui marche. Quatre chiffres suffisent pour commencer, et ils sont disponibles gratuitement :
 
-1. **Les appels et les demandes d'itinéraire** reçus depuis votre fiche Google.
-2. **Les clics vers votre site** depuis la fiche.
-3. **Le nombre d'avis et la note moyenne**.
-4. **Les contacts reçus** par votre site (formulaire, e-mail, rendez-vous).
+| Chiffre | Où le trouver |
+|---|---|
+| **Appels et demandes d'itinéraire** | Statistiques de votre fiche Google. |
+| **Clics vers votre site** | Statistiques de votre fiche Google. |
+| **Nombre d'avis et note moyenne** | Votre fiche Google. |
+| **Contacts reçus par votre site** | Formulaire, e-mail ou demandes de rendez-vous. |
 
 Notez-les dans un petit tableau le même jour chaque mois. L'important n'est pas le chiffre d'un mois mais la tendance sur plusieurs mois : ce qui monte, on le garde ; ce qui stagne, on le change.
 

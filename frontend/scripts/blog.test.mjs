@@ -157,3 +157,19 @@ test("markdown : encadrés (« > ») et frise (« {frise} »)", () => {
   assert.equal(blocs[5].variante, undefined); // le marqueur ne vaut que pour la liste qui le suit
   assert.ok(!blocs.some((b) => b.type === "paragraphe" && /frise/.test(b.texte)), "le marqueur n'apparaît pas dans le texte");
 });
+
+test("markdown : illustrations et modèles de message", () => {
+  const md = [
+    "Intro.", "",
+    "{fiche-google}", "",
+    "> **Réponse à un avis négatif.** « Bonjour. »", "",
+    "> **Un SMS pour une offre.** « Bonjour. »", "",
+    "{carte-fidelite}", "",
+  ].join("\n");
+  const blocs = parseMarkdown(md);
+  assert.deepEqual(blocs[1], { type: "illustration", nom: "fiche-google" });
+  assert.equal(blocs[2].variante, "exemple");
+  assert.equal(blocs[3].variante, "exemple");
+  assert.deepEqual(blocs[4], { type: "illustration", nom: "carte-fidelite" });
+  assert.ok(!blocs.some((b) => b.type === "paragraphe" && /fiche-google|carte-fidelite/.test(b.texte)), "les marqueurs n'apparaissent pas dans le texte");
+});
