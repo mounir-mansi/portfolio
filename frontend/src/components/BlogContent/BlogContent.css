@@ -202,12 +202,6 @@
   column-gap: 2rem;
 }
 
-@media (min-width: 900px) {
-  .blog-body .blog-sommaire ol {
-    columns: 2;
-  }
-}
-
 .blog-body .blog-sommaire li {
   break-inside: avoid;
   margin-bottom: 0.5rem;
@@ -366,17 +360,13 @@
   }
 }
 
-/* Largeur de lecture : le texte courant reste dans une colonne d'environ 75 caractères ;
-   le sommaire, les tableaux, les frises et les schémas gardent toute la largeur */
+/* Largeur de lecture : tout le contenu de l'article (texte, sommaire, tableaux, frises, schémas) suit la même colonne,
+   d'environ 70 caractères par ligne */
 .blog-body {
-  --mesure: 40rem;
+  --mesure: 42rem;
 }
 
-.blog-body > p,
-.blog-body > ul:not(.blog-frise),
-.blog-body > ol,
-.blog-body > h3,
-.blog-body > .blog-encadre {
+.blog-body > * {
   max-width: var(--mesure);
 }
 
