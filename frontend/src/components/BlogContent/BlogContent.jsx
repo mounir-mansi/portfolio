@@ -72,12 +72,44 @@ function Sommaire({ titres }) {
   );
 }
 
+// Questions fréquentes : une liste dépliable où l'on voit toutes les questions d'un coup d'œil.
+// Les réponses restent dans le HTML de la page (lisibles par Google même repliées).
+function FaqListe({ items }) {
+  return (
+    <div className="blog-faq">
+      {items.map((it) => (
+        <details key={it.q}>
+          <summary><span><T texte={it.q} /></span></summary>
+          <div className="blog-faq-reponse"><p><T texte={it.a} /></p></div>
+        </details>
+      ))}
+    </div>
+  );
+}
+
+// Paragraphes « **Question ?** Réponse » qui suivent le titre « Questions fréquentes » (même repérage que extraireFaq)
+const RE_QUESTION = /^\*\*([^*]+\?)\*\*\s*(.+)$/;
+function questionsFrequentes(blocs) {
+  const debut = blocs.findIndex((b) => b.type === "titre" && /questions fréquentes/i.test(b.texte));
+  if (debut === -1) return null;
+  const items = [];
+  let j = debut + 1;
+  for (; j < blocs.length && blocs[j].type === "paragraphe"; j++) {
+    const m = blocs[j].texte.match(RE_QUESTION);
+    if (!m) break;
+    items.push({ q: m[1].trim(), a: m[2].trim() });
+  }
+  return items.length ? { debut: debut + 1, fin: j, items } : null;
+}
+
 // Corps d'un article : le titre de la page est le seul H1, les titres « ### » du texte deviennent des H2, « #### » des H3
 export default function BlogContent({ blocs }) {
   const titres = blocs.filter((b) => b.type === "titre" && b.niveau === 3);
   const premier = blocs.findIndex((b) => b.type === "titre");
+  const faq = questionsFrequentes(blocs);
 
   return blocs.map((b, i) => {
+    if (faq && i >= faq.debut && i < faq.fin) return i === faq.debut ? <FaqListe key="faq" items={faq.items} /> : null;
     const sommaire = i === premier && titres.length >= 4 ? <Sommaire key="sommaire" titres={titres} /> : null;
     let bloc = null;
 

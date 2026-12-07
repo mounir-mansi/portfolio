@@ -391,15 +391,15 @@
 
 @media (min-width: 760px) {
   .blog-body .blog-fiche {
-    grid-template-columns: minmax(0, 21rem) 1fr;
+    grid-template-columns: minmax(0, 20.5rem) 1fr;
     align-items: center;
-    gap: 2.25rem;
+    gap: 2rem;
   }
 
   .blog-body .blog-carte {
     grid-template-columns: auto 1fr;
     align-items: center;
-    gap: 2.5rem;
+    gap: 2.25rem;
   }
 
   .blog-fig figcaption {
@@ -410,9 +410,10 @@
 .fig-etoiles {
   display: inline-flex;
   gap: 1px;
-  color: var(--accent-text);
+  color: #fbbc04;
 }
 
+/* Repères numérotés : fond sombre, chiffre vert, contour vert (lisibles sur fond blanc comme sur fond sombre) */
 .fiche-badge {
   flex: none;
   display: grid;
@@ -424,18 +425,22 @@
   font-size: 0.75rem;
   font-weight: 500;
   line-height: 1;
-  color: var(--bg);
-  background: var(--accent-text);
+  color: var(--accent);
+  background: #0e0d0b;
+  border: 1px solid var(--accent);
   border-radius: 50%;
 }
 
+/* Fiche Google : fond blanc et couleurs de Google, quel que soit le thème du site */
 .fiche {
   display: grid;
   gap: 0.9rem;
   padding: 1rem;
-  background: var(--bg-raised);
-  border: 1px solid var(--line);
+  color: #202124;
+  background: #fff;
+  border: 1px solid #dadce0;
   border-radius: 16px;
+  box-shadow: 0 1px 3px rgb(60 64 67 / 0.22), 0 8px 18px -10px rgb(60 64 67 / 0.3);
 }
 
 .fiche-tete,
@@ -449,8 +454,8 @@
 
 .fiche-nom {
   margin: 0;
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 1.1rem;
+  font-weight: 500;
   line-height: 1.3;
 }
 
@@ -460,7 +465,7 @@
   gap: 0.45rem;
   margin: 0.2rem 0 0;
   font-size: 0.8rem;
-  color: var(--fg-muted);
+  color: #5f6368;
 }
 
 .fiche-photo {
@@ -468,31 +473,44 @@
   display: grid;
   place-items: center;
   height: 4.2rem;
-  color: var(--fg-muted);
-  background: color-mix(in srgb, var(--fg) 6%, var(--bg));
+  color: #80868b;
+  background: #f1f3f4;
   border-radius: 10px;
 }
 
 .fiche-actions {
   flex-wrap: wrap;
+  gap: 0.45rem;
 }
 
 .fiche-actions > span:not(.fiche-badge) {
-  padding: 0.3rem 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem;
+  white-space: nowrap;
   font-size: 0.8rem;
-  border: 1px solid var(--line);
+  font-weight: 500;
+  color: #1a73e8;
+  border: 1px solid #dadce0;
   border-radius: 999px;
 }
 
 .fiche-ligne {
   padding-top: 0.9rem;
   font-size: 0.88rem;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid #e8eaed;
 }
 
-.fiche-ligne > svg {
+.fiche-icone {
   flex: none;
-  color: var(--accent-text);
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  color: #1a73e8;
+  background: #e8f0fe;
+  border-radius: 8px;
 }
 
 .fiche-ligne p {
@@ -505,7 +523,7 @@
 
 .fiche-ouvert {
   font-weight: 500;
-  color: var(--accent-text);
+  color: #188038;
 }
 
 .blog-body .fiche-legende {
@@ -527,83 +545,206 @@
   margin: 0.1rem 0 0;
 }
 
-.telephone {
-  width: min(16rem, 100%);
-  padding: 0.7rem;
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 28px;
-  box-shadow: 0 14px 32px -16px rgb(0 0 0 / 0.55);
+/* Carte de fidélité : téléphone, carte brun et or d'une boulangerie fictive, QR code à présenter en caisse */
+.tel {
+  width: min(17rem, 100%);
+  padding: 0.55rem;
+  background: #17130f;
+  border: 1px solid #3a342c;
+  border-radius: 2.4rem;
+  box-shadow: 0 22px 40px -20px rgb(0 0 0 / 0.7);
 }
 
-.carte {
+.tel-ecran {
   display: grid;
-  gap: 1rem;
-  padding: 1.1rem;
-  background: var(--bg-raised);
-  border: 1px solid var(--line);
-  border-radius: 18px;
+  gap: 0.85rem;
+  padding: 0.55rem 0.7rem 1rem;
+  overflow: hidden;
+  color: #3a1c0c;
+  background: #f7efe2;
+  border-radius: 1.9rem;
 }
 
-.carte-tete {
+.tel-ilot {
+  justify-self: center;
+  width: 4.4rem;
+  height: 1.25rem;
+  background: #0c0a08;
+  border-radius: 999px;
+}
+
+.tel-titre {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: center;
+  color: #6b5440;
+}
+
+.cf {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1rem;
+  color: #fbf1df;
+  background: linear-gradient(150deg, #6a3517 0%, #3a1c0c 100%);
+  border-radius: 18px;
+  box-shadow: 0 12px 20px -12px rgb(58 28 12 / 0.85);
+}
+
+.cf-marque {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.cf-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  font-weight: 700;
+  color: #3a1c0c;
+  background: #e9b04c;
+  border-radius: 50%;
+}
+
+.cf-nom {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.cf-sous {
+  margin: 0;
+  font-size: 0.74rem;
+  color: #e7cfa8;
+}
+
+.blog-body .cf-tampons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.cf-tampon {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  color: #e7cfa8;
+  border: 1.5px dashed rgb(231 207 168 / 0.55);
+  border-radius: 50%;
+}
+
+.cf-tampon--plein {
+  color: #3a1c0c;
+  background: #e9b04c;
+  border: 1.5px solid #e9b04c;
+}
+
+.cf-tampon--cadeau {
+  color: #e9b04c;
+  border: 1.5px solid #e9b04c;
+}
+
+.cf-progres {
   display: flex;
   align-items: center;
   gap: 0.7rem;
 }
 
-.carte-logo {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 2.4rem;
-  height: 2.4rem;
-  font-weight: 700;
-  color: var(--bg);
-  background: var(--accent-text);
-  border-radius: 50%;
-}
-
-.carte-nom {
-  margin: 0;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-.carte-sous {
+.cf-progres p {
   margin: 0;
   font-size: 0.8rem;
-  color: var(--fg-muted);
+  white-space: nowrap;
 }
 
-.blog-body .tampons {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.6rem;
-  padding: 0;
-  list-style: none;
+.cf-progres strong {
+  font-size: 1.1rem;
 }
 
-.tampon {
+.cf-barre {
+  flex: 1;
+  height: 0.4rem;
+  overflow: hidden;
+  background: rgb(251 241 223 / 0.22);
+  border-radius: 999px;
+}
+
+.cf-barre > span {
+  display: block;
+  height: 100%;
+  background: #e9b04c;
+  border-radius: 999px;
+}
+
+.cf-reste {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #f3e2c4;
+}
+
+.cf-qr {
   display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  border: 1.5px dashed var(--fg-muted);
+  justify-items: center;
+  gap: 0.55rem;
+  text-align: center;
+}
+
+.cf-qr-dessin {
+  width: 6.2rem;
+  height: 6.2rem;
+  padding: 0.5rem;
+  fill: #3a1c0c;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.cf-qr p {
+  max-width: 12rem;
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: #6b5440;
+}
+
+.tel-barre {
+  justify-self: center;
+  width: 4.5rem;
+  height: 0.28rem;
+  background: #3a1c0c;
+  opacity: 0.35;
+  border-radius: 999px;
+}
+
+.carte-couleurs {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 1.1rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cf-pastilles {
+  flex: none;
+  display: inline-flex;
+}
+
+.cf-pastilles i {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-left: -0.35rem;
+  border: 2px solid var(--bg);
   border-radius: 50%;
 }
 
-.tampon--plein {
-  color: var(--bg);
-  background: var(--accent-text);
-  border: 1.5px solid var(--accent-text);
-}
-
-.carte-reste {
-  margin: 0;
-  font-size: 0.85rem;
-  line-height: 1.4;
-  text-align: center;
-  color: var(--fg-muted);
-}
+.cf-pastilles i:nth-child(1) { margin-left: 0; background: #3a1c0c; }
+.cf-pastilles i:nth-child(2) { background: #e9b04c; }
+.cf-pastilles i:nth-child(3) { background: #f7efe2; }
 
 .carte-legende-titre {
   margin: 0 0 0.6rem;
@@ -615,4 +756,84 @@
   padding-left: 1.2rem;
   font-size: 0.95rem;
   line-height: 1.5;
+}
+
+/* Questions fréquentes : toutes les questions se voient d'un coup d'œil, la réponse se déplie au clic */
+.blog-faq {
+  border-top: 1px solid var(--line);
+}
+
+.blog-faq details {
+  border-bottom: 1px solid var(--line);
+}
+
+.blog-faq summary {
+  position: relative;
+  display: block;
+  padding: 1.05rem 2.6rem 1.05rem 0;
+  font-weight: 600;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+  transition: color 0.25s;
+}
+
+.blog-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.blog-faq summary::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0.4rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-top: -0.45rem;
+  border-right: 2px solid var(--accent-text);
+  border-bottom: 2px solid var(--accent-text);
+  transform: rotate(45deg);
+  transition: transform 0.35s var(--ease), margin-top 0.35s var(--ease);
+}
+
+.blog-faq details[open] summary::after {
+  margin-top: -0.2rem;
+  transform: rotate(-135deg);
+}
+
+.blog-faq summary:hover,
+.blog-faq summary:focus-visible {
+  color: var(--accent-text);
+}
+
+.blog-faq summary:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.blog-faq-reponse {
+  padding: 0 2.6rem 1.15rem 0;
+  animation: blog-faq-ouvre 0.4s var(--ease);
+}
+
+.blog-body .blog-faq-reponse > p {
+  margin: 0;
+}
+
+@keyframes blog-faq-ouvre {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blog-faq summary::after,
+  .blog-faq-reponse {
+    transition: none;
+    animation: none;
+  }
+}
+
+/* Le bloc de contact en bas d'article suit la même colonne que le texte */
+.blog-layout > .blog-cta {
+  max-width: 42rem;
 }
