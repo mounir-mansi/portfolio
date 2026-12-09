@@ -68,9 +68,16 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
                     {c("fn_offer_cta")} <span aria-hidden="true">↗</span>
                   </Link>
                 </div>
-                <ul className="metier-checks fn-offer-items">
-                  {row.items.map((item) => <li key={item}>{item}</li>)}
-                </ul>
+                <div className="fn-offer-body">
+                  <ul className="metier-checks fn-offer-items">
+                    {row.items.map((item) => <li key={item}>{item}</li>)}
+                  </ul>
+                  {row.link_url && (
+                    <Link to={row.link_url} className="fn-offer-link">
+                      {row.link_label} <span aria-hidden="true">→</span>
+                    </Link>
+                  )}
+                </div>
               </article>
             ))}
           </div>

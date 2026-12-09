@@ -468,6 +468,34 @@
   border: 1px solid var(--fd-line);
 }
 
+/* Connexion avec Google */
+.fd-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  margin: 0;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--fd-line);
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 600;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+button.fd-google:hover {
+  border-color: #4285f4;
+  box-shadow: 0 4px 14px rgba(66, 133, 244, 0.2);
+}
+
+.fd-google--ok {
+  justify-content: flex-start;
+  background: color-mix(in srgb, #34a853 10%, #fff);
+  border-color: #34a853;
+  font-size: 0.85rem;
+}
+
 /* Confirmation */
 .fd-ok {
   display: flex;

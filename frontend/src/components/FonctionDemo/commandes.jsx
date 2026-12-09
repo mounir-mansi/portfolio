@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Frame, Succes, Champ, Pas } from "./ui";
+import { Frame, Succes, Champ, Pas, ConnexionGoogle } from "./ui";
 import { euros, telValide, chiffres } from "./outils";
 
 // Panier partagé par les deux démos : { id: quantité }
@@ -45,11 +45,12 @@ export function Commande() {
   const [heure, setHeure] = useState(null);
   const [nom, setNom] = useState("");
   const [tel, setTel] = useState("");
+  const [compte, setCompte] = useState(false);
 
   const n = nombre(panier);
   const pret = heure && nom.trim().length > 1 && telValide(tel);
   const regler = (id, q) => setPanier((p) => ({ ...p, [id]: q }));
-  const recommencer = () => { setPanier({}); setEtape("carte"); setHeure(null); setNom(""); setTel(""); };
+  const recommencer = () => { setPanier({}); setEtape("carte"); setHeure(null); setNom(""); setTel(""); setCompte(false); };
 
   return (
     <Frame marque="Maison Lévain" sous="Boulangerie · Pâtisserie" accent="#a16207">
@@ -77,6 +78,7 @@ export function Commande() {
       ) : (
         <form className="fd-form" onSubmit={(e) => { e.preventDefault(); if (pret) setEtape("ok"); }}>
           <button type="button" className="fd-link" onClick={() => setEtape("carte")}>← Modifier ma commande</button>
+          <ConnexionGoogle compte={compte} onConnect={() => { setCompte(true); setNom("Alex Martin"); setTel("06 12 34 56 78"); }} />
           <ul className="fd-recap">
             {TOUS.filter((a) => panier[a.id]).map((a) => <li key={a.id}><span>{panier[a.id]} × {a.nom}</span><b>{euros(panier[a.id] * a.prix)}</b></li>)}
             <li className="fd-recap-total"><span>Total à régler en boutique</span><b>{euros(total(TOUS, panier))}</b></li>
@@ -117,6 +119,7 @@ export function Paiement() {
   const [numero, setNumero] = useState("");
   const [exp, setExp] = useState("");
   const [cvc, setCvc] = useState("");
+  const [compte, setCompte] = useState(false);
 
   const montant = total(PIZZAS, panier);
   const pret = nom.trim().length > 1 && chiffres(numero).length === 16 && chiffres(exp).length === 4 && chiffres(cvc).length === 3;
@@ -127,7 +130,7 @@ export function Paiement() {
     return () => clearTimeout(id);
   }, [etape]);
 
-  const recommencer = () => { setPanier({ mar: 1, dia: 1 }); setEtape("panier"); setNom(""); setNumero(""); setExp(""); setCvc(""); };
+  const recommencer = () => { setPanier({ mar: 1, dia: 1 }); setEtape("panier"); setNom(""); setNumero(""); setExp(""); setCvc(""); setCompte(false); };
 
   return (
     <Frame marque="Il Subito" sous="Pizzeria · Toulouse" accent="#4f46e5" note="Démo : aucune vraie carte n'est demandée, rien n'est envoyé ni enregistré.">
@@ -152,6 +155,7 @@ export function Paiement() {
       ) : (
         <form className="fd-form" onSubmit={(e) => { e.preventDefault(); if (pret && etape === "paiement") setEtape("attente"); }}>
           <button type="button" className="fd-link" onClick={() => setEtape("panier")} disabled={etape === "attente"}>← Modifier ma commande</button>
+          <ConnexionGoogle compte={compte} onConnect={() => { setCompte(true); setNom("Alex Martin"); }} />
           <div className="fd-recap-total fd-recap-total--solo"><span>Total à payer</span><b>{euros(montant)}</b></div>
           <Champ label="Nom sur la carte" id="pay-nom"><input id="pay-nom" value={nom} onChange={(e) => setNom(e.target.value)} autoComplete="cc-name" placeholder="Prénom Nom" /></Champ>
           <Champ label="Numéro de carte" id="pay-num"><input id="pay-num" value={numero} onChange={(e) => setNumero(groupes(e.target.value))} inputMode="numeric" autoComplete="off" placeholder="4242 4242 4242 4242" maxLength={19} /></Champ>

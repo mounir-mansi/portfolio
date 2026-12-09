@@ -65,9 +65,8 @@
     flex: 0 0 min(24rem, 42%);
   }
 
-  .fn-offers--one .fn-offer-items {
+  .fn-offers--one .fn-offer-body {
     flex: 1;
-    columns: 1;
   }
 }
 
@@ -114,6 +113,28 @@
 
 .fn-offer-cta {
   margin-top: 0.4rem;
+}
+
+.fn-offer-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  min-width: 0;
+}
+
+.fn-offer-link {
+  align-self: flex-start;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.fn-offer-link:hover,
+.fn-offer-link:focus-visible {
+  text-decoration-thickness: 2px;
 }
 
 .fn-offer-items {

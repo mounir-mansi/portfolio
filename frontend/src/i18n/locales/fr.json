@@ -2151,7 +2151,7 @@
       "title_em": "vous préparez",
       "title_b": "et ils retirent en boutique.",
       "sub": "Une carte ou un catalogue en ligne, le choix du créneau de retrait et une notification à chaque commande. Le client paie au retrait, en boutique.",
-      "hero_price": "190 € · Avec paiement par carte : 490 € · Paiement unique",
+      "hero_price": "190 € · Prix exact donné avant de commencer · Paiement unique",
       "aside_title": "Quatre étapes",
       "steps": [
         {
@@ -2188,8 +2188,10 @@
             "Choix du créneau de retrait",
             "Notification de chaque commande",
             "Emails automatiques au client et à vous",
-            "Pas de paiement en ligne"
+            "Accès et création de compte rapides avec Google"
           ],
+          "link_url": "/fr/commande-avec-paiement-en-ligne",
+          "link_label": "Vos clients paient en ligne par carte ? Voir la commande avec paiement",
           "demo_url": "https://boulangerie.mandev.fr",
           "demo_label": "Voir la démo (Maison Lévain)"
         }
@@ -2208,6 +2210,10 @@
         {
           "name": "Une notification par commande",
           "text": "Vous êtes prévenu à chaque nouvelle commande, et le client reçoit une confirmation."
+        },
+        {
+          "name": "Un compte en un clic avec Google",
+          "text": "Vos clients se connectent ou créent leur compte avec Google en quelques secondes : ils retrouvent leurs coordonnées et leurs commandes sans retaper leur mot de passe."
         },
         {
           "name": "Paiement au retrait",
@@ -2275,11 +2281,17 @@
           "unit": "une fois",
           "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
           "items": [
-            "Tout ce que contient la commande à retirer",
-            "Paiement sécurisé par Stripe",
+            "Carte ou catalogue avec les produits disponibles",
+            "Choix du créneau de retrait",
+            "Notification de chaque commande",
+            "Emails automatiques au client et à vous",
+            "Accès et création de compte rapides avec Google",
+            "Paiement par carte sécurisé par Stripe",
             "Confirmation envoyée au client",
             "Les frais de Stripe sont facturés par Stripe"
           ],
+          "link_url": "/fr/commande-a-retirer",
+          "link_label": "Vos clients paient en boutique ? Voir la commande à retirer",
           "demo_url": "https://ilsubito.mandev.fr",
           "demo_label": "Voir la démo (Il Subito)"
         }
@@ -2292,8 +2304,8 @@
           "text": "Le client paie par carte au moment de la commande, sur une interface de paiement sécurisée."
         },
         {
-          "name": "Tout ce que contient la commande à retirer",
-          "text": "Carte ou catalogue, créneau de retrait, notification de chaque commande, emails automatiques."
+          "name": "Carte ou catalogue avec les produits",
+          "text": "Vos produits disponibles, le choix du créneau de retrait, une notification à chaque commande et des emails automatiques, comme pour la commande à retirer."
         },
         {
           "name": "Une confirmation au client",
@@ -3369,7 +3381,7 @@
             "Choix du créneau de retrait",
             "Notification de chaque commande",
             "Emails automatiques au client et à vous",
-            "Pas de paiement en ligne"
+            "Accès et création de compte rapides avec Google"
           ]
         },
         {
@@ -3378,8 +3390,12 @@
           "unit": "",
           "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
           "items": [
-            "Tout ce que contient la commande à retirer",
-            "Paiement sécurisé par Stripe",
+            "Carte ou catalogue avec les produits disponibles",
+            "Choix du créneau de retrait",
+            "Notification de chaque commande",
+            "Emails automatiques au client et à vous",
+            "Accès et création de compte rapides avec Google",
+            "Paiement par carte sécurisé par Stripe",
             "Confirmation envoyée au client",
             "Les frais de Stripe sont facturés par Stripe"
           ]
