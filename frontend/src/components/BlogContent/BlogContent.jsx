@@ -20,10 +20,11 @@ function Inline({ jetons }) {
 
 const T = ({ texte }) => <Inline jetons={parseInline(typoFr(texte))} />;
 
-// « Étape 4. Les données clients » → { n: "4", titre: "Les données clients" } ; null pour un titre ordinaire
+// « Étape 4. Les données clients », « Étape 4 : Les tests » ou « 4. Les tests » → { n: "4", titre: "Les tests", lu: "Étape 4. " } ;
+// null pour un titre ordinaire
 const decouperEtape = (texte) => {
-  const m = texte.match(/^Étape (\d+)\.\s*(.+)$/);
-  return m ? { n: m[1], titre: m[2] } : null;
+  const m = texte.match(/^(Étape )?(\d+)\s*[.:]\s+(.+)$/);
+  return m ? { n: m[2], titre: m[3], lu: m[1] ? `Étape ${m[2]}. ` : `${m[2]}. ` } : null;
 };
 
 // Icônes d'encadré : tracés simples, même épaisseur, couleur du texte
@@ -119,7 +120,7 @@ export default function BlogContent({ blocs }) {
       bloc = etape ? (
         <Tag key={i} id={b.id} className="blog-etape">
           <span className="blog-etape-n" aria-hidden="true">{etape.n}</span>
-          <span><span className="sr-only">Étape {etape.n}. </span><T texte={etape.titre} /></span>
+          <span><span className="sr-only">{etape.lu}</span><T texte={etape.titre} /></span>
         </Tag>
       ) : <Tag key={i} id={b.id}><T texte={b.texte} /></Tag>;
     } else if (b.type === "paragraphe") {
@@ -159,7 +160,7 @@ export default function BlogContent({ blocs }) {
             <tbody>
               {b.lignes.map((ligne, k) => (
                 <tr key={k}>
-                  {ligne.map((c, j) => (j === 0 ? <th key={j} scope="row"><T texte={c} /></th> : <td key={j}><T texte={c} /></td>))}
+                  {ligne.map((c, j) => (j === 0 ? <th key={j} scope="row"><T texte={c} /></th> : <td key={j} data-label={b.entetes[j]}><T texte={c} /></td>))}
                 </tr>
               ))}
             </tbody>

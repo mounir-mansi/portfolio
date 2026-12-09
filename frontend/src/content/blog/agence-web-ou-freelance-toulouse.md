@@ -1,5 +1,17 @@
 Quand on cherche à faire créer son site à Toulouse, on tombe sur des dizaines d'agences web et sur des indépendants. Les deux peuvent faire du très bon travail. Voici comment les différencier, et dans quels cas l'un convient mieux que l'autre. Je suis moi-même développeur freelance : je vous dirai aussi quand je vous conseillerais plutôt une agence.
 
+> **En bref.** Une agence convient aux gros projets ; un freelance, aux commerces et aux artisans qui veulent un interlocuteur unique et un prix annoncé. Dans les deux cas, vérifiez d'abord que le nom de domaine sera à votre nom.
+
+### Agence ou freelance en un coup d'œil
+
+| | Agence web | Freelance |
+|---|---|---|
+| **Interlocuteur** | Une équipe : chef de projet, designer, développeur | Un seul, du premier échange à la mise en ligne |
+| **Prix** | Plus élevés en général, car il faut financer la structure | Plus bas, avec moins de frais de structure |
+| **Projets adaptés** | Gros projets : beaucoup de pages, boutique complexe, application | Petits projets et besoins précis |
+| **Délais** | Parfois plus longs, avec plusieurs validations | Plus de souplesse pour décider vite |
+| **Risque à connaître** | Vous n'avez pas toujours affaire à la personne qui construit votre site | Tout repose sur une personne : il faut pouvoir récupérer son site |
+
 ### Ce que propose une agence web
 
 - **Une équipe.** Un chef de projet, un designer, un développeur, parfois un spécialiste du référencement. Vous n'avez pas toujours affaire à la personne qui construit votre site.

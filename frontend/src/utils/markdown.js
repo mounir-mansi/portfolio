@@ -33,9 +33,9 @@ const estCitation = (l) => /^>/.test(l);
 const RE_DIRECTIVE = /^\{(frise|fiche-google|carte-fidelite)\}\s*$/;
 const estDirective = (l) => RE_DIRECTIVE.test(l);
 const varianteEncadre = (texte) => {
-  if (/^\*\*(à retenir|en bref)/i.test(texte)) return "retenir";
+  if (/^\*\*(à retenir|en bref|la solution)/i.test(texte)) return "retenir";
   if (/^\*\*(attention|à éviter|à ne pas)/i.test(texte)) return "attention";
-  if (/^\*\*(réponse à|un sms|un e-mail)/i.test(texte)) return "exemple"; // modèle de message à copier
+  if (/^\*\*(réponse à|un sms|un e-mail|exemple)/i.test(texte)) return "exemple"; // modèle de message ou de formulation à copier
   return "note";
 };
 const decouperLigne = (l) => l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
@@ -150,6 +150,6 @@ export function extraireFaq(blocs) {
 
 // Typographie française : espace insécable avant « : ; ! ? » et autour des guillemets, pour qu'un titre ne coupe pas
 // la ligne juste avant un deux-points ou un point d'interrogation
-export const typoFr = (texte) => texte.replace(/ ([:;!?»])/g, " $1").replace(/« /g, "« ");
+export const typoFr = (texte) => texte.replace(/ ([:;!?»])/g, " $1").replace(/« /g, "« ").replace(/(\d) €/g, "$1 €");
 
 export const compterMots =(md) => md.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;

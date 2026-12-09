@@ -1,12 +1,16 @@
 Vous voulez un site pour votre commerce, votre restaurant ou votre entreprise à Toulouse, et vous recevez des devis qui vont du simple au décuple. Voici des repères pour comprendre ces écarts, ce qui fait varier un prix, et comment comparer deux propositions sans vous tromper.
 
+> **En bref.** Les prix de départ relevés pour un site vitrine simple vont de 500 € à plusieurs milliers d'euros, selon la source. Chez moi, le pack Vitrine démarre à 490 €, avec la maquette gratuite avant tout engagement.
+
 ### Les repères de prix pour un site vitrine
 
 Un site vitrine présente votre activité, vos services, vos horaires et un moyen de vous contacter. Voici les fourchettes que j'ai relevées en novembre 2026 sur des sources publiques. Elles changent, et un devis reste le seul prix réel.
 
-- **Les experts cités par France Num** (le portail de l'État pour la transition numérique des entreprises) : de 500 à 2 000 € pour un site d'une page (carte de visite), de 900 à 5 000 € pour un site basique.
-- **Des agences toulousaines qui publient leurs tarifs** : un site vitrine simple démarre en général entre 1 500 et 3 500 € chez l'une, autour de 2 000 € chez une autre.
-- **Une consultante indépendante toulousaine** : un site vitrine « à partir de 2 500 € ».
+| Source | Prix de départ annoncé |
+|---|---|
+| **Les experts cités par France Num** (le portail de l'État pour la transition numérique des entreprises) | De 500 à 2 000 € pour un site d'une page (carte de visite), de 900 à 5 000 € pour un site basique. |
+| **Des agences toulousaines qui publient leurs tarifs** | Un site vitrine simple démarre en général entre 1 500 et 3 500 € chez l'une, autour de 2 000 € chez une autre. |
+| **Une consultante indépendante toulousaine** | Un site vitrine « à partir de 2 500 € ». |
 
 Ces chiffres ne sont pas des prix du marché au sens strict : ce sont les prix de départ annoncés par ces acteurs, pour un site simple. Plus le projet est complet, plus la facture monte.
 
@@ -22,12 +26,16 @@ Ces chiffres ne sont pas des prix du marché au sens strict : ce sont les prix d
 
 Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère. Mes tarifs sont affichés avant tout échange :
 
-- **Pack Vitrine, dès 490 €** : un site clair pour présenter votre activité et être contacté.
-- **Pack Vitrine +, dès 990 €** : jusqu'à 5 pages, avec prise de rendez-vous ou réservation en ligne, paiement en ligne et un espace d'administration pour modifier vos contenus vous-même.
-- **Refonte d'un site existant, dès 590 €** : je commence par un audit, et si quelques corrections suffisent, je vous les propose à la place.
-- **Maintenance, dès 49 € par mois**, sans engagement : hébergement sécurisé, sauvegardes, mises à jour de sécurité. Le détail est sur la page [services](/fr/services).
+| Offre | Prix | Ce que ça comprend |
+|---|---|---|
+| **Pack Vitrine** | Dès 490 € | Un site clair pour présenter votre activité et être contacté. |
+| **Pack Vitrine +** | Dès 990 € | Jusqu'à 5 pages, avec prise de rendez-vous ou réservation en ligne, paiement en ligne et un espace d'administration pour modifier vos contenus vous-même. |
+| **Refonte d'un site existant** | Dès 590 € | Je commence par un audit, et si quelques corrections suffisent, je vous les propose à la place. |
+| **Maintenance** | Dès 49 € par mois, sans engagement | Hébergement sécurisé, sauvegardes, mises à jour de sécurité. Le détail est sur la page [services](/fr/services). |
 
-Dans tous les cas, **la maquette de votre page d'accueil est gratuite, sous 48 h**, et vous ne payez rien si elle ne vous convient pas. Vous trouverez la version complète pour votre ville sur la page [création de site internet à Toulouse](/fr/creation-site-internet-toulouse).
+> **À retenir.** Dans tous les cas, la maquette de votre page d'accueil est gratuite, sous 48 h, et vous ne payez rien si elle ne vous convient pas.
+
+Vous trouverez la version complète pour votre ville sur la page [création de site internet à Toulouse](/fr/creation-site-internet-toulouse).
 
 ### Comment comparer deux devis
 

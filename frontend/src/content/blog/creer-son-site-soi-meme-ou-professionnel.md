@@ -1,5 +1,7 @@
 Les publicités promettent de créer un site internet « en quelques clics et gratuitement ». Si des outils comme Wix, Squarespace, Webflow, Jimdo, Canva, e-monsite ou Sitew sont séduisants sur le papier, conviennent-ils vraiment à une entreprise qui cherche à attirer des clients ? Comparons les deux approches, sans parti pris : pour certains projets, faire soi-même est un bon choix.
 
+> **En bref.** Faire soi-même convient à un test ou à un projet personnel. Pour un site qui doit apporter des clients, un professionnel est un investissement vite rentabilisé.
+
 ### Créer son site soi-même : pour qui et à quel prix ?
 
 Ces plateformes fonctionnent par glisser-déposer, avec des modèles prêts à l'emploi. Elles sont adaptées pour lancer un projet test, une association ou une activité secondaire avec un budget très limité.

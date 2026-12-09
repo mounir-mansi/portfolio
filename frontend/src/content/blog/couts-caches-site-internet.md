@@ -1,6 +1,18 @@
 Lorsque l'on demande un devis pour la création d'un site internet, on se concentre souvent sur le prix de conception. Pourtant, tout comme une voiture a besoin d'essence et de révisions, un site web a des frais de fonctionnement. Ils sont modestes comparés au prix de création, mais ils reviennent chaque année, et mieux vaut les connaître avant de signer.
 
+> **En bref.** Un site a des frais qui reviennent chaque année : le nom de domaine (15 à 30 € par an), l'hébergement (2 à 10 € par mois en mutualisé), la maintenance, et quelques petits coûts qu'on oublie.
+
 Voici un tour d'horizon transparent des coûts à prévoir pour faire vivre un site sur le long terme, avec les fourchettes habituelles du marché et ce que je pratique.
+
+### Les frais en un coup d'œil
+
+| Poste | Ordre de grandeur | Chez moi |
+|---|---|---|
+| **Nom de domaine** | 15 à 30 € par an | Offert avec la maintenance, enregistré à votre nom |
+| **Hébergement** | 2 à 10 € par mois en mutualisé, 5 à 35 € par mois en VPS | Inclus dans la maintenance |
+| **Certificat SSL** | Souvent inclus dans l'hébergement | Inclus |
+| **Maintenance** | Selon le prestataire | Dès 49 € par mois, sans engagement |
+| **Adresses e-mail pro** | Environ 7 à 8 € par mois et par adresse (Google Workspace) | Création et configuration : 90 € |
 
 ### 1. Le nom de domaine : votre adresse sur le web
 
@@ -37,11 +49,13 @@ Un site web n'est pas figé. Les technologies évoluent et des failles de sécur
 
 **Combien ça coûte ?** Chez moi, trois formules, sans engagement (préavis d'un mois) :
 
-- **Essentiel, 49 € par mois :** le site reste en ligne et en sécurité (hébergement, certificat, sauvegardes, surveillance, mises à jour de sécurité). Les petites modifications sont à 40 € l'unité.
-- **Suivi, 89 € par mois :** en plus, 2 modifications par mois incluses, réponse sous 48 h, rapport mensuel et suivi Search Console.
-- **Complet, 149 € par mois :** 5 modifications par mois, réponse sous 24 h, suivi de votre fiche Google, point trimestriel et remise en route prioritaire en cas de panne.
+| Formule | Par mois | Ce qui est inclus |
+|---|---|---|
+| **Essentiel** | 49 € | Le site reste en ligne et en sécurité : hébergement, certificat, sauvegardes, surveillance, mises à jour de sécurité. Les petites modifications sont à 40 € l'unité. |
+| **Suivi** | 89 € | En plus : 2 modifications par mois incluses, réponse sous 48 h, rapport mensuel et suivi Search Console. |
+| **Complet** | 149 € | 5 modifications par mois, réponse sous 24 h, suivi de votre fiche Google, point trimestriel et remise en route prioritaire en cas de panne. |
 
-À titre d'illustration, la formule Essentiel représente 588 € par an (49 € × 12), nom de domaine et hébergement compris.
+> **À retenir.** La formule Essentiel représente 588 € par an (49 € × 12), nom de domaine et hébergement compris.
 
 ### 5. Les petits coûts qu'on oublie souvent
 

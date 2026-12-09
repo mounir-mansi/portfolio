@@ -1,5 +1,7 @@
 Avant de lancer la création de votre site web, une question se pose : devez-vous simplement présenter votre activité, ou vendre directement en ligne ? Le choix entre un site vitrine et un site e-commerce a un impact direct sur votre budget, votre organisation quotidienne et le temps qu'il vous faudra pour être en ligne.
 
+> **En bref.** Un site vitrine présente votre activité et génère des contacts ; un site e-commerce vend en ligne. Pour démarrer, la vitrine suffit souvent, et on peut ajouter le paiement plus tard.
+
 ### Le site vitrine : votre carte de visite sur le web, 24 h sur 24
 
 L'objectif d'un site vitrine est d'informer, de rassurer et de générer des prises de contact : appels, demandes de devis, prises de rendez-vous.
@@ -22,11 +24,13 @@ Vous vendez des produits, mais votre budget est serré ? Rien ne vous oblige à 
 
 ### Des exemples concrets, selon votre métier
 
-- **Un garage ou un plombier :** un site vitrine avec une demande de rendez-vous ou de devis suffit presque toujours. Vos clients veulent vous trouver et vous joindre, pas acheter en ligne.
-- **Un restaurant :** un site vitrine avec la carte, les horaires et une réservation de table.
-- **Un coiffeur :** un site vitrine avec la prise de rendez-vous.
-- **Une boulangerie ou un commerce de bouche :** un site vitrine avec une commande à retirer sur place, qui évite la livraison et la gestion complète d'une boutique.
-- **Un créateur qui vend ses produits dans toute la France :** là, une vraie boutique en ligne a du sens.
+| Votre métier | Ce qu'il vous faut |
+|---|---|
+| **Un garage ou un plombier** | Un site vitrine avec une demande de rendez-vous ou de devis suffit presque toujours. Vos clients veulent vous trouver et vous joindre, pas acheter en ligne. |
+| **Un restaurant** | Un site vitrine avec la carte, les horaires et une réservation de table. |
+| **Un coiffeur** | Un site vitrine avec la prise de rendez-vous. |
+| **Une boulangerie ou un commerce de bouche** | Un site vitrine avec une commande à retirer sur place, qui évite la livraison et la gestion complète d'une boutique. |
+| **Un créateur qui vend ses produits dans toute la France** | Là, une vraie boutique en ligne a du sens. |
 
 ### Comment choisir : quatre questions à vous poser
 

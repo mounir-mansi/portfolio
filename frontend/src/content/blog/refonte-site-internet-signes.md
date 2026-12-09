@@ -1,16 +1,18 @@
 Un site internet vieillit vite : les habitudes des visiteurs et les exigences de Google évoluent. Un site qui était très bien il y a quelques années peut aujourd'hui vous faire perdre des clients sans que vous le sachiez. Voici 7 signes qui montrent que votre site actuel freine votre entreprise au lieu de la développer, et comment les vérifier vous-même.
 
+> **En bref.** Un site lent, illisible sur téléphone, sans cadenas, difficile à modifier ou qui ne vous apporte aucun contact est un signe d'alerte. Voici les 7 points à vérifier vous-même.
+
 ### 1. Il ne s'adapte pas aux téléphones
 
 Beaucoup de visiteurs consultent un site depuis leur smartphone. S'ils doivent zoomer avec les doigts pour lire vos textes, ils quittent la page tout de suite.
 
-**Comment vérifier :** ouvrez votre site sur votre téléphone. Les textes sont-ils lisibles sans zoomer ? Les boutons sont-ils faciles à toucher ?
+> **Comment vérifier :** ouvrez votre site sur votre téléphone. Les textes sont-ils lisibles sans zoomer ? Les boutons sont-ils faciles à toucher ?
 
 ### 2. Il met trop de temps à charger
 
 L'impatience règne sur le web. Un site lent dégrade votre image de marque et votre classement dans les résultats de recherche.
 
-**Comment vérifier :** l'outil gratuit PageSpeed Insights de Google mesure la vitesse de votre site sur mobile et vous donne une note.
+> **Comment vérifier :** l'outil gratuit PageSpeed Insights de Google mesure la vitesse de votre site sur mobile et vous donne une note.
 
 ### 3. Son design semble figé dans le passé
 
