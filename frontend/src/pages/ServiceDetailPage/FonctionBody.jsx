@@ -39,7 +39,7 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
   return (
     <Layout hideFooterCta>
       {/* HERO : le texte à gauche, l'aperçu animé de la fonction à droite */}
-      <section className="hero" aria-labelledby="service-title">
+      <section className="hero fn-hero" aria-labelledby="service-title">
         <div className="container hero-grid fn-hero-grid">
           <div className="hero-main">
             <p className="eyebrow hero-eyebrow reveal">

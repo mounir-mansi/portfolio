@@ -12,6 +12,25 @@
   }
 }
 
+/* Haut de page : il tient dans l'écran et se centre en hauteur entre la barre de navigation (4,5 rem) et le bas */
+.hero.fn-hero .hero-title {
+  font-size: clamp(2.2rem, 1.5rem + 2.4vw, 3.8rem);
+}
+
+@media (min-width: 1000px) and (min-height: 600px) {
+  .hero.fn-hero {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: calc(100svh - 4.5rem); /* le contenu de la page commence déjà sous la barre */
+    padding-block: 2rem;
+  }
+
+  .fn-hero .fn-hero-grid {
+    width: 100%;
+  }
+}
+
 .fn-stage {
   display: flex;
   flex-direction: column;
