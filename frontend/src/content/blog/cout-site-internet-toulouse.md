@@ -22,10 +22,10 @@ Ces chiffres ne sont pas des prix du marché au sens strict : ce sont les prix d
 
 Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère. Mes tarifs sont affichés avant tout échange :
 
-- **Pack Vitrine, dès 490 €** : un site clair pour présenter votre activité et être contacté.
-- **Pack Vitrine +, dès 990 €** : jusqu'à 5 pages, avec prise de rendez-vous ou réservation en ligne, paiement en ligne et un espace d'administration pour modifier vos contenus vous-même.
+- **Site 3 pages, dès 490 €** : Accueil, Contact et une page de votre choix, pour présenter votre activité et être contacté. Vous pouvez aussi le payer en [24 mensualités](/fr/formule-24-mois), à partir de 49 € par mois.
+- **Site 5 pages et plus, dès 990 €** : cinq pages ou plus, avec un panel admin pour modifier vos contenus vous-même. La prise de rendez-vous, la réservation ou le paiement en ligne sont des [fonctions sur mesure](/fr/fonctions-sur-mesure) à ajouter.
 - **Refonte d'un site existant, dès 590 €** : je commence par un audit, et si quelques corrections suffisent, je vous les propose à la place.
-- **Maintenance, dès 49 € par mois**, sans engagement : hébergement sécurisé, sauvegardes, mises à jour de sécurité. Le détail est sur la page [services](/fr/services).
+- **Maintenance, 29 € par mois**, avec un préavis d'un mois : hébergement sécurisé, sauvegardes, mises à jour de sécurité. Le détail est sur la page [services](/fr/services).
 
 Dans tous les cas, **la maquette de votre page d'accueil est gratuite, sous 48 h**, et vous ne payez rien si elle ne vous convient pas. Vous trouverez la version complète pour votre ville sur la page [création de site internet à Toulouse](/fr/creation-site-internet-toulouse).
 
@@ -44,8 +44,8 @@ Deux devis à des prix différents ne vendent pas toujours la même chose. Posez
 
 **Faut-il payer avant de voir quelque chose ?** Pas chez moi : vous voyez la maquette de votre page d'accueil avant de vous engager, et vous ne payez rien si elle ne vous convient pas.
 
-**En combien de temps mon site est-il en ligne ?** Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours, un site Vitrine + en 2 semaines. Le délai exact est confirmé avant tout engagement.
+**En combien de temps mon site est-il en ligne ?** Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Le délai exact est confirmé avant tout engagement.
 
-**Un site à 490 € est-il suffisant ?** Pour beaucoup de commerces, oui : présenter l'activité, les horaires, les photos et un moyen de contact. Si vous voulez que vos clients réservent ou paient en ligne, le pack Vitrine + est plus adapté.
+**Un site à 490 € est-il suffisant ?** Pour beaucoup de commerces, oui : présenter l'activité, les horaires, les photos et un moyen de contact. Si vous voulez que vos clients réservent ou paient en ligne, ajoutez à votre site une [fonction sur mesure](/fr/fonctions-sur-mesure).
 
 Vous avez un projet à Toulouse ou dans l'agglomération ? [Contactez-moi](/fr/contact) pour recevoir votre maquette gratuite et un prix annoncé avant tout engagement.

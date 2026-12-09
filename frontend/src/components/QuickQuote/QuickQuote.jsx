@@ -42,10 +42,18 @@ function parseColors(text) {
   return out.slice(0, MAX_COLORS);
 }
 const TOTAL_STEPS = 5;
-const MAX_PLUS_PAGES = 5;
+// Pages au maximum selon le type de site (le backend applique les mêmes plafonds) ; Accueil et Contact sont toujours incluses
+const PAGES_MAX = { vitrine: 3, "vitrine-plus": 10 };
+const PAGES_FIXES = ["accueil", "contact"];
 const MAX_OTHER_PAGES = 5;
 const MAX_MENU_FILES = 3;
 const TYPES = ["vitrine", "vitrine-plus", "indecis"];
+
+// Pages cochées quand on choisit un type de site : Accueil et Contact d'abord, puis les autres, dans la limite du type
+function pagesPour(pack, pages) {
+  if (!PAGES_MAX[pack]) return pages;
+  return [...new Set([...PAGES_FIXES, ...pages])].slice(0, PAGES_MAX[pack]);
+}
 
 // Section « Recevez la maquette gratuite » (ancre #devis sur l'accueil).
 // Étape 1 : la demande est envoyée tout de suite. Étapes 2 à 4 : brief facultatif qui complète la demande.
@@ -211,7 +219,8 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
   const colorsInvalid = brief.couleurs.trim() !== "" && colors.length === 0;
   const checkedPages = brief.pages.filter((p) => p !== "autre").length;
   const pageCount = checkedPages + (brief.pages.includes("autre") ? brief.autres.length : 0);
-  const atPageLimit = brief.pack === "vitrine-plus" && pageCount >= MAX_PLUS_PAGES;
+  const limitePages = PAGES_MAX[brief.pack];
+  const atPageLimit = Boolean(limitePages) && pageCount >= limitePages;
   const canAddOther = brief.autres.length < MAX_OTHER_PAGES && !atPageLimit;
   const hasMenu = brief.pages.includes("menu") || brief.pages.includes("commande");
 
@@ -341,7 +350,7 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
                 {TYPES.map((ty) => (
                   <label key={ty} className={`quote-type ${brief.pack === ty ? "is-on" : ""}`}>
                     <input type="radio" name="pack" value={ty} checked={brief.pack === ty}
-                      onChange={() => setBrief((b) => ({ ...b, pack: ty, pages: ty === "vitrine-plus" ? b.pages.slice(0, MAX_PLUS_PAGES) : b.pages }))} />
+                      onChange={() => setBrief((b) => ({ ...b, pack: ty, pages: pagesPour(ty, b.pages) }))} />
                     <strong>{t(`quote.type_${ty}`)}</strong>
                     <span>{t(`quote.type_${ty}_desc`)}</span>
                   </label>
@@ -353,16 +362,16 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
 
           {step === 3 && (
             <div className="quote-step">
-              {heading(brief.pack === "vitrine" ? "quote.sections_title" : brief.pack === "vitrine-plus" ? "quote.step2_title" : "quote.contents_title")}
+              {heading(limitePages ? "quote.step2_title" : "quote.contents_title")}
               <p className="quote-hint">
-                {brief.pack === "vitrine" ? t("quote.sections_hint") : brief.pack === "vitrine-plus" ? t("quote.pages_hint") : t("quote.step2_hint")}
+                {brief.pack === "vitrine" ? t("quote.pages3_hint") : brief.pack === "vitrine-plus" ? t("quote.pages_hint") : t("quote.step2_hint")}
               </p>
               <div className="quote-checks">
                 {PAGES.map((p) => (
                   <label key={p} className={`quote-choice ${brief.pages.includes(p) ? "is-on" : ""}`}>
                     <input type="checkbox" checked={brief.pages.includes(p)} onChange={() => toggleListItem("pages", p)}
-                      disabled={atPageLimit && !brief.pages.includes(p)} />
-                    <span>{p === "accueil" && brief.pack === "vitrine" ? t("quote.section_accueil") : t(`quote.page_${p}`)}</span>
+                      disabled={(atPageLimit && !brief.pages.includes(p)) || (Boolean(limitePages) && PAGES_FIXES.includes(p))} />
+                    <span>{t(`quote.page_${p}`)}</span>
                   </label>
                 ))}
               </div>
@@ -386,7 +395,7 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
                     onClick={() => setBrief((b) => ({ ...b, autres: [...b.autres, ""] }))}>
                     + {t("quote.page_add")}
                   </button>
-                  {brief.pack === "vitrine-plus" && <p className="quote-hint">{t("quote.page_other_plus")}</p>}
+                  {limitePages && <p className="quote-hint">{t("quote.page_other_plus")}</p>}
                 </fieldset>
               )}
               {hasMenu && token && (

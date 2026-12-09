@@ -55,8 +55,7 @@
           "Botón de llamada y formulario de contacto",
           "Visible en Google en tu ciudad",
           "Legible en móvil, tableta y ordenador"
-        ],
-        "note": "Alojamiento: el servidor que pone tu sitio en línea. Nombre de dominio: tu dirección (p. ej. misitio.es), registrada a tu nombre. No incluido si pagas al contado, gratis con el mantenimiento e incluido en la fórmula de 24 meses."
+        ]
       },
       {
         "tag": "Pack 02",
@@ -69,8 +68,7 @@
           "Cinco páginas o más (150 € por página extra)",
           "Un panel de administración para editar tú mismo textos y fotos",
           "Maqueta aprobada antes del desarrollo"
-        ],
-        "note": "Alojamiento: el servidor que pone tu sitio en línea. Nombre de dominio: tu dirección (p. ej. misitio.es), registrada a tu nombre. No incluido si pagas al contado, gratis con el mantenimiento e incluido en la fórmula de 24 meses."
+        ]
       },
       {
         "tag": "Pack 03",
@@ -337,19 +335,16 @@
     "done_text": "Te llamo para hablar de tu maqueta. Te la envío en 48 horas tras nuestra conversación.",
     "type_title": "¿Qué tipo de sitio quieres?",
     "type_hint": "Elige lo que te convenga, lo ajustaremos juntos.",
-    "type_vitrine": "Sitio escaparate",
-    "type_vitrine_desc": "Una sola página con varias secciones",
-    "type_vitrine-plus": "Sitio escaparate +",
-    "type_vitrine-plus_desc": "Un sitio de varias páginas, hasta 5",
+    "type_vitrine": "Sitio de 3 páginas",
+    "type_vitrine_desc": "Inicio, Contacto y una página a tu elección",
+    "type_vitrine-plus": "Sitio de 5 páginas o más",
+    "type_vitrine-plus_desc": "Cinco páginas o más, panel de administración incluido",
     "type_indecis": "Todavía no lo sé",
     "type_indecis_desc": "Aconséjame",
-    "sections_title": "¿Qué secciones quieres?",
-    "sections_hint": "Las secciones se suceden en una sola página. Marca todo lo que te interese.",
-    "pages_hint": "Hasta 5 páginas. Marca las que te interesen.",
+    "pages_hint": "Inicio y Contacto están incluidos. Marca las demás páginas: una página extra cuesta 150 €.",
     "contents_title": "¿Qué quieres presentar?",
-    "section_accueil": "Presentación de tu actividad",
     "page_other_placeholder": "Galería de fotos, Blog, Noticias",
-    "page_other_plus": "Cuentan dentro de tus 5 páginas.",
+    "page_other_plus": "Cuentan en tus páginas.",
     "page_other_item": "Página o sección {{n}}",
     "page_add": "Añadir una página",
     "page_remove": "Quitar la página {{n}}",
@@ -374,7 +369,8 @@
     "police_hint": "Opcional. Si no lo sabes, no pasa nada.",
     "step3_hint": "Todo es opcional: si no lo sabes, pasa simplemente al siguiente paso.",
     "close": "Cerrar",
-    "modal_title": "Recibe tu maqueta"
+    "modal_title": "Recibe tu maqueta",
+    "pages3_hint": "Inicio y Contacto están incluidos. Queda una página por elegir."
   },
   "meta": {
     "suffix": "ManDev Web",

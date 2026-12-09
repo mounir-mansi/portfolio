@@ -21,6 +21,9 @@ const BRIEF_OPTIONS = {
   creneau: ["matin", "apres-midi", "soir", "peu-importe"],
 };
 
+// Pages au maximum selon le type de site choisi dans le brief (voir PATCH /contact/brief)
+const PAGES_MAX = { vitrine: 3, "vitrine-plus": 10 };
+
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_SEPARATORS = /[\s.\-()]/g;
 const PHONE_REGEX = /^\+?\d{8,15}$/;
@@ -200,13 +203,16 @@ async function updateBrief(req, res) {
       return res.status(400).json({ error: "Texte invalide ou trop long." });
     data[key] = body[key].trim() || null;
   }
-  // Le pack Vitrine + comprend jusqu'à 5 pages : cases cochées + pages ajoutées à la main
-  if ((data.pack || row.pack) === "vitrine-plus" && (data.pages !== undefined || data.pagesAutre !== undefined)) {
+  // Nombre de pages : cases cochées + pages ajoutées à la main. « vitrine » est le Site 3 pages (3 pages au maximum), « vitrine-plus »
+  // le Site 5 pages et plus (10 pages au maximum dans le formulaire : au-delà, on en parle ensemble). Les identifiants gardent leur ancien nom.
+  const packFinal = data.pack || row.pack;
+  const limitePages = PAGES_MAX[packFinal];
+  if (limitePages && (data.pack !== undefined || data.pages !== undefined || data.pagesAutre !== undefined)) {
     const pages = data.pages !== undefined ? data.pages : row.pages;
     const autre = data.pagesAutre !== undefined ? data.pagesAutre : row.pagesAutre;
     const added = autre ? autre.split(",").map((x) => x.trim()).filter(Boolean).length : 0;
     const total = pages.filter((p) => p !== "autre").length + (pages.includes("autre") ? Math.max(added, 1) : 0);
-    if (total > 5) return res.status(400).json({ error: "5 pages maximum." });
+    if (total > limitePages) return res.status(400).json({ error: `${limitePages} pages maximum.` });
   }
 
   // Couleurs de la charte : uniquement des codes #RRGGBB (6 au maximum), le front convertit les rgb(...)

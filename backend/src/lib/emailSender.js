@@ -62,8 +62,8 @@ const PAGE_LABELS = {
   avis: "Avis", contact: "Contact", menu: "Menu ou carte", commande: "Commande en ligne", autre: "Autre",
 };
 const PACK_LABELS = {
-  vitrine: "Vitrine (1 page, plusieurs sections)",
-  "vitrine-plus": "Vitrine + (jusqu'à 5 pages)",
+  vitrine: "Site 3 pages (Accueil, Contact et une page au choix)",
+  "vitrine-plus": "Site 5 pages et plus (panel admin compris)",
   indecis: "Ne sait pas encore, souhaite un conseil",
 };
 const THEME_LABELS = { clair: "Site clair", sombre: "Site sombre", indifferent: "Sans préférence" };
@@ -119,7 +119,7 @@ async function sendBriefNotification(row) {
   if (row.menuFiles && row.menuFiles.length) lines.push(`<p><strong>Menu importé :</strong> ${row.menuFiles.length} fichier(s), à télécharger dans l'espace admin</p>`);
   if (row.logoFile) lines.push(`<p><strong>Logo importé :</strong> oui, à télécharger dans l'espace admin</p>`);
   const pages = (row.pages || []).map((p) => PAGE_LABELS[p] || p);
-  if (pages.length) lines.push(`<p><strong>${row.pack === "vitrine" ? "Sections souhaitées" : "Pages souhaitées"} :</strong> ${escapeHtml(pages.join(", "))}</p>`);
+  if (pages.length) lines.push(`<p><strong>Pages souhaitées :</strong> ${escapeHtml(pages.join(", "))}</p>`);
   if (row.pagesAutre) lines.push(`<p><strong>Autre page :</strong> ${escapeHtml(row.pagesAutre)}</p>`);
   if (row.police) lines.push(`<p><strong>Police de la charte :</strong> ${escapeHtml(row.police)}</p>`);
   if (row.theme) lines.push(`<p><strong>Style :</strong> ${THEME_LABELS[row.theme]}</p>`);

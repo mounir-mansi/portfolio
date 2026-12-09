@@ -31,8 +31,8 @@ export default function CgvPage() {
       <h2>4. Prix</h2>
       <p>
         Les prix sont exprimés en euros. {vatMention()}. Les tarifs « à partir de » sont indicatifs : le prix définitif est
-        celui du devis accepté. À titre indicatif : pack Vitrine à partir de 490 €, pack Vitrine + à partir de 990 €,
-        maintenance à 49 € par mois.
+        celui du devis accepté. À titre indicatif : site 3 pages à partir de 490 €, site 5 pages et plus à partir de
+        990 € (panel admin compris), page supplémentaire 150 €, maintenance à 29 € par mois.
       </p>
 
       <h2>5. Paiement</h2>
@@ -44,7 +44,7 @@ export default function CgvPage() {
       <p>
         Tout retard de paiement entraîne de plein droit des pénalités égales à trois fois le taux d'intérêt légal, ainsi
         que l'indemnité forfaitaire de 40 € pour frais de recouvrement. Aucun escompte n'est accordé pour paiement
-        anticipé.
+        anticipé. Ces règles valent pour le paiement comptant ; la formule en 24 mensualités suit l'article 13.
       </p>
 
       <h2>6. Délais</h2>
@@ -94,16 +94,63 @@ export default function CgvPage() {
 
       <h2>12. Maintenance</h2>
       <p>
-        La maintenance, à 49 € par mois, comprend les sauvegardes et la surveillance, les mises à jour de sécurité et un
-        support réactif. L'hébergement sécurisé et le nom de domaine (voir l'article 10) sont offerts avec tout contrat
-        de maintenance. Le contrat est sans engagement de durée : il est facturé mensuellement et se renouvelle chaque
+        La maintenance, à 29 € par mois (premier mois offert en cas de paiement comptant), comprend les sauvegardes et la
+        surveillance, les mises à jour de sécurité et un support avec réponse sous 72 heures. L'hébergement sécurisé et
+        le nom de domaine (voir l'article 10) sont offerts avec tout contrat de maintenance. Hors formule en 24
+        mensualités, le contrat est sans engagement de durée : il est facturé mensuellement et se renouvelle chaque
         mois, et chaque partie peut y mettre fin par email, sans frais, moyennant un{" "}
         <strong>préavis d'un mois</strong>. Le site reste hébergé jusqu'à la fin du préavis ; le client l'héberge ensuite
-        où il le souhaite, avec les fichiers remis selon l'article 11. Les nouvelles fonctionnalités et les refontes font
-        l'objet d'un devis distinct.
+        où il le souhaite, avec les fichiers remis selon l'article 11. Les modifications de contenu ne sont pas
+        comprises : une petite modification (environ 30 minutes) coûte 30 €, ou 40 € par mois pour 2 modifications
+        non reportables d'un mois sur l'autre ; les modifications plus importantes, les nouvelles fonctionnalités et les
+        refontes font l'objet d'un devis distinct.
       </p>
 
-      <h2>13. Responsabilité</h2>
+      <h2>13. Formule en 24 mensualités</h2>
+      <p>
+        Le client peut régler son site en 24 mensualités au lieu d'un paiement comptant. À titre indicatif : 49 € par
+        mois pour un site de 3 pages, 69 € par mois pour un site de 5 pages, 6 € par mois pour chaque page supplémentaire
+        et 10 € par mois pour le panel admin sur un site de 3 ou 4 pages. Les options payées en une fois (pack blog,
+        emails professionnels) sont facturées à la commande. La mensualité comprend l'hébergement sécurisé, les
+        sauvegardes, la surveillance et les mises à jour de sécurité décrits à l'article 12. Elle est prélevée
+        automatiquement : le client signe le mandat de prélèvement avant le premier prélèvement et reçoit le contrat
+        avant tout paiement.
+      </p>
+      <ul>
+        <li>
+          <strong>Propriété du site.</strong> Le site reste la propriété de {LEGAL.brand} jusqu'au paiement de la 24ᵉ
+          mensualité (réserve de propriété) ; les droits prévus à l'article 9 sont cédés au client à ce moment-là. Le
+          nom de domaine est au nom du client dès le premier jour (article 10), ainsi que ses textes et ses photos.
+        </li>
+        <li>
+          <strong>Rachat.</strong> Le client peut devenir propriétaire avant la fin en réglant les mensualités restantes
+          multipliées par 60 %.
+        </li>
+        <li>
+          <strong>Prélèvement refusé.</strong> En cas de prélèvement rejeté, le client est prévenu par email et une
+          nouvelle tentative est faite quelques jours plus tard, suivie d'une relance. À partir du deuxième rejet, des
+          frais de 13 € sont dus. Si rien n'est réglé, une mise en demeure laisse au client 15 jours pour régler ; à
+          l'issue de ce délai, le site peut être suspendu.
+        </li>
+        <li>
+          <strong>Suspension.</strong> Le site suspendu est mis hors ligne et affiche une page d'indisponibilité. Une
+          sauvegarde complète (données, images, configuration) est conservée 90 jours. Le client conserve son nom de
+          domaine, ses textes et ses photos.
+        </li>
+        <li>
+          <strong>Reprise.</strong> Dans les 90 jours, le client peut remettre son site en ligne en réglant la mensualité
+          impayée, les frais de rejet éventuels et 40 € de remise en ligne. Les mois pendant lesquels le site était hors
+          ligne ne sont pas facturés, et les 24 mensualités se comptent en mensualités payées. Passé ce délai, la
+          sauvegarde est supprimée : le client peut racheter le site ou faire créer un nouveau site avec ses textes et
+          ses photos.
+        </li>
+        <li>
+          <strong>Après la 24ᵉ mensualité.</strong> Le site est à lui. La maintenance peut se poursuivre à 29 € par mois,
+          avec un préavis d'un mois, ou le client récupère ses fichiers selon l'article 11.
+        </li>
+      </ul>
+
+      <h2>14. Responsabilité</h2>
       <p>
         {LEGAL.brand} est tenu à une obligation de moyens. Aucun résultat commercial ni positionnement dans les moteurs
         de recherche n'est garanti. La responsabilité est limitée au montant payé pour la prestation concernée et ne
@@ -111,19 +158,19 @@ export default function CgvPage() {
         domaine, etc.).
       </p>
 
-      <h2>14. Résiliation avant livraison</h2>
+      <h2>15. Résiliation avant livraison</h2>
       <p>
         Si le client met fin à la commande avant la livraison, l'acompte reste acquis en contrepartie du travail déjà
         engagé ; le travail réalisé au-delà de l'acompte est facturé au prorata de son avancement.
       </p>
 
-      <h2>15. Données personnelles</h2>
+      <h2>16. Données personnelles</h2>
       <p>
         Les données collectées sont traitées conformément à la{" "}
         <Link to={`/${lang}/confidentialite`}>politique de confidentialité</Link>.
       </p>
 
-      <h2>16. Droit applicable et litiges</h2>
+      <h2>17. Droit applicable et litiges</h2>
       <p>
         Les présentes conditions sont soumises au droit français. En cas de litige, les parties cherchent d'abord une
         solution amiable. À défaut, les tribunaux compétents du ressort de {LEGAL.jurisdiction} sont seuls compétents.

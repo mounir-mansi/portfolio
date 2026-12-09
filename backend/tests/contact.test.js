@@ -279,18 +279,23 @@ describe("Type de site (pack) dans le brief", () => {
     expect(row.pack).toBe("vitrine-plus");
   });
 
-  test("Vitrine + : 5 pages maximum, y compris si le pack est envoyé avant", async () => {
+  test("Site 5 pages et plus (vitrine-plus) : 10 pages au maximum, y compris si le pack est envoyé avant", async () => {
     const token = await nouvelle("max");
     await patch({ token, pack: "vitrine-plus" });
-    const six = ["accueil", "services", "realisations", "apropos", "tarifs", "avis"];
-    expect((await patch({ token, pages: six })).status).toBe(400);
-    expect((await patch({ token, pages: six.slice(0, 5) })).status).toBe(200);
+    const neuf = ["accueil", "services", "realisations", "apropos", "tarifs", "avis", "contact", "menu", "commande"];
+    expect((await patch({ token, pages: [...neuf, "autre"], pagesAutre: "Blog, Galerie" })).status).toBe(400);
+    expect((await patch({ token, pages: [...neuf, "autre"], pagesAutre: "Blog" })).status).toBe(200);
+    expect((await patch({ token, pages: neuf.slice(0, 6) })).status).toBe(200);
   });
 
-  test("Vitrine : pas de limite à 5 sections", async () => {
+  test("Site 3 pages (vitrine) : 3 pages au maximum, y compris si le pack change après le choix des pages", async () => {
     const token = await nouvelle("sections");
     await patch({ token, pack: "vitrine" });
-    const six = ["accueil", "services", "realisations", "apropos", "tarifs", "avis"];
-    expect((await patch({ token, pages: six })).status).toBe(200);
+    expect((await patch({ token, pages: ["accueil", "contact", "services"] })).status).toBe(200);
+    expect((await patch({ token, pages: ["accueil", "contact", "services", "avis"] })).status).toBe(400);
+    const autre = await nouvelle("changement");
+    await patch({ token: autre, pack: "vitrine-plus" });
+    expect((await patch({ token: autre, pages: ["accueil", "contact", "services", "avis", "tarifs"] })).status).toBe(200);
+    expect((await patch({ token: autre, pack: "vitrine" })).status).toBe(400);
   });
 });

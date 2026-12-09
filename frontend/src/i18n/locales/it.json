@@ -55,8 +55,7 @@
           "Pulsante di chiamata e modulo di contatto",
           "Visibile su Google nella tua città",
           "Leggibile su telefono, tablet e computer"
-        ],
-        "note": "Hosting: il server che mette online il tuo sito. Nome di dominio: il tuo indirizzo (es. miosito.it), registrato a tuo nome. Non incluso se paghi in un'unica soluzione, gratuito con la manutenzione e compreso nella formula a 24 mesi."
+        ]
       },
       {
         "tag": "Pack 02",
@@ -69,8 +68,7 @@
           "Cinque pagine o più (150 € per pagina in più)",
           "Un pannello admin per modificare tu stesso testi e foto",
           "Bozza approvata prima dello sviluppo"
-        ],
-        "note": "Hosting: il server che mette online il tuo sito. Nome di dominio: il tuo indirizzo (es. miosito.it), registrato a tuo nome. Non incluso se paghi in un'unica soluzione, gratuito con la manutenzione e compreso nella formula a 24 mesi."
+        ]
       },
       {
         "tag": "Pack 03",
@@ -337,19 +335,16 @@
     "done_text": "Ti richiamo per parlare della tua bozza. Te la invio entro 48 ore dalla nostra conversazione.",
     "type_title": "Che tipo di sito desideri?",
     "type_hint": "Scegli ciò che fa per te, aggiusteremo insieme.",
-    "type_vitrine": "Sito vetrina",
-    "type_vitrine_desc": "Una sola pagina con più sezioni",
-    "type_vitrine-plus": "Sito vetrina +",
-    "type_vitrine-plus_desc": "Un sito di più pagine, fino a 5",
+    "type_vitrine": "Sito da 3 pagine",
+    "type_vitrine_desc": "Home, Contatti e una pagina a tua scelta",
+    "type_vitrine-plus": "Sito da 5 pagine e più",
+    "type_vitrine-plus_desc": "Cinque pagine o più, pannello admin incluso",
     "type_indecis": "Non lo so ancora",
     "type_indecis_desc": "Consigliatemi",
-    "sections_title": "Quali sezioni vorresti?",
-    "sections_hint": "Le sezioni si susseguono su un'unica pagina. Seleziona tutto ciò che ti interessa.",
-    "pages_hint": "Fino a 5 pagine. Seleziona quelle che ti interessano.",
+    "pages_hint": "Home e Contatti sono inclusi. Seleziona le altre pagine: una pagina in più costa 150 €.",
     "contents_title": "Cosa vorresti presentare?",
-    "section_accueil": "Presentazione della tua attività",
     "page_other_placeholder": "Galleria foto, Blog, Novità",
-    "page_other_plus": "Contano tra le tue 5 pagine.",
+    "page_other_plus": "Contano nelle tue pagine.",
     "page_other_item": "Pagina o sezione {{n}}",
     "page_add": "Aggiungi una pagina",
     "page_remove": "Rimuovi la pagina {{n}}",
@@ -374,7 +369,8 @@
     "police_hint": "Facoltativo. Se non lo sai, non c'è problema.",
     "step3_hint": "Tutto è facoltativo: se non sai, vai semplicemente avanti.",
     "close": "Chiudi",
-    "modal_title": "Ricevi la tua bozza"
+    "modal_title": "Ricevi la tua bozza",
+    "pages3_hint": "Home e Contatti sono inclusi. Resta una pagina da scegliere."
   },
   "meta": {
     "suffix": "ManDev Web",

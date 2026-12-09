@@ -55,8 +55,7 @@
           "Call button and contact form",
           "Visible on Google in your city",
           "Easy to read on phone, tablet and computer"
-        ],
-        "note": "Hosting: the server that puts your website online. Domain name: your address (e.g. mysite.com), registered in your name. Not included when paying upfront, free with the maintenance plan and included in the 24-month plan."
+        ]
       },
       {
         "tag": "Pack 02",
@@ -69,8 +68,7 @@
           "Five pages or more (€150 per extra page)",
           "An admin panel to edit your texts and photos yourself",
           "Mockup approved before development"
-        ],
-        "note": "Hosting: the server that puts your website online. Domain name: your address (e.g. mysite.com), registered in your name. Not included when paying upfront, free with the maintenance plan and included in the 24-month plan."
+        ]
       },
       {
         "tag": "Pack 03",
@@ -337,19 +335,16 @@
     "done_text": "I'll call you to talk about your mockup. It is sent within 48 hours after our conversation.",
     "type_title": "What type of website do you want?",
     "type_hint": "Choose what suits you, we'll adjust together.",
-    "type_vitrine": "Showcase website",
-    "type_vitrine_desc": "A single page with several sections",
-    "type_vitrine-plus": "Showcase website +",
-    "type_vitrine-plus_desc": "A multi-page site, up to 5 pages",
+    "type_vitrine": "3-page site",
+    "type_vitrine_desc": "Home, Contact and one page of your choice",
+    "type_vitrine-plus": "5+ page site",
+    "type_vitrine-plus_desc": "Five pages or more, admin panel included",
     "type_indecis": "I don't know yet",
     "type_indecis_desc": "Advise me",
-    "sections_title": "Which sections would you like?",
-    "sections_hint": "Sections follow each other on a single page. Tick everything that interests you.",
-    "pages_hint": "Up to 5 pages. Tick the ones you want.",
+    "pages_hint": "Home and Contact are included. Tick the other pages: an extra page costs €150.",
     "contents_title": "What would you like to present?",
-    "section_accueil": "Presentation of your business",
     "page_other_placeholder": "Photo gallery, Blog, News",
-    "page_other_plus": "They count towards your 5 pages.",
+    "page_other_plus": "They count in your pages.",
     "page_other_item": "Page or section {{n}}",
     "page_add": "Add a page",
     "page_remove": "Remove page {{n}}",
@@ -374,7 +369,8 @@
     "police_hint": "Optional. If you don't know, no problem.",
     "step3_hint": "Everything is optional: if you're not sure, just move on to the next step.",
     "close": "Close",
-    "modal_title": "Get your mockup"
+    "modal_title": "Get your mockup",
+    "pages3_hint": "Home and Contact are included. One page is left to choose."
   },
   "meta": {
     "suffix": "ManDev Web",

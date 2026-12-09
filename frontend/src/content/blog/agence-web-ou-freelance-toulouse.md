@@ -34,11 +34,11 @@ Je vous détaille d'autres critères dans l'article sur [créer son site soi-mê
 
 - Vous êtes **un commerce, un restaurant, un artisan, un indépendant** : un site vitrine avec contact, rendez-vous, réservation ou commande à retirer.
 - Vous voulez **parler directement à la personne qui construit votre site** et décider vite.
-- Vous voulez **un prix annoncé** : chez moi, le pack Vitrine démarre à 490 € et le pack Vitrine + à 990 €.
+- Vous voulez **un prix annoncé** : chez moi, le site 3 pages démarre à 490 € et le site 5 pages et plus à 990 €, au comptant ou en [24 mensualités](/fr/formule-24-mois).
 
 ### Comment je travaille
 
-Je travaille pour les commerces et les entreprises de Toulouse et de son agglomération. Je travaille surtout à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace sur demande. Vous voyez la maquette de votre page d'accueil sous 48 h, gratuitement, avant de vous engager. Votre nom de domaine est enregistré à votre nom, et la [maintenance](/fr/maintenance-site-internet), dès 49 € par mois, est sans engagement avec un préavis d'un mois.
+Je travaille pour les commerces et les entreprises de Toulouse et de son agglomération. Je travaille surtout à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace sur demande. Vous voyez la maquette de votre page d'accueil sous 48 h, gratuitement, avant de vous engager. Votre nom de domaine est enregistré à votre nom, et la [maintenance](/fr/maintenance-site-internet), à 29 € par mois, se fait avec un préavis d'un mois.
 
 ### Questions fréquentes
 

@@ -148,13 +148,13 @@ describe("Fichiers importés (menu, logo)", () => {
   });
 });
 
-describe("Pages ajoutées à la main (Vitrine +)", () => {
+describe("Pages ajoutées à la main (Site 3 pages)", () => {
   const patch = (b) => request(app).patch("/contact/brief").send(b);
 
-  test("cases cochées + pages ajoutées : 5 au maximum", async () => {
+  test("cases cochées + pages ajoutées : 3 au maximum", async () => {
     const token = await nouvelle("autres");
-    await patch({ token, pack: "vitrine-plus" });
-    expect((await patch({ token, pages: ["accueil", "services", "autre"], pagesAutre: "Blog, Galerie, Actualités" })).status).toBe(200);
-    expect((await patch({ token, pages: ["accueil", "services", "autre"], pagesAutre: "Blog, Galerie, Actualités, Presse" })).status).toBe(400);
+    await patch({ token, pack: "vitrine" });
+    expect((await patch({ token, pages: ["accueil", "contact", "autre"], pagesAutre: "Blog" })).status).toBe(200);
+    expect((await patch({ token, pages: ["accueil", "contact", "autre"], pagesAutre: "Blog, Galerie" })).status).toBe(400);
   });
 });

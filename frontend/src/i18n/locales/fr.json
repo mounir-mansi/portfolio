@@ -71,8 +71,7 @@
           "Bouton d'appel et formulaire de contact",
           "Visible sur Google dans votre ville",
           "Lisible sur téléphone, tablette et ordinateur"
-        ],
-        "note": "Hébergement : le serveur qui met votre site en ligne. Nom de domaine : votre adresse (ex. monsite.fr), enregistrée à votre nom. Non inclus au comptant, offerts avec la maintenance et compris dans la formule 24 mois."
+        ]
       },
       {
         "tag": "Offre 02",
@@ -85,8 +84,7 @@
           "Cinq pages ou plus (150 € la page en plus)",
           "Un panel admin pour modifier vous-même vos textes et vos photos",
           "Maquette validée avant le développement"
-        ],
-        "note": "Hébergement : le serveur qui met votre site en ligne. Nom de domaine : votre adresse (ex. monsite.fr), enregistrée à votre nom. Non inclus au comptant, offerts avec la maintenance et compris dans la formule 24 mois."
+        ]
       },
       {
         "tag": "Offre 03",
@@ -353,19 +351,17 @@
     "done_text": "Je vous rappelle pour parler de votre maquette. Elle vous est envoyée sous 48 h après notre échange.",
     "type_title": "Quel type de site souhaitez-vous ?",
     "type_hint": "Choisissez ce qui vous correspond, nous ajusterons ensemble.",
-    "type_vitrine": "Site vitrine",
-    "type_vitrine_desc": "Une seule page avec plusieurs sections",
-    "type_vitrine-plus": "Site vitrine +",
-    "type_vitrine-plus_desc": "Un site de plusieurs pages, jusqu'à 5",
+    "type_vitrine": "Site 3 pages",
+    "type_vitrine_desc": "Accueil, Contact et une page de votre choix",
+    "type_vitrine-plus": "Site 5 pages et plus",
+    "type_vitrine-plus_desc": "Cinq pages ou plus, panel admin compris",
     "type_indecis": "Je ne sais pas encore",
     "type_indecis_desc": "Conseillez-moi",
-    "sections_title": "Quelles sections souhaitez-vous ?",
-    "sections_hint": "Les sections s'enchaînent sur une seule page. Cochez tout ce qui vous intéresse.",
-    "pages_hint": "Jusqu'à 5 pages. Cochez celles qui vous intéressent.",
+    "pages3_hint": "Accueil et Contact sont inclus. Il vous reste une page à choisir.",
+    "pages_hint": "Accueil et Contact sont inclus. Cochez les autres pages : une page de plus coûte 150 €.",
     "contents_title": "Que souhaitez-vous présenter ?",
-    "section_accueil": "Présentation de votre activité",
     "page_other_placeholder": "Galerie photos, Blog, Actualités",
-    "page_other_plus": "Elles comptent dans vos 5 pages.",
+    "page_other_plus": "Elles comptent dans vos pages.",
     "page_other_item": "Page ou section {{n}}",
     "page_add": "Ajouter une page",
     "page_remove": "Retirer la page {{n}}",
@@ -3266,8 +3262,7 @@
           "items": [
             "Rapport chiffré : visites, apparitions dans Google, appels",
             "Ajustements de la fiche et du site",
-            "Réponses à vos avis, rédigées pour vous (jusqu'à 10 par mois)",
-            "Compris dans la maintenance Complet"
+            "Réponses à vos avis, rédigées pour vous (jusqu'à 10 par mois)"
           ]
         }
       ],
