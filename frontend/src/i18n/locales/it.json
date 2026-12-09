@@ -120,6 +120,7 @@
       "garage": "Officina"
     },
     "strip_chips_label": "Scegliete la vostra attività",
+    "demo_alt": "Schermata della home page del sito dimostrativo {{name}} ({{trade}})",
     "strip_other": "Altra attività",
     "work_all": "Tutti i progetti",
     "process_eyebrow": "Metodo",

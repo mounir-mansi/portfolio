@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 import { METIERS } from "../src/data/metiers.js";
 import { SERVICES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
+import { languesDisponibles } from "../src/utils/langues.js";
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(RACINE, "dist");
@@ -124,7 +125,10 @@ export function controler(url, page) {
   const problemes = [];
   const unique = [["<title>", /<title>/g], ["description", /<meta name="description"/g], ["canonical", /<link rel="canonical"/g], ["og:title", /<meta property="og:title"/g], ["og:url", /<meta property="og:url"/g]];
   for (const [nom, re] of unique) if (compte(re) !== 1) problemes.push(`${nom} : ${compte(re)} exemplaire(s) au lieu de 1`);
-  if (compte(/<link rel="alternate" hreflang=/g) !== 5) problemes.push("hreflang : 5 attendus");
+  // 5 balises (4 langues + x-default) pour une page traduite, aucune pour une page française seule
+  const attendus = languesDisponibles(url.split("/").slice(2).join("/")).length > 1 ? 5 : 0;
+  const trouves = compte(/<link rel="alternate" hreflang=/g);
+  if (trouves !== attendus) problemes.push(`hreflang : ${attendus} attendus, ${trouves} trouvés`);
   if (compte(/<meta name="robots"/g) > 1) problemes.push("robots : plus d'un exemplaire");
   if (compte(/<h1[ >]/g) < 1) problemes.push("aucun titre H1 dans le HTML");
   if (/>\s*undefined\s*</.test(page) || /content="undefined"/.test(page)) problemes.push("valeur « undefined » dans le HTML");

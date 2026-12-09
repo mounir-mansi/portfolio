@@ -19,13 +19,14 @@ const SEUIL_GLISSE = 6; // pixels de glissement à la souris avant de considére
 
 // Chaque carte montre une affiche (accueil du site) ; HoverVideo joue la vidéo de cet accueil (héros animé, puis défilement
 // jusqu'en bas) au survol, au focus clavier, ou, sans souris, quand la carte passe au centre de l'écran.
-function DemoCard({ m, copy, lang, trade }) {
+function DemoCard({ m, copy, lang, trade, alt }) {
   const base = demoMedia(m);
   const inner = (
     <>
       <span className="demo-frame">
         <span className="demo-frame-bar" aria-hidden="true"><i /><i /><i /></span>
-        <HoverVideo poster={`${base}.webp`} src={`${base}.webm`} axis="x" />
+        {/* La copie du bandeau est masquée aux lecteurs d’écran et aux robots : alt vide, le texte est porté par la première série */}
+        <HoverVideo poster={`${base}.webp`} src={`${base}.webm`} axis="x" alt={copy ? "" : alt} />
       </span>
       <span className="demo-name">{m.demo.name}</span>
       {/* Le métier sous le nom commercial : on voit tout de suite si son activité est couverte, sans faire défiler le bandeau */}
@@ -216,7 +217,7 @@ export default function DemoStrip() {
       <div className="demo-strip-viewport" ref={viewport} tabIndex={0} role="region" aria-label={t("home.strip_title")}>
         <ul className="demo-strip-track" ref={track}>
           {items.map(({ m, copy }, i) => (
-            <DemoCard key={`${m.slug}-${i}`} m={m} copy={copy} lang={lang} trade={t(`home.strip_trades.${m.key}`)} />
+            <DemoCard key={`${m.slug}-${i}`} m={m} copy={copy} lang={lang} trade={t(`home.strip_trades.${m.key}`)} alt={t("home.demo_alt", { name: m.demo.name, trade: t(`home.strip_trades.${m.key}`) })} />
           ))}
         </ul>
       </div>

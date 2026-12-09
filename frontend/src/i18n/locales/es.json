@@ -120,6 +120,7 @@
       "garage": "Taller"
     },
     "strip_chips_label": "Elija su oficio",
+    "demo_alt": "Captura de la página de inicio del sitio de demostración {{name}} ({{trade}})",
     "strip_other": "Otro oficio",
     "work_all": "Todos los proyectos",
     "process_eyebrow": "Método",
