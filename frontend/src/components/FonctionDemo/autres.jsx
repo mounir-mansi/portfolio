@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Frame, Succes, Champ, Pas } from "./ui";
+import { Frame, Succes, Champ, Pas, Duo, ProFrame, Stats } from "./ui";
 import { telValide } from "./outils";
 
 // Affichage des avis : note moyenne, répartition, avis ; le visiteur peut aussi en laisser un. Avis d'exemple, pour la démonstration.
@@ -13,8 +13,7 @@ const AVIS = [
 
 const Etoiles = ({ n, taille }) => <span className={`fd-stars${taille ? " fd-stars--lg" : ""}`} role="img" aria-label={`${n} sur 5`}>{"★".repeat(Math.round(n))}<i>{"★".repeat(5 - Math.round(n))}</i></span>;
 
-export function Avis() {
-  const [liste, setListe] = useState(AVIS);
+function AvisClient({ liste, onPublier }) {
   const [vue, setVue] = useState("liste");
   const [filtre, setFiltre] = useState(0);
   const [note, setNote] = useState(5);
@@ -22,24 +21,24 @@ export function Avis() {
   const [texte, setTexte] = useState("");
   const [merci, setMerci] = useState(false);
 
-  const moyenne = liste.reduce((s, a) => s + a.note, 0) / liste.length;
-  const montres = filtre ? liste.filter((a) => a.note === filtre) : liste;
+  const moyenne = liste.length ? liste.reduce((s, x) => s + x.note, 0) / liste.length : 0;
+  const montres = filtre ? liste.filter((x) => x.note === filtre) : liste;
   const publier = (e) => {
     e.preventDefault();
     if (nom.trim().length < 2 || texte.trim().length < 5) return;
-    setListe((l) => [{ id: Date.now(), nom: nom.trim(), note, texte: texte.trim(), quand: "à l'instant" }, ...l]);
+    onPublier({ id: Date.now(), nom: nom.trim(), note, texte: texte.trim(), quand: "à l'instant", visible: true, nouveau: true });
     setNom(""); setTexte(""); setNote(5); setFiltre(0); setMerci(true); setVue("liste");
   };
 
   return (
-    <Frame marque="Chez Lucie" sous="Coiffure · Toulouse" accent="#b45309" note="Démo avec des avis d'exemple : sur votre site, ce sont vos vrais avis.">
+    <Frame marque="Chez Lucie" sous="Coiffure · Toulouse" accent="#b45309" variante="client" note="Ce que voit votre client. Avis d'exemple : sur votre site, ce sont vos vrais avis.">
       {vue === "liste" ? (
         <div className="fd-form">
           <div className="fd-rating">
             <b>{moyenne.toFixed(1).replace(".", ",")}</b>
             <span><Etoiles n={moyenne} taille /><small>{liste.length} avis</small></span>
             <ul aria-label="Répartition des notes">
-              {[5, 4, 3, 2, 1].map((n) => { const k = liste.filter((a) => a.note === n).length; return <li key={n}><small>{n}</small><i><u style={{ width: `${(k / liste.length) * 100}%` }} /></i></li>; })}
+              {[5, 4, 3, 2, 1].map((n) => { const k = liste.filter((x) => x.note === n).length; return <li key={n}><small>{n}</small><i><u style={{ width: `${liste.length ? (k / liste.length) * 100 : 0}%` }} /></i></li>; })}
             </ul>
           </div>
           {merci && <p className="fd-thanks" role="status">✓ Merci ! Votre avis apparaît en haut de la liste.</p>}
@@ -47,14 +46,14 @@ export function Avis() {
             {[0, 5, 4, 3].map((n) => <button key={n} type="button" aria-pressed={filtre === n} className={filtre === n ? "is-on" : ""} onClick={() => setFiltre(n)}>{n === 0 ? "Tous" : `${n} ★`}</button>)}
           </div>
           <ul className="fd-reviews">
-            {montres.slice(0, 2).map((a) => (
-              <li key={a.id} className="fd-review">
-                <div><b>{a.nom}</b><small>{a.quand}</small></div>
-                <Etoiles n={a.note} />
-                <p>{a.texte}</p>
+            {montres.slice(0, 2).map((x) => (
+              <li key={x.id} className="fd-review">
+                <div><b>{x.nom}</b><small>{x.quand}</small></div>
+                <Etoiles n={x.note} />
+                <p>{x.texte}</p>
               </li>
             ))}
-            {montres.length === 0 && <li className="fd-review"><p>Aucun avis avec cette note.</p></li>}
+            {montres.length === 0 && <li className="fd-review"><p>Aucun avis à afficher.</p></li>}
           </ul>
           <button type="button" className="fd-btn" onClick={() => { setMerci(false); setVue("formulaire"); }}>Laisser un avis</button>
         </div>
@@ -74,10 +73,46 @@ export function Avis() {
   );
 }
 
+// Vue commerçant : tous les avis, avec un interrupteur « visible sur le site »
+function AvisPro({ avis, onBascule }) {
+  const visibles = avis.filter((x) => x.visible);
+  const moyenne = visibles.length ? visibles.reduce((s, x) => s + x.note, 0) / visibles.length : 0;
+  return (
+    <ProFrame sous="Chez Lucie · Avis clients">
+      <div className="fd-form">
+        <Stats items={[[visibles.length, "avis affichés"], [moyenne.toFixed(1).replace(".", ","), "note moyenne"], [avis.length - visibles.length, "masqués"]]} />
+        <p className="fd-label">Vos avis</p>
+        <ul className="fd-rows">
+          {avis.map((x) => (
+            <li key={x.id} className={`fd-row${x.nouveau ? " is-new" : ""}`}>
+              <span><strong>{x.nom} · <Etoiles n={x.note} />{x.nouveau ? " · nouveau" : ""}</strong><small>{x.texte}</small></span>
+              <label className="fd-switch"><input type="checkbox" checked={x.visible} aria-label={`Afficher l'avis de ${x.nom}`} onChange={() => onBascule(x.id)} /><span aria-hidden="true" /></label>
+            </li>
+          ))}
+        </ul>
+        <small>Ajoutez, modifiez ou masquez vos avis vous-même : l'interrupteur les affiche sur votre site.</small>
+      </div>
+    </ProFrame>
+  );
+}
+
+export function Avis() {
+  const [role, setRole] = useState("client");
+  const [avis, setAvis] = useState(() => AVIS.map((x) => ({ ...x, visible: true })));
+  return (
+    <Duo
+      role={role}
+      onRole={setRole}
+      client={<AvisClient liste={avis.filter((x) => x.visible)} onPublier={(x) => setAvis((l) => [x, ...l])} />}
+      pro={<AvisPro avis={avis} onBascule={(id) => setAvis((l) => l.map((x) => (x.id === id ? { ...x, visible: !x.visible } : x)))} />}
+    />
+  );
+}
+
 // Demande de devis : trois étapes (besoin, photos, coordonnées). Les photos s'affichent vraiment, mais ne quittent pas l'appareil.
 const TYPES = ["Fuite d'eau", "Chauffe-eau", "Chaudière", "Salle de bain", "Autre"];
 
-export function Devis() {
+function DevisClient({ onAjouter }) {
   const [etape, setEtape] = useState(1);
   const [type, setType] = useState(null);
   const [urgent, setUrgent] = useState(false);
@@ -101,17 +136,23 @@ export function Devis() {
   const recommencer = () => { photos.forEach((p) => URL.revokeObjectURL(p.url)); setEtape(1); setType(null); setUrgent(false); setDescription(""); setPhotos([]); setNom(""); setTel(""); setVille(""); };
 
   return (
-    <Frame marque="Garonne Plomberie" sous="Plomberie · Chauffage" accent="#1d4ed8">
+    <Frame marque="Garonne Plomberie" sous="Plomberie · Chauffage" accent="#1d4ed8" variante="client" note="Ce que voit votre client sur votre site. Rien n'est envoyé ni enregistré.">
       {etape === 4 ? (
         <Succes
           titre="Demande envoyée"
           lignes={[["Besoin", `${type}${urgent ? " (urgent)" : ""}`], ["Photos", `${photos.length}`], ["Contact", `${nom}, ${ville}`]]}
-          texte="L'artisan reçoit la demande complète par email, photos comprises, et peut répondre avec un prix."
+          texte="L'artisan reçoit la demande complète par email, photos comprises. Voyez-la dans la vue commerçant."
           action="Nouvelle demande"
           onAction={recommencer}
         />
       ) : (
-        <form className="fd-form" onSubmit={(e) => { e.preventDefault(); if (etape === 3 && nom.trim().length > 1 && telValide(tel) && ville.trim()) setEtape(4); }}>
+        <form className="fd-form" onSubmit={(e) => {
+          e.preventDefault();
+          if (etape === 3 && nom.trim().length > 1 && telValide(tel) && ville.trim()) {
+            onAjouter({ id: Date.now(), type, urgent, description: description.trim() || "Pas de description", photos: photos.length, nom: nom.trim(), ville: ville.trim(), repondu: false, nouveau: true });
+            setEtape(4);
+          }
+        }}>
           <ol className="fd-progress" aria-label="Étapes">
             {["Besoin", "Détails", "Contact"].map((t, i) => <li key={t} className={etape > i + 1 ? "is-done" : etape === i + 1 ? "is-on" : ""}><b>{i + 1}</b>{t}</li>)}
           </ol>
@@ -153,6 +194,41 @@ export function Devis() {
         </form>
       )}
     </Frame>
+  );
+}
+
+function DevisPro({ demandes, onRepondre }) {
+  return (
+    <ProFrame sous="Garonne Plomberie · Demandes de devis">
+      <div className="fd-form">
+        <Stats items={[[demandes.length, "demandes"], [demandes.filter((d) => !d.repondu).length, "à traiter"], [demandes.filter((d) => d.repondu).length, "répondues"]]} />
+        <p className="fd-label">Vos demandes</p>
+        <ul className="fd-rows">
+          {demandes.map((d) => (
+            <li key={d.id} className={`fd-row${d.nouveau ? " is-new" : ""}`}>
+              <span><strong>{d.type}{d.urgent ? " · urgent" : ""}{d.nouveau ? " · nouvelle" : ""}</strong><small>{d.description} · {d.photos} photo{d.photos > 1 ? "s" : ""} · {d.nom}, {d.ville}</small></span>
+              {d.repondu ? <span className="fd-pill fd-pill--ok">Répondu ✓</span> : <button type="button" className="fd-mini" onClick={() => onRepondre(d.id)}>Répondre</button>}
+            </li>
+          ))}
+        </ul>
+        <small>Chaque demande arrive complète, avec ses photos, et par email.</small>
+      </div>
+    </ProFrame>
+  );
+}
+
+export function Devis() {
+  const [role, setRole] = useState("client");
+  const [demandes, setDemandes] = useState([
+    { id: 1, type: "Chauffe-eau", urgent: true, description: "Plus d'eau chaude depuis hier", photos: 2, nom: "M. Garcia", ville: "Blagnac", repondu: false },
+  ]);
+  return (
+    <Duo
+      role={role}
+      onRole={setRole}
+      client={<DevisClient onAjouter={(d) => setDemandes((l) => [d, ...l])} />}
+      pro={<DevisPro demandes={demandes} onRepondre={(id) => setDemandes((l) => l.map((d) => (d.id === id ? { ...d, repondu: true, nouveau: false } : d)))} />}
+    />
   );
 }
 

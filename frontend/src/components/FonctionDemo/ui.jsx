@@ -64,3 +64,33 @@ export function Pas({ valeur, min = 0, max = 99, onChange, label }) {
     </span>
   );
 }
+
+// Vue client / vue commerçant : le même produit vu des deux côtés, avec les mêmes données
+export function Duo({ role, onRole, client, pro }) {
+  return (
+    <div className="fd-duo">
+      <div className="fd-roles" role="group" aria-label="Point de vue">
+        <button type="button" aria-pressed={role === "client"} className={role === "client" ? "is-on" : ""} onClick={() => onRole("client")}>Vue client</button>
+        <button type="button" aria-pressed={role === "pro"} className={role === "pro" ? "is-on" : ""} onClick={() => onRole("pro")}>Vue commerçant</button>
+      </div>
+      {role === "client" ? client : pro}
+    </div>
+  );
+}
+
+// Espace de gestion du commerçant : bandeau sombre, bien distinct du site vu par le client
+export function ProFrame({ sous, children }) {
+  return (
+    <Frame marque="Espace commerçant" sous={sous} initiale="⚙" accent="#0f172a" variante="pro" note="Ce que vous voyez, vous seul : le client n'y a pas accès.">
+      {children}
+    </Frame>
+  );
+}
+
+export function Stats({ items }) {
+  return (
+    <ul className="fd-stats" aria-label="Chiffres">
+      {items.map(([valeur, nom]) => <li key={nom}><b>{valeur}</b><small>{nom}</small></li>)}
+    </ul>
+  );
+}

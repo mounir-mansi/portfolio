@@ -2006,9 +2006,9 @@
           "unit": "une fois",
           "tagline": "Vos clients réservent une table ou un créneau sans vous appeler.",
           "items": [
-            "Choix de la date, de l'heure et du nombre de personnes",
+            "Formulaire de réservation sur votre site : choix de la date, de l'heure et du nombre de personnes",
+            "Espace de gestion pour retrouver, suivre et annuler vos réservations",
             "Confirmation par email",
-            "Liste des réservations pour vous",
             "Emails automatiques au client et à vous"
           ],
           "demo_url": "https://restaurant.mandev.fr",
@@ -2096,10 +2096,10 @@
           "unit": "une fois",
           "tagline": "Vos clients ou vos patients prennent rendez-vous sans vous appeler.",
           "items": [
-            "Vos disponibilités affichées en direct : le client choisit le créneau qui lui convient",
-            "Vous réglez vos jours, vos horaires, vos congés et la durée de chaque rendez-vous",
+            "Formulaire de prise de rendez-vous sur votre site : vos disponibilités affichées en direct, le client choisit le créneau qui lui convient",
+            "Espace de gestion pour régler vos jours, vos horaires, vos congés et la durée de chaque rendez-vous, et suivre votre agenda",
             "Un créneau pris est bloqué : pas de double réservation",
-            "Confirmation par email au client et à vous, liste des rendez-vous toujours à jour"
+            "Confirmation par email au client et à vous"
           ],
           "demo_url": "https://garage.mandev.fr",
           "demo_label": "Voir la démo (Garage du Canal)"
@@ -2186,8 +2186,8 @@
           "unit": "une fois",
           "tagline": "Vos clients commandent en ligne et paient au retrait, en boutique.",
           "items": [
-            "Carte ou catalogue avec les produits disponibles",
-            "Choix du créneau de retrait",
+            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
+            "Espace de gestion pour recevoir et suivre chaque commande",
             "Notification de chaque commande",
             "Emails automatiques au client et à vous",
             "Accès et création de compte rapides avec Google"
@@ -2283,8 +2283,8 @@
           "unit": "une fois",
           "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
           "items": [
-            "Carte ou catalogue avec les produits disponibles",
-            "Choix du créneau de retrait",
+            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
+            "Espace de gestion pour recevoir et suivre chaque commande",
             "Notification de chaque commande",
             "Emails automatiques au client et à vous",
             "Accès et création de compte rapides avec Google",
@@ -2380,7 +2380,8 @@
           "tagline": "Un nouveau visiteur hésite ? Les avis de vos clients le rassurent avant qu'il vous appelle.",
           "items": [
             "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
-            "Espace de gestion : vous ajoutez, modifiez ou retirez vos avis vous-même",
+            "Formulaire sur votre site pour que vos clients laissent un avis",
+            "Espace de gestion : vous ajoutez, modifiez, masquez ou retirez vos avis vous-même",
             "Seulement de vrais avis, jamais inventés"
           ]
         },
@@ -2493,8 +2494,9 @@
           "unit": "une fois",
           "tagline": "Le client décrit son besoin depuis le site, vous recevez tout par email.",
           "items": [
-            "Formulaire adapté à votre métier",
+            "Formulaire de demande de devis sur votre site, adapté à votre métier",
             "Photos jointes à la demande",
+            "Espace de gestion pour retrouver et suivre toutes vos demandes",
             "Demande reçue par email"
           ],
           "demo_url": "https://plombier.mandev.fr",
@@ -3380,8 +3382,8 @@
           "unit": "",
           "tagline": "Vos clients commandent en ligne et paient au retrait, en boutique.",
           "items": [
-            "Carte ou catalogue avec les produits disponibles",
-            "Choix du créneau de retrait",
+            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
+            "Espace de gestion pour recevoir et suivre chaque commande",
             "Notification de chaque commande",
             "Emails automatiques au client et à vous",
             "Accès et création de compte rapides avec Google"
@@ -3393,8 +3395,8 @@
           "unit": "",
           "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
           "items": [
-            "Carte ou catalogue avec les produits disponibles",
-            "Choix du créneau de retrait",
+            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
+            "Espace de gestion pour recevoir et suivre chaque commande",
             "Notification de chaque commande",
             "Emails automatiques au client et à vous",
             "Accès et création de compte rapides avec Google",
@@ -3409,9 +3411,9 @@
           "unit": "",
           "tagline": "Vos clients réservent une table ou un créneau sans vous appeler.",
           "items": [
-            "Choix de la date, de l'heure et du nombre de personnes",
+            "Formulaire de réservation sur votre site : choix de la date, de l'heure et du nombre de personnes",
+            "Espace de gestion pour retrouver, suivre et annuler vos réservations",
             "Confirmation par email",
-            "Liste des réservations pour vous",
             "Emails automatiques au client et à vous"
           ]
         },
@@ -3422,7 +3424,8 @@
           "tagline": "Un nouveau visiteur hésite ? Les avis de vos clients le rassurent avant qu'il vous appelle.",
           "items": [
             "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
-            "Espace de gestion : vous ajoutez, modifiez ou retirez vos avis vous-même",
+            "Formulaire sur votre site pour que vos clients laissent un avis",
+            "Espace de gestion : vous ajoutez, modifiez, masquez ou retirez vos avis vous-même",
             "Seulement de vrais avis, jamais inventés"
           ]
         },
@@ -3455,10 +3458,10 @@
           "unit": "",
           "tagline": "Vos clients ou vos patients prennent rendez-vous sans vous appeler.",
           "items": [
-            "Vos disponibilités affichées en direct : le client choisit le créneau qui lui convient",
-            "Vous réglez vos jours, vos horaires, vos congés et la durée de chaque rendez-vous",
+            "Formulaire de prise de rendez-vous sur votre site : vos disponibilités affichées en direct, le client choisit le créneau qui lui convient",
+            "Espace de gestion pour régler vos jours, vos horaires, vos congés et la durée de chaque rendez-vous, et suivre votre agenda",
             "Un créneau pris est bloqué : pas de double réservation",
-            "Confirmation par email au client et à vous, liste des rendez-vous toujours à jour"
+            "Confirmation par email au client et à vous"
           ]
         },
         {
@@ -3467,8 +3470,9 @@
           "unit": "",
           "tagline": "Le client décrit son besoin depuis le site, vous recevez tout par email.",
           "items": [
-            "Formulaire adapté à votre métier",
+            "Formulaire de demande de devis sur votre site, adapté à votre métier",
             "Photos jointes à la demande",
+            "Espace de gestion pour retrouver et suivre toutes vos demandes",
             "Demande reçue par email"
           ]
         },

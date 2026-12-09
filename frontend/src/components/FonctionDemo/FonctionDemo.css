@@ -576,6 +576,84 @@
   max-width: 29rem;
 }
 
+/* Espace commerçant : listes (réservations, commandes, demandes…) */
+.fd-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  max-height: 16.5rem;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.fd-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.2rem 0.7rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--fd-line);
+  border-radius: 12px;
+  background: var(--fd-bg);
+}
+
+.fd-row > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.fd-row small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fd-row.is-new {
+  border-color: #0f172a;
+  background: #f1f5f9;
+  animation: fd-monte 0.4s var(--ease) both;
+}
+
+.fd-row .fd-mini {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--fd-line);
+  border-radius: 999px;
+  background: var(--fd-bg);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.fd-row .fd-mini:hover {
+  border-color: #0f172a;
+}
+
+.fd-pill {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #e2e8f0;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.fd-pill--ok {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.fd-pill--new {
+  background: #0f172a;
+  color: #fff;
+}
+
+.fd-empty {
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  color: var(--fd-muted);
+}
+
 /* Connexion avec Google */
 .fd-google {
   display: flex;
