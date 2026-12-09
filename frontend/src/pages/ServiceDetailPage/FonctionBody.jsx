@@ -25,6 +25,24 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
 
   // Les cartes « Ce que vous obtenez » restent sur une ligne : si elles ne tiennent pas côte à côte, c'est une frise qu'on fait défiler
   const frise = useRef(null);
+  const scene = useRef(null);
+  // Le haut de page tient dans l écran : la démo (taille variable selon son état) se réduit si besoin, texte intact
+  useEffect(() => {
+    const el = scene.current;
+    if (!el) return undefined;
+    const ajuster = () => {
+      el.style.zoom = "";
+      if (!window.matchMedia("(min-width: 1000px) and (min-height: 600px)").matches) return;
+      const dispo = window.innerHeight - 72 - 72; // barre de navigation + marges haut et bas du hero
+      const naturel = el.getBoundingClientRect().height;
+      if (naturel > dispo) el.style.zoom = String(Math.max(0.55, dispo / naturel));
+    };
+    ajuster();
+    const observateur = new ResizeObserver(ajuster);
+    observateur.observe(el);
+    window.addEventListener("resize", ajuster);
+    return () => { observateur.disconnect(); window.removeEventListener("resize", ajuster); };
+  }, []);
   const [defile, setDefile] = useState(false);
   useEffect(() => {
     const el = frise.current;
@@ -58,7 +76,7 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
             <p className="hero-offer reveal" style={{ "--delay": "280ms" }}>{p("hero_price")}</p>
           </div>
 
-          <div className="fn-stage reveal" style={{ "--delay": "200ms" }}>
+          <div ref={scene} className="fn-stage reveal" style={{ "--delay": "200ms" }}>
             <FonctionDemo kind={service.key} />
             <p className="fn-caption">{c("fn_caption")}</p>
           </div>

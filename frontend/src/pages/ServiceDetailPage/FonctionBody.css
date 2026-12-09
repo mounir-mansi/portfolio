@@ -29,6 +29,10 @@
   .fn-hero .fn-hero-grid {
     width: 100%;
   }
+
+  .hero.fn-hero .hero-title {
+    font-size: min(clamp(2.2rem, 1.5rem + 2.4vw, 3.8rem), 6.2vh);
+  }
 }
 
 .fn-stage {

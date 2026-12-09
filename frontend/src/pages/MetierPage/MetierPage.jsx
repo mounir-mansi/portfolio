@@ -97,7 +97,7 @@ function MetierContent({ metier }) {
   return (
     <Layout hideFooterCta>
       {/* HERO : mêmes composants que l'accueil */}
-      <section className="hero" aria-labelledby="metier-title">
+      <section className="hero metier-hero" aria-labelledby="metier-title">
         <div className="container hero-grid">
           <div className="hero-main">
             <p className="eyebrow hero-eyebrow reveal">

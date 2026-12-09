@@ -219,3 +219,37 @@
   border-color: var(--accent);
   color: var(--accent-text);
 }
+
+/* Haut de page : il tient entièrement dans l écran, centré en hauteur sous la barre de navigation (4,5 rem). Les tailles suivent la hauteur de l écran. */
+@media (min-width: 1000px) and (min-height: 600px) {
+  .hero.metier-hero {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: calc(100svh - 4.5rem);
+    padding-block: 1.5rem;
+  }
+
+  .metier-hero .hero-grid {
+    width: 100%;
+    align-items: center;
+  }
+
+  .metier-hero .hero-eyebrow {
+    margin-bottom: clamp(0.6rem, 2vh, 1.5rem);
+  }
+
+  .metier-hero .hero-title {
+    font-size: min(var(--step-4), 6.2vh);
+  }
+
+  .metier-hero .hero-sub {
+    margin-top: clamp(0.6rem, 2vh, 1.5rem);
+    font-size: clamp(1rem, 2.5vh, 1.5rem);
+    line-height: 1.45;
+  }
+
+  .metier-hero .hero-ctas {
+    margin-top: clamp(0.8rem, 2.4vh, 1.8rem);
+  }
+}
