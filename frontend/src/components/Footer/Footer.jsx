@@ -28,7 +28,9 @@ export default function Footer({ hideCta = false }) {
     </li>
   );
 
-  const services = SERVICE_PAGES.filter((service) => lang === "fr" || service.multilang);
+  // Français : « Offres et services » (sites, options, après la mise en ligne) et « Fonctions sur mesure » en deux colonnes ; autres langues : seulement les pages traduites
+  const services = SERVICE_PAGES.filter((service) => (lang === "fr" ? ["site", "option", "apres"].includes(service.groupe) : service.multilang));
+  const fonctions = lang === "fr" ? SERVICE_PAGES.filter((service) => service.groupe === "fonction" || service.groupe === "hub") : [];
 
   return (
     <footer className={`footer ${hideCta ? "footer--compact" : ""}`}>
@@ -54,6 +56,17 @@ export default function Footer({ hideCta = false }) {
                   <li><Link to="/fr/services">{t("footer.all_services")}</Link></li>
                 )}
                 {services.map((service) =>
+                  lienPage(service.key, `service_pages.${service.key}.meta_title`, service.slug)
+                )}
+              </ul>
+            </nav>
+          )}
+
+          {fonctions.length > 0 && (
+            <nav className="footer-col" aria-labelledby="footer-h-fonctions">
+              <h2 className="footer-title" id="footer-h-fonctions">{t("footer.col_functions")}</h2>
+              <ul>
+                {fonctions.map((service) =>
                   lienPage(service.key, `service_pages.${service.key}.meta_title`, service.slug)
                 )}
               </ul>

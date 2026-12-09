@@ -16,16 +16,32 @@ export const OFFRES_SLUG = "offres";
 
 // Pages dédiées à un service (/fr/<slug>). Les textes sont dans fr.json (service_pages.<key>).
 // multilang : page traduite dans les 4 langues (les autres ne le sont qu'en français).
+// groupe : colonne du menu et du pied de page : « site » (créer mon site), « fonction » (fonctions sur mesure),
+// « option » (options du site), « apres » (après la mise en ligne), « hub » (la page qui liste toutes les fonctions).
 export const SERVICE_PAGES = [
-  { slug: "site-3-pages", key: "site3" },
-  { slug: "site-5-pages", key: "site5" },
-  { slug: "formule-24-mois", key: "formule24" },
-  { slug: "domaine-a-votre-nom", key: "domaine" },
-  { slug: "maintenance-site-internet", key: "maintenance" },
-  { slug: "refonte-site-internet", key: "refonte" },
-  { slug: "referencement-local", key: "referencement" },
-  { slug: "fonctions-sur-mesure", key: "fonctions", multilang: true },
+  { slug: "site-3-pages", key: "site3", groupe: "site" },
+  { slug: "site-5-pages", key: "site5", groupe: "site" },
+  { slug: "formule-24-mois", key: "formule24", groupe: "site" },
+  { slug: "domaine-a-votre-nom", key: "domaine", groupe: "site" },
+  { slug: "reservation-en-ligne", key: "reservation", groupe: "fonction" },
+  { slug: "prise-de-rendez-vous-en-ligne", key: "rendezvous", groupe: "fonction" },
+  { slug: "commande-a-retirer", key: "commande", groupe: "fonction" },
+  { slug: "commande-avec-paiement-en-ligne", key: "paiement", groupe: "fonction" },
+  { slug: "avis-clients-site-internet", key: "avis", groupe: "fonction" },
+  { slug: "demande-de-devis-en-ligne", key: "devis", groupe: "fonction" },
+  { slug: "fidelite-clients", key: "fidelite", groupe: "fonction" },
+  { slug: "panel-admin", key: "paneladmin", groupe: "option" },
+  { slug: "pack-blog", key: "packblog", groupe: "option" },
+  { slug: "modifications-de-site", key: "modifications", groupe: "option" },
+  { slug: "emails-professionnels", key: "emailspro", groupe: "option" },
+  { slug: "maintenance-site-internet", key: "maintenance", groupe: "apres" },
+  { slug: "refonte-site-internet", key: "refonte", groupe: "apres" },
+  { slug: "referencement-local", key: "referencement", groupe: "apres" },
+  { slug: "fonctions-sur-mesure", key: "fonctions", groupe: "hub", multilang: true },
 ];
+
+// Pages d'un groupe, dans l'ordre de SERVICE_PAGES
+export const pagesDuGroupe = (groupe) => SERVICE_PAGES.filter((p) => p.groupe === groupe);
 
 // Page « Aller plus loin » liée depuis /fr/services
 export const FONCTIONS_PAGE = "fonctions-sur-mesure";
@@ -53,7 +69,9 @@ export const TARIFS = {
 export function prixSite({ pages, admin = false, blog = false, emailsPro = false }) {
   const n = Math.max(2, Math.floor(pages));
   const adminInclus = n >= 5;
-  const avecAdmin = adminInclus || admin;
+  // Le pack blog se publie depuis le panel admin : sur 3 ou 4 pages, choisir le blog ajoute donc le panel admin
+  const adminImpose = blog && !adminInclus;
+  const avecAdmin = adminInclus || admin || adminImpose;
   let comptant;
   let mensuel;
   if (n <= 3) {
@@ -74,6 +92,7 @@ export function prixSite({ pages, admin = false, blog = false, emailsPro = false
   return {
     pages: n,
     adminInclus,
+    adminImpose,
     comptant,
     mensuel,
     uniques,

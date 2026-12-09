@@ -94,7 +94,7 @@ function OffresContent() {
   ];
   const libellePages = o(pages > 1 ? "pages_count_other" : "pages_count_one", { count: pages });
   const optionsChoisies = [
-    prix.adminInclus ? null : admin ? o("opt_admin") : null,
+    prix.adminInclus ? null : admin || prix.adminImpose ? o("opt_admin") : null,
     blog ? o("opt_blog") : null,
     emailsPro ? o("opt_emails") : null,
   ].filter(Boolean);
@@ -238,10 +238,15 @@ function OffresContent() {
               <fieldset className="off-group">
                 <legend className="off-legend">{o("options_title")}</legend>
                 <label className={`off-option${prix.adminInclus ? " is-included" : ""}`}>
-                  <input type="checkbox" checked={prix.adminInclus || admin} disabled={prix.adminInclus} onChange={(e) => setAdmin(e.target.checked)} />
+                  <input
+                    type="checkbox"
+                    checked={prix.adminInclus || prix.adminImpose || admin}
+                    disabled={prix.adminInclus || prix.adminImpose}
+                    onChange={(e) => setAdmin(e.target.checked)}
+                  />
                   <span className="off-option-text">
                     <strong>{o("opt_admin")}</strong>
-                    <small>{o("opt_admin_text")}</small>
+                    <small>{prix.adminImpose ? o("opt_admin_needed") : o("opt_admin_text")}</small>
                   </span>
                   <span className="off-option-price">{prix.adminInclus ? o("opt_admin_included") : supplement(TARIFS.adminComptant, TARIFS.adminMensuel)}</span>
                 </label>

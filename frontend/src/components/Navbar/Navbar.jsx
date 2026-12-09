@@ -5,19 +5,18 @@ import { useAuth } from "../../utils/useAuth";
 import LangMenu from "../LangMenu/LangMenu";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from "../../utils/contactInfo";
 import { ACTIVITES } from "../../data/metiers";
-import { OFFRES_SLUG, SERVICES_SLUG, SERVICE_PAGES, FONCTIONS_PAGE } from "../../data/services";
+import { OFFRES_SLUG, SERVICES_SLUG, SERVICE_PAGES, FONCTIONS_PAGE, pagesDuGroupe } from "../../data/services";
 import { BLOG_PUBLIC, BLOG_SLUG } from "../../data/blog";
 import "./Navbar.css";
 
 const LANGS = ["fr", "en", "it", "es"];
 
-// Adresse d'une page de service à partir de sa clé (services.js)
-const slugDe = (cle) => SERVICE_PAGES.find((s) => s.key === cle)?.slug;
-
-// Colonnes du menu « Offres » (français) : titre (nav.*), pages (clé de SERVICE_PAGES, libellé footer.short.<clé>)
+// Colonnes du menu « Offres » (français) : titre (nav.*) et groupe de pages (services.js ; libellé footer.short.<clé>)
 const COLONNES_OFFRES = [
-  { id: "create", titre: "nav.col_create", pages: ["site3", "site5", "formule24", "domaine"] },
-  { id: "after", titre: "nav.col_after", pages: ["maintenance", "referencement", "refonte"] },
+  { id: "site", titre: "nav.col_create", groupe: "site" },
+  { id: "fonction", titre: "nav.col_custom", groupe: "fonction", hub: true },
+  { id: "option", titre: "nav.col_options", groupe: "option" },
+  { id: "apres", titre: "nav.col_after", groupe: "apres", tous: true },
 ];
 
 export default function Navbar() {
@@ -113,7 +112,7 @@ export default function Navbar() {
   });
 
   const estActif = (slugs) => slugs.some((slug) => slug && isActive(slug));
-  const slugsOffres = [OFFRES_SLUG, SERVICES_SLUG, FONCTIONS_PAGE, ...COLONNES_OFFRES.flatMap((c) => c.pages.map(slugDe))];
+  const slugsOffres = [OFFRES_SLUG, SERVICES_SLUG, ...SERVICE_PAGES.map((p) => p.slug)];
   const slugsMetiers = ACTIVITES.map((m) => m.slug);
 
   // Autres langues : les pages d'offres n'existent qu'en français, on garde les liens d'origine
@@ -177,26 +176,16 @@ export default function Navbar() {
                 <div className="nav-panel" id="menu-offres">
                   <div className="nav-panel-inner">
                     <div className="nav-cols">
-                      <div className="nav-col">
-                        <p className="nav-col-title">{t(COLONNES_OFFRES[0].titre)}</p>
-                        <ul>
-                          {COLONNES_OFFRES[0].pages.map((cle) => lien(lp(`/${slugDe(cle)}`), t(`footer.short.${cle}`), isActive(slugDe(cle)), cle))}
-                        </ul>
-                      </div>
-                      <div className="nav-col">
-                        <p className="nav-col-title">{t("nav.col_custom")}</p>
-                        <p className="nav-col-text">{t("nav.custom_desc")}</p>
-                        <ul>
-                          {lien(lp(`/${FONCTIONS_PAGE}`), t("nav.all_functions"), isActive(FONCTIONS_PAGE), "fonctions")}
-                        </ul>
-                      </div>
-                      <div className="nav-col">
-                        <p className="nav-col-title">{t(COLONNES_OFFRES[1].titre)}</p>
-                        <ul>
-                          {COLONNES_OFFRES[1].pages.map((cle) => lien(lp(`/${slugDe(cle)}`), t(`footer.short.${cle}`), isActive(slugDe(cle)), cle))}
-                          {lien(lp(`/${SERVICES_SLUG}`), t("nav.all_services"), isActive(SERVICES_SLUG), "services")}
-                        </ul>
-                      </div>
+                      {COLONNES_OFFRES.map((col) => (
+                        <div className="nav-col" key={col.id}>
+                          <p className="nav-col-title">{t(col.titre)}</p>
+                          <ul>
+                            {pagesDuGroupe(col.groupe).map((p) => lien(lp(`/${p.slug}`), t(`footer.short.${p.key}`), isActive(p.slug), p.key))}
+                            {col.hub && lien(lp(`/${FONCTIONS_PAGE}`), t("nav.all_functions"), isActive(FONCTIONS_PAGE), "fonctions")}
+                            {col.tous && lien(lp(`/${SERVICES_SLUG}`), t("nav.all_services"), isActive(SERVICES_SLUG), "services")}
+                          </ul>
+                        </div>
+                      ))}
                     </div>
                     <Link to={lp(`/${OFFRES_SLUG}`)} className="nav-panel-all" onClick={close}>
                       {t("nav.all_offers")} <span aria-hidden="true">→</span>

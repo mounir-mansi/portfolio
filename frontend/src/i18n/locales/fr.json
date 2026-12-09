@@ -26,6 +26,7 @@
     "blog": "Blog",
     "col_create": "Créer mon site",
     "col_custom": "Fonctions sur mesure",
+    "col_options": "Options du site",
     "col_after": "Après la mise en ligne",
     "all_offers": "Voir toutes les offres et calculer mon prix",
     "all_functions": "Toutes les fonctions sur mesure",
@@ -425,6 +426,7 @@
     "opt_admin": "Panel admin",
     "opt_admin_text": "Modifiez vous-même vos textes et vos photos.",
     "opt_admin_included": "Compris à partir de 5 pages",
+    "opt_admin_needed": "Ajouté automatiquement : le blog se publie depuis le panel admin.",
     "opt_blog": "Pack blog",
     "opt_blog_text": "Page d'actualités, modèle d'article et espace de publication. Paiement unique.",
     "opt_emails": "Emails professionnels",
@@ -528,6 +530,7 @@
     "zone": "Toulouse · partout en France, à distance",
     "col_services": "Offres et services",
     "all_offers": "Offres et prix",
+    "col_functions": "Fonctions sur mesure",
     "all_services": "Tous les services",
     "col_metiers": "Sites par métier",
     "col_zones": "Autour de Toulouse",
@@ -543,6 +546,17 @@
       "muret": "Muret",
       "colomiers": "Colomiers",
       "blagnac": "Blagnac",
+      "reservation": "Réservation en ligne",
+      "rendezvous": "Prise de rendez-vous",
+      "commande": "Commande à retirer",
+      "paiement": "Paiement par carte",
+      "avis": "Avis clients",
+      "devis": "Demande de devis",
+      "fidelite": "Fidélité et offres",
+      "paneladmin": "Panel admin",
+      "packblog": "Pack blog",
+      "modifications": "Modifications",
+      "emailspro": "Emails professionnels",
       "site3": "Site 3 pages",
       "site5": "Site 5 pages et plus",
       "formule24": "Payer en 24 mois",
@@ -1944,6 +1958,1020 @@
       "final_title": "Parlons de votre adresse",
       "final_text": "Dites-moi quelle adresse vous voulez, je vérifie qu'elle est libre et je vous explique la suite."
     },
+    "reservation": {
+      "meta_title": "Réservation en ligne pour votre site, dès 290 €",
+      "eyebrow": "Réservation en ligne",
+      "title_a": "Vos clients réservent",
+      "title_em": "sans vous appeler",
+      "title_b": "pendant que vous travaillez.",
+      "sub": "Date, heure, nombre de personnes : vos clients réservent une table ou un créneau depuis votre site, et vous recevez chaque demande par email.",
+      "hero_price": "Dès 290 € · Prix exact donné avant de commencer · Paiement unique",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute la réservation à votre site, je la teste avec vous et je vous montre comment consulter vos réservations."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous gérez vos réservations vous-même. Si quelque chose bloque, vous m'appelez."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Réservation en ligne",
+          "price": "dès 290 €",
+          "unit": "une fois",
+          "tagline": "Vos clients réservent une table ou un créneau sans vous appeler.",
+          "items": [
+            "Choix de la date, de l'heure et du nombre de personnes",
+            "Confirmation par email",
+            "Liste des réservations pour vous",
+            "Emails automatiques au client et à vous"
+          ],
+          "demo_url": "https://restaurant.mandev.fr",
+          "demo_label": "Voir la démo (Maison Camille)"
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Une réservation simple, des deux côtés",
+      "points": [
+        {
+          "name": "Le client choisit seul",
+          "text": "Date, heure, nombre de personnes : il réserve depuis son téléphone, sans attendre que vous décrochiez."
+        },
+        {
+          "name": "Une confirmation par email",
+          "text": "Votre client reçoit une confirmation, et vous recevez un email pour chaque réservation."
+        },
+        {
+          "name": "Vos réservations en liste",
+          "text": "Vous retrouvez toutes les réservations dans une liste réservée à vous."
+        },
+        {
+          "name": "Moins d'appels manqués",
+          "text": "Pendant le service, vous n'avez plus à noter des réservations au téléphone ni à rappeler."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Que reçoit mon client après sa réservation ?",
+          "a": "Une confirmation par email. Vous recevez aussi un email pour chaque nouvelle réservation."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos réservations",
+      "final_text": "Dites-moi comment vous prenez les réservations aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
+    "rendezvous": {
+      "meta_title": "Prise de rendez-vous en ligne pour votre site, dès 290 €",
+      "eyebrow": "Prise de rendez-vous",
+      "title_a": "Vos clients prennent rendez-vous",
+      "title_em": "quand ça leur convient,",
+      "title_b": "sans vous appeler.",
+      "sub": "Vos disponibilités s'affichent en direct : le client choisit son créneau, vous recevez la demande par email et vous retrouvez tous vos rendez-vous dans une liste à jour.",
+      "hero_price": "Dès 290 € · Prix exact donné avant de commencer · Paiement unique",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute la prise de rendez-vous à votre site, je règle vos horaires avec vous et je la teste avant la mise en ligne."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous gérez vos rendez-vous vous-même. Si quelque chose bloque, vous m'appelez."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Prise de rendez-vous",
+          "price": "dès 290 €",
+          "unit": "une fois",
+          "tagline": "Vos clients ou vos patients prennent rendez-vous sans vous appeler.",
+          "items": [
+            "Vos disponibilités affichées en direct : le client choisit le créneau qui lui convient",
+            "Vous réglez vos jours, vos horaires, vos congés et la durée de chaque rendez-vous",
+            "Un créneau pris est bloqué : pas de double réservation",
+            "Confirmation par email au client et à vous, liste des rendez-vous toujours à jour"
+          ],
+          "demo_url": "https://garage.mandev.fr",
+          "demo_label": "Voir la démo (Garage du Canal)"
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Un agenda qui se remplit tout seul",
+      "points": [
+        {
+          "name": "Des disponibilités en direct",
+          "text": "Le client voit les créneaux libres et choisit celui qui lui convient."
+        },
+        {
+          "name": "Vos règles, vos horaires",
+          "text": "Vous réglez vos jours, vos horaires, vos congés et la durée de chaque rendez-vous."
+        },
+        {
+          "name": "Pas de double réservation",
+          "text": "Un créneau pris est bloqué : deux clients ne peuvent pas réserver la même heure."
+        },
+        {
+          "name": "Des emails automatiques",
+          "text": "Le client et vous recevez une confirmation, et la liste de vos rendez-vous est toujours à jour."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je bloquer mes congés ?",
+          "a": "Oui. Vous réglez vos jours, vos horaires, vos congés et la durée de chaque rendez-vous."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de votre agenda",
+      "final_text": "Dites-moi comment vous prenez vos rendez-vous aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
+    "commande": {
+      "meta_title": "Commande à retirer pour votre site, 190 €",
+      "eyebrow": "Commande à retirer",
+      "title_a": "Vos clients commandent en ligne,",
+      "title_em": "vous préparez",
+      "title_b": "et ils retirent en boutique.",
+      "sub": "Une carte ou un catalogue en ligne, le choix du créneau de retrait et une notification à chaque commande. Le client paie au retrait, en boutique.",
+      "hero_price": "190 € · Avec paiement par carte : 490 € · Paiement unique",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute la commande à retirer à votre site avec vos produits, je la teste avec vous et je vous montre comment suivre les commandes."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous recevez les commandes et vous les préparez. Si quelque chose bloque, vous m'appelez."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Commande à retirer",
+          "price": "190 €",
+          "unit": "une fois",
+          "tagline": "Vos clients commandent en ligne et paient au retrait, en boutique.",
+          "items": [
+            "Carte ou catalogue avec les produits disponibles",
+            "Choix du créneau de retrait",
+            "Notification de chaque commande",
+            "Emails automatiques au client et à vous",
+            "Pas de paiement en ligne"
+          ],
+          "demo_url": "https://boulangerie.mandev.fr",
+          "demo_label": "Voir la démo (Maison Lévain)"
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Moins de file, plus de commandes préparées",
+      "points": [
+        {
+          "name": "Une carte en ligne",
+          "text": "Vos produits disponibles sont affichés, et le client compose sa commande depuis son téléphone."
+        },
+        {
+          "name": "Un créneau de retrait",
+          "text": "Le client choisit l'heure à laquelle il passe : vous préparez à l'avance."
+        },
+        {
+          "name": "Une notification par commande",
+          "text": "Vous êtes prévenu à chaque nouvelle commande, et le client reçoit une confirmation."
+        },
+        {
+          "name": "Paiement au retrait",
+          "text": "Pas de paiement en ligne dans cette version : le client paie en boutique. Pour le paiement par carte, voir la version à 490 €."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelle différence avec la version à 490 € ?",
+          "a": "Avec la version à 190 €, le client commande en ligne et paie en boutique au retrait. Avec la version à 490 €, il paie en ligne par carte au moment de la commande, via Stripe."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos commandes",
+      "final_text": "Dites-moi ce que vous vendez et comment vos clients commandent aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
+    "paiement": {
+      "meta_title": "Commande à retirer avec paiement par carte, 490 €",
+      "eyebrow": "Paiement par carte",
+      "title_a": "Vos clients paient",
+      "title_em": "en ligne,",
+      "title_b": "dès la commande.",
+      "sub": "Même fonction que la commande à retirer, avec le paiement par carte au moment de la commande, de façon sécurisée avec Stripe.",
+      "hero_price": "490 € · Prix exact donné avant de commencer · Frais de Stripe facturés par Stripe",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute la commande et le paiement à votre site, je configure Stripe avec vous et je teste un vrai paiement avant la mise en ligne."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous voyez arriver les commandes déjà payées. Si quelque chose bloque, vous m'appelez."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Commande à retirer avec paiement en ligne",
+          "price": "490 €",
+          "unit": "une fois",
+          "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
+          "items": [
+            "Tout ce que contient la commande à retirer",
+            "Paiement sécurisé par Stripe",
+            "Confirmation envoyée au client",
+            "Les frais de Stripe sont facturés par Stripe"
+          ],
+          "demo_url": "https://ilsubito.mandev.fr",
+          "demo_label": "Voir la démo (Il Subito)"
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Payé avant même d'être préparé",
+      "points": [
+        {
+          "name": "Paiement sécurisé par Stripe",
+          "text": "Le client paie par carte au moment de la commande, sur une interface de paiement sécurisée."
+        },
+        {
+          "name": "Tout ce que contient la commande à retirer",
+          "text": "Carte ou catalogue, créneau de retrait, notification de chaque commande, emails automatiques."
+        },
+        {
+          "name": "Une confirmation au client",
+          "text": "Le client reçoit une confirmation une fois sa commande payée."
+        },
+        {
+          "name": "Des frais clairs",
+          "text": "Les frais de paiement sont facturés par Stripe, pas par moi : je vous les indique avant de commencer."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qui prélève les frais de paiement ?",
+          "a": "Stripe, qui traite les paiements, facture ses propres frais. Je vous les indique avant de commencer, et je n'y ajoute aucune marge."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos paiements",
+      "final_text": "Dites-moi ce que vous vendez et comment vos clients paient aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
+    "avis": {
+      "meta_title": "Avis clients sur votre site : affichage, collecte et suivi",
+      "eyebrow": "Avis clients",
+      "title_a": "Les avis de vos clients",
+      "title_em": "rassurent",
+      "title_b": "avant qu'on vous appelle.",
+      "sub": "Afficher vos vrais avis dès l'accueil, en recueillir davantage et répondre à chacun : trois services, qui se prennent ensemble ou séparément.",
+      "hero_price": "Affichage dès 290 € · Kit de collecte 119 € · Suivi mensuel 29 € par mois",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'affiche vos avis sur votre site, je prépare le kit de collecte si vous le souhaitez et je vous montre comment gérer vos avis."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous gérez vos avis vous-même, ou je m'en occupe chaque mois avec le suivi. Seulement de vrais avis, jamais inventés."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Trois services pour vos avis",
+      "prices": [
+        {
+          "name": "Affichage des avis",
+          "price": "dès 290 €",
+          "unit": "une fois",
+          "tagline": "Un nouveau visiteur hésite ? Les avis de vos clients le rassurent avant qu'il vous appelle.",
+          "items": [
+            "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
+            "Espace de gestion : vous ajoutez, modifiez ou retirez vos avis vous-même",
+            "Seulement de vrais avis, jamais inventés"
+          ]
+        },
+        {
+          "name": "Kit de collecte d'avis",
+          "price": "119 €",
+          "unit": "une fois",
+          "tagline": "Vos clients contents n'y pensent pas. Je leur donne l'occasion de laisser un avis.",
+          "items": [
+            "Un chevalet pour le comptoir avec puce NFC et QR code, lien vers votre fiche Google testé",
+            "Affichettes et autocollants prêts à imprimer, à vos couleurs",
+            "Modèles de SMS, d'e-mail et de réponses aux avis, et un mémo d'une page pour votre équipe"
+          ]
+        },
+        {
+          "name": "Suivi mensuel des avis",
+          "price": "29 €",
+          "unit": "/ mois",
+          "tagline": "Chaque avis reçoit une réponse, sans que vous ayez à y penser.",
+          "items": [
+            "Réponses rédigées pour vos nouveaux avis, jusqu'à 10 par mois (25 € les 10 en plus)",
+            "Rapport mensuel : nombre d'avis, note moyenne, avis sans réponse",
+            "Je vous préviens en cas d'avis négatif, et je signale à Google les avis abusifs",
+            "Sans engagement, préavis d'un mois"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Des avis vrais, visibles et traités",
+      "points": [
+        {
+          "name": "Vos avis dès l'accueil",
+          "text": "Le visiteur les voit tout de suite, sans aller les chercher sur Google."
+        },
+        {
+          "name": "Vous gardez la main",
+          "text": "Vous ajoutez, modifiez ou retirez vos avis vous-même, depuis votre espace de gestion."
+        },
+        {
+          "name": "Plus d'avis, sans effort",
+          "text": "Le kit de collecte donne à vos clients contents l'occasion d'en laisser un : chevalet, affichettes, modèles de messages."
+        },
+        {
+          "name": "Chaque avis reçoit une réponse",
+          "text": "Avec le suivi mensuel, je rédige les réponses et je vous préviens en cas d'avis négatif."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous écrire de faux avis pour moi ?",
+          "a": "Non. J'affiche seulement de vrais avis de vos clients, jamais inventés."
+        },
+        {
+          "q": "Le suivi mensuel est-il un engagement ?",
+          "a": "Non : il est sans engagement, avec un préavis d'un mois."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos avis",
+      "final_text": "Dites-moi où se trouvent vos avis aujourd'hui. Je vous réponds avec le service adapté et le prix exact, sans engagement."
+    },
+    "devis": {
+      "meta_title": "Demande de devis en ligne pour votre site, dès 290 €",
+      "eyebrow": "Demande de devis",
+      "title_a": "Vos clients décrivent leur besoin,",
+      "title_em": "vous recevez",
+      "title_b": "tout par email.",
+      "sub": "Un formulaire adapté à votre métier, avec des photos jointes : le client explique son besoin depuis votre site et vous recevez la demande complète.",
+      "hero_price": "Dès 290 € · Prix exact donné avant de commencer · Paiement unique",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute le formulaire à votre site avec les questions utiles pour votre métier, et je le teste avec vous."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous recevez les demandes par email et vous répondez quand vous le souhaitez."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Demande de devis",
+          "price": "dès 290 €",
+          "unit": "une fois",
+          "tagline": "Le client décrit son besoin depuis le site, vous recevez tout par email.",
+          "items": [
+            "Formulaire adapté à votre métier",
+            "Photos jointes à la demande",
+            "Demande reçue par email"
+          ],
+          "demo_url": "https://plombier.mandev.fr",
+          "demo_label": "Voir la démo (Garonne Plomberie)"
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Des demandes déjà détaillées",
+      "points": [
+        {
+          "name": "Un formulaire adapté à votre métier",
+          "text": "Les questions posées sont celles dont vous avez besoin pour chiffrer, pas un formulaire générique."
+        },
+        {
+          "name": "Des photos jointes",
+          "text": "Le client joint des photos à sa demande : vous voyez le chantier ou le problème avant de répondre."
+        },
+        {
+          "name": "Tout par email",
+          "text": "Vous recevez la demande complète dans votre boîte mail."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos devis",
+      "final_text": "Dites-moi comment vos clients vous demandent un devis aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
+    "fidelite": {
+      "meta_title": "Fidélité, base clients et offres pour votre commerce, dès 490 €",
+      "eyebrow": "Fidélité et offres",
+      "title_a": "Faites revenir vos clients",
+      "title_em": "et gardez le contact",
+      "title_b": "avec eux.",
+      "sub": "Une carte de fidélité numérique, une base de vos clients et des campagnes d'offres envoyées par email ou WhatsApp, depuis votre espace.",
+      "hero_price": "Dès 490 € · Prix exact donné avant de commencer · Paiement unique",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites comment vous faites aujourd'hui, et ce que vous voulez que le site fasse à votre place."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute le programme de fidélité à votre site, je le configure avec vous et je vous montre comment suivre vos clients."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous gérez votre programme, vos clients et vos offres depuis votre espace."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Fidélité, base clients et offres",
+          "price": "dès 490 €",
+          "unit": "une fois",
+          "tagline": "Faites revenir vos clients et gardez le contact avec eux.",
+          "items": [
+            "Carte de fidélité numérique à tampons ou à points, aux couleurs et au logo de votre commerce",
+            "Vous configurez vous-même le programme et les récompenses",
+            "Base de données de vos clients et suivi de leurs visites",
+            "Statistiques de fréquentation, de fidélité et de récompenses distribuées",
+            "Créez et gérez vos campagnes d'offres et de promotions depuis votre espace, par email ou WhatsApp"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Un client qui revient vaut mieux qu'un client à trouver",
+      "points": [
+        {
+          "name": "Une carte de fidélité numérique",
+          "text": "À tampons ou à points, à vos couleurs et à votre logo."
+        },
+        {
+          "name": "Vous réglez le programme",
+          "text": "Vous configurez vous-même le programme et les récompenses."
+        },
+        {
+          "name": "Votre base de clients",
+          "text": "Vous gardez la liste de vos clients et le suivi de leurs visites."
+        },
+        {
+          "name": "Des chiffres utiles",
+          "text": "Fréquentation, fidélité et récompenses distribuées : vous voyez ce qui fonctionne."
+        },
+        {
+          "name": "Des offres qui partent",
+          "text": "Vous créez vos campagnes d'offres et de promotions, envoyées par email ou WhatsApp."
+        }
+      ],
+      "faq": [
+        {
+          "q": "WhatsApp et l'envoi d'emails ont-ils des frais ?",
+          "a": "Certains services tiers ont leurs propres frais, comme WhatsApp pour l'envoi de campagnes : je vous les indique avant de commencer."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
+          "a": "Cela dépend de la façon dont votre site est construit. Écrivez-moi l'adresse de votre site : je regarde et je vous dis si c'est possible, ou s'il vaut mieux le refaire."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos clients fidèles",
+      "final_text": "Dites-moi comment vous gardez le contact avec vos clients aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
+    "paneladmin": {
+      "meta_title": "Panel admin pour modifier votre site vous-même",
+      "eyebrow": "Panel admin",
+      "title_a": "Modifiez votre site",
+      "title_em": "vous-même,",
+      "title_b": "quand vous voulez.",
+      "sub": "Un espace privé protégé par identifiant et mot de passe, pour changer vos textes et vos photos sans m'appeler pour chaque modification.",
+      "hero_price": "Compris à partir de 5 pages · Sur 3 ou 4 pages : 190 € ou 10 € par mois",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Choix",
+          "short": "Compris ou en option",
+          "text": "À partir de 5 pages, le panel admin est compris. Sur un site de 3 ou 4 pages, vous pouvez l'ajouter en option."
+        },
+        {
+          "name": "Construction",
+          "short": "Avec votre site",
+          "text": "Je construis le panel admin en même temps que votre site, pour les pages et les contenus que vous voulez modifier."
+        },
+        {
+          "name": "Prise en main",
+          "short": "Une démonstration",
+          "text": "Je vous montre comment modifier vos textes et vos photos."
+        },
+        {
+          "name": "Autonomie",
+          "short": "Sans m'appeler",
+          "text": "Vous changez vos contenus quand vous voulez, avec un accès protégé par identifiant et mot de passe."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Compris ou en option, selon la taille du site",
+      "prices": [
+        {
+          "name": "Site 5 pages et plus",
+          "price": "compris",
+          "unit": "",
+          "tagline": "Le panel admin est compris dans le prix du site.",
+          "items": [
+            "Vous modifiez vos textes et vos photos",
+            "Accès protégé par identifiant et mot de passe",
+            "Page en plus : 150 €"
+          ]
+        },
+        {
+          "name": "Site 3 ou 4 pages",
+          "price": "190 €",
+          "unit": "ou 10 € / mois en 24 mensualités",
+          "tagline": "Le panel admin se rajoute en option.",
+          "items": [
+            "Vous modifiez vos textes et vos photos",
+            "Accès protégé par identifiant et mot de passe",
+            "En 24 mensualités : 10 € par mois, pendant 24 mois"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Ce que vous pouvez faire seul",
+      "points": [
+        {
+          "name": "Changer vos textes",
+          "text": "Horaires, descriptions, tarifs : vous les modifiez vous-même, sans attendre."
+        },
+        {
+          "name": "Changer vos photos",
+          "text": "Vous ajoutez ou remplacez vos photos quand vous en avez de nouvelles."
+        },
+        {
+          "name": "Un accès protégé",
+          "text": "L'espace est protégé par identifiant et mot de passe."
+        },
+        {
+          "name": "Moins de modifications à payer",
+          "text": "Les changements que vous faites seul ne vous coûtent rien. Ceux que je fais pour vous sont à 30 € la petite modification, ou 40 € par mois pour 2."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Que ne peut-on pas faire dans le panel admin ?",
+          "a": "Les changements de structure : une nouvelle page, une nouvelle mise en page. Une page en plus coûte 150 €."
+        },
+        {
+          "q": "Le panel admin est-il compris dans mon site ?",
+          "a": "À partir de 5 pages, oui. Sur un site de 3 ou 4 pages, il est en option : 190 € en comptant, ou 10 € par mois en 24 mensualités."
+        },
+        {
+          "q": "Le pack blog demande-t-il un panel admin ?",
+          "a": "Oui : le blog se publie depuis le panel admin. Il est compris à partir de 5 pages, et en option sur 3 ou 4 pages."
+        }
+      ],
+      "final_title": "Parlons de votre autonomie",
+      "final_text": "Dites-moi ce que vous voulez pouvoir changer vous-même. Je vous réponds avec la bonne formule, sans engagement."
+    },
+    "packblog": {
+      "meta_title": "Pack blog pour votre site, 190 €",
+      "eyebrow": "Pack blog",
+      "title_a": "Un blog sur votre site,",
+      "title_em": "prêt à publier,",
+      "title_b": "avec les bases du référencement.",
+      "sub": "Une page d'actualités, un modèle d'article et l'espace pour publier, avec les bases techniques pour que vos articles puissent être trouvés.",
+      "hero_price": "190 € · Paiement unique · S'utilise avec le panel admin",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Choix",
+          "short": "Sur votre site",
+          "text": "Le pack blog s'ajoute à un site de 3 pages ou plus, avec un panel admin pour publier."
+        },
+        {
+          "name": "Construction",
+          "short": "Page, modèle, espace",
+          "text": "J'ajoute la page d'actualités, le modèle d'article et l'espace de publication dans votre admin."
+        },
+        {
+          "name": "Réglages",
+          "short": "Bases du référencement",
+          "text": "Je règle les adresses propres, la mise à jour du plan du site et les balises essentielles pour chaque article."
+        },
+        {
+          "name": "Prise en main",
+          "short": "Votre premier article",
+          "text": "Je vous montre comment publier un article depuis votre admin."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Pack blog",
+          "price": "190 €",
+          "unit": "une fois",
+          "tagline": "Paiement unique, en comptant comme en 24 mensualités.",
+          "items": [
+            "Une page d'actualités reliée à votre site",
+            "Un modèle d'article",
+            "L'espace de publication dans votre admin",
+            "Les bases techniques d'indexation : adresses propres, mise à jour du plan du site, balises SEO essentielles"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Ce qui est ajouté à votre site",
+      "points": [
+        {
+          "name": "Une page d'actualités",
+          "text": "Un blog relié à votre site, où apparaissent vos articles."
+        },
+        {
+          "name": "Un modèle d'article",
+          "text": "Chaque article a la même mise en page claire, sans que vous ayez à la refaire."
+        },
+        {
+          "name": "Un espace de publication",
+          "text": "Vous écrivez et publiez vos articles depuis votre admin."
+        },
+        {
+          "name": "Les bases du référencement",
+          "text": "Adresses propres, plan du site à jour et balises essentielles : chaque article peut être trouvé."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Faut-il un panel admin pour publier ?",
+          "a": "Oui : le blog se publie depuis le panel admin. Il est compris à partir de 5 pages, et en option sur un site de 3 ou 4 pages."
+        },
+        {
+          "q": "Qui écrit les articles ?",
+          "a": "C'est vous : le pack ajoute l'outil et la mise en page, pas la rédaction."
+        },
+        {
+          "q": "Le blog me garantit-il d'être mieux placé sur Google ?",
+          "a": "Non. Le pack pose les bases techniques, mais l'indexation effective dépend des moteurs de recherche et de la qualité de ce que vous publiez. Aucune place n'est promise."
+        }
+      ],
+      "final_title": "Parlons de votre blog",
+      "final_text": "Dites-moi de quoi vous voulez parler à vos clients. Je vous réponds avec la bonne formule, sans engagement."
+    },
+    "modifications": {
+      "meta_title": "Modifications de votre site : 30 € ou 40 € par mois",
+      "eyebrow": "Modifications",
+      "title_a": "Vous m'écrivez,",
+      "title_em": "c'est modifié,",
+      "title_b": "sans ouvrir d'interface.",
+      "sub": "Horaires de vacances, nouveau prix, nouvelle photo : je fais la modification à votre place, au tarif d'une petite modification ou avec un pack mensuel.",
+      "hero_price": "Petite modification 30 € · Pack 2 modifications 40 € par mois · Grosse modification sur devis",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Vous écrivez",
+          "short": "Ce que vous voulez changer",
+          "text": "Vous m'envoyez ce que vous voulez modifier : un texte, un prix, une photo, un lien."
+        },
+        {
+          "name": "Je modifie",
+          "short": "Environ 30 minutes",
+          "text": "Je fais la modification, je recadre et j'allège vos photos avant publication."
+        },
+        {
+          "name": "Je relis",
+          "short": "Avant la mise en ligne",
+          "text": "Le texte est rédigé à partir de vos informations et relu avant mise en ligne."
+        },
+        {
+          "name": "C'est en ligne",
+          "short": "Vous recevez la confirmation",
+          "text": "Vous voyez la modification en ligne, sans avoir ouvert aucune interface."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Trois façons de faire modifier votre site",
+      "prices": [
+        {
+          "name": "Petite modification",
+          "price": "30 €",
+          "unit": "l'unité",
+          "tagline": "Un changement ponctuel, payé quand vous en avez besoin.",
+          "items": [
+            "Un texte, un prix, une photo ou un lien (environ 30 minutes)",
+            "Photos recadrées et allégées avant publication",
+            "Texte rédigé à partir de vos informations, relu avant mise en ligne"
+          ]
+        },
+        {
+          "name": "Pack modifications",
+          "price": "40 €",
+          "unit": "/ mois",
+          "tagline": "Jusqu'à 2 modifications par mois.",
+          "items": [
+            "2 petites modifications par mois",
+            "Les modifications non utilisées ne se reportent pas d'un mois sur l'autre"
+          ]
+        },
+        {
+          "name": "Grosse modification",
+          "price": "sur devis",
+          "unit": "",
+          "tagline": "Un changement plus important que quelques minutes de travail.",
+          "items": [
+            "Prix exact donné avant de commencer",
+            "Une nouvelle page coûte 150 €"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Ce qui compte comme une modification",
+      "points": [
+        {
+          "name": "Un texte",
+          "text": "Changer un paragraphe, une description, un horaire."
+        },
+        {
+          "name": "Un prix",
+          "text": "Mettre à jour un tarif ou un élément de votre carte."
+        },
+        {
+          "name": "Une photo",
+          "text": "Remplacer ou ajouter une photo, recadrée et allégée avant publication."
+        },
+        {
+          "name": "Un lien",
+          "text": "Modifier un lien vers un réseau social, un document, une page."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien de temps dure une petite modification ?",
+          "a": "Environ 30 minutes de travail. Si le changement est plus important, c'est une grosse modification, sur devis."
+        },
+        {
+          "q": "Puis-je faire les modifications moi-même ?",
+          "a": "Oui, avec un panel admin, compris à partir de 5 pages et en option sur un site de 3 ou 4 pages. Vos propres modifications ne coûtent rien."
+        },
+        {
+          "q": "Les modifications non utilisées sont-elles reportées ?",
+          "a": "Non, elles ne se cumulent pas d'un mois sur l'autre."
+        }
+      ],
+      "final_title": "Un changement à faire ?",
+      "final_text": "Dites-moi ce que vous voulez modifier. Je vous réponds avec le prix exact avant de commencer."
+    },
+    "emailspro": {
+      "meta_title": "Emails professionnels à votre nom de domaine, 90 €",
+      "eyebrow": "Emails professionnels",
+      "title_a": "Une adresse",
+      "title_em": "contact@votre-commerce.fr",
+      "title_b": "plutôt qu'une boîte gratuite.",
+      "sub": "Plus de confiance auprès de vos clients, et des messages qui arrivent dans leur boîte, pas dans leurs indésirables.",
+      "hero_price": "Mise en place 90 € · Boîtes mail facturées au prix du fournisseur, sans marge",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Choix des adresses",
+          "short": "Vos boîtes mail",
+          "text": "On choisit les adresses dont vous avez besoin : contact@, un prénom@…"
+        },
+        {
+          "name": "Création",
+          "short": "Sur votre nom de domaine",
+          "text": "Je crée les boîtes mail sur votre nom de domaine, chez le fournisseur."
+        },
+        {
+          "name": "Réglages techniques",
+          "short": "SPF et DKIM",
+          "text": "Je règle SPF et DKIM pour que les emails que vous envoyez arrivent bien chez vos clients."
+        },
+        {
+          "name": "Configuration guidée",
+          "short": "Téléphone et ordinateur",
+          "text": "Je vous guide pour configurer vos boîtes sur votre téléphone et votre ordinateur, et je reprends votre ancienne adresse si vous en aviez une."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Emails professionnels",
+          "price": "90 €",
+          "unit": "mise en place",
+          "tagline": "Les boîtes mail sont facturées au prix du fournisseur, sans marge.",
+          "items": [
+            "Création des boîtes mail et configuration guidée sur votre téléphone et votre ordinateur",
+            "Réglages techniques (SPF, DKIM) pour que les emails que vous envoyez arrivent bien chez vos clients",
+            "Reprise de votre ancienne adresse si vous en aviez une",
+            "Les boîtes mail sont facturées au prix du fournisseur, sans marge"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Une adresse qui inspire confiance",
+      "points": [
+        {
+          "name": "Votre nom, pas celui d'un service gratuit",
+          "text": "contact@votre-commerce.fr inspire plus confiance qu'une adresse de boîte gratuite."
+        },
+        {
+          "name": "Des emails qui arrivent",
+          "text": "Les réglages SPF et DKIM aident vos messages à arriver dans la boîte de vos clients, pas dans leurs indésirables."
+        },
+        {
+          "name": "Une configuration guidée",
+          "text": "Je vous guide pour installer vos boîtes sur votre téléphone et votre ordinateur."
+        },
+        {
+          "name": "Aucune marge sur les boîtes",
+          "text": "Vous payez le fournisseur au prix qu'il affiche. Moi, seulement la mise en place."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûtent les boîtes mail ?",
+          "a": "Le prix du fournisseur, sans marge de ma part. Je vous l'indique avant de commencer."
+        },
+        {
+          "q": "Puis-je garder mon ancienne adresse ?",
+          "a": "Oui : je reprends votre ancienne adresse si vous en aviez une."
+        },
+        {
+          "q": "Faut-il un nom de domaine ?",
+          "a": "Oui, les adresses utilisent votre nom de domaine. Il est enregistré à votre nom, voir la page sur le nom de domaine."
+        }
+      ],
+      "final_title": "Parlons de vos adresses",
+      "final_text": "Dites-moi les adresses dont vous avez besoin. Je vous réponds avec le prix exact, sans engagement."
+    },
     "refonte": {
       "meta_title": "Refonte de site internet",
       "eyebrow": "Refonte de site",
@@ -2394,7 +3422,7 @@
             "Réponses rédigées pour vos nouveaux avis, jusqu'à 10 par mois (25 € les 10 en plus)",
             "Rapport mensuel : nombre d'avis, note moyenne, avis sans réponse",
             "Je vous préviens en cas d'avis négatif, et je signale à Google les avis abusifs",
-            "Sans engagement, préavis d'un mois. Compris dans la maintenance Complet"
+            "Sans engagement, préavis d'un mois"
           ]
         },
         {
@@ -2418,17 +3446,6 @@
             "Formulaire adapté à votre métier",
             "Photos jointes à la demande",
             "Demande reçue par email"
-          ]
-        },
-        {
-          "name": "Espace de gestion du site",
-          "price": "dès 290 €",
-          "unit": "",
-          "tagline": "Vous modifiez votre site vous-même, sans m'appeler pour chaque changement.",
-          "items": [
-            "Vos textes, vos photos et votre carte modifiables quand vous voulez",
-            "Avis : ajout et modification selon vos besoins",
-            "Accès protégé par identifiant et mot de passe"
           ]
         },
         {
@@ -2468,6 +3485,17 @@
     }
   },
   "seo": {
+    "reservation-en-ligne": "Réservation en ligne pour votre site : vos clients réservent une table ou un créneau sans vous appeler, confirmation par email. Dès 290 €.",
+    "prise-de-rendez-vous-en-ligne": "Prise de rendez-vous en ligne pour votre site : disponibilités en direct, pas de double réservation, confirmation par email. Dès 290 €.",
+    "commande-a-retirer": "Commande à retirer pour votre site : vos clients commandent en ligne, choisissent leur créneau et paient au retrait. 190 €.",
+    "commande-avec-paiement-en-ligne": "Commande à retirer avec paiement par carte sécurisé par Stripe : vos clients paient dès la commande. 490 €, frais de Stripe en plus.",
+    "avis-clients-site-internet": "Avis clients sur votre site : affichage dès 290 €, kit de collecte 119 €, suivi mensuel 29 € par mois. Seulement de vrais avis.",
+    "demande-de-devis-en-ligne": "Demande de devis en ligne pour votre site : formulaire adapté à votre métier, photos jointes, demande reçue par email. Dès 290 €.",
+    "fidelite-clients": "Fidélité, base clients et offres : carte de fidélité numérique, suivi des visites, campagnes par email ou WhatsApp. Dès 490 €.",
+    "panel-admin": "Panel admin pour modifier vous-même vos textes et vos photos : compris à partir de 5 pages, 190 € ou 10 € par mois sur 3 ou 4 pages.",
+    "pack-blog": "Pack blog à 190 € : page d'actualités, modèle d'article, espace de publication et bases techniques du référencement. Aucune place sur Google n'est promise.",
+    "modifications-de-site": "Modifications de votre site internet : 30 € la petite modification, 40 € par mois pour 2 modifications, sur devis pour les plus grosses.",
+    "emails-professionnels": "Emails professionnels à votre nom de domaine : mise en place 90 €, réglages SPF et DKIM, boîtes mail au prix du fournisseur sans marge.",
     "offres": "Offres et prix : choisissez vos pages et calculez le prix de votre site internet, au comptant ou en 24 mensualités. Site 3 pages dès 490 €, 5 pages et plus dès 990 €.",
     "site-3-pages": "Site internet 3 pages dès 490 € : Accueil, Contact et une page de votre choix. Maquette gratuite sous 48 h, au comptant ou en 24 mensualités de 49 €.",
     "site-5-pages": "Site internet 5 pages et plus dès 990 €, panel admin compris pour modifier vos textes et vos photos. Au comptant ou en 24 mensualités de 69 €.",

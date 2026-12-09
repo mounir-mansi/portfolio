@@ -42,11 +42,25 @@ test("prixSite : 4 pages avec admin restent moins chères que 5 pages", () => {
   assert.ok(quatre.mensuel < cinq.mensuel);
 });
 
+test("prixSite : le pack blog impose le panel admin sur 3 ou 4 pages", () => {
+  const trois = prixSite({ pages: 3, blog: true });
+  assert.equal(trois.adminImpose, true);
+  assert.equal(trois.comptant, 490 + 190, "panel admin ajouté");
+  assert.equal(trois.mensuel, 49 + 10);
+  assert.equal(trois.comptantTotal, 490 + 190 + 190, "site + admin + blog");
+  assert.equal(trois.total24, 59 * 24 + 190);
+  const cinq = prixSite({ pages: 5, blog: true });
+  assert.equal(cinq.adminImpose, false, "déjà compris dès 5 pages");
+  assert.equal(cinq.comptant, 990);
+});
+
 test("prixSite : options uniques et total sur 24 mois", () => {
-  const p = prixSite({ pages: 3, blog: true, emailsPro: true });
+  const p = prixSite({ pages: 5, blog: true, emailsPro: true });
   assert.equal(p.uniques, TARIFS.blog + TARIFS.emailsPro);
-  assert.equal(p.comptantTotal, 490 + 190 + 90);
-  assert.equal(p.total24, 49 * 24 + 280);
+  assert.equal(p.comptantTotal, 990 + 190 + 90);
+  assert.equal(p.total24, 69 * 24 + 280);
+  const seul = prixSite({ pages: 3, emailsPro: true });
+  assert.equal(seul.comptantTotal, 490 + 90, "emails pro seuls : pas de panel admin imposé");
   assert.equal(prixSite({ pages: 3 }).total24, 1176);
 });
 

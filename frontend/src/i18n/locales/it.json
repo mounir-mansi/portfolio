@@ -533,17 +533,6 @@
           ]
         },
         {
-          "name": "Area di gestione del sito",
-          "price": "da 290 €",
-          "unit": "",
-          "tagline": "Modifichi il tuo sito da solo, senza chiamarmi per ogni cambiamento.",
-          "items": [
-            "Testi, foto e menu modificabili quando vuoi",
-            "Recensioni: aggiunta e modifica secondo le tue esigenze",
-            "Accesso protetto da nome utente e password"
-          ]
-        },
-        {
           "name": "Fidelizzazione, database clienti e offerte",
           "price": "da 490 €",
           "unit": "",
