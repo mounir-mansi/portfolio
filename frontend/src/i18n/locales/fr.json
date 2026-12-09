@@ -19,7 +19,19 @@
     "back_to_top": "Retour en haut",
     "call": "Appeler",
     "mockup": "Maquette gratuite",
-    "aria_contact": "Contact rapide"
+    "aria_contact": "Contact rapide",
+    "menu_offers": "Offres",
+    "menu_trades": "Mon métier",
+    "work": "Réalisations",
+    "blog": "Blog",
+    "col_create": "Créer mon site",
+    "col_custom": "Fonctions sur mesure",
+    "col_after": "Après la mise en ligne",
+    "all_offers": "Voir toutes les offres et calculer mon prix",
+    "all_functions": "Toutes les fonctions sur mesure",
+    "all_services": "Tous les services",
+    "all_trades": "Sites par métier",
+    "aria_submenu": "Ouvrir le sous-menu"
   },
   "home": {
     "eyebrow": "Studio web · Toulouse et partout en France",
@@ -376,6 +388,120 @@
     "close": "Fermer",
     "modal_title": "Recevez votre maquette"
   },
+  "offres_page": {
+    "meta_title": "Offres et prix : calculez le prix de votre site internet",
+    "eyebrow": "Offres et prix",
+    "title_a": "Choisissez vos pages,",
+    "title_em": "voyez le prix",
+    "title_b": "tout de suite.",
+    "sub": "Cochez les pages dont vous avez besoin, choisissez de payer comptant ou en 24 mensualités : le prix s'affiche, sans rien cacher. Maquette gratuite de votre accueil sous 48 h, sans engagement.",
+    "cta": "Demander un devis",
+    "cta_call": "Poser une question",
+    "sim_eyebrow": "Simulateur",
+    "sim_title": "Composez votre site",
+    "pages_title": "Vos pages",
+    "pages_hint": "Accueil et Contact sont toujours là. Il vous reste une page incluse à choisir : cochez-en une, ou plusieurs (150 € chacune en plus).",
+    "locked": "Toujours incluse",
+    "page_labels": {
+      "accueil": "Accueil",
+      "contact": "Contact",
+      "services": "Mes services",
+      "galerie": "Galerie",
+      "apropos": "À propos",
+      "tarifs": "Tarifs",
+      "carte": "Carte ou menu",
+      "equipe": "L'équipe",
+      "avis": "Avis clients",
+      "zone": "Zone d'intervention"
+    },
+    "custom_add": "Ajouter une autre page",
+    "custom_label": "Nom de la page",
+    "custom_placeholder": "Ex. : Actualités, Réalisations…",
+    "custom_remove": "Retirer la page {{name}}",
+    "options_title": "Options",
+    "opt_admin": "Panel admin",
+    "opt_admin_text": "Modifiez vous-même vos textes et vos photos.",
+    "opt_admin_included": "Compris à partir de 5 pages",
+    "opt_blog": "Pack blog",
+    "opt_blog_text": "Page d'actualités, modèle d'article et espace de publication. Paiement unique.",
+    "opt_emails": "Emails professionnels",
+    "opt_emails_text": "Boîtes mail du type contact@votre-commerce.fr, mise en place. Paiement unique.",
+    "mode_title": "Comment payer ?",
+    "mode_cash": "Comptant",
+    "mode_24": "24 mensualités",
+    "result_title": "Votre site",
+    "pages_count_one": "{{count}} page",
+    "pages_count_other": "{{count}} pages",
+    "third_missing": "Il vous reste une page incluse à choisir.",
+    "month_short": "mois",
+    "price_cash": "une fois",
+    "price_24": "/ mois pendant 24 mois",
+    "once_options": "Options payées une fois : {{amount}}",
+    "total_24": "Total sur 24 mois : {{amount}}, maintenance comprise.",
+    "note_cash": "Ensuite, la maintenance est en option : 29 € par mois, 1er mois offert. Le site est à vous dès la livraison.",
+    "note_24": "Hébergement et maintenance compris. Le site est à vous après la 24ᵉ mensualité ; votre nom de domaine l'est dès le premier jour.",
+    "admin_line": "Panel admin compris",
+    "summary_cash": "Site de {{pages}} ({{list}}), paiement comptant : {{price}}.",
+    "summary_24": "Site de {{pages}} ({{list}}), 24 mensualités de {{price}} par mois.",
+    "summary_options": "Options : {{options}}.",
+    "quote": "Demander ce devis",
+    "copy": "Copier le résumé",
+    "copied": "Résumé copié",
+    "details_eyebrow": "Le détail",
+    "details_title": "Chaque offre, expliquée",
+    "cards": [
+      {
+        "slug": "site-3-pages",
+        "name": "Site 3 pages",
+        "text": "Accueil, Contact et une page de votre choix, dès 490 €."
+      },
+      {
+        "slug": "site-5-pages",
+        "name": "Site 5 pages et plus",
+        "text": "Cinq pages ou plus, panel admin compris, dès 990 €."
+      },
+      {
+        "slug": "formule-24-mois",
+        "name": "Payer en 24 mois",
+        "text": "Les règles du paiement en mensualités : propriété, rachat, arrêt."
+      },
+      {
+        "slug": "maintenance-site-internet",
+        "name": "Maintenance",
+        "text": "29 € par mois : hébergement, sauvegardes, surveillance, mises à jour."
+      },
+      {
+        "slug": "fonctions-sur-mesure",
+        "name": "Fonctions sur mesure",
+        "text": "Réservation, commande à retirer, paiement par carte, avis."
+      },
+      {
+        "slug": "domaine-a-votre-nom",
+        "name": "Domaine à votre nom",
+        "text": "Votre adresse sur internet, enregistrée à votre nom."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le prix affiché est-il définitif ?",
+        "a": "C'est le prix de départ pour la configuration choisie. Je confirme le prix exact après notre échange et avant tout engagement : il ne change pas ensuite."
+      },
+      {
+        "q": "Pourquoi la mensualité est-elle plus chère que le prix divisé par 24 ?",
+        "a": "Parce que la mensualité comprend l'hébergement et la maintenance pendant 24 mois. Au comptant, la maintenance est en option à 29 € par mois : sur 24 mois, les deux formules reviennent à peu près au même prix."
+      },
+      {
+        "q": "Les mentions légales sont-elles comprises ?",
+        "a": "Oui, elles sont obligatoires et préparées avec le site. Elles ne comptent pas dans le nombre de pages."
+      },
+      {
+        "q": "Et si je veux une réservation ou une commande en ligne ?",
+        "a": "Ce sont des fonctions sur mesure, avec leur prix affiché, que j'ajoute à votre site. Voir la page des fonctions sur mesure."
+      }
+    ],
+    "final_title": "Une question avant de vous lancer ?",
+    "final_text": "Décrivez-moi votre activité en deux lignes. Je vous réponds avec le prix exact et un conseil honnête."
+  },
   "meta": {
     "suffix": "ManDev Web",
     "home": "Création de site internet à Toulouse, dès 490 € — ManDev Web",
@@ -413,6 +539,10 @@
       "muret": "Muret",
       "colomiers": "Colomiers",
       "blagnac": "Blagnac",
+      "site3": "Site 3 pages",
+      "site5": "Site 5 pages et plus",
+      "formule24": "Payer en 24 mois",
+      "domaine": "Domaine à votre nom",
       "maintenance": "Maintenance",
       "refonte": "Refonte de site",
       "referencement": "Référencement local",
@@ -1286,24 +1416,24 @@
     "title_a": "Un site en ligne, c'est le début.",
     "title_em": "Je m'occupe du reste",
     "title_b": "pour que vous restiez sur votre métier.",
-    "sub": "Maintenance, refonte, mises à jour, emails professionnels, traduction, référencement local : chaque service se prend seul ou avec un site créé par mes soins, avec un prix affiché.",
+    "sub": "Maintenance, refonte, mises à jour, emails professionnels, référencement local : chaque service se prend seul ou avec un site créé par mes soins, avec un prix affiché.",
     "cta": "Demander un devis",
     "cta_call": "Poser une question",
-    "index_title": "Six services, des prix clairs",
+    "index_title": "Cinq services, des prix clairs",
     "index_aria": "Aller à un service",
     "more": "En savoir plus sur ce service",
     "items": [
       {
         "name": "Maintenance et hébergement",
-        "price": "dès 49 € / mois",
-        "desc": "Votre site reste en ligne, rapide et à jour, sans que vous ayez à y penser. Trois niveaux, de la simple surveillance au suivi complet.",
+        "price": "29 € / mois",
+        "desc": "Votre site reste en ligne, rapide et à jour, sans que vous ayez à y penser. Une seule offre, comprise dans la formule 24 mois.",
         "points": [
           "Hébergement sécurisé et certificat SSL",
           "Nom de domaine offert",
           "Sauvegardes automatiques",
           "Surveillance du site : je suis prévenu s'il tombe",
           "Mises à jour de sécurité",
-          "Sans engagement, préavis d'un mois"
+          "Après un paiement comptant : préavis d'un mois"
         ]
       },
       {
@@ -1320,13 +1450,13 @@
       },
       {
         "name": "Mise à jour de contenu",
-        "price": "40 € la modification · pack de 5 : 160 €",
+        "price": "30 € la petite modification · 40 € par mois pour 2",
         "desc": "Horaires de vacances, nouvelle carte, prix, photos, actualité : vous me l'envoyez, c'est en ligne, sans que vous ouvriez une interface.",
         "points": [
           "Une modification = un texte, un prix, une photo ou un lien (environ 30 minutes)",
           "Texte rédigé à partir de vos informations, relu avant mise en ligne",
           "Photos recadrées et allégées avant publication",
-          "Incluse chaque mois dans les niveaux Suivi et Complet de la maintenance"
+          "Les changements plus importants sont faits sur devis"
         ]
       },
       {
@@ -1341,17 +1471,6 @@
         ]
       },
       {
-        "name": "Traduction du site",
-        "price": "dès 150 € pour une langue supplémentaire",
-        "desc": "Pour les restaurants, hôtels et commerces qui accueillent des visiteurs étrangers : votre site dans leur langue, avec le bon réglage pour Google.",
-        "points": [
-          "Anglais, italien, espagnol (autres langues sur demande)",
-          "Traduction soignée, adaptée à votre métier, que vous validez avant la mise en ligne",
-          "Sélecteur de langue, et référencement de chaque version pour que Google la montre aux bons visiteurs",
-          "Pour un site de 1 à 5 pages"
-        ]
-      },
-      {
         "name": "Référencement local",
         "price": "mise en place : 290 € · suivi : 49 € / mois",
         "desc": "Apparaître quand on cherche votre activité près de chez vous. Je m'engage sur le travail réalisé et un rapport chiffré, pas sur une place dans les résultats : personne ne peut la garantir.",
@@ -1360,7 +1479,7 @@
           "Réglages techniques du site et déclaration dans la Search Console",
           "Une page par service lorsque c'est utile, avec un vrai contenu",
           "Un kit avis : carte QR code et modèles de messages pour recueillir de vrais avis",
-          "En option : suivi mensuel et rapport (inclus dans la maintenance Complet)"
+          "En option : suivi mensuel et rapport"
         ]
       }
     ],
@@ -1368,48 +1487,6 @@
     "beyond_title": "Des fonctions sur mesure pour votre site",
     "beyond_text": "Réservation en ligne, commande à retirer, paiement par carte, emails automatiques, avis : je peux ajouter à votre site les fonctions dont votre activité a besoin.",
     "beyond_cta": "Voir les fonctions et les prix",
-    "plans_eyebrow": "Maintenance",
-    "plans_title": "Trois niveaux de maintenance",
-    "plans_text": "Le niveau Essentiel est celui affiché sur l'accueil, au même prix. Les deux autres ajoutent du temps de ma part chaque mois.",
-    "plans_recommended": "Recommandé",
-    "plans_cta": "Choisir ce niveau",
-    "plan_not_included": "non inclus",
-    "plan_rows": [
-      "Hébergement, SSL et sauvegardes",
-      "Surveillance du site",
-      "Mises à jour de sécurité",
-      "Modifications de contenu incluses",
-      "Délai de réponse",
-      "Rapport mensuel (visites, vitesse)",
-      "Suivi Search Console",
-      "Fiche Google : 1 publication par mois et réponses aux avis (jusqu'à 10 par mois)",
-      "Point trimestriel par téléphone",
-      "Restauration prioritaire en cas de panne"
-    ],
-    "plans": [
-      {
-        "name": "Essentiel",
-        "price": "49 €",
-        "unit": "/ mois",
-        "tagline": "Le site reste en ligne et en sécurité.",
-        "values": ["✓", "✓", "✓", "0 (40 € l'unité)", "72 h", "—", "—", "—", "—", "—"]
-      },
-      {
-        "name": "Suivi",
-        "price": "89 €",
-        "unit": "/ mois",
-        "tagline": "Vos petites modifications sont incluses et vous voyez ce que fait le site.",
-        "values": ["✓", "✓", "✓", "2 par mois", "48 h", "✓", "✓", "—", "—", "—"]
-      },
-      {
-        "name": "Complet",
-        "price": "149 €",
-        "unit": "/ mois",
-        "tagline": "Je m'occupe aussi de votre visibilité locale.",
-        "values": ["✓", "✓", "✓", "5 par mois", "24 h", "✓", "✓", "✓", "✓", "✓"]
-      }
-    ],
-    "plans_note": "Une modification inclut un changement de texte, d'horaires, de prix, de photo ou de lien, d'environ 30 minutes. Les modifications non utilisées ne sont pas reportées. Sans engagement, préavis d'un mois.",
     "faq": [
       {
         "q": "Pourquoi payer une maintenance si mon site est terminé ?",
@@ -1428,8 +1505,8 @@
         "a": "Oui. Le domaine est enregistré à votre nom, vous en restez propriétaire. Il est offert avec la maintenance ; sans maintenance, je l'achète à votre nom, au prix coûtant. Si un jour vous quittez la maintenance, vous gardez votre adresse."
       },
       {
-        "q": "Les modifications non utilisées sont-elles reportées ?",
-        "a": "Non, elles ne se cumulent pas d'un mois sur l'autre. Si vous avez besoin de plus que votre forfait, une modification supplémentaire coûte 40 €, ou 160 € le pack de 5."
+        "q": "Combien coûtent les modifications ?",
+        "a": "Une petite modification (texte, horaires, prix, photo ou lien, environ 30 minutes) coûte 30 €. Le pack à 40 € par mois comprend 2 modifications ; les modifications non utilisées ne se reportent pas d'un mois sur l'autre. Les changements plus importants sont faits sur devis."
       },
       {
         "q": "Puis-je prendre ces services sans que vous ayez créé mon site ?",
@@ -1446,6 +1523,422 @@
       "steps_eyebrow": "Étapes",
       "steps_title": "Comment ça se passe",
       "all_services": "Plus de services"
+    },
+    "site3": {
+      "meta_title": "Site internet 3 pages dès 490 €",
+      "eyebrow": "Site 3 pages",
+      "title_a": "Trois pages pour être trouvé,",
+      "title_em": "compris",
+      "title_b": "et appelé tout de suite.",
+      "sub": "Accueil, Contact et une page de votre choix : l'essentiel pour présenter votre activité, sans avoir à défiler pour trouver votre numéro. Maquette gratuite de votre accueil sous 48 h, sans engagement.",
+      "hero_price": "Dès 490 € ou 49 € par mois pendant 24 mois · Panel admin en option · Page en plus : 150 €",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Échange",
+          "short": "On cadre votre besoin",
+          "text": "Un appel pour comprendre votre activité, vos clients et la troisième page que vous voulez : services, carte, galerie, à propos, tarifs… Vous choisissez librement."
+        },
+        {
+          "name": "Maquette",
+          "short": "Votre accueil, gratuit",
+          "text": "Je vous envoie une maquette de votre page d'accueil sous 48 h après l'échange. Vous la regardez tranquillement et vous décidez, sans engagement."
+        },
+        {
+          "name": "Construction",
+          "short": "Accueil, Contact, une page",
+          "text": "Je construis les trois pages avec vos textes et vos photos, avec deux allers-retours de corrections compris."
+        },
+        {
+          "name": "Mise en ligne",
+          "short": "Votre adresse, à votre nom",
+          "text": "Je mets le site en ligne sur votre nom de domaine, enregistré à votre nom, et je le déclare dans la Search Console pour qu'il soit repéré par Google."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Comptant ou en 24 mensualités",
+      "prices": [
+        {
+          "name": "Paiement comptant",
+          "price": "490 €",
+          "unit": "une fois",
+          "tagline": "Le site est à vous dès la livraison.",
+          "items": [
+            "Accueil, Contact et une page de votre choix",
+            "Design sur mesure, lisible sur téléphone, tablette et ordinateur",
+            "Bouton d'appel et formulaire de contact",
+            "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
+            "Maintenance en option : 29 € par mois, 1er mois offert"
+          ]
+        },
+        {
+          "name": "24 mensualités",
+          "price": "49 €",
+          "unit": "/ mois pendant 24 mois",
+          "tagline": "Hébergement et maintenance compris. Le site est à vous après la 24ᵉ mensualité.",
+          "items": [
+            "Tout ce qui est compris dans le paiement comptant",
+            "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
+            "Nom de domaine à votre nom dès le premier jour",
+            "Rachat possible à tout moment",
+            "Prélèvement automatique, total affiché : 1 176 € sur 24 mois"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Un petit site, mais complet",
+      "points": [
+        {
+          "name": "Une page Contact",
+          "text": "Votre numéro, votre adresse et un formulaire sont à un clic : vos visiteurs n'ont pas à défiler pour vous trouver."
+        },
+        {
+          "name": "Une page de votre choix",
+          "text": "Services, carte, galerie, à propos, tarifs : vous choisissez, sans liste imposée."
+        },
+        {
+          "name": "Un design pour votre activité",
+          "text": "Le site est dessiné avec vos couleurs et vos photos, pas copié d'un modèle générique."
+        },
+        {
+          "name": "Lisible sur mobile",
+          "text": "La plupart de vos visiteurs viennent d'un téléphone : le site est pensé pour eux d'abord."
+        },
+        {
+          "name": "Les réglages de base pour Google",
+          "text": "Titres, descriptions, ville et déclaration dans la Search Console. Aucune place sur Google n'est promise : personne ne peut la garantir."
+        },
+        {
+          "name": "Votre domaine, à votre nom",
+          "text": "L'adresse de votre site est enregistrée à votre nom. Vous la gardez toujours, même si vous arrêtez."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Que comprend exactement une page ?",
+          "a": "Une page est une page du site, découpée en sections qui se lisent en défilant. Elle ne comprend pas de fonction particulière (réservation, boutique…) : ce sont des fonctions sur mesure. Les mentions légales, la confidentialité et les CGV sont obligatoires et s'ajoutent aux trois pages."
+        },
+        {
+          "q": "Puis-je ajouter une page plus tard ?",
+          "a": "Oui. Une page en plus coûte 150 €, ou 6 € par mois dans la formule 24 mois. À partir de 5 pages, le panel admin est compris : voir le site 5 pages et plus."
+        },
+        {
+          "q": "Puis-je modifier mon site moi-même ?",
+          "a": "Avec le panel admin, en option sur un site de 3 ou 4 pages : 190 € en comptant, ou 10 € par mois en 24 mensualités. Sans panel, vous m'écrivez : une petite modification coûte 30 €, ou 40 € par mois pour 2 modifications."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "Une fois la maquette validée et vos contenus reçus (textes, photos, logo), le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Quelle différence entre payer comptant et en 24 mois ?",
+          "a": "Au comptant, vous payez le site une fois, puis la maintenance à 29 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, les deux reviennent à peu près au même prix : 1 157 € contre 1 176 €."
+        }
+      ],
+      "final_title": "Parlons de votre site",
+      "final_text": "Dites-moi votre activité et la page que vous voulez en plus d'Accueil et Contact. Je vous réponds avec un prix précis, sans engagement."
+    },
+    "site5": {
+      "meta_title": "Site internet 5 pages et plus dès 990 €",
+      "eyebrow": "Site 5 pages et plus",
+      "title_a": "Un site complet,",
+      "title_em": "que vous modifiez",
+      "title_b": "vous-même.",
+      "sub": "Cinq pages ou plus, avec un panel admin pour changer vos textes et vos photos sans me solliciter. Maquette gratuite de votre accueil sous 48 h, sans engagement.",
+      "hero_price": "Dès 990 € ou 69 € par mois pendant 24 mois · Panel admin compris · Page en plus : 150 €",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Échange",
+          "short": "On cadre votre besoin",
+          "text": "Un appel pour comprendre votre activité et choisir ensemble vos pages : accueil, contact, services, galerie, à propos, tarifs… Vous n'avez pas de liste imposée."
+        },
+        {
+          "name": "Maquette",
+          "short": "Votre accueil, gratuit",
+          "text": "Je vous envoie une maquette de votre page d'accueil sous 48 h après l'échange. Vous la validez, ou vous demandez des changements, sans engagement."
+        },
+        {
+          "name": "Construction",
+          "short": "Vos pages et votre panel admin",
+          "text": "Je construis vos pages et l'espace privé qui vous permet de modifier vous-même vos textes et vos photos."
+        },
+        {
+          "name": "Prise en main",
+          "short": "Mise en ligne, puis démonstration",
+          "text": "Je mets le site en ligne sur votre nom de domaine et je vous montre comment modifier vos contenus dans le panel admin."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Comptant ou en 24 mensualités",
+      "prices": [
+        {
+          "name": "Paiement comptant",
+          "price": "990 €",
+          "unit": "une fois, pour 5 pages",
+          "tagline": "Le site est à vous dès la livraison.",
+          "items": [
+            "Cinq pages au choix, dont Accueil et Contact",
+            "Panel admin compris : vous modifiez vos textes et vos photos",
+            "Page en plus : 150 €",
+            "Mentions légales, confidentialité et CGV en plus, non comptées dans les pages",
+            "Maintenance en option : 29 € par mois, 1er mois offert"
+          ]
+        },
+        {
+          "name": "24 mensualités",
+          "price": "69 €",
+          "unit": "/ mois pendant 24 mois",
+          "tagline": "Hébergement et maintenance compris. Le site est à vous après la 24ᵉ mensualité.",
+          "items": [
+            "Tout ce qui est compris dans le paiement comptant",
+            "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
+            "Page en plus : 6 € par mois",
+            "Rachat possible à tout moment",
+            "Prélèvement automatique, total affiché : 1 656 € sur 24 mois"
+          ]
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Un site que vous faites vivre",
+      "points": [
+        {
+          "name": "Un panel admin",
+          "text": "Un espace privé pour modifier vos textes et vos photos quand vous voulez, sans attendre et sans payer chaque modification."
+        },
+        {
+          "name": "Cinq pages ou plus",
+          "text": "Accueil, Contact et les pages de votre choix. Chaque page en plus coûte 150 €."
+        },
+        {
+          "name": "Un blog en option",
+          "text": "Le pack blog ajoute une page d'actualités, un modèle d'article, l'espace de publication dans l'admin et les bases du référencement : 190 €, paiement unique."
+        },
+        {
+          "name": "Lisible sur mobile",
+          "text": "La plupart de vos visiteurs viennent d'un téléphone : le site est pensé pour eux d'abord."
+        },
+        {
+          "name": "Les réglages de base pour Google",
+          "text": "Titres, descriptions, ville et déclaration dans la Search Console. Aucune place sur Google n'est promise : personne ne peut la garantir."
+        },
+        {
+          "name": "Votre domaine, à votre nom",
+          "text": "L'adresse de votre site est enregistrée à votre nom. Vous la gardez toujours, même si vous arrêtez."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Que puis-je modifier dans le panel admin ?",
+          "a": "Les textes et les photos de vos pages, sans toucher au code. Un changement de structure (une nouvelle page, une nouvelle mise en page) reste à ma charge : une page en plus coûte 150 €."
+        },
+        {
+          "q": "Puis-je avoir plus de 5 pages ?",
+          "a": "Oui. Chaque page en plus coûte 150 € en comptant, ou 6 € par mois en 24 mensualités. Vous pouvez calculer votre prix sur la page des offres."
+        },
+        {
+          "q": "Et si je veux une réservation ou une commande en ligne ?",
+          "a": "Ce sont des fonctions sur mesure, avec leur prix affiché, que j'ajoute à votre site. Voir la page des fonctions sur mesure."
+        },
+        {
+          "q": "Quelle différence entre payer comptant et en 24 mois ?",
+          "a": "Au comptant, vous payez le site une fois, puis la maintenance à 29 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière."
+        }
+      ],
+      "final_title": "Parlons de votre site",
+      "final_text": "Dites-moi votre activité et les pages que vous voulez. Je vous réponds avec un prix précis, sans engagement."
+    },
+    "formule24": {
+      "meta_title": "Payer son site internet en 24 mensualités",
+      "eyebrow": "Formule 24 mois",
+      "title_a": "Votre site en 24 mensualités,",
+      "title_em": "des règles claires",
+      "title_b": "dès le départ.",
+      "sub": "Au lieu de payer 490 € ou 990 € d'un coup, vous payez chaque mois, hébergement et maintenance compris. Après la 24ᵉ mensualité, le site est à vous. Votre nom de domaine l'est dès le premier jour.",
+      "hero_price": "49 € par mois pour 3 pages · 69 € par mois pour 5 pages · 24 mois",
+      "aside_title": "Comment ça marche",
+      "steps": [
+        {
+          "name": "Vous lisez le contrat",
+          "short": "Avant tout paiement",
+          "text": "Vous recevez le contrat avant de payer quoi que ce soit : prix, durée, rachat, et ce qui se passe si vous arrêtez."
+        },
+        {
+          "name": "Prélèvement automatique",
+          "short": "Chaque mois, sans y penser",
+          "text": "Les mensualités sont prélevées automatiquement sur votre compte. Pas de virement à penser."
+        },
+        {
+          "name": "24 mensualités",
+          "short": "Hébergement et maintenance compris",
+          "text": "Votre site est hébergé, sauvegardé, surveillé et mis à jour pendant toute la durée."
+        },
+        {
+          "name": "Le site est à vous",
+          "short": "Après la dernière mensualité",
+          "text": "Vous devenez propriétaire du site. Vous pouvez le laisser chez moi (maintenance à 29 € par mois) ou récupérer les fichiers pour l'héberger ailleurs."
+        }
+      ],
+      "prices_eyebrow": "Prix et total",
+      "prices_title": "Ce que vous payez vraiment",
+      "prices": [
+        {
+          "name": "Site 3 pages",
+          "price": "49 €",
+          "unit": "/ mois pendant 24 mois",
+          "tagline": "Total sur 24 mois : 1 176 €, maintenance comprise.",
+          "items": [
+            "Accueil, Contact et une page de votre choix",
+            "Hébergement, sauvegardes, surveillance et mises à jour compris",
+            "Panel admin en option : +10 € par mois",
+            "Page en plus : +6 € par mois"
+          ]
+        },
+        {
+          "name": "Site 5 pages",
+          "price": "69 €",
+          "unit": "/ mois pendant 24 mois",
+          "tagline": "Total sur 24 mois : 1 656 €, maintenance comprise.",
+          "items": [
+            "Cinq pages, panel admin compris",
+            "Hébergement, sauvegardes, surveillance et mises à jour compris",
+            "Page en plus : +6 € par mois",
+            "Pack blog : +190 €, paiement unique"
+          ]
+        }
+      ],
+      "points_eyebrow": "Les règles",
+      "points_title": "Ce qui est écrit, sans lettres minuscules",
+      "points": [
+        {
+          "name": "Ce que comprend la mensualité",
+          "text": "Le site, l'hébergement, le certificat de sécurité, les sauvegardes, la surveillance et les mises à jour de sécurité."
+        },
+        {
+          "name": "Votre domaine, dès le premier jour",
+          "text": "Il est enregistré à votre nom, sur un compte à votre nom. Si vous arrêtez, vous le gardez, avec vos textes et vos photos."
+        },
+        {
+          "name": "Le site est à vous après 24 mensualités",
+          "text": "Jusque-là, il reste ma propriété et il est hébergé chez moi. À la dernière mensualité, vous en devenez propriétaire."
+        },
+        {
+          "name": "Racheter le site à tout moment",
+          "text": "Prix du rachat : les mensualités restantes × 60 %. Exemple : à la 6ᵉ mensualité d'un site à 49 €, il reste 18 mensualités, soit 18 × 49 € × 60 % ≈ 529 €."
+        },
+        {
+          "name": "Si vous arrêtez avant la fin",
+          "text": "Après une relance puis une mise en demeure, le site est mis hors ligne. Vous gardez votre domaine, vos textes et vos photos. Une sauvegarde est conservée 90 jours : vous pouvez le remettre en ligne en réglant ce qui reste dû et 40 € de remise en ligne."
+        },
+        {
+          "name": "Un prix total affiché",
+          "text": "1 176 € pour 3 pages, 1 656 € pour 5 pages. Le contrat vous est envoyé avant tout paiement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pourquoi payer plus qu'au comptant ?",
+          "a": "Parce que la mensualité comprend l'hébergement et la maintenance pendant 24 mois. En comptant, vous payez 490 € puis la maintenance à 29 € par mois (1er mois offert) : le total sur 24 mois est presque le même, 1 157 € contre 1 176 €."
+        },
+        {
+          "q": "Puis-je arrêter quand je veux ?",
+          "a": "Vous pouvez arrêter, mais le site n'est pas à vous avant la 24ᵉ mensualité : il est alors mis hors ligne, et vous gardez votre domaine, vos textes et vos photos. Vous pouvez aussi le racheter à tout moment."
+        },
+        {
+          "q": "Que se passe-t-il si un prélèvement est refusé ?",
+          "a": "Vous recevez un message tout de suite, une nouvelle tentative est faite quelques jours plus tard, puis une relance. Si rien n'est réglé, une mise en demeure vous laisse 15 jours avant toute suspension. Les frais et les conditions sont écrits dans le contrat."
+        },
+        {
+          "q": "À qui appartient le nom de domaine ?",
+          "a": "À vous, dès le premier jour. Je l'achète à votre nom, sur un compte à votre nom, et je vous remets l'accès sur simple demande, sous 48 h."
+        },
+        {
+          "q": "Et après les 24 mois ?",
+          "a": "Le site est à vous. Si vous restez chez moi pour l'hébergement et la maintenance, c'est 29 € par mois, avec un préavis d'un mois. Sinon, je vous remets les fichiers."
+        }
+      ],
+      "final_title": "Une question sur la formule ?",
+      "final_text": "Dites-moi votre activité et le nombre de pages voulu. Je vous envoie le prix exact et le contrat à lire avant de décider."
+    },
+    "domaine": {
+      "meta_title": "Nom de domaine à votre nom",
+      "eyebrow": "Nom de domaine",
+      "title_a": "Votre adresse sur internet,",
+      "title_em": "à votre nom",
+      "title_b": "dès le premier jour.",
+      "sub": "Je m'occupe de l'achat, des réglages et du renouvellement. Vous restez propriétaire : si nous arrêtons un jour de travailler ensemble, votre adresse reste à vous.",
+      "hero_price": "Offert avec la maintenance · Sinon au prix du fournisseur, sans marge",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Choix de l'adresse",
+          "short": "Un nom court et simple",
+          "text": "On choisit ensemble l'adresse (votre-commerce.fr), avec une deuxième idée au cas où la première est prise."
+        },
+        {
+          "name": "Achat à votre nom",
+          "short": "Vos informations d'entreprise",
+          "text": "Vous me donnez votre nom ou raison sociale, votre SIRET, votre adresse, un email et un téléphone. J'achète le domaine à votre nom, sur un compte à votre nom."
+        },
+        {
+          "name": "Réglages",
+          "short": "Site, emails, sécurité",
+          "text": "Je relie l'adresse à votre site, je règle le certificat de sécurité et, si vous le souhaitez, vos emails professionnels."
+        },
+        {
+          "name": "Accès sur demande",
+          "short": "Sous 48 h",
+          "text": "À tout moment, sur simple demande, je vous remets l'accès au compte de votre domaine, ou je le transfère vers un compte de votre choix."
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Une adresse qui vous appartient",
+      "points": [
+        {
+          "name": "Un compte à votre nom",
+          "text": "Le domaine est enregistré à votre nom, avec vos informations. Ce n'est pas le mien."
+        },
+        {
+          "name": "Un renouvellement suivi",
+          "text": "Un domaine se renouvelle chaque année. La date d'expiration est surveillée, pour que votre site ne s'éteigne jamais par oubli."
+        },
+        {
+          "name": "Aucune marge",
+          "text": "Le domaine est facturé au prix du fournisseur, sans marge de ma part, et offert avec la maintenance."
+        },
+        {
+          "name": "Vos emails professionnels",
+          "text": "Une adresse du type contact@votre-commerce.fr inspire plus confiance qu'une boîte gratuite. Mise en place : 90 €."
+        },
+        {
+          "name": "Si vous arrêtez",
+          "text": "Vous gardez votre adresse, vos textes et vos photos. Les contenus du site, eux, suivent les règles de votre formule."
+        },
+        {
+          "name": "Un seul clic de votre part",
+          "text": "Le fournisseur vous envoie un email de vérification : vous cliquez sur le lien, c'est tout."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles informations dois-je vous donner ?",
+          "a": "Votre nom ou la raison sociale de votre entreprise, votre SIRET, votre adresse, un email et un numéro de téléphone. Vous recevrez ensuite un email de vérification du fournisseur : il suffit de cliquer sur le lien."
+        },
+        {
+          "q": "Combien coûte un nom de domaine ?",
+          "a": "Le prix affiché par le fournisseur au moment de l'achat, sans marge de ma part. Il est offert avec la maintenance."
+        },
+        {
+          "q": "Et si je veux mon propre compte chez le fournisseur ?",
+          "a": "C'est possible : le domaine est à votre nom, vous pouvez demander l'accès à tout moment. Je vous l'envoie par un lien temporaire, jamais en clair par message, et vous changez le mot de passe dès la première connexion."
+        },
+        {
+          "q": "Mon site s'éteint-il si j'arrête ?",
+          "a": "Votre domaine continue d'exister : il est à vous. Le site, lui, dépend de votre formule : après un paiement comptant, il est à vous, et en 24 mensualités il suit les règles de la formule."
+        }
+      ],
+      "final_title": "Parlons de votre adresse",
+      "final_text": "Dites-moi quelle adresse vous voulez, je vérifie qu'elle est libre et je vous explique la suite."
     },
     "refonte": {
       "meta_title": "Refonte de site internet",
@@ -1545,8 +2038,26 @@
       "title_a": "Votre site reste en ligne,",
       "title_em": "à jour et protégé",
       "title_b": "sans que vous y pensiez.",
-      "sub": "Hébergement sécurisé, sauvegardes, surveillance et mises à jour : je m'occupe de la partie technique, vous gardez votre métier. Dès 49 € par mois, sans engagement.",
-      "hero_price": "49, 89 ou 149 € par mois · Sans engagement, préavis d'un mois",
+      "sub": "Hébergement sécurisé, sauvegardes, surveillance et mises à jour : je m'occupe de la partie technique, vous gardez votre métier. 29 € par mois, 1er mois offert, préavis d'un mois. Comprise dans la formule 24 mois.",
+      "hero_price": "29 € par mois · 1er mois offert · Comprise dans la formule 24 mois",
+      "prices_eyebrow": "Prix",
+      "prices_title": "Une seule offre, claire",
+      "prices": [
+        {
+          "name": "Maintenance",
+          "price": "29 €",
+          "unit": "/ mois",
+          "tagline": "Le site reste en ligne et en sécurité. 1er mois offert après un paiement comptant, comprise dans la formule 24 mois.",
+          "items": [
+            "Hébergement sécurisé et certificat SSL",
+            "Sauvegardes automatiques",
+            "Surveillance du site",
+            "Mises à jour de sécurité",
+            "Réponse sous 72 h",
+            "Modifications en option : 30 € la petite, ou 40 € par mois pour 2"
+          ]
+        }
+      ],
       "aside_title": "Ce qui tourne pour vous",
       "steps": [
         {
@@ -1567,7 +2078,7 @@
         {
           "name": "Vos demandes",
           "short": "Vous écrivez, c'est fait",
-          "text": "Un changement d'horaires, de prix, de photo ou de texte : vous m'écrivez, et c'est mis en ligne dans le délai de votre niveau."
+          "text": "Un changement d'horaires, de prix, de photo ou de texte : vous m'écrivez, et c'est mis en ligne. Une petite modification coûte 30 €, ou 40 € par mois pour 2 modifications."
         }
       ],
       "points_eyebrow": "Ce qui est compris",
@@ -1594,8 +2105,8 @@
           "text": "Le serveur et les composants du site sont mis à jour pour éviter les failles connues."
         },
         {
-          "name": "Modifications de contenu",
-          "text": "Selon votre niveau, 2 ou 5 modifications par mois sont comprises : horaires, prix, photos, textes."
+          "name": "Modifications en option",
+          "text": "Elles ne sont pas comprises dans les 29 € : 30 € la petite modification, 40 € par mois pour 2 modifications, sur devis pour les plus grosses. Avec un panel admin, vous modifiez vous-même."
         }
       ],
       "faq": [
@@ -1605,7 +2116,7 @@
         },
         {
           "q": "Que se passe-t-il si mon site tombe ?",
-          "a": "Je suis prévenu par l'alerte de surveillance et je m'en occupe. Selon la cause, je remets le site en ligne à partir d'une sauvegarde. Avec le niveau Complet, la restauration est prioritaire."
+          "a": "Je suis prévenu par l'alerte de surveillance et je m'en occupe. Selon la cause, je remets le site en ligne à partir d'une sauvegarde."
         },
         {
           "q": "Mon site a été créé par quelqu'un d'autre : pouvez-vous le maintenir ?",
@@ -1613,15 +2124,15 @@
         },
         {
           "q": "Puis-je arrêter quand je veux ?",
-          "a": "Oui. C'est sans engagement, avec un préavis d'un mois. Votre nom de domaine reste à vous."
+          "a": "Après un paiement comptant, oui : la maintenance est sans engagement, avec un préavis d'un mois. Dans la formule 24 mois, elle est comprise dans la mensualité jusqu'à la fin. Dans tous les cas, votre nom de domaine reste à vous."
         },
         {
           "q": "Qu'est-ce qu'une modification ?",
-          "a": "Un changement de texte, d'horaires, de prix, de photo ou de lien, d'environ 30 minutes. Les modifications non utilisées ne se reportent pas d'un mois sur l'autre. Une modification en plus coûte 40 €, ou 160 € le pack de 5."
+          "a": "Un changement de texte, d'horaires, de prix, de photo ou de lien, d'environ 30 minutes. Une petite modification coûte 30 €. Le pack à 40 € par mois comprend 2 modifications ; les modifications non utilisées ne se reportent pas d'un mois sur l'autre. Les changements plus importants sont faits sur devis."
         }
       ],
-      "final_title": "Choisissez le niveau qui vous convient",
-      "final_text": "Dites-moi de quel site il s'agit et ce dont vous avez besoin : je vous conseille le bon niveau, sans engagement."
+      "final_title": "Parlons de votre site",
+      "final_text": "Dites-moi de quel site il s'agit et ce dont vous avez besoin : je vous réponds avec le prix exact, sans engagement."
     },
     "referencement": {
       "meta_title": "Référencement local",
@@ -1953,11 +2464,16 @@
     }
   },
   "seo": {
+    "offres": "Offres et prix : choisissez vos pages et calculez le prix de votre site internet, au comptant ou en 24 mensualités. Site 3 pages dès 490 €, 5 pages et plus dès 990 €.",
+    "site-3-pages": "Site internet 3 pages dès 490 € : Accueil, Contact et une page de votre choix. Maquette gratuite sous 48 h, au comptant ou en 24 mensualités de 49 €.",
+    "site-5-pages": "Site internet 5 pages et plus dès 990 €, panel admin compris pour modifier vos textes et vos photos. Au comptant ou en 24 mensualités de 69 €.",
+    "formule-24-mois": "Payer son site internet en 24 mensualités : prix total affiché, propriété du site après la dernière mensualité, rachat possible, nom de domaine à votre nom dès le premier jour.",
+    "domaine-a-votre-nom": "Nom de domaine à votre nom : j'achète, je règle et je renouvelle votre adresse, vous restez propriétaire et vous en gardez l'accès sur simple demande.",
     "fonctions-sur-mesure": "Ajoutez à votre site les fonctions dont votre activité a besoin : réservation en ligne, commande à retirer, paiement en ligne, rendez-vous, devis, avis et fidélité. Prix affichés, sans engagement.",
     "refonte-site-internet": "Refonte de site internet dès 590 € : audit, nouveau design lisible sur mobile, redirections pour garder votre référencement Google. Votre ancien site reste en ligne pendant les travaux.",
-    "maintenance-site-internet": "Maintenance de site internet dès 49 € par mois : hébergement sécurisé, sauvegardes, surveillance et mises à jour. Trois niveaux, sans engagement.",
+    "maintenance-site-internet": "Maintenance de site internet à 29 € par mois : hébergement sécurisé, sauvegardes, surveillance et mises à jour de sécurité. 1er mois offert, comprise dans la formule 24 mois.",
     "referencement-local": "Référencement local : fiche Google Business, réglages du site, avis clients et rapport chiffré. Mise en place 290 €. Aucune place sur Google n'est promise.",
-    "services": "Services autour de votre site : maintenance et hébergement dès 49 € par mois, refonte dès 590 €, mises à jour, emails professionnels, traduction, référencement local. Prix affichés, sans engagement.",
+    "services": "Services autour de votre site : maintenance et hébergement à 29 € par mois, refonte dès 590 €, mises à jour, emails professionnels, référencement local. Prix affichés.",
     "site-pizzeria": "Site internet pour pizzeria : votre carte en ligne, un bouton d'appel et de commande, vos horaires et votre adresse. Maquette gratuite sous 48 h, dès 490 €.",
     "site-coiffeur-barbier": "Site internet pour coiffeur et barbier : prestations, tarifs, galerie et prise de rendez-vous en ligne. Maquette gratuite sous 48 h, dès 490 €.",
     "site-restaurant": "Site internet pour restaurant : carte et menu du jour, photos, réservation de table et horaires. Maquette gratuite sous 48 h, dès 490 €.",

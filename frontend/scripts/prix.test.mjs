@@ -1,0 +1,59 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { prixSite, TARIFS } from "../src/data/services.js";
+
+// Grille validée le 08/12/2026 : Site 3 pages 490 € / 49 € par mois, 4 pages 640 € / 55 €, 5 pages et plus (panel admin inclus) 990 € / 69 €,
+// page supplémentaire 150 € (6 € par mois), panel admin sur 3 ou 4 pages +190 € ou +10 € par mois.
+const cas = [
+  { pages: 2, comptant: 490, mensuel: 49 },
+  { pages: 3, comptant: 490, mensuel: 49 },
+  { pages: 4, comptant: 640, mensuel: 55 },
+  { pages: 5, comptant: 990, mensuel: 69 },
+  { pages: 6, comptant: 1140, mensuel: 75 },
+  { pages: 7, comptant: 1290, mensuel: 81 },
+  { pages: 8, comptant: 1440, mensuel: 87 },
+];
+
+test("prixSite : la grille comptant et mensuelle", () => {
+  for (const c of cas) {
+    const p = prixSite({ pages: c.pages });
+    assert.equal(p.comptant, c.comptant, `${c.pages} pages, comptant`);
+    assert.equal(p.mensuel, c.mensuel, `${c.pages} pages, mensuel`);
+  }
+});
+
+test("prixSite : panel admin en option sur 3 et 4 pages, inclus à partir de 5", () => {
+  const trois = prixSite({ pages: 3, admin: true });
+  assert.equal(trois.comptant, 680);
+  assert.equal(trois.mensuel, 59);
+  const quatre = prixSite({ pages: 4, admin: true });
+  assert.equal(quatre.comptant, 830);
+  assert.equal(quatre.mensuel, 65);
+  const cinq = prixSite({ pages: 5, admin: true });
+  assert.equal(cinq.comptant, 990, "l'admin est déjà compris dans 5 pages");
+  assert.equal(cinq.mensuel, 69);
+  assert.equal(cinq.adminInclus, true);
+});
+
+test("prixSite : 4 pages avec admin restent moins chères que 5 pages", () => {
+  const quatre = prixSite({ pages: 4, admin: true });
+  const cinq = prixSite({ pages: 5 });
+  assert.ok(quatre.comptant < cinq.comptant);
+  assert.ok(quatre.mensuel < cinq.mensuel);
+});
+
+test("prixSite : options uniques et total sur 24 mois", () => {
+  const p = prixSite({ pages: 3, blog: true, emailsPro: true });
+  assert.equal(p.uniques, TARIFS.blog + TARIFS.emailsPro);
+  assert.equal(p.comptantTotal, 490 + 190 + 90);
+  assert.equal(p.total24, 49 * 24 + 280);
+  assert.equal(prixSite({ pages: 3 }).total24, 1176);
+});
+
+test("prixSite : en comptant avec la maintenance à 29 €, l'écart avec les 24 mois reste faible", () => {
+  for (const c of cas) {
+    const comptantEtMaintenance = c.comptant + TARIFS.maintenance * (TARIFS.mois - 1); // 1er mois offert
+    const mensualites = c.mensuel * TARIFS.mois;
+    assert.ok(Math.abs(comptantEtMaintenance - mensualites) <= 60, `${c.pages} pages : ${comptantEtMaintenance} contre ${mensualites}`);
+  }
+});

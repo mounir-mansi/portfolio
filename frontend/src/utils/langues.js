@@ -3,7 +3,7 @@
 // pour une page française seule, /en/… répond 200 mais renvoie l'accueil français (canonical /fr), pas une vraie traduction.
 // Imports avec extension .js : ce fichier est aussi chargé directement par Node (prérendu et tests).
 import { METIERS } from "../data/metiers.js";
-import { SERVICES_SLUG, SERVICE_PAGES } from "../data/services.js";
+import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../data/services.js";
 import { BLOG_SLUG } from "../data/blog.js";
 
 export const LANGS = ["fr", "en", "it", "es"];
@@ -13,6 +13,7 @@ export const LANGS = ["fr", "en", "it", "es"];
 // plutôt que liste « traduit », pour qu'une page inconnue garde le comportement habituel (4 langues).
 const FRANCAIS_SEULEMENT = new Set([
   SERVICES_SLUG,
+  OFFRES_SLUG,
   ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug),
   ...METIERS.map((m) => m.slug),
   BLOG_SLUG,

@@ -14,12 +14,13 @@ import ConfidentialitePage from "./pages/LegalPages/ConfidentialitePage";
 import CgvPage from "./pages/LegalPages/CgvPage";
 import MetierPage from "./pages/MetierPage/MetierPage";
 import ServicesPage from "./pages/ServicesPage/ServicesPage";
+import OffresPage from "./pages/OffresPage/OffresPage";
 import ServiceDetailPage from "./pages/ServiceDetailPage/ServiceDetailPage";
 import BlogPage from "./pages/BlogPage/BlogPage";
 import BlogArticlePage from "./pages/BlogArticlePage/BlogArticlePage";
 import { BLOG_SLUG } from "./data/blog";
 import { METIERS } from "./data/metiers";
-import { SERVICES_SLUG, SERVICE_PAGES } from "./data/services";
+import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "./data/services";
 import useSeoTags from "./utils/useSeoTags";
 
 // Connexion et admin sont chargés à la demande : leurs icônes (Font Awesome) ne pèsent pas sur les pages publiques
@@ -72,6 +73,7 @@ function LangRouter() {
       <Route path="confidentialite" element={<ConfidentialitePage />} />
       <Route path="cgv" element={<CgvPage />} />
       <Route path={SERVICES_SLUG} element={<ServicesPage />} />
+      <Route path={OFFRES_SLUG} element={<OffresPage />} />
       {SERVICE_PAGES.map((service) => (
         <Route key={service.slug} path={service.slug} element={<ServiceDetailPage service={service} />} />
       ))}

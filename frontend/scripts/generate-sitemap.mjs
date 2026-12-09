@@ -2,7 +2,7 @@
 // Les pages de détail de projet (/projets/:id) viennent de la base : elles ne sont pas listées ici.
 import { readFileSync, writeFileSync } from "node:fs";
 import { METIERS } from "../src/data/metiers.js";
-import { SERVICES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
+import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { BLOG_PUBLIC, BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
 
 const SITE = "https://mandev.fr";
@@ -23,7 +23,7 @@ const metierUrls = METIERS.map((m) => `  <url>
   </url>`);
 
 // Page Services et pages dédiées à un service : en français seulement, comme les pages par métier
-const servicesUrls = [SERVICES_SLUG, ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug)].map((slug) => `  <url>
+const servicesUrls = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug)].map((slug) => `  <url>
     <loc>${SITE}/fr/${slug}</loc>
   </url>`);
 

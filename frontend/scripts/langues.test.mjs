@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { languesDisponibles, alternatesPour } from "../src/utils/langues.js";
 import { routes, composer, controler } from "./prerender.mjs";
 import { METIERS } from "../src/data/metiers.js";
-import { SERVICES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
+import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
 
 const SITE = "https://mandev.fr";
@@ -18,6 +18,7 @@ test("languesDisponibles : pages traduites = 4 langues", () => {
 test("languesDisponibles : services, métiers, blog et services non traduits = français seulement", () => {
   const frSeul = [
     SERVICES_SLUG,
+    OFFRES_SLUG,
     ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug),
     ...METIERS.map((m) => m.slug),
     BLOG_SLUG,

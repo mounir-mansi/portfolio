@@ -2,7 +2,6 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
-import MaintenancePlans from "../../components/MaintenancePlans/MaintenancePlans";
 import useReveal from "../../utils/useReveal";
 import usePageTitle from "../../utils/usePageTitle";
 import { collecterJsonLd, faqJsonLd } from "../../utils/ssrHead";
@@ -116,42 +115,34 @@ function ServiceDetailContent({ service, lang }) {
         </div>
       </section>
 
-      {/* PRIX, juste sous le hero : trois niveaux pour la maintenance, une liste pour les autres */}
-      {service.plans ? (
-        <section className="block block--raised" aria-label={t("services_page.plans_title")}>
+      {/* PRIX, juste sous le hero : une liste d'offres avec leur contenu */}
+      {Array.isArray(prices) && (
+        <section className="block block--raised metier-offer" aria-labelledby="service-prices-title">
           <div className="container">
-            <MaintenancePlans as="h2" />
+            <header className="block-head reveal">
+              <p className="eyebrow">{p("prices_eyebrow")}</p>
+              <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>
+            </header>
+            <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
+              {prices.map((row, i) => (
+                <article key={row.name} className="svc-plan reveal" style={{ "--delay": `${i * 90}ms` }}>
+                  <h3 className="svc-plan-name">{row.name}</h3>
+                  <p className="svc-plan-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
+                  <p className="svc-plan-tagline">{row.tagline}</p>
+                  <ul className="metier-checks svc-plan-items">
+                    {row.items.map((item) => <li key={item}>{item}</li>)}
+                  </ul>
+                  {row.demo_url && (
+                    <a className="svc-more svc-plan-demo" href={row.demo_url} target="_blank" rel="noopener noreferrer">
+                      {row.demo_label} <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </article>
+              ))}
+            </div>
+            <p className="metier-note svc-plans-note">{t("home.price_note", { article: vatArticle() })}</p>
           </div>
         </section>
-      ) : (
-        Array.isArray(prices) && (
-          <section className="block block--raised metier-offer" aria-labelledby="service-prices-title">
-            <div className="container">
-              <header className="block-head reveal">
-                <p className="eyebrow">{p("prices_eyebrow")}</p>
-                <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>
-              </header>
-              <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
-                {prices.map((row, i) => (
-                  <article key={row.name} className="svc-plan reveal" style={{ "--delay": `${i * 90}ms` }}>
-                    <h3 className="svc-plan-name">{row.name}</h3>
-                    <p className="svc-plan-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
-                    <p className="svc-plan-tagline">{row.tagline}</p>
-                    <ul className="metier-checks svc-plan-items">
-                      {row.items.map((item) => <li key={item}>{item}</li>)}
-                    </ul>
-                    {row.demo_url && (
-                      <a className="svc-more svc-plan-demo" href={row.demo_url} target="_blank" rel="noopener noreferrer">
-                        {row.demo_label} <span aria-hidden="true">↗</span>
-                      </a>
-                    )}
-                  </article>
-                ))}
-              </div>
-              <p className="metier-note svc-plans-note">{t("home.price_note", { article: vatArticle() })}</p>
-            </div>
-          </section>
-        )
       )}
 
       {/* CE QUE VOUS OBTENEZ */}

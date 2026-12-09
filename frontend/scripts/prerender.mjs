@@ -10,7 +10,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { METIERS } from "../src/data/metiers.js";
-import { SERVICES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
+import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
 import { languesDisponibles } from "../src/utils/langues.js";
 
@@ -28,7 +28,7 @@ export function routes({ projets = null } = {}) {
   const base = LANGS.flatMap((lang) => PAGES.map((p) => `/${lang}${p}`));
   const metiers = METIERS.map((m) => `/fr/${m.slug}`); // pages par métier : français seulement
   const pagesProjets = projets === null ? [] : LANGS.flatMap((lang) => [`/${lang}/projets`, ...projets.map((id) => `/${lang}/projets/${id}`)]);
-  const services = [SERVICES_SLUG, ...SERVICE_PAGES.map((s) => s.slug)].map((slug) => `/fr/${slug}`); // pages Services : français seulement
+  const services = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug)].map((slug) => `/fr/${slug}`); // pages Services et Offres : français seulement
   const traduites = SERVICE_PAGES.filter((s) => s.multilang).flatMap((s) => LANGS.filter((l) => l !== "fr").map((l) => `/${l}/${s.slug}`)); // sauf celles traduites
   const blog = [`/fr/${BLOG_SLUG}`, ...BLOG_ARTICLES.map((a) => `/fr/${BLOG_SLUG}/${a.slug}`)]; // blog : français seulement (caché tant que BLOG_PUBLIC est false)
   return [...base, ...services, ...traduites, ...metiers, ...blog, ...pagesProjets];

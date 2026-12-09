@@ -1,0 +1,422 @@
+/* Page « Offres » : le simulateur de prix. Le hero, les cartes, la FAQ et l'appel final viennent de HomePage.css, MetierPage.css et ServicesPage.css. */
+
+/* HeroQuote.css masque les boutons du hero sur grand écran : cette page n'a pas de formulaire */
+.hero .off-hero-ctas {
+  display: flex;
+}
+
+.off-block {
+  scroll-margin-top: 4.5rem;
+}
+
+.off-sim {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .off-sim {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  }
+
+  /* Le résultat reste visible pendant qu'on coche les pages */
+  .off-result {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+.off-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.off-group {
+  margin: 0;
+  min-width: 0;
+  padding: clamp(1rem, 2.4vw, 1.5rem);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: calc(var(--radius) * 2);
+}
+
+.off-legend {
+  padding: 0 0.4rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.off-hint {
+  margin: 0.4rem 0 1rem;
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+/* Pages à cocher */
+.off-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.off-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-raised);
+  color: var(--fg);
+  font-size: var(--step--1);
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s, transform 0.35s var(--ease);
+}
+
+.off-chip:hover {
+  transform: translateY(-2px);
+}
+
+.off-chip input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.off-chip::before {
+  content: "";
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.25s, border-color 0.25s, transform 0.35s var(--ease);
+}
+
+.off-chip:has(input:checked) {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+}
+
+.off-chip:has(input:checked)::before {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: scale(1.1);
+}
+
+.off-chip:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.off-chip small {
+  color: var(--fg-muted);
+}
+
+.off-chip--locked {
+  cursor: default;
+}
+
+.off-chip--locked:hover {
+  transform: none;
+}
+
+.off-chip--custom {
+  cursor: default;
+  background: var(--accent-dim);
+  border-color: var(--accent);
+}
+
+.off-chip--custom::before {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.off-chip--custom:hover {
+  transform: none;
+}
+
+.off-chip-remove {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--fg);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.off-chip-remove:hover,
+.off-chip-remove:focus-visible {
+  background: var(--line);
+}
+
+/* Autre page */
+.off-custom {
+  margin-top: 1.1rem;
+}
+
+.off-custom-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+.off-custom-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.off-custom-row input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  color: var(--fg);
+  font: inherit;
+}
+
+.off-custom-row input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.off-custom-add {
+  min-height: 44px;
+}
+
+/* Options */
+.off-option {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.2rem 0.9rem;
+  align-items: center;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.off-group .off-legend + .off-option,
+.off-legend + .off-option {
+  border-top: 0;
+}
+
+.off-option input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.off-option input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.off-option-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.off-option-text small {
+  color: var(--fg-muted);
+  font-size: var(--step--1);
+}
+
+.off-option-price {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  white-space: nowrap;
+  color: var(--fg);
+}
+
+.off-option.is-included .off-option-price {
+  color: var(--accent-text);
+}
+
+@media (max-width: 520px) {
+  .off-option {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .off-option-price {
+    grid-column: 2;
+    white-space: normal;
+  }
+}
+
+/* Comptant / 24 mensualités */
+.off-seg {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 100%;
+  margin-top: 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-raised);
+  overflow: hidden;
+}
+
+.off-seg label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.2rem;
+  font-size: var(--step--1);
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.off-seg label.is-on {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.off-seg input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.off-seg label:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: -4px;
+}
+
+/* Résultat */
+.off-result {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-width: 0;
+  padding: clamp(1.25rem, 2.6vw, 1.9rem);
+  background: var(--bg);
+  border: 1px solid var(--accent);
+  border-radius: calc(var(--radius) * 2);
+}
+
+.off-count {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.1;
+}
+
+.off-names {
+  margin: 0;
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+  overflow-wrap: anywhere;
+}
+
+.off-warn {
+  margin: 0;
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.off-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.6rem;
+  margin: 0.6rem 0 0;
+}
+
+.off-price strong {
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.off-price span {
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+.off-line {
+  margin: 0;
+  font-size: var(--step--1);
+}
+
+.off-line--total {
+  color: var(--fg-muted);
+}
+
+.off-note {
+  margin: 0.4rem 0 0;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+.off-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 0.8rem;
+}
+
+.off-vat {
+  margin: 0.4rem 0 0;
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+/* Texte pour les lecteurs d'écran seulement */
+.off-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .off-chip,
+  .off-chip::before,
+  .off-seg label {
+    transition: none;
+  }
+
+  .off-chip:hover {
+    transform: none;
+  }
+}

@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { BLOG_ARTICLES, BLOG_INDEX, BLOG_SLUG, BLOG_PUBLIC, blogArticle, blogDescription, dateLongue } from "../src/data/blog.js";
 import { parseMarkdown, parseInline, extraireFaq, enTexteBrut, compterMots, typoFr } from "../src/utils/markdown.js";
 import { METIERS } from "../src/data/metiers.js";
-import { SERVICES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
+import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { routes } from "./prerender.mjs";
 
 const DOSSIER = new URL("../src/content/blog/", import.meta.url);
@@ -107,7 +107,7 @@ test("articles : aucun reste d'un autre pays, de prix en dollars, de lien vide o
 
 test("articles : les liens internes mènent à des pages qui existent", () => {
   const valides = new Set([
-    "/fr", "/fr/contact", "/fr/projets", `/fr/${SERVICES_SLUG}`,
+    "/fr", "/fr/contact", "/fr/projets", `/fr/${SERVICES_SLUG}`, `/fr/${OFFRES_SLUG}`,
     ...SERVICE_PAGES.map((s) => `/fr/${s.slug}`),
     ...METIERS.map((m) => `/fr/${m.slug}`),
     `/fr/${BLOG_SLUG}`, ...BLOG_ARTICLES.map((a) => `/fr/${BLOG_SLUG}/${a.slug}`),

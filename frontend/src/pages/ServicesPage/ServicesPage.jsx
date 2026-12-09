@@ -2,7 +2,6 @@ import { useEffect } from "react";
 import { Link, Navigate, useLocation, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
-import MaintenancePlans from "../../components/MaintenancePlans/MaintenancePlans";
 import useReveal from "../../utils/useReveal";
 import usePageTitle from "../../utils/usePageTitle";
 import { collecterJsonLd, faqJsonLd } from "../../utils/ssrHead";
@@ -134,13 +133,6 @@ function ServicesContent() {
                 {item.points.map((p) => <li key={p}>{p}</li>)}
               </ul>
             </div>
-
-            {/* Les trois niveaux de maintenance, juste sous le premier service */}
-            {svc.id === "maintenance" && (
-              <div className="container svc-plans-wrap">
-                <MaintenancePlans />
-              </div>
-            )}
           </section>
         );
       })}
