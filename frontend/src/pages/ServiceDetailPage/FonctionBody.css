@@ -151,15 +151,26 @@
 
 /* Ce que vous obtenez : des cartes numérotées, qui se partagent la largeur (pas de case vide) */
 .fn-points {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  display: flex;
   gap: 1.25rem;
   margin: 0;
-  padding: 0;
+  padding: 0.4rem 0 0.9rem;
   list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
 }
 
+.fn-points:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Une seule ligne : les cartes se partagent la largeur si elles tiennent (15 rem au moins chacune), sinon la ligne défile */
 .fn-point {
+  flex: 1 0 max(15rem, calc((100% - (var(--n) - 1) * 1.25rem) / var(--n)));
+  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
@@ -173,6 +184,32 @@
 .fn-point:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
+}
+
+.block-head--row > .fn-points-nav {
+  flex-direction: row;
+  gap: 0.5rem;
+}
+
+.fn-points-nav button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--fg);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.fn-points-nav button:hover,
+.fn-points-nav button:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .fn-point-n {

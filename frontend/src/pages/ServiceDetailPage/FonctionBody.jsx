@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Layout from "../../components/Layout/Layout";
 import HoverVideo from "../../components/HoverVideo/HoverVideo";
@@ -21,6 +22,20 @@ const DEMOS = {
 // Les textes viennent de fr.json (service_pages.<clé>) ; la page parente (ServiceDetailPage) gère le titre, les données structurées et l'animation à l'arrivée.
 export default function FonctionBody({ service, lang, p, c, t, prices, points, steps, faq }) {
   const demo = DEMOS[service.key];
+
+  // Les cartes « Ce que vous obtenez » restent sur une ligne : si elles ne tiennent pas côte à côte, c'est une frise qu'on fait défiler
+  const frise = useRef(null);
+  const [defile, setDefile] = useState(false);
+  useEffect(() => {
+    const el = frise.current;
+    if (!el) return undefined;
+    const mesurer = () => setDefile(el.scrollWidth > el.clientWidth + 2);
+    mesurer();
+    const observateur = new ResizeObserver(mesurer);
+    observateur.observe(el);
+    return () => observateur.disconnect();
+  }, [points.length]);
+  const avancer = (sens) => frise.current?.scrollBy({ left: sens * frise.current.clientWidth * 0.8, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   return (
     <Layout hideFooterCta>
       {/* HERO : le texte à gauche, l'aperçu animé de la fonction à droite */}
@@ -88,11 +103,19 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
       {/* CE QUE VOUS OBTENEZ */}
       <section className="block fn-block" aria-labelledby="fn-points-title">
         <div className="container">
-          <header className="block-head reveal">
-            <p className="eyebrow">{p("points_eyebrow")}</p>
-            <h2 id="fn-points-title" className="block-title">{p("points_title")}</h2>
+          <header className="block-head block-head--row reveal">
+            <div>
+              <p className="eyebrow">{p("points_eyebrow")}</p>
+              <h2 id="fn-points-title" className="block-title">{p("points_title")}</h2>
+            </div>
+            {defile && (
+              <div className="fn-points-nav">
+                <button type="button" onClick={() => avancer(-1)} aria-label={c("fn_prev")}>←</button>
+                <button type="button" onClick={() => avancer(1)} aria-label={c("fn_next")}>→</button>
+              </div>
+            )}
           </header>
-          <ul className="fn-points">
+          <ul className="fn-points" ref={frise} style={{ "--n": points.length }} tabIndex={defile ? 0 : undefined} aria-label={defile ? p("points_title") : undefined}>
             {points.map((point, i) => (
               <li key={point.name} className="fn-point reveal" style={{ "--delay": `${i * 70}ms` }}>
                 <span className="fn-point-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
