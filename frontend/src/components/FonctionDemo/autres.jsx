@@ -158,6 +158,7 @@ export function Devis() {
 
 // Carte de fidélité : le client scanne un QR code en caisse, un tampon s'ajoute ; à dix, une récompense.
 export function Fidelite() {
+  const [vue, setVue] = useState("carte");
   const [tampons, setTampons] = useState(6);
   const [recompense, setRecompense] = useState(false);
   const [whatsapp, setWhatsapp] = useState(true);
@@ -173,22 +174,34 @@ export function Fidelite() {
   return (
     <Frame marque="Chez Lucie" sous="Café · Toulouse" accent="#7c3aed" note="Démo : la carte vit dans le téléphone du client, rien n'est enregistré ici.">
       <div className="fd-form">
-        <div className={`fd-loyalty${recompense ? " is-won" : ""}`}>
-          <div className="fd-loyalty-top"><strong>Carte de fidélité</strong><small>10 cafés, le 11ᵉ offert</small></div>
-          <div className="fd-stamps">
-            {Array.from({ length: 10 }, (_, i) => <span key={i} className={`fd-stamp${i < tampons ? " is-on" : ""}`}>{i < tampons ? "✓" : i + 1}</span>)}
-          </div>
-          <p>{recompense ? "Bravo ! Votre café est offert." : `Plus que ${10 - tampons} tampon${10 - tampons > 1 ? "s" : ""} avant votre café offert.`}</p>
+        <div className="fd-seg" role="tablist" aria-label="Sections">
+          <button type="button" role="tab" aria-selected={vue === "carte"} className={vue === "carte" ? "is-on" : ""} onClick={() => setVue("carte")}>Ma carte</button>
+          <button type="button" role="tab" aria-selected={vue === "offres"} className={vue === "offres" ? "is-on" : ""} onClick={() => setVue("offres")}>Mes offres</button>
         </div>
-        {recompense
-          ? <button type="button" className="fd-btn" onClick={utiliser}>Utiliser ma récompense</button>
-          : <button type="button" className="fd-btn" onClick={ajouter}>Scanner le QR code en caisse</button>}
-        <p className="fd-label">Offres du moment</p>
-        <ul className="fd-offers">
-          <li><span><strong>−10 % ce week-end</strong><small>Sur toutes les boissons chaudes</small></span><i>Sam.–dim.</i></li>
-          <li><span><strong>Un gâteau offert</strong><small>Pour votre anniversaire</small></span><i>Sur demande</i></li>
-        </ul>
-        <label className="fd-switch"><input type="checkbox" checked={whatsapp} onChange={(e) => setWhatsapp(e.target.checked)} /><span aria-hidden="true" /> Recevoir les offres par WhatsApp</label>
+
+        {vue === "carte" ? (
+          <>
+            <div className={`fd-loyalty${recompense ? " is-won" : ""}`}>
+              <div className="fd-loyalty-top"><strong>Carte de fidélité</strong><small>10 cafés, le 11ᵉ offert</small></div>
+              <div className="fd-stamps">
+                {Array.from({ length: 10 }, (_, i) => <span key={i} className={`fd-stamp${i < tampons ? " is-on" : ""}`}>{i < tampons ? "✓" : i + 1}</span>)}
+              </div>
+              <p>{recompense ? "Bravo ! Votre café est offert." : `Plus que ${10 - tampons} tampon${10 - tampons > 1 ? "s" : ""} avant votre café offert.`}</p>
+            </div>
+            {recompense
+              ? <button type="button" className="fd-btn" onClick={utiliser}>Utiliser ma récompense</button>
+              : <button type="button" className="fd-btn" onClick={ajouter}>Scanner le QR code en caisse</button>}
+          </>
+        ) : (
+          <>
+            <ul className="fd-offers">
+              <li><span><strong>−10 % ce week-end</strong><small>Sur toutes les boissons chaudes</small></span><i>Sam.–dim.</i></li>
+              <li><span><strong>Un gâteau offert</strong><small>Pour votre anniversaire</small></span><i>Sur demande</i></li>
+              <li><span><strong>Happy hour</strong><small>Un café acheté, un café offert</small></span><i>16 h – 17 h</i></li>
+            </ul>
+            <label className="fd-switch"><input type="checkbox" checked={whatsapp} onChange={(e) => setWhatsapp(e.target.checked)} /><span aria-hidden="true" /> Recevoir les offres par WhatsApp</label>
+          </>
+        )}
       </div>
     </Frame>
   );
