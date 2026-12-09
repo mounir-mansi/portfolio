@@ -1,0 +1,176 @@
+import { Link } from "react-router-dom";
+import Layout from "../../components/Layout/Layout";
+import HoverVideo from "../../components/HoverVideo/HoverVideo";
+import FonctionMock from "../../components/FonctionMock/FonctionMock";
+import { vatArticle } from "../../data/legal";
+import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF, CONTACT_WHATSAPP_HREF } from "../../utils/contactInfo";
+import "../MetierPage/MetierPage.css";
+import "../ServicesPage/ServicesPage.css";
+import "./FonctionBody.css";
+
+// Site de démonstration qui montre la fonction (fichiers d'aperçu : /demos/<sous-domaine>.webp et .webm)
+const DEMOS = {
+  reservation: { slug: "restaurant", name: "Maison Camille", url: "https://restaurant.mandev.fr" },
+  rendezvous: { slug: "garage", name: "Garage du Canal", url: "https://garage.mandev.fr" },
+  commande: { slug: "boulangerie", name: "Maison Lévain", url: "https://boulangerie.mandev.fr" },
+  paiement: { slug: "ilsubito", name: "Il Subito", url: "https://ilsubito.mandev.fr" },
+  devis: { slug: "plombier", name: "Garonne Plomberie Chauffage", url: "https://plombier.mandev.fr" },
+};
+
+// Page d'une fonction sur mesure : un aperçu animé de la fonction, le prix et ce qu'il contient, la démo en vrai, les étapes et les questions.
+// Les textes viennent de fr.json (service_pages.<clé>) ; la page parente (ServiceDetailPage) gère le titre, les données structurées et l'animation à l'arrivée.
+// Aperçus qui montrent ce que VOIT LE CLIENT du site (les autres montrent ce que voit le propriétaire)
+const VUE_CLIENT = new Set(["reservation", "rendezvous", "commande", "paiement", "avis", "devis", "fidelite"]);
+
+export default function FonctionBody({ service, lang, p, c, t, prices, points, steps, faq }) {
+  const demo = DEMOS[service.key];
+  return (
+    <Layout hideFooterCta>
+      {/* HERO : le texte à gauche, l'aperçu animé de la fonction à droite */}
+      <section className="hero" aria-labelledby="service-title">
+        <div className="container hero-grid fn-hero-grid">
+          <div className="hero-main">
+            <p className="eyebrow hero-eyebrow reveal">
+              <span className="pulse" aria-hidden="true" /> {p("eyebrow")}
+            </p>
+            <h1 id="service-title" className="hero-title reveal" style={{ "--delay": "80ms" }}>
+              {p("title_a")} <em>{p("title_em")}</em> {p("title_b")}
+            </h1>
+            <p className="hero-sub reveal" style={{ "--delay": "160ms" }}>{p("sub")}</p>
+            <div className="hero-ctas reveal" style={{ "--delay": "240ms" }}>
+              <Link to={`/${lang}/contact`} className="btn-primary">
+                {c("cta")} <span aria-hidden="true">↗</span>
+              </Link>
+              <a href="#fonction-prix" className="btn-outline">{c("fn_see_price")}</a>
+            </div>
+            <p className="hero-offer reveal" style={{ "--delay": "280ms" }}>{p("hero_price")}</p>
+          </div>
+
+          <div className="fn-stage reveal" style={{ "--delay": "200ms" }}>
+            <FonctionMock kind={service.key} />
+            <p className="fn-caption">{c(VUE_CLIENT.has(service.key) ? "fn_caption" : "fn_caption_you")}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* PRIX ET CONTENU : une carte large par offre, le prix à côté de ce qu'il comprend */}
+      <section id="fonction-prix" className="block block--raised fn-block" aria-labelledby="fn-prices-title">
+        <div className="container">
+          <header className="block-head reveal">
+            <p className="eyebrow">{p("prices_eyebrow")}</p>
+            <h2 id="fn-prices-title" className="block-title">{p("prices_title")}</h2>
+          </header>
+          <div className={`fn-offers${prices.length === 1 ? " fn-offers--one" : ""}`}>
+            {prices.map((row, i) => (
+              <article key={row.name} className="fn-offer reveal" style={{ "--delay": `${i * 90}ms` }}>
+                <div className="fn-offer-head">
+                  <h3 className="fn-offer-name">{row.name}</h3>
+                  <p className="fn-offer-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
+                  <p className="fn-offer-tagline">{row.tagline}</p>
+                  <Link to={`/${lang}/contact`} className="btn-primary fn-offer-cta">
+                    {c("fn_offer_cta")} <span aria-hidden="true">↗</span>
+                  </Link>
+                </div>
+                <ul className="metier-checks fn-offer-items">
+                  {row.items.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className="metier-note fn-note">{t("home.price_note", { article: vatArticle() })}</p>
+        </div>
+      </section>
+
+      {/* CE QUE VOUS OBTENEZ */}
+      <section className="block fn-block" aria-labelledby="fn-points-title">
+        <div className="container">
+          <header className="block-head reveal">
+            <p className="eyebrow">{p("points_eyebrow")}</p>
+            <h2 id="fn-points-title" className="block-title">{p("points_title")}</h2>
+          </header>
+          <ul className="fn-points">
+            {points.map((point, i) => (
+              <li key={point.name} className="fn-point reveal" style={{ "--delay": `${i * 70}ms` }}>
+                <span className="fn-point-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                <h3>{point.name}</h3>
+                <p>{point.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* LA DÉMO EN VRAI */}
+      {demo && (
+        <section className="block block--raised fn-block fn-demo" aria-labelledby="fn-demo-title">
+          <div className="container fn-demo-grid">
+            <div className="fn-demo-text reveal">
+              <p className="eyebrow">{c("fn_demo_eyebrow")}</p>
+              <h2 id="fn-demo-title" className="block-title">{c("fn_demo_title")}</h2>
+              <p className="svc-desc">{c("fn_demo_text", { name: demo.name })}</p>
+              <a className="btn-primary" href={demo.url} target="_blank" rel="noopener noreferrer">
+                {c("fn_demo_cta", { name: demo.name })} <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <a className="fn-demo-media reveal" style={{ "--delay": "120ms" }} href={demo.url} target="_blank" rel="noopener noreferrer"
+              aria-label={c("fn_demo_cta", { name: demo.name })}>
+              <HoverVideo poster={`/demos/${demo.slug}.webp`} src={`/demos/${demo.slug}.webm`} axis="y" alt={c("fn_demo_alt", { name: demo.name })} />
+              <span className="fn-demo-hint" aria-hidden="true">{c("fn_demo_hint")}</span>
+            </a>
+          </div>
+        </section>
+      )}
+
+      {/* LES ÉTAPES */}
+      <section className="block fn-block" aria-labelledby="fn-steps-title">
+        <div className="container">
+          <header className="block-head reveal">
+            <p className="eyebrow">{c("steps_eyebrow")}</p>
+            <h2 id="fn-steps-title" className="block-title">{c("fn_steps_title")}</h2>
+          </header>
+          <ol className="fn-steps">
+            {steps.map((step, i) => (
+              <li key={step.name} className="fn-step reveal" style={{ "--delay": `${i * 90}ms` }}>
+                <span className="fn-step-n" aria-hidden="true">{i + 1}</span>
+                <h3>{step.name}</h3>
+                <p>{step.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      {Array.isArray(faq) && (
+        <section className="block block--raised faq" aria-labelledby="service-faq-title">
+          <div className="container faq-grid">
+            <h2 id="service-faq-title" className="block-title reveal">{t("faq.title")}</h2>
+            <div className="faq-list reveal" style={{ "--delay": "100ms" }}>
+              {faq.map((item) => (
+                <details key={item.q} className="faq-item">
+                  <summary>{item.q}</summary>
+                  <p>{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* APPEL À L'ACTION FINAL */}
+      <section className="block metier-final" aria-labelledby="service-final-title">
+        <div className="container metier-final-inner reveal">
+          <h2 id="service-final-title" className="block-title">{p("final_title")}</h2>
+          <p>{p("final_text")}</p>
+          <div className="hero-ctas fn-final-ctas">
+            <Link to={`/${lang}/contact`} className="btn-primary">
+              {t("nav.contact")} <span aria-hidden="true">↗</span>
+            </Link>
+            <a className="hero-call-btn" href={`tel:${CONTACT_PHONE_HREF}`}>{CONTACT_PHONE_DISPLAY}</a>
+            <a className="hero-call-btn hero-call-btn--wa" href={CONTACT_WHATSAPP_HREF} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </Layout>
+  );
+}

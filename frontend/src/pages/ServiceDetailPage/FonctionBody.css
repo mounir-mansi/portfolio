@@ -1,0 +1,304 @@
+/* Page d'une fonction sur mesure : le hero, la FAQ et l'appel final viennent de HomePage.css et MetierPage.css, ici seulement le propre à la page. */
+
+/* HeroQuote.css masque les boutons du hero sur grand écran : ces pages n'ont pas de formulaire */
+.hero .fn-hero-grid .hero-ctas {
+  display: flex;
+}
+
+@media (min-width: 1000px) {
+  .fn-hero-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+  }
+}
+
+.fn-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.fn-caption {
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.05em;
+  color: var(--fg-muted);
+}
+
+.fn-block {
+  scroll-margin-top: 4.5rem;
+}
+
+/* Offres : une carte large, le prix à gauche et ce qu'il contient à droite ; plusieurs offres : des cartes côte à côte */
+.fn-offers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.25rem;
+}
+
+.fn-offer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: calc(var(--radius) * 3);
+  min-width: 0;
+}
+
+.fn-offers--one .fn-offer {
+  flex-direction: column;
+}
+
+@media (min-width: 860px) {
+  .fn-offers--one .fn-offer {
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4.5rem);
+  }
+
+  .fn-offers--one .fn-offer-head {
+    flex: 0 0 min(24rem, 42%);
+  }
+
+  .fn-offers--one .fn-offer-items {
+    flex: 1;
+    columns: 1;
+  }
+}
+
+.fn-offer-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+
+.fn-offer-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.fn-offer-price {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.6rem;
+}
+
+.fn-offer-price strong {
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent-text);
+}
+
+.fn-offer-price span {
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+.fn-offer-tagline {
+  margin: 0;
+  color: var(--fg-muted);
+}
+
+.fn-offer-cta {
+  margin-top: 0.4rem;
+}
+
+.fn-offer-items {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: var(--step-0);
+}
+
+.fn-note {
+  margin-top: 1rem;
+}
+
+/* Ce que vous obtenez : des cartes numérotées, qui se partagent la largeur (pas de case vide) */
+.fn-points {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fn-point {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.4rem 1.4rem 1.6rem;
+  border: 1px solid var(--line-strong);
+  border-radius: calc(var(--radius) * 2);
+  background: var(--bg-raised);
+  transition: transform 0.4s var(--ease), border-color 0.3s;
+}
+
+.fn-point:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.fn-point-n {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--accent-text);
+}
+
+.fn-point h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.fn-point p {
+  margin: 0;
+  color: var(--fg-muted);
+}
+
+/* La démo en vrai */
+.fn-demo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .fn-demo-grid {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+}
+
+.fn-demo-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.fn-demo-media {
+  position: relative;
+  display: block;
+  border: 1px solid var(--line-strong);
+  border-radius: calc(var(--radius) * 3);
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+  transition: transform 0.5s var(--ease);
+}
+
+.fn-demo-media:hover,
+.fn-demo-media:focus-visible {
+  transform: translateY(-4px);
+}
+
+.fn-demo-media:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.fn-demo-hint {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-size: var(--step--1);
+}
+
+/* Les étapes : une frise */
+.fn-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: etape;
+}
+
+.fn-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 3.2rem;
+}
+
+.fn-step-n {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+/* Trait qui relie les étapes, sur grand écran */
+@media (min-width: 900px) {
+  .fn-step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 1.1rem;
+    left: 3rem;
+    right: -1.5rem;
+    height: 1px;
+    background: var(--line-strong);
+  }
+}
+
+.fn-step h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.fn-step p {
+  margin: 0;
+  color: var(--fg-muted);
+}
+
+.fn-final-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fn-point,
+  .fn-demo-media {
+    transition: none;
+  }
+
+  .fn-point:hover,
+  .fn-demo-media:hover {
+    transform: none;
+  }
+}

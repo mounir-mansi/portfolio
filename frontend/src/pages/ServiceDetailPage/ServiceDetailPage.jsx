@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
 import useReveal from "../../utils/useReveal";
+import FonctionBody from "./FonctionBody";
 import usePageTitle from "../../utils/usePageTitle";
 import { collecterJsonLd, faqJsonLd } from "../../utils/ssrHead";
 import { vatArticle } from "../../data/legal";
@@ -70,6 +71,11 @@ function ServiceDetailContent({ service, lang }) {
   }, [faq, idScript]);
 
   if (!Array.isArray(steps) || !Array.isArray(points)) return null;
+
+  // Les fonctions sur mesure et les options du site ont leur propre mise en page : aperçu animé, offre, démo, étapes
+  if (service.groupe === "fonction" || service.groupe === "option") {
+    return <FonctionBody service={service} lang={lang} p={p} c={c} t={t} prices={Array.isArray(prices) ? prices : []} points={points} steps={steps} faq={faq} />;
+  }
 
   return (
     <Layout hideFooterCta>

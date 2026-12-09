@@ -1536,7 +1536,18 @@
       "cta_question": "Poser une question",
       "steps_eyebrow": "Étapes",
       "steps_title": "Comment ça se passe",
-      "all_services": "Plus de services"
+      "all_services": "Plus de services",
+      "fn_caption": "Exemple : ce que voit votre client",
+      "fn_caption_you": "Exemple : ce que vous voyez",
+      "fn_see_price": "Voir le prix",
+      "fn_offer_cta": "Demander ce devis",
+      "fn_demo_eyebrow": "Démonstration",
+      "fn_demo_title": "Voyez-le sur un vrai site",
+      "fn_demo_text": "{{name}} est un site de démonstration que j'ai construit avec cette fonction. Ouvrez-le et essayez vous-même, comme le ferait votre client.",
+      "fn_demo_cta": "Ouvrir la démo de {{name}}",
+      "fn_demo_alt": "Aperçu du site de démonstration {{name}}",
+      "fn_demo_hint": "Passez la souris pour lancer l'aperçu",
+      "fn_steps_title": "De votre demande à la mise en ligne"
     },
     "site3": {
       "meta_title": "Site internet 3 pages dès 490 €",
