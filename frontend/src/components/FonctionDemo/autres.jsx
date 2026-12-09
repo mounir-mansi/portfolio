@@ -15,6 +15,7 @@ const Etoiles = ({ n, taille }) => <span className={`fd-stars${taille ? " fd-sta
 
 export function Avis() {
   const [liste, setListe] = useState(AVIS);
+  const [vue, setVue] = useState("liste");
   const [filtre, setFiltre] = useState(0);
   const [note, setNote] = useState(5);
   const [nom, setNom] = useState("");
@@ -27,42 +28,48 @@ export function Avis() {
     e.preventDefault();
     if (nom.trim().length < 2 || texte.trim().length < 5) return;
     setListe((l) => [{ id: Date.now(), nom: nom.trim(), note, texte: texte.trim(), quand: "à l'instant" }, ...l]);
-    setNom(""); setTexte(""); setNote(5); setMerci(true);
+    setNom(""); setTexte(""); setNote(5); setFiltre(0); setMerci(true); setVue("liste");
   };
 
   return (
     <Frame marque="Chez Lucie" sous="Coiffure · Toulouse" accent="#b45309" note="Démo avec des avis d'exemple : sur votre site, ce sont vos vrais avis.">
-      <div className="fd-form">
-        <div className="fd-rating">
-          <b>{moyenne.toFixed(1).replace(".", ",")}</b>
-          <span><Etoiles n={moyenne} taille /><small>{liste.length} avis</small></span>
-          <ul aria-label="Répartition des notes">
-            {[5, 4, 3, 2, 1].map((n) => { const k = liste.filter((a) => a.note === n).length; return <li key={n}><small>{n}</small><i><u style={{ width: `${(k / liste.length) * 100}%` }} /></i></li>; })}
+      {vue === "liste" ? (
+        <div className="fd-form">
+          <div className="fd-rating">
+            <b>{moyenne.toFixed(1).replace(".", ",")}</b>
+            <span><Etoiles n={moyenne} taille /><small>{liste.length} avis</small></span>
+            <ul aria-label="Répartition des notes">
+              {[5, 4, 3, 2, 1].map((n) => { const k = liste.filter((a) => a.note === n).length; return <li key={n}><small>{n}</small><i><u style={{ width: `${(k / liste.length) * 100}%` }} /></i></li>; })}
+            </ul>
+          </div>
+          {merci && <p className="fd-thanks" role="status">✓ Merci ! Votre avis apparaît en haut de la liste.</p>}
+          <div className="fd-tabs" role="group" aria-label="Filtrer">
+            {[0, 5, 4, 3].map((n) => <button key={n} type="button" aria-pressed={filtre === n} className={filtre === n ? "is-on" : ""} onClick={() => setFiltre(n)}>{n === 0 ? "Tous" : `${n} ★`}</button>)}
+          </div>
+          <ul className="fd-reviews">
+            {montres.slice(0, 2).map((a) => (
+              <li key={a.id} className="fd-review">
+                <div><b>{a.nom}</b><small>{a.quand}</small></div>
+                <Etoiles n={a.note} />
+                <p>{a.texte}</p>
+              </li>
+            ))}
+            {montres.length === 0 && <li className="fd-review"><p>Aucun avis avec cette note.</p></li>}
           </ul>
+          <button type="button" className="fd-btn" onClick={() => { setMerci(false); setVue("formulaire"); }}>Laisser un avis</button>
         </div>
-        <div className="fd-tabs" role="group" aria-label="Filtrer">
-          {[0, 5, 4, 3].map((n) => <button key={n} type="button" aria-pressed={filtre === n} className={filtre === n ? "is-on" : ""} onClick={() => setFiltre(n)}>{n === 0 ? "Tous" : `${n} ★`}</button>)}
-        </div>
-        <ul className="fd-reviews">
-          {montres.slice(0, 4).map((a) => (
-            <li key={a.id} className="fd-review">
-              <div><b>{a.nom}</b><small>{a.quand}</small></div>
-              <Etoiles n={a.note} />
-              <p>{a.texte}</p>
-            </li>
-          ))}
-        </ul>
-        <form className="fd-leave" onSubmit={publier}>
-          <p className="fd-label">Laisser un avis</p>
+      ) : (
+        <form className="fd-form" onSubmit={publier}>
+          <button type="button" className="fd-link" onClick={() => setVue("liste")}>← Retour aux avis</button>
+          <p className="fd-label">Votre note</p>
           <div className="fd-rate" role="radiogroup" aria-label="Votre note">
             {[1, 2, 3, 4, 5].map((n) => <button key={n} type="button" role="radio" aria-checked={note === n} aria-label={`${n} étoile${n > 1 ? "s" : ""}`} className={n <= note ? "is-on" : ""} onClick={() => setNote(n)}>★</button>)}
           </div>
-          <Champ label="Votre prénom" id="avis-nom"><input id="avis-nom" value={nom} onChange={(e) => { setNom(e.target.value); setMerci(false); }} placeholder="Prénom" /></Champ>
-          <Champ label="Votre avis" id="avis-texte"><textarea id="avis-texte" rows={2} value={texte} onChange={(e) => { setTexte(e.target.value); setMerci(false); }} placeholder="Racontez votre expérience" /></Champ>
+          <Champ label="Votre prénom" id="avis-nom"><input id="avis-nom" value={nom} onChange={(e) => setNom(e.target.value)} placeholder="Prénom" /></Champ>
+          <Champ label="Votre avis" id="avis-texte"><textarea id="avis-texte" rows={3} value={texte} onChange={(e) => setTexte(e.target.value)} placeholder="Racontez votre expérience" /></Champ>
           <button type="submit" className="fd-btn" disabled={nom.trim().length < 2 || texte.trim().length < 5}>Publier mon avis</button>
-          {merci && <p className="fd-thanks" role="status">✓ Merci ! Votre avis apparaît en haut de la liste.</p>}
         </form>
-      </div>
+      )}
     </Frame>
   );
 }
