@@ -6,17 +6,23 @@ Responsable : Mounir Mansi, développeur web indépendant. Contact : contact@man
 
 ## Offres et prix de départ
 
-- Pack Vitrine, dès 490 € : une page claire avec plusieurs sections (présentation, horaires, adresse, bouton d'appel, formulaire de contact). Mis en ligne en 7 jours après validation de la maquette et réception des contenus.
-- Pack Vitrine +, dès 990 € : jusqu'à 5 pages, réservation ou prise de rendez-vous en ligne, paiement en ligne et espace d'administration pour modifier soi-même ses contenus. Mis en ligne en 2 semaines.
-- Maintenance, 49 € par mois : hébergement et nom de domaine offerts, mises à jour de sécurité et sauvegardes. Sans engagement, résiliable avec un préavis d'un mois.
+- Site 3 pages, dès 490 € (ou 49 € par mois pendant 24 mois) : Accueil, Contact et une page au choix (présentation, horaires, adresse, bouton d'appel, formulaire de contact). Mis en ligne en 7 jours après validation de la maquette et réception des contenus.
+- Site 5 pages et plus, dès 990 € (ou 69 € par mois pendant 24 mois) : cinq pages ou plus (150 € la page en plus), panel admin compris pour modifier soi-même ses textes et ses photos. Mis en ligne en 2 semaines. Réservation, commande ou paiement en ligne : fonctions sur mesure à ajouter.
+- Formule 24 mois : mensualités tout compris (hébergement et maintenance), prix total affiché, site à soi après la 24e mensualité, rachat possible, nom de domaine à son nom dès le premier jour.
+- Maintenance, 29 € par mois (1er mois offert) : hébergement et nom de domaine offerts, mises à jour de sécurité et sauvegardes, préavis d'un mois. Comprise dans la formule 24 mois.
 
 ## Pages principales
 
 - [Accueil](https://mandev.fr/fr) : présentation des offres, FAQ et demande de maquette gratuite
 - [Projets réalisés](https://mandev.fr/fr/projets) : sites et applications livrés
 - [À propos](https://mandev.fr/fr/a-propos) : parcours et méthode
-- [Services autour du site](https://mandev.fr/fr/services) : maintenance et hébergement (49, 89 ou 149 € par mois), refonte dès 590 €, mises à jour de contenu, emails professionnels, traduction, référencement local
-- [Maintenance de site internet](https://mandev.fr/fr/maintenance-site-internet) : trois niveaux dès 49 € par mois
+- [Offres et prix](https://mandev.fr/fr/offres) : simulateur du prix d'un site selon les pages choisies, au comptant ou en 24 mensualités
+- [Site internet 3 pages](https://mandev.fr/fr/site-3-pages) : dès 490 €
+- [Site internet 5 pages et plus](https://mandev.fr/fr/site-5-pages) : dès 990 €, panel admin compris
+- [Payer son site en 24 mensualités](https://mandev.fr/fr/formule-24-mois) : propriété, rachat et règles en cas d'arrêt
+- [Nom de domaine à votre nom](https://mandev.fr/fr/domaine-a-votre-nom) : enregistré au nom du client dès le premier jour
+- [Services autour du site](https://mandev.fr/fr/services) : maintenance et hébergement (29 € par mois), refonte dès 590 €, mises à jour de contenu, emails professionnels, référencement local
+- [Maintenance de site internet](https://mandev.fr/fr/maintenance-site-internet) : une seule offre à 29 € par mois, 1er mois offert
 - [Refonte de site internet](https://mandev.fr/fr/refonte-site-internet) : dès 590 €, avec redirections pour garder le référencement
 - [Référencement local](https://mandev.fr/fr/referencement-local) : mise en place 290 €, suivi facultatif 49 € par mois, aucun classement promis
 - [Fonctions sur mesure](https://mandev.fr/fr/fonctions-sur-mesure) : commande à retirer 190 €, avec paiement en ligne 490 €, réservation en ligne dès 290 €, affichage des avis avec espace de gestion dès 290 €, prise de rendez-vous dès 290 €, demande de devis dès 290 €, espace de gestion du site dès 290 €, fidélité, base clients et offres dès 490 €

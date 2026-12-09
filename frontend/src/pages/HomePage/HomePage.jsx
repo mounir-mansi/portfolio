@@ -197,6 +197,11 @@ export default function HomePage() {
           </aside>
           {lang === "fr" && (
             <p className="services-more">
+              <Link to="/fr/offres">{t("home.services_calc")} <span aria-hidden="true">→</span></Link>
+            </p>
+          )}
+          {lang === "fr" && (
+            <p className="services-more">
               <Link to="/fr/services">{t("home.services_more")} <span aria-hidden="true">→</span></Link>
             </p>
           )}

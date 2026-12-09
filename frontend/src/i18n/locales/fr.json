@@ -54,49 +54,51 @@
     "services_shop_title": "Vendre ou prendre des commandes en ligne",
     "services_shop_text": "Boutique en ligne, commande à retirer, paiement : j'ajoute ces fonctions à votre site, sur devis.",
     "services_shop_link": "Voir les fonctions sur mesure",
-    "services_more": "Maintenance, refonte, mises à jour, emails pro, traduction, référencement local : voir tous les services",
+    "services_more": "Maintenance, refonte, mises à jour, emails pro, référencement local : voir tous les services",
+    "services_calc": "Choisir mes pages et calculer mon prix",
     "services": [
       {
-        "tag": "Pack 01",
-        "name": "Vitrine",
+        "tag": "Offre 01",
+        "name": "Site 3 pages",
         "price_prefix": "À partir de",
         "price": "490 €",
-        "desc": "Un site clair et rapide qui présente votre activité et donne envie de vous contacter.",
+        "desc": "Un site clair et rapide qui présente votre activité et donne envie de vous contacter. Ou 49 € par mois pendant 24 mois.",
         "items": [
-          "Une page avec plusieurs sections",
+          "Accueil, Contact et une page de votre choix",
           "Design sur mesure",
           "Mentions légales",
           "Bouton d'appel et formulaire de contact",
           "Visible sur Google dans votre ville",
           "Lisible sur téléphone, tablette et ordinateur"
         ],
-        "note": "Hébergement : le serveur qui met votre site en ligne. Nom de domaine : votre adresse (ex. monsite.fr). Non inclus dans le pack, offerts avec la maintenance."
+        "note": "Hébergement : le serveur qui met votre site en ligne. Nom de domaine : votre adresse (ex. monsite.fr), enregistrée à votre nom. Non inclus au comptant, offerts avec la maintenance et compris dans la formule 24 mois."
       },
       {
-        "tag": "Pack 02",
-        "name": "Vitrine +",
+        "tag": "Offre 02",
+        "name": "Site 5 pages et plus",
         "price_prefix": "À partir de",
         "price": "990 €",
-        "desc": "Un site de plusieurs pages qui met en valeur votre savoir-faire.",
+        "desc": "Un site de plusieurs pages que vous modifiez vous-même. Ou 69 € par mois pendant 24 mois.",
         "items": [
-          "Tout le pack Vitrine",
-          "Jusqu'à 5 pages, maquette validée avant le développement",
-          "Un espace privé pour modifier vous-même vos textes et vos photos",
-          "Multilingue"
+          "Tout le site 3 pages",
+          "Cinq pages ou plus (150 € la page en plus)",
+          "Un panel admin pour modifier vous-même vos textes et vos photos",
+          "Maquette validée avant le développement"
         ],
-        "note": "Hébergement : le serveur qui met votre site en ligne. Nom de domaine : votre adresse (ex. monsite.fr). Non inclus dans le pack, offerts avec la maintenance."
+        "note": "Hébergement : le serveur qui met votre site en ligne. Nom de domaine : votre adresse (ex. monsite.fr), enregistrée à votre nom. Non inclus au comptant, offerts avec la maintenance et compris dans la formule 24 mois."
       },
       {
-        "tag": "Pack 03",
+        "tag": "Offre 03",
         "name": "Maintenance",
         "price_prefix": "",
-        "price": "49 € / mois",
+        "price": "29 € / mois",
         "desc": "Une option pour plus de sérénité et de sécurité : j'héberge votre site, je le protège et je le mets à jour. Vous gardez l'esprit libre.",
         "items": [
           "Hébergement sécurisé et nom de domaine offerts",
           "Sauvegardes et surveillance",
-          "Mises à jour régulières",
-          "Support réactif"
+          "Mises à jour de sécurité",
+          "Réponse sous 72 h",
+          "1er mois offert, comprise dans la formule 24 mois"
         ]
       }
     ],
@@ -264,11 +266,11 @@
       },
       {
         "q": "Combien coûte un site internet ?",
-        "a": "Le pack Vitrine démarre à 490 €. Le pack Vitrine + (réservation, paiement en ligne, espace d'administration, multilingue) démarre à 990 €. La maintenance, avec hébergement sécurisé, sauvegardes et mises à jour, est à 49 € par mois. Je vous donne le prix exact avant de commencer."
+        "a": "Le site 3 pages (Accueil, Contact et une page de votre choix) démarre à 490 €, le site 5 pages et plus à 990 €, panel admin compris. Vous pouvez aussi payer en 24 mensualités : 49 € par mois pour 3 pages, 69 € pour 5 pages, maintenance comprise. La maintenance seule coûte 29 € par mois, 1er mois offert. Je vous donne le prix exact avant de commencer."
       },
       {
         "q": "En combien de temps mon site est-il en ligne ?",
-        "a": "Une fois la maquette validée et vos contenus reçus (textes, photos, logo), un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        "a": "Une fois la maquette validée et vos contenus reçus (textes, photos, logo), un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
       },
       {
         "q": "Faut-il se rencontrer ?",
@@ -276,11 +278,11 @@
       },
       {
         "q": "Que comprend la maintenance ?",
-        "a": "Avec l'essor des IA, les attaques automatisées repèrent les failles de sécurité bien plus vite : un site qui n'est plus mis à jour devient vite une cible. La maintenance est une option pour garder l'esprit tranquille. Elle comprend les mises à jour de sécurité, les sauvegardes régulières, la surveillance du site et un support réactif en cas de problème. L'hébergement et le nom de domaine sont offerts avec tout contrat de maintenance. Le contrat est sans engagement et résiliable avec un préavis d'un mois."
+        "a": "Avec l'essor des IA, les attaques automatisées repèrent les failles de sécurité bien plus vite : un site qui n'est plus mis à jour devient vite une cible. La maintenance est une option pour garder l'esprit tranquille. Elle comprend les mises à jour de sécurité, les sauvegardes régulières, la surveillance du site et un support réactif en cas de problème. L'hébergement et le nom de domaine sont offerts avec tout contrat de maintenance. Elle coûte 29 € par mois, 1er mois offert, avec un préavis d'un mois ; elle est comprise dans la formule 24 mois."
       },
       {
         "q": "Le site m'appartient-il vraiment ?",
-        "a": "Oui. Une fois le paiement final reçu, le site et les textes sont à vous, et le nom de domaine est enregistré à votre nom. La maintenance est facultative. À tout moment, sur simple demande, je vous remets les fichiers de votre site, sans frais, pour que vous puissiez le faire héberger où vous voulez."
+        "a": "Oui. Au comptant, une fois le paiement final reçu, le site et les textes sont à vous. Dans la formule 24 mois, le site est à vous après la 24ᵉ mensualité. Dans les deux cas, le nom de domaine est enregistré à votre nom dès le premier jour. La maintenance est facultative. À tout moment, sur simple demande, je vous remets les fichiers de votre site, sans frais, pour que vous puissiez le faire héberger où vous voulez."
       }
     ]
   },
@@ -557,20 +559,20 @@
       "villes_title": "Nous travaillons aussi avec les commerces et artisans de",
       "offer": [
         {
-          "name": "Pack Vitrine, dès 490 €",
-          "text": "Une page claire avec plusieurs sections : votre présentation, vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix : votre présentation, vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
         },
         {
-          "name": "Pack Vitrine +, dès 990 €",
-          "text": "Jusqu'à 5 pages, avec la réservation de table, le paiement en ligne et un espace d'administration pour modifier vos contenus vous-même."
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Cinq pages ou plus, avec un panel admin pour modifier vos contenus vous-même. Réservation, commande ou paiement en ligne : fonctions sur mesure à ajouter."
         },
         {
-          "name": "Maintenance, 49 € par mois",
-          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité et les sauvegardes. Sans engagement, résiliable avec un préavis d'un mois."
+          "name": "Maintenance, 29 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité et les sauvegardes. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
         },
         {
           "name": "Délai",
-          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site Vitrine et 2 semaines pour un site Vitrine +."
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
         }
       ],
       "demo_link": "Voir le site de démonstration",
@@ -624,11 +626,11 @@
       "faq": [
         {
           "q": "Puis-je modifier ma carte et mes prix moi-même ?",
-          "a": "Oui, avec le pack Vitrine + : un espace d'administration vous permet de changer vos plats, vos prix, vos photos et vos horaires sans passer par moi."
+          "a": "Oui, avec un panel admin (compris dès 5 pages) : un espace d'administration vous permet de changer vos plats, vos prix, vos photos et vos horaires sans passer par moi."
         },
         {
           "q": "Mes clients peuvent-ils commander et payer en ligne ?",
-          "a": "Oui, avec le pack Vitrine + : la commande en ligne avec paiement par carte sécurisé. Vous voyez arriver les commandes dans votre espace d'administration."
+          "a": "Oui, avec la fonction sur mesure « commande en ligne » : paiement par carte sécurisé. Vous voyez arriver les commandes dans votre espace d'administration."
         },
         {
           "q": "Et si je n'ai pas de belles photos de mes pizzas ?",
@@ -636,7 +638,7 @@
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre pizzeria",
@@ -690,30 +692,30 @@
       "demo_note": "Site imaginé par ManDev pour un salon fictif : le vôtre portera votre nom, vos photos et vos tarifs.",
       "offer": [
         {
-          "name": "Pack Vitrine, dès 490 €",
-          "text": "Une page claire avec plusieurs sections : votre présentation, vos prestations, vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix : votre présentation, vos prestations, vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
         },
         {
-          "name": "Pack Vitrine +, dès 990 €",
-          "text": "Jusqu'à 5 pages, avec la prise de rendez-vous en ligne et un espace d'administration pour modifier vos prestations, vos photos et vos créneaux vous-même."
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Cinq pages ou plus, avec un panel admin pour modifier vos prestations, vos photos et vos contenus vous-même. La prise de rendez-vous en ligne est une fonction sur mesure à ajouter."
         },
         {
-          "name": "Maintenance, 49 € par mois",
-          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité et les sauvegardes. Sans engagement, résiliable avec un préavis d'un mois."
+          "name": "Maintenance, 29 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité et les sauvegardes. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
         },
         {
           "name": "Délai",
-          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site Vitrine et 2 semaines pour un site Vitrine +."
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
         }
       ],
       "faq": [
         {
           "q": "Mes clients peuvent-ils prendre rendez-vous en ligne ?",
-          "a": "Oui, avec le pack Vitrine + : vous ouvrez des créneaux et vos clients en choisissent un. Vous recevez la demande par mail et vous la retrouvez dans votre espace d'administration, où vous pouvez aussi l'annuler."
+          "a": "Oui, avec la prise de rendez-vous en ligne (fonction sur mesure) : vous ouvrez des créneaux et vos clients en choisissent un. Vous recevez la demande par mail et vous la retrouvez dans votre espace d'administration, où vous pouvez aussi l'annuler."
         },
         {
           "q": "Puis-je modifier mes tarifs et mes photos moi-même ?",
-          "a": "Oui, avec le pack Vitrine + : un espace d'administration vous permet de changer vos prestations, vos prix, vos photos et vos créneaux sans passer par moi."
+          "a": "Oui, avec un panel admin (compris dès 5 pages) : un espace d'administration vous permet de changer vos prestations, vos prix, vos photos et vos créneaux sans passer par moi."
         },
         {
           "q": "Et si je n'ai pas de belles photos de mes coupes ?",
@@ -721,7 +723,7 @@
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre salon",
@@ -777,11 +779,11 @@
       "faq": [
         {
           "q": "Puis-je changer mon menu du jour moi-même ?",
-          "a": "Oui, avec le pack Vitrine + : depuis votre espace d'administration, vous modifiez vos plats, vos prix, vos photos et vos horaires, sans passer par moi."
+          "a": "Oui, avec un panel admin (compris dès 5 pages) : depuis votre espace d'administration, vous modifiez vos plats, vos prix, vos photos et vos horaires, sans passer par moi."
         },
         {
           "q": "Mes clients peuvent-ils réserver en ligne ?",
-          "a": "Oui, avec le pack Vitrine + : ils choisissent un créneau et vous recevez la demande par mail. Si vous préférez rester au téléphone, le site met votre numéro d'appel en évidence."
+          "a": "Oui, avec la prise de rendez-vous en ligne (fonction sur mesure) : ils choisissent un créneau et vous recevez la demande par mail. Si vous préférez rester au téléphone, le site met votre numéro d'appel en évidence."
         },
         {
           "q": "J'ai déjà une page Facebook ou Instagram, est-ce suffisant ?",
@@ -793,7 +795,7 @@
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre restaurant",
@@ -824,7 +826,7 @@
         },
         {
           "name": "Commander et retirer en boutique",
-          "text": "Avec le pack Vitrine +, vos clients précommandent et retirent leur commande en boutique, pour que la file du samedi matin se vide plus vite."
+          "text": "Avec la fonction sur mesure « commande à retirer », vos clients précommandent et retirent leur commande en boutique, pour que la file du samedi matin se vide plus vite."
         },
         {
           "name": "Composition et allergènes",
@@ -849,15 +851,15 @@
       "faq": [
         {
           "q": "Puis-je modifier mes produits et mes photos moi-même ?",
-          "a": "Oui, avec le pack Vitrine + : depuis votre espace d'administration, vous changez vos produits, vos photos et vos horaires quand vous le souhaitez."
+          "a": "Oui, avec un panel admin (compris dès 5 pages) : depuis votre espace d'administration, vous changez vos produits, vos photos et vos horaires quand vous le souhaitez."
         },
         {
           "q": "Mes clients peuvent-ils commander un gâteau en ligne ?",
-          "a": "Oui. Un formulaire recueille la date, le nombre de parts et vos précisions, et vous répondez par mail ou par téléphone. Le paiement en ligne est possible avec le pack Vitrine +."
+          "a": "Oui. Un formulaire recueille la date, le nombre de parts et vos précisions, et vous répondez par mail ou par téléphone. Le paiement en ligne est possible avec une fonction sur mesure."
         },
         {
           "q": "Je n'ai pas le temps de mettre un site à jour, est-ce un problème ?",
-          "a": "Le site est pensé pour qu'une mise à jour prenne quelques minutes. L'essentiel (horaires, congés) ne change que quelques fois par an. La maintenance à 49 € par mois couvre l'hébergement, les mises à jour de sécurité et les sauvegardes."
+          "a": "Le site est pensé pour qu'une mise à jour prenne quelques minutes. L'essentiel (horaires, congés) ne change que quelques fois par an. La maintenance à 29 € par mois couvre l'hébergement, les mises à jour de sécurité et les sauvegardes."
         },
         {
           "q": "Comment marche la commande à retirer ?",
@@ -865,7 +867,7 @@
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre boulangerie",
@@ -921,7 +923,7 @@
       "faq": [
         {
           "q": "Puis-je ajouter mes nouveaux chantiers moi-même ?",
-          "a": "Oui, avec le pack Vitrine + : depuis votre espace d'administration, vous ajoutez vos photos et vos descriptions après chaque chantier, sans passer par moi."
+          "a": "Oui, avec un panel admin (compris dès 5 pages) : depuis votre espace d'administration, vous ajoutez vos photos et vos descriptions après chaque chantier, sans passer par moi."
         },
         {
           "q": "Comment arrivent les demandes de devis ?",
@@ -933,7 +935,7 @@
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         },
         {
           "q": "Que mettre sur le site d'un artisan du bâtiment ?",
@@ -1005,11 +1007,11 @@
       "faq": [
         {
           "q": "Les clients peuvent-ils prendre rendez-vous en ligne ?",
-          "a": "Oui, avec le pack Vitrine + : vous ouvrez des créneaux, vos clients en choisissent un et vous recevez la demande par mail. Vous pouvez l'annuler depuis votre espace d'administration."
+          "a": "Oui, avec la prise de rendez-vous en ligne (fonction sur mesure) : vous ouvrez des créneaux, vos clients en choisissent un et vous recevez la demande par mail. Vous pouvez l'annuler depuis votre espace d'administration."
         },
         {
           "q": "Puis-je modifier mes prestations et mes horaires moi-même ?",
-          "a": "Oui, avec le pack Vitrine + : depuis votre espace d'administration, vous changez vos prestations, vos horaires, vos photos et vos créneaux sans passer par moi."
+          "a": "Oui, avec un panel admin (compris dès 5 pages) : depuis votre espace d'administration, vous changez vos prestations, vos horaires, vos photos et vos créneaux sans passer par moi."
         },
         {
           "q": "Avez-vous un exemple de site pour un garage ?",
@@ -1017,7 +1019,7 @@
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre garage",
@@ -1041,7 +1043,7 @@
         },
         {
           "name": "Des prix annoncés",
-          "text": "Pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance à 49 € par mois. Les prix sont affichés avant tout échange."
+          "text": "Site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 29 € par mois. Les prix sont affichés avant tout échange."
         },
         {
           "name": "Un site pensé pour votre métier",
@@ -1053,7 +1055,7 @@
         },
         {
           "name": "Vous restez maître de votre site",
-          "text": "Avec le pack Vitrine +, vous modifiez vos contenus vous-même depuis un espace d'administration. L'hébergement et le nom de domaine sont inclus dans la maintenance."
+          "text": "Avec un panel admin (compris dès 5 pages), vous modifiez vos contenus vous-même depuis un espace d'administration. L'hébergement et le nom de domaine sont inclus dans la maintenance."
         },
         {
           "name": "La maquette d'abord",
@@ -1071,11 +1073,11 @@
           },
           {
             "h": "Combien prévoir pour un site vitrine",
-            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants toulousains pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance dès 49 € par mois, sans engagement. Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère."
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants toulousains pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 29 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère."
           },
           {
             "h": "Comment se passe le projet",
-            "p": "Nous échangeons d'abord par téléphone pour parler de votre activité et de vos clients. Je vous envoie ensuite, gratuitement et sous 48 h, la maquette de votre page d'accueil. Si elle vous convient, vous me transmettez vos textes et vos photos, ou je vous aide à les préparer. Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Je vous forme ensuite une heure en visioconférence pour modifier vos contenus vous-même."
+            "p": "Nous échangeons d'abord par téléphone pour parler de votre activité et de vos clients. Je vous envoie ensuite, gratuitement et sous 48 h, la maquette de votre page d'accueil. Si elle vous convient, vous me transmettez vos textes et vos photos, ou je vous aide à les préparer. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Je vous forme ensuite une heure en visioconférence pour modifier vos contenus vous-même."
           },
           {
             "h": "Ce que vous gardez",
@@ -1116,11 +1118,11 @@
         },
         {
           "q": "Combien coûte un site internet à Toulouse ?",
-          "a": "Le pack Vitrine démarre à 490 € et le pack Vitrine + à 990 €. La maintenance, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 49 € par mois, sans engagement, résiliable avec un préavis d'un mois."
+          "a": "Le site 3 pages démarre à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 29 € par mois, avec un préavis d'un mois."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         },
         {
           "q": "Un site vitrine suffit-il pour mon commerce à Toulouse ?",
@@ -1164,7 +1166,7 @@
         },
         {
           "name": "Des prix annoncés",
-          "text": "Pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance à 49 € par mois. Les prix sont affichés avant tout échange."
+          "text": "Site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 29 € par mois. Les prix sont affichés avant tout échange."
         },
         {
           "name": "Trouvé quand on cherche près de chez soi",
@@ -1172,7 +1174,7 @@
         },
         {
           "name": "Vous restez maître de votre site",
-          "text": "Avec le pack Vitrine +, vous modifiez vous-même vos horaires, vos prix et vos photos depuis un espace d'administration. L'hébergement et le nom de domaine sont inclus dans la maintenance."
+          "text": "Avec un panel admin (compris dès 5 pages), vous modifiez vous-même vos horaires, vos prix et vos photos depuis un espace d'administration. L'hébergement et le nom de domaine sont inclus dans la maintenance."
         },
         {
           "name": "La maquette d'abord",
@@ -1190,11 +1192,11 @@
           },
           {
             "h": "Combien prévoir pour un site vitrine",
-            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance dès 49 € par mois, sans engagement. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 29 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
           },
           {
             "h": "Comment se passe le projet",
-            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Muret si vous préférez qu'on se voie. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours, un site Vitrine + en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
+            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Muret si vous préférez qu'on se voie. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
           },
           {
             "h": "Ce que vous gardez",
@@ -1239,11 +1241,11 @@
         },
         {
           "q": "Combien coûte un site internet à Muret ?",
-          "a": "Le pack Vitrine démarre à 490 € et le pack Vitrine + à 990 €. La maintenance, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 49 € par mois, sans engagement, résiliable avec un préavis d'un mois."
+          "a": "Le site 3 pages démarre à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 29 € par mois, avec un préavis d'un mois."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         },
         {
           "q": "Un site vitrine suffit-il pour mon commerce ou mon entreprise à Muret ?",
@@ -1291,7 +1293,7 @@
         },
         {
           "name": "Des prix annoncés",
-          "text": "Pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance à 49 € par mois, affichés avant tout échange."
+          "text": "Site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 29 € par mois, affichés avant tout échange."
         },
         {
           "name": "Visible sur votre commune",
@@ -1299,7 +1301,7 @@
         },
         {
           "name": "La maquette d'abord, votre site en main",
-          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec le pack Vitrine + vous modifiez vos contenus vous-même depuis un espace d'administration."
+          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vos contenus vous-même depuis un espace d'administration."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -1328,11 +1330,11 @@
         },
         {
           "q": "Combien coûte un site internet à Colomiers ?",
-          "a": "Le pack Vitrine démarre à 490 € et le pack Vitrine + à 990 €. La maintenance, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 49 € par mois, sans engagement, résiliable avec un préavis d'un mois."
+          "a": "Le site 3 pages démarre à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 29 € par mois, avec un préavis d'un mois."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre site à Colomiers",
@@ -1364,7 +1366,7 @@
         },
         {
           "name": "Des prix annoncés",
-          "text": "Pack Vitrine dès 490 €, pack Vitrine + dès 990 €, maintenance à 49 € par mois, affichés avant tout échange."
+          "text": "Site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 29 € par mois, affichés avant tout échange."
         },
         {
           "name": "Visible quand on cherche à Blagnac",
@@ -1372,7 +1374,7 @@
         },
         {
           "name": "La maquette d'abord, votre site en main",
-          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec le pack Vitrine + vous mettez à jour vos contenus vous-même depuis un espace d'administration."
+          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous mettez à jour vos contenus vous-même depuis un espace d'administration."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -1401,11 +1403,11 @@
         },
         {
           "q": "Combien coûte un site internet à Blagnac ?",
-          "a": "Le pack Vitrine démarre à 490 € et le pack Vitrine + à 990 €. La maintenance, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 49 € par mois, sans engagement, résiliable avec un préavis d'un mois."
+          "a": "Le site 3 pages démarre à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité et les sauvegardes, coûte 29 € par mois, avec un préavis d'un mois."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site Vitrine est en ligne en 7 jours et un site Vitrine + en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
       "final_title": "Recevez la maquette de votre site à Blagnac",

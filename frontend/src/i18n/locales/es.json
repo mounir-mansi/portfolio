@@ -44,45 +44,46 @@
     "services": [
       {
         "tag": "Pack 01",
-        "name": "Escaparate",
+        "name": "Sitio de 3 páginas",
         "price_prefix": "Desde",
         "price": "490 €",
-        "desc": "Un sitio claro y rápido que presenta tu negocio y invita a contactarte.",
+        "desc": "Un sitio claro y rápido que presenta tu actividad y da ganas de contactarte. O 49 € al mes durante 24 meses.",
         "items": [
-          "Una página con varias secciones",
+          "Inicio, Contacto y una página a tu elección",
           "Diseño a medida",
-          "Aviso legal",
+          "Página de aviso legal",
           "Botón de llamada y formulario de contacto",
           "Visible en Google en tu ciudad",
-          "Fácil de leer en móvil, tablet y ordenador"
+          "Legible en móvil, tableta y ordenador"
         ],
-        "note": "Alojamiento: el servidor que pone su sitio en línea. Nombre de dominio: su dirección (p. ej. misitio.es). No incluidos en el pack, gratis con el mantenimiento."
+        "note": "Alojamiento: el servidor que pone tu sitio en línea. Nombre de dominio: tu dirección (p. ej. misitio.es), registrada a tu nombre. No incluido si pagas al contado, gratis con el mantenimiento e incluido en la fórmula de 24 meses."
       },
       {
         "tag": "Pack 02",
-        "name": "Escaparate +",
+        "name": "Sitio de 5 páginas o más",
         "price_prefix": "Desde",
         "price": "990 €",
-        "desc": "Un sitio de varias páginas que destaca tu oficio.",
+        "desc": "Un sitio de varias páginas que modificas tú mismo. O 69 € al mes durante 24 meses.",
         "items": [
-          "Todo el pack Escaparate",
-          "Hasta 5 páginas, maqueta aprobada antes del desarrollo",
-          "Un espacio privado para modificar tú mismo tus textos y fotos",
-          "Multilingüe"
+          "Todo el sitio de 3 páginas",
+          "Cinco páginas o más (150 € por página extra)",
+          "Un panel de administración para editar tú mismo textos y fotos",
+          "Maqueta aprobada antes del desarrollo"
         ],
-        "note": "Alojamiento: el servidor que pone su sitio en línea. Nombre de dominio: su dirección (p. ej. misitio.es). No incluidos en el pack, gratis con el mantenimiento."
+        "note": "Alojamiento: el servidor que pone tu sitio en línea. Nombre de dominio: tu dirección (p. ej. misitio.es), registrada a tu nombre. No incluido si pagas al contado, gratis con el mantenimiento e incluido en la fórmula de 24 meses."
       },
       {
         "tag": "Pack 03",
         "name": "Mantenimiento",
         "price_prefix": "",
-        "price": "49 € / mes",
+        "price": "29 € / mes",
         "desc": "Una opción para más tranquilidad y seguridad: alojo tu sitio, lo protejo y lo mantengo actualizado. Tú te centras en tu negocio.",
         "items": [
           "Alojamiento seguro y nombre de dominio incluidos",
-          "Copias y supervisión",
-          "Actualizaciones regulares",
-          "Soporte rápido"
+          "Copias de seguridad y supervisión",
+          "Actualizaciones de seguridad",
+          "Respuesta en 72 horas",
+          "Primer mes gratis, incluido en la fórmula de 24 meses"
         ]
       }
     ],
@@ -250,7 +251,7 @@
       },
       {
         "q": "¿Cuánto cuesta una web?",
-        "a": "El pack Escaparate empieza en 490 €. El pack Escaparate + (reservas, pago online, panel de administración, multilingüe) empieza en 990 €. El mantenimiento, con alojamiento seguro, copias y actualizaciones, cuesta 49 € al mes. Te doy el precio exacto antes de empezar."
+        "a": "El sitio de 3 páginas (Inicio, Contacto y una página a tu elección) empieza en 490 € y el de 5 páginas o más en 990 €, con panel de administración incluido. También puedes pagar en 24 cuotas mensuales: 49 € al mes por 3 páginas, 69 € por 5 páginas, mantenimiento incluido. El mantenimiento solo cuesta 29 € al mes, primer mes gratis. Te doy el precio exacto antes de empezar."
       },
       {
         "q": "¿En cuánto tiempo estará mi web en línea?",
@@ -262,11 +263,11 @@
       },
       {
         "q": "¿Qué incluye el mantenimiento?",
-        "a": "Con el auge de las IA, los ataques automatizados detectan los fallos de seguridad mucho más rápido: un sitio que ya no se actualiza se convierte pronto en un objetivo. El mantenimiento es una opción para estar tranquilo. Incluye las actualizaciones de seguridad, las copias de seguridad periódicas, la vigilancia del sitio y un soporte ágil en caso de problema. El alojamiento y el nombre de dominio son gratuitos con cualquier contrato de mantenimiento. El contrato es sin compromiso y se puede cancelar con un mes de preaviso."
+        "a": "Con el auge de las IA, los ataques automatizados detectan los fallos de seguridad mucho más rápido: un sitio que ya no se actualiza se convierte pronto en un objetivo. El mantenimiento es una opción para estar tranquilo. Incluye las actualizaciones de seguridad, las copias de seguridad periódicas, la vigilancia del sitio y un soporte ágil en caso de problema. El alojamiento y el nombre de dominio son gratuitos con cualquier contrato de mantenimiento. El contrato es sin compromiso y se puede cancelar con un mes de preaviso. Cuesta 29 € al mes, primer mes gratis, y está incluido en la fórmula de 24 meses."
       },
       {
         "q": "¿El sitio es realmente mío?",
-        "a": "Sí. Una vez recibido el pago final, el sitio y los textos son tuyos, y el nombre de dominio está registrado a tu nombre. El mantenimiento es opcional. En cualquier momento, con una simple solicitud, te entrego los archivos de tu sitio, sin coste, para que puedas alojarlo donde quieras."
+        "a": "Sí. Una vez recibido el pago final, el sitio y los textos son tuyos, y el nombre de dominio está registrado a tu nombre. El mantenimiento es opcional. En cualquier momento, con una simple solicitud, te entrego los archivos de tu sitio, sin coste, para que puedas alojarlo donde quieras. Con la fórmula de 24 meses, el sitio es tuyo tras la cuota 24; el nombre de dominio es tuyo desde el primer día."
       }
     ]
   },
