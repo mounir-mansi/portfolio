@@ -31,6 +31,7 @@
     "all_functions": "Toutes les fonctions sur mesure",
     "all_services": "Tous les services",
     "all_trades": "Sites par métier",
+    "custom_desc": "Réservation, commande à retirer, paiement par carte, emails automatiques, avis clients.",
     "aria_submenu": "Ouvrir le sous-menu"
   },
   "home": {
@@ -523,7 +524,8 @@
     "eyebrow": "Un projet en tête ?",
     "big": "Parlons-en",
     "zone": "Toulouse · partout en France, à distance",
-    "col_services": "Services",
+    "col_services": "Offres et services",
+    "all_offers": "Offres et prix",
     "all_services": "Tous les services",
     "col_metiers": "Sites par métier",
     "col_zones": "Autour de Toulouse",

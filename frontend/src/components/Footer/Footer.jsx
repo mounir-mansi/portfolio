@@ -48,6 +48,9 @@ export default function Footer({ hideCta = false }) {
               <h2 className="footer-title" id="footer-h-services">{t("footer.col_services")}</h2>
               <ul>
                 {lang === "fr" && (
+                  <li><Link to="/fr/offres">{t("footer.all_offers")}</Link></li>
+                )}
+                {lang === "fr" && (
                   <li><Link to="/fr/services">{t("footer.all_services")}</Link></li>
                 )}
                 {services.map((service) =>

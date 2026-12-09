@@ -13,7 +13,7 @@
   --accent-ink: #11140a;
   --accent-dim: rgba(212, 255, 58, 0.12);
   --accent-text: var(--accent);
-  --nav-bg: rgba(14, 13, 11, 0.78);
+  --nav-bg: #0e0d0b; /* opaque : le contenu ne doit pas se voir à travers la barre */
   --danger: #ff6b4a;
 
   /* Typographie */
@@ -207,7 +207,7 @@ p {
   --line-strong: #b9b3a2;
   --accent-text: #4f6600;
   --accent-dim: rgba(160, 200, 0, 0.18);
-  --nav-bg: rgba(244, 240, 230, 0.8);
+  --nav-bg: #f4f0e6;
   color-scheme: light;
 }
 

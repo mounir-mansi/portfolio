@@ -1,32 +1,10 @@
+/* Barre opaque : le contenu de la page ne doit jamais se voir à travers (couleur pleine --nav-bg, dans les deux thèmes) */
 .navbar {
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 50;
-  border-bottom: 1px solid transparent;
-  transition: background 0.3s, border-color 0.3s;
-}
-
-/* Le flou vit sur un pseudo-élément : un backdrop-filter sur le header en ferait le repère
-   des enfants position: fixed, et le menu mobile ne couvrirait plus que la hauteur de la navbar. */
-.navbar::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  opacity: 0;
-  pointer-events: none;
-  backdrop-filter: blur(14px) saturate(1.2);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
-  transition: opacity 0.3s;
-}
-
-.navbar--solid {
   background: var(--nav-bg);
-  border-bottom-color: var(--line);
-}
-
-.navbar--solid::before {
-  opacity: 1;
+  border-bottom: 1px solid var(--line);
 }
 
 .navbar-inner {
@@ -69,6 +47,7 @@
 }
 
 .nav-links a:not(.btn-cta),
+.nav-trigger,
 .btn-logout {
   font-size: var(--step--1);
   font-family: var(--font-mono);
@@ -83,11 +62,15 @@
 
 .nav-links a:not(.btn-cta):hover,
 .nav-links a.active,
+.nav-trigger:hover,
+.nav-trigger.active,
+.nav-item.is-open .nav-trigger,
 .btn-logout:hover {
   color: var(--fg);
 }
 
-.nav-links a.active {
+.nav-links a.active,
+.nav-trigger.active {
   box-shadow: 0 1px 0 var(--accent);
   padding-bottom: 2px;
 }
@@ -150,6 +133,146 @@
   transform: rotate(-90deg);
 }
 
+/* Menus déroulants « Offres » et « Mon métier » : le panneau s'étale sous la barre, sur toute la largeur */
+.nav-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.5rem 0;
+}
+
+.nav-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.nav-caret {
+  width: 0.45em;
+  height: 0.45em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translate(-12%, -12%);
+  transition: transform 0.3s var(--ease);
+}
+
+.nav-item.is-open .nav-caret {
+  transform: rotate(225deg) translate(-12%, -12%);
+}
+
+.nav-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity 0.25s, transform 0.35s var(--ease), visibility 0.25s;
+}
+
+.nav-item.is-open .nav-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.nav-panel-inner {
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding: 2rem var(--gutter) 1.75rem;
+}
+
+.nav-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 3rem;
+}
+
+.nav-col-title {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.nav-col-text {
+  margin: 0 0 0.9rem;
+  max-width: 32ch;
+  font-size: var(--step--1);
+  color: var(--fg-muted);
+}
+
+.nav-col ul,
+.nav-trades {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-trades {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem 3rem;
+}
+
+/* Liens du panneau : texte normal, pas les petites capitales de la barre */
+.nav-links .nav-panel a:not(.btn-cta) {
+  display: inline-block;
+  padding: 0.2rem 0;
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--fg);
+  transition: color 0.2s, transform 0.35s var(--ease);
+}
+
+.nav-links .nav-panel a:not(.btn-cta):hover,
+.nav-links .nav-panel a:not(.btn-cta):focus-visible {
+  color: var(--accent-text);
+  transform: translateX(4px);
+}
+
+.nav-links .nav-panel a.active {
+  box-shadow: none;
+  padding-bottom: 0.2rem;
+  color: var(--accent-text);
+}
+
+.nav-links .nav-panel a.nav-panel-all {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  display: block;
+  border-top: 1px solid var(--line);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-panel,
+  .nav-caret,
+  .nav-links .nav-panel a:not(.btn-cta) {
+    transition: none;
+  }
+
+  .nav-panel {
+    transform: none;
+  }
+
+  .nav-links .nav-panel a:not(.btn-cta):hover,
+  .nav-links .nav-panel a:not(.btn-cta):focus-visible {
+    transform: none;
+  }
+}
+
 @media (max-width: 860px) {
   .burger {
     display: block;
@@ -160,10 +283,11 @@
     inset: 0;
     z-index: 1;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: flex-start;
-    gap: 1.5rem;
+    gap: 1.25rem;
     padding: 6rem var(--gutter) 3rem;
+    overflow-y: auto;
     background: var(--bg);
     opacity: 0;
     visibility: hidden;
@@ -175,7 +299,8 @@
     visibility: visible;
   }
 
-  .nav-links a:not(.btn-cta) {
+  .nav-links a:not(.btn-cta),
+  .nav-trigger {
     font-family: var(--font-display);
     font-size: var(--step-3);
     text-transform: none;
@@ -186,6 +311,53 @@
   .btn-cta {
     font-size: var(--step-0);
     padding: 0.8em 1.6em;
+  }
+
+  /* Menus déroulants : un accordéon dans le menu plein écran */
+  .nav-item {
+    width: 100%;
+  }
+
+  .nav-trigger {
+    width: 100%;
+    justify-content: space-between;
+    min-height: 44px;
+  }
+
+  .nav-panel {
+    position: static;
+    display: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    transition: none;
+  }
+
+  .nav-item.is-open .nav-panel {
+    display: block;
+  }
+
+  .nav-panel-inner {
+    padding: 0.5rem 0 1rem 0.5rem;
+  }
+
+  .nav-cols {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .nav-trades {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nav-links .nav-panel a:not(.btn-cta) {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    font-size: var(--step-1);
   }
 }
 /* Numéro de téléphone cliquable à côté du bouton de devis (test visiteurs du 20/11 : beaucoup préfèrent appeler) */
@@ -204,6 +376,23 @@
 @media (min-width: 861px) and (max-width: 1279px) {
   .nav-phone-item {
     display: none;
+  }
+}
+
+/* Barre à cinq entrées : on resserre un peu sur les écrans moyens pour que tout tienne sur une ligne */
+@media (min-width: 861px) and (max-width: 1100px) {
+  .nav-links {
+    gap: 1.1rem;
+  }
+
+  .nav-links a:not(.btn-cta),
+  .nav-trigger {
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+  }
+
+  .btn-cta {
+    padding: 0.55em 1em;
   }
 }
 /* Sélecteur de langue : sur mobile il sort du menu plein écran et se place à gauche des deux traits */
