@@ -2,10 +2,12 @@
 // Chaque vidéo : le héros s'anime, une pause, puis défilement doux jusqu'en bas de l'accueil. Le bandeau « site fictif »
 // des démos est masqué (il reste visible pour les vrais visiteurs, seule la vidéo est nettoyée).
 //
-// Usage : node scripts/enregistrer-demos.mjs [--hero] [slug ...]      (sans slug : toutes les démos)
+// Usage : node scripts/enregistrer-demos.mjs [--hero] [--prechauffe] [slug ...]      (sans slug : toutes les démos)
 // Sortie : frontend/public/demos/<slug>.webm  +  <slug>.webp (affiche, image du héros)
 // Avec --hero : courte vidéo du seul héros (animations d'arrivée, sans défilement) <slug>-hero.webm, pour les cartes de projets.
 // Les affiches ne sont pas réécrites dans ce mode.
+// Avec --prechauffe : la page est d'abord chargée une première fois, jusqu'à l'arrivée des images du haut de page, puis l'enregistrement
+// porte sur un second chargement (images déjà en cache). Sans cela, une photo de héros qui arrive tard laisse un grand blanc au début de la vidéo.
 //
 // Playwright n'est pas une dépendance du portfolio : on réutilise celui d'un autre projet de la machine.
 // Autre emplacement : PLAYWRIGHT_DIR=<dossier contenant node_modules/playwright>.
@@ -22,7 +24,8 @@ const sortie = path.join(racine, "frontend", "public", "demos");
 const tmp = path.join(racine, "scripts", ".tmp-demos");
 
 const dossierPw = process.env.PLAYWRIGHT_DIR || path.join(homedir(), "Desktop", "il-subito", "frontend");
-const { chromium } = createRequire(path.join(dossierPw, "package.json"))("playwright");
+const exigerPw = createRequire(path.join(dossierPw, "package.json"));
+const { chromium } = (() => { try { return exigerPw("playwright"); } catch { return exigerPw("playwright-core"); } })();
 
 // Un site par démo (la page Toulouse réutilise la démo du barbier : pas de doublon)
 const DEMOS = [
@@ -77,7 +80,16 @@ async function defiler(page) {
   }, { pxParSeconde: PX_PAR_SECONDE, min: DUREE_MIN_MS, max: DUREE_MAX_MS });
 }
 
-async function enregistrer(browser, demo, hero) {
+// Attend que les images visibles dans le premier écran soient chargées (les images plus bas, chargées à la demande, sont ignorées)
+async function attendreImagesDuHaut(page) {
+  await page.waitForFunction(() => {
+    const visibles = [...document.images].filter((i) => { const r = i.getBoundingClientRect(); return r.top < window.innerHeight && r.bottom > 0 && r.width > 40; });
+    return visibles.every((i) => i.complete && i.naturalWidth > 0);
+  }, null, { timeout: 25000 }).catch(() => console.warn("  images du haut pas toutes chargées après 25 s"));
+  await page.waitForTimeout(1500);
+}
+
+async function enregistrer(browser, demo, hero, prechauffe) {
   const dossier = path.join(tmp, demo.slug);
   rmSync(dossier, { recursive: true, force: true });
   mkdirSync(dossier, { recursive: true });
@@ -86,12 +98,17 @@ async function enregistrer(browser, demo, hero) {
     viewport: VIEWPORT,
     deviceScaleFactor: 1,
     reducedMotion: "no-preference",
+    colorScheme: "light", // sans cela, un navigateur réglé en mode sombre enregistre le thème sombre des démos
     recordVideo: { dir: dossier, size: TAILLE_VIDEO },
   });
   await contexte.addInitScript(MASQUER_BANDEAU);
   const page = await contexte.newPage();
   const t0 = Date.now();
 
+  if (prechauffe) {
+    await page.goto(demo.url, { waitUntil: "load" });
+    await attendreImagesDuHaut(page);
+  }
   const departNav = (Date.now() - t0) / 1000;
   await page.goto(demo.url, { waitUntil: "load" });
   await page.evaluate(() => document.fonts?.ready);
@@ -106,7 +123,7 @@ async function enregistrer(browser, demo, hero) {
   await contexte.close(); // finalise le fichier vidéo
   const brut = readdirSync(dossier).find((f) => f.endsWith(".webm"));
   console.log(`  ${demo.slug} : ${hero ? "héros seul" : `page de ${total}px`}, héros à ${debutHero.toFixed(1)} s`);
-  return { dossier, brut: path.join(dossier, brut), debutHero };
+  return { dossier, brut: path.join(dossier, brut), debutHero, prechauffe };
 }
 
 // Coupe le chargement du début et recompresse avec le ffmpeg fourni par Playwright (version réduite : VP8 suffit)
@@ -173,7 +190,8 @@ function premierChangement(ffmpeg, brut, dossier) {
 
 function finaliser(demo, enr, ffmpeg, suffixe, hero) {
   const cible = path.join(sortie, `${demo.slug}${suffixe}.webm`);
-  const premier = premierChangement(ffmpeg, enr.brut, enr.dossier);
+  // Préchauffé : le premier chargement n'est pas à garder, on part du premier affichage du second chargement (mesuré dans enregistrer)
+  const premier = enr.prechauffe ? null : premierChangement(ffmpeg, enr.brut, enr.dossier);
   console.log(`  ${demo.slug} : premier changement d'écran à ${premier === null ? "?" : premier.toFixed(1) + " s"} (premier affichage mesuré : ${enr.debutHero.toFixed(1)} s)`);
   const debut = Math.max(0, (premier ?? enr.debutHero) - AVANT_CONTENU_S);
   const duree = hero ? ["-t", String(DUREE_HERO_S + AVANT_CONTENU_S)] : [];
@@ -187,17 +205,19 @@ function finaliser(demo, enr, ffmpeg, suffixe, hero) {
 
 mkdirSync(sortie, { recursive: true });
 const hero = process.argv.includes("--hero");
-const demandees = process.argv.slice(2).filter((a) => a !== "--hero");
+const prechauffe = process.argv.includes("--prechauffe");
+const demandees = process.argv.slice(2).filter((a) => a !== "--hero" && a !== "--prechauffe");
 const suffixe = hero ? "-hero" : "";
 const liste = demandees.length ? DEMOS.filter((d) => demandees.includes(d.slug)) : DEMOS;
-const ffmpeg = trouverFfmpeg();
+const ffmpeg = process.env.FFMPEG || trouverFfmpeg(); // FFMPEG=<chemin> : ffmpeg complet de la machine si celui de Playwright échoue
 if (!ffmpeg) console.warn("ffmpeg de Playwright introuvable : les vidéos garderont le temps de chargement au début.");
 
-const browser = await chromium.launch();
+// PW_CHANNEL=msedge : utilise Edge si le Chromium de Playwright n'est pas installé
+const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {});
 try {
   for (const demo of liste) {
     console.log(`Enregistrement ${demo.slug}…`);
-    const enr = await enregistrer(browser, demo, hero);
+    const enr = await enregistrer(browser, demo, hero, prechauffe);
     if (ffmpeg) finaliser(demo, enr, ffmpeg, suffixe, hero);
     else renameSync(enr.brut, path.join(sortie, `${demo.slug}${suffixe}.webm`));
     if (!hero) renameSync(path.join(enr.dossier, "affiche.png"), path.join(tmp, `${demo.slug}-affiche.png`));
