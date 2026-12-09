@@ -70,6 +70,7 @@ export default function HoverVideo({ poster, src, axis = "y", alt = "" }) {
       <img src={poster} alt={alt} loading="lazy" width="960" height="600" draggable="false" />
       {pret && (
         <video
+          key={src} /* une autre vidéo = un autre élément : sinon, d'une page à l'autre, la précédente reste chargée */
           ref={video}
           muted
           loop

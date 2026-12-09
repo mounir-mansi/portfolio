@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Layout from "../../components/Layout/Layout";
 import HoverVideo from "../../components/HoverVideo/HoverVideo";
-import FonctionMock from "../../components/FonctionMock/FonctionMock";
+import FonctionDemo from "../../components/FonctionDemo/FonctionDemo";
 import { vatArticle } from "../../data/legal";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF, CONTACT_WHATSAPP_HREF } from "../../utils/contactInfo";
 import "../MetierPage/MetierPage.css";
@@ -17,11 +17,8 @@ const DEMOS = {
   devis: { slug: "plombier", name: "Garonne Plomberie Chauffage", url: "https://plombier.mandev.fr" },
 };
 
-// Page d'une fonction sur mesure : un aperçu animé de la fonction, le prix et ce qu'il contient, la démo en vrai, les étapes et les questions.
+// Page d'une fonction sur mesure : une démo à essayer, le prix et ce qu'il contient, la démo en vrai, les étapes et les questions.
 // Les textes viennent de fr.json (service_pages.<clé>) ; la page parente (ServiceDetailPage) gère le titre, les données structurées et l'animation à l'arrivée.
-// Aperçus qui montrent ce que VOIT LE CLIENT du site (les autres montrent ce que voit le propriétaire)
-const VUE_CLIENT = new Set(["reservation", "rendezvous", "commande", "paiement", "avis", "devis", "fidelite"]);
-
 export default function FonctionBody({ service, lang, p, c, t, prices, points, steps, faq }) {
   const demo = DEMOS[service.key];
   return (
@@ -47,8 +44,8 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
           </div>
 
           <div className="fn-stage reveal" style={{ "--delay": "200ms" }}>
-            <FonctionMock kind={service.key} />
-            <p className="fn-caption">{c(VUE_CLIENT.has(service.key) ? "fn_caption" : "fn_caption_you")}</p>
+            <FonctionDemo kind={service.key} />
+            <p className="fn-caption">{c("fn_caption")}</p>
           </div>
         </div>
       </section>

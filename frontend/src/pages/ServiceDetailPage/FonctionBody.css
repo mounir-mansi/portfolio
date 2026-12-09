@@ -204,6 +204,19 @@
   transition: transform 0.5s var(--ease);
 }
 
+/* L'affiche porte width/height (960x600) : sans height:auto, elle serait écrasée quand la colonne est plus étroite */
+.fn-demo-media .hover-video {
+  aspect-ratio: 16 / 10;
+}
+
+.fn-demo-media .hover-video img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
 .fn-demo-media:hover,
 .fn-demo-media:focus-visible {
   transform: translateY(-4px);
