@@ -396,6 +396,28 @@
   box-shadow: inset 0 0 0 1px var(--fd-accent);
 }
 
+.fd-cards--one {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.fd-chosen {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--fd-line);
+  border-radius: 12px;
+  background: var(--fd-soft);
+}
+
+.fd-chosen span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
 .fd-tabs {
   display: flex;
   flex-wrap: wrap;

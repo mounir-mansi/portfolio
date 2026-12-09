@@ -96,6 +96,7 @@ const HEURES = ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "
 
 export function RendezVous() {
   const [jours] = useState(() => prochainsJours(6, true));
+  const [etape, setEtape] = useState(1);
   const [prestation, setPrestation] = useState(PRESTATIONS[0].id);
   const [jour, setJour] = useState(0);
   const [heure, setHeure] = useState(null);
@@ -107,16 +108,17 @@ export function RendezVous() {
 
   const j = jours[jour];
   const p = PRESTATIONS.find((x) => x.id === prestation);
-  const pris_ = (h) => pris.includes(`${cleJour(j)}-${h}`) || hasard(`rdv-${cleJour(j)}-${h}`) < 0.32;
-  const pret = heure && nom.trim().length > 1 && telValide(tel);
+  const indisponible = (h) => pris.includes(`${cleJour(j)}-${h}`) || hasard(`rdv-${cleJour(j)}-${h}`) < 0.32;
+  const pret = nom.trim().length > 1 && telValide(tel);
 
   const envoyer = (e) => {
     e.preventDefault();
-    if (!pret) return;
+    if (!heure || !pret) return;
     setPris((x) => [...x, `${cleJour(j)}-${heure}`]);
     setFini(true);
   };
-  const recommencer = () => { setFini(false); setHeure(null); setNom(""); setTel(""); setPlaque(""); };
+  // Retour à l'agenda : même prestation, le créneau qui vient d'être pris n'est plus proposé
+  const revenir = () => { setFini(false); setEtape(2); setHeure(null); setNom(""); setTel(""); setPlaque(""); };
 
   return (
     <Frame marque="Garage du Canal" sous="Entretien et réparation" accent="#0f766e">
@@ -126,44 +128,62 @@ export function RendezVous() {
           lignes={[["Prestation", p.nom], ["Quand", `${jourLong(j)}, ${heure}`], ["Durée prévue", `${p.duree} min`], ["Véhicule", plaque || "—"]]}
           texte="Le client reçoit une confirmation par email, vous recevez le rendez-vous, et ce créneau est bloqué : retournez à l'agenda pour le voir."
           action="Revenir à l'agenda"
-          onAction={recommencer}
+          onAction={revenir}
         />
       ) : (
         <form onSubmit={envoyer} className="fd-form">
-          <p className="fd-label">Prestation</p>
-          <div className="fd-cards">
-            {PRESTATIONS.map((x) => (
-              <button key={x.id} type="button" className={`fd-card${prestation === x.id ? " is-on" : ""}`} aria-pressed={prestation === x.id} onClick={() => setPrestation(x.id)}>
-                <strong>{x.nom}</strong><small>{x.duree} min · {x.prix}</small>
-              </button>
-            ))}
-          </div>
+          <ol className="fd-progress" aria-label="Étapes">
+            {["Prestation", "Créneau", "Vos infos"].map((t, i) => <li key={t} className={etape > i + 1 ? "is-done" : etape === i + 1 ? "is-on" : ""}><b>{i + 1}</b>{t}</li>)}
+          </ol>
 
-          <p className="fd-label">Jour</p>
-          <div className="fd-days" role="radiogroup" aria-label="Jour">
-            {jours.map((d, i) => (
-              <button key={cleJour(d)} type="button" role="radio" aria-checked={i === jour} className={`fd-day${i === jour ? " is-on" : ""}`} onClick={() => { setJour(i); setHeure(null); }}>
-                <small>{i === 0 ? "Auj." : jourCourt(d)}</small><b>{d.getDate()}</b>
-              </button>
-            ))}
-          </div>
+          {etape === 1 && (
+            <>
+              <p className="fd-label">Que souhaitez-vous faire ?</p>
+              <div className="fd-cards fd-cards--one">
+                {PRESTATIONS.map((x) => (
+                  <button key={x.id} type="button" className={`fd-card${prestation === x.id ? " is-on" : ""}`} aria-pressed={prestation === x.id} onClick={() => setPrestation(x.id)}>
+                    <strong>{x.nom}</strong><small>{x.duree} min · {x.prix}</small>
+                  </button>
+                ))}
+              </div>
+              <button type="button" className="fd-btn" onClick={() => setEtape(2)}>Choisir un créneau</button>
+            </>
+          )}
 
-          <p className="fd-label">Créneau</p>
-          <div className="fd-slots fd-slots--agenda">
-            {HEURES.map((h) => (
-              <button key={h} type="button" disabled={pris_(h)} className={`fd-slot${heure === h ? " is-on" : ""}`} onClick={() => setHeure(h)}>
-                {h}{pris_(h) && <small>Pris</small>}
-              </button>
-            ))}
-          </div>
+          {etape === 2 && (
+            <>
+              <p className="fd-chosen"><span><strong>{p.nom}</strong><small>{p.duree} min · {p.prix}</small></span><button type="button" className="fd-link" onClick={() => setEtape(1)}>Modifier</button></p>
+              <p className="fd-label">Jour</p>
+              <div className="fd-days" role="radiogroup" aria-label="Jour">
+                {jours.map((d, i) => (
+                  <button key={cleJour(d)} type="button" role="radio" aria-checked={i === jour} className={`fd-day${i === jour ? " is-on" : ""}`} onClick={() => { setJour(i); setHeure(null); }}>
+                    <small>{i === 0 ? "Auj." : jourCourt(d)}</small><b>{d.getDate()}</b>
+                  </button>
+                ))}
+              </div>
+              <p className="fd-label">Créneau</p>
+              <div className="fd-slots fd-slots--agenda">
+                {HEURES.map((h) => (
+                  <button key={h} type="button" disabled={indisponible(h)} className={`fd-slot${heure === h ? " is-on" : ""}`} onClick={() => setHeure(h)}>
+                    {h}{indisponible(h) && <small>Pris</small>}
+                  </button>
+                ))}
+              </div>
+              <button type="button" className="fd-btn" disabled={!heure} onClick={() => setEtape(3)}>{heure ? `Continuer · ${heure}` : "Choisissez un créneau"}</button>
+            </>
+          )}
 
-          <div className="fd-split">
-            <Champ label="Nom" id="rdv-nom"><input id="rdv-nom" value={nom} onChange={(e) => setNom(e.target.value)} autoComplete="name" placeholder="Votre nom" /></Champ>
-            <Champ label="Téléphone" id="rdv-tel"><input id="rdv-tel" type="tel" value={tel} onChange={(e) => setTel(e.target.value)} autoComplete="tel" inputMode="tel" placeholder="06 12 34 56 78" /></Champ>
-          </div>
-          <Champ label="Immatriculation (facultatif)" id="rdv-plaque"><input id="rdv-plaque" value={plaque} onChange={(e) => setPlaque(e.target.value.toUpperCase())} placeholder="AB-123-CD" maxLength={9} /></Champ>
-
-          <button type="submit" className="fd-btn" disabled={!pret}>{heure ? `Confirmer le rendez-vous de ${heure}` : "Choisissez un créneau"}</button>
+          {etape === 3 && (
+            <>
+              <p className="fd-chosen"><span><strong>{p.nom}</strong><small>{jourLong(j)}, {heure}</small></span><button type="button" className="fd-link" onClick={() => setEtape(2)}>Modifier</button></p>
+              <div className="fd-split">
+                <Champ label="Nom" id="rdv-nom"><input id="rdv-nom" value={nom} onChange={(e) => setNom(e.target.value)} autoComplete="name" placeholder="Votre nom" /></Champ>
+                <Champ label="Téléphone" id="rdv-tel"><input id="rdv-tel" type="tel" value={tel} onChange={(e) => setTel(e.target.value)} autoComplete="tel" inputMode="tel" placeholder="06 12 34 56 78" /></Champ>
+              </div>
+              <Champ label="Immatriculation (facultatif)" id="rdv-plaque"><input id="rdv-plaque" value={plaque} onChange={(e) => setPlaque(e.target.value.toUpperCase())} placeholder="AB-123-CD" maxLength={9} /></Champ>
+              <button type="submit" className="fd-btn" disabled={!pret}>Confirmer le rendez-vous</button>
+            </>
+          )}
         </form>
       )}
     </Frame>
