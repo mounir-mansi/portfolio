@@ -490,6 +490,92 @@
   border: 1px solid var(--fd-line);
 }
 
+/* Fidélité : choix entre la vue du client et celle du commerçant */
+.fd-duo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+}
+
+.fd-roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 29rem;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0.25rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-raised);
+}
+
+.fd-roles button {
+  padding: 0.55rem 0.8rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--fg-muted);
+  font: inherit;
+  font-size: var(--step--1);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s;
+}
+
+.fd-roles button.is-on {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.fd-roles button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Vue commerçant : un espace de gestion, sombre et sobre, bien distinct de l'application du client */
+.fd--pro .fd-head {
+  background: #0f172a;
+  border-bottom-color: #0f172a;
+}
+
+.fd--pro .fd-brand strong {
+  color: #fff;
+}
+
+.fd--pro .fd-brand small {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.fd--pro .fd-logo {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.fd--pro .fd-btn {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #fff;
+}
+
+.fd--pro .fd-seg button.is-on {
+  background: #0f172a;
+  color: #fff;
+}
+
+.fd--pro .fd-stats b {
+  color: #0f172a;
+}
+
+.fd--pro :focus-visible {
+  outline-color: #0f172a;
+}
+
+/* Les deux vues ont la même largeur que le sélecteur au-dessus */
+.fd-duo .fd {
+  max-width: 29rem;
+}
+
 /* Connexion avec Google */
 .fd-google {
   display: flex;

@@ -1,7 +1,7 @@
 // Briques communes des démos interactives : cadre clair façon « outil vendu au client », confirmation, champs.
-export function Frame({ marque, sous, accent = "#c2410c", encre = "#fff", initiale, children, note = "Démo : essayez, rien n'est envoyé ni enregistré." }) {
+export function Frame({ marque, sous, accent = "#c2410c", encre = "#fff", initiale, children, variante, note = "Démo : essayez, rien n'est envoyé ni enregistré." }) {
   return (
-    <div className="fd" style={{ "--fd-accent": accent, "--fd-ink": encre }}>
+    <div className={`fd${variante ? ` fd--${variante}` : ""}`} style={{ "--fd-accent": accent, "--fd-ink": encre }}>
       <header className="fd-head">
         <span className="fd-logo" aria-hidden="true">{initiale || marque[0]}</span>
         <span className="fd-brand"><strong>{marque}</strong><small>{sous}</small></span>

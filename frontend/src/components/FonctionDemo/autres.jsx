@@ -158,6 +158,7 @@ export function Devis() {
 
 // Carte de fidélité : le client scanne un QR code en caisse, un tampon s'ajoute ; à dix, une récompense.
 export function Fidelite() {
+  const [role, setRole] = useState("client");
   const [vue, setVue] = useState("carte");
   const [tampons, setTampons] = useState(6);
   const [objectif, setObjectif] = useState(10);
@@ -178,42 +179,49 @@ export function Fidelite() {
   };
 
   return (
-    <Frame marque="Chez Lucie" sous="Café · Toulouse" accent="#7c3aed" note="Démo : la carte vit dans le téléphone du client, rien n'est enregistré ici.">
-      <div className="fd-form">
-        <div className="fd-seg" role="tablist" aria-label="Sections">
-          {[["carte", "Ma carte"], ["offres", "Mes offres"], ["gestion", "Gestion"]].map(([id, nom]) => (
-            <button key={id} type="button" role="tab" aria-selected={vue === id} className={vue === id ? "is-on" : ""} onClick={() => setVue(id)}>{nom}</button>
-          ))}
-        </div>
+    <div className="fd-duo">
+      <div className="fd-roles" role="group" aria-label="Point de vue">
+        <button type="button" aria-pressed={role === "client"} className={role === "client" ? "is-on" : ""} onClick={() => setRole("client")}>Vue client</button>
+        <button type="button" aria-pressed={role === "pro"} className={role === "pro" ? "is-on" : ""} onClick={() => setRole("pro")}>Vue commerçant</button>
+      </div>
 
-        {vue === "carte" && (
-          <>
-            <div className={`fd-loyalty${gagne ? " is-won" : ""}`}>
-              <div className="fd-loyalty-top"><strong>Carte de fidélité</strong><small>{objectif} tampons : {cadeau.toLowerCase()}</small></div>
-              <div className="fd-stamps">
-                {Array.from({ length: objectif }, (_, i) => <span key={i} className={`fd-stamp${i < tampons ? " is-on" : ""}`}>{i < tampons ? "✓" : i + 1}</span>)}
-              </div>
-              <p>{gagne ? `Bravo ! ${cadeau}.` : `Plus que ${restant} tampon${restant > 1 ? "s" : ""} avant : ${cadeau.toLowerCase()}.`}</p>
+      {role === "client" ? (
+        <Frame marque="Chez Lucie" sous="Café · Toulouse" accent="#7c3aed" variante="client" note="Ce que voit votre client : sa carte vit dans son téléphone. Rien n'est enregistré ici.">
+          <div className="fd-form">
+            <div className="fd-seg" role="tablist" aria-label="Sections">
+              {[["carte", "Ma carte"], ["offres", "Mes offres"]].map(([id, nom]) => (
+                <button key={id} type="button" role="tab" aria-selected={vue === id} className={vue === id ? "is-on" : ""} onClick={() => setVue(id)}>{nom}</button>
+              ))}
             </div>
-            {gagne
-              ? <button type="button" className="fd-btn" onClick={utiliser}>Utiliser ma récompense</button>
-              : <button type="button" className="fd-btn" onClick={ajouter}>Scanner le QR code en caisse</button>}
-          </>
-        )}
 
-        {vue === "offres" && (
-          <>
-            <ul className="fd-offers">
-              {envoye && <li className="is-new"><span><strong>{envoye.message}</strong><small>Reçu par {envoye.canal} à l'instant</small></span><i>Nouveau</i></li>}
-              <li><span><strong>−10 % ce week-end</strong><small>Sur toutes les boissons chaudes</small></span><i>Sam.–dim.</i></li>
-              <li><span><strong>Un gâteau offert</strong><small>Pour votre anniversaire</small></span><i>Sur demande</i></li>
-            </ul>
-            <label className="fd-switch"><input type="checkbox" checked={whatsapp} onChange={(e) => setWhatsapp(e.target.checked)} /><span aria-hidden="true" /> Recevoir les offres par WhatsApp</label>
-          </>
-        )}
-
-        {vue === "gestion" && (
-          <>
+            {vue === "carte" ? (
+              <>
+                <div className={`fd-loyalty${gagne ? " is-won" : ""}`}>
+                  <div className="fd-loyalty-top"><strong>Carte de fidélité</strong><small>{objectif} tampons : {cadeau.toLowerCase()}</small></div>
+                  <div className="fd-stamps">
+                    {Array.from({ length: objectif }, (_, i) => <span key={i} className={`fd-stamp${i < tampons ? " is-on" : ""}`}>{i < tampons ? "✓" : i + 1}</span>)}
+                  </div>
+                  <p>{gagne ? `Bravo ! ${cadeau}.` : `Plus que ${restant} tampon${restant > 1 ? "s" : ""} avant : ${cadeau.toLowerCase()}.`}</p>
+                </div>
+                {gagne
+                  ? <button type="button" className="fd-btn" onClick={utiliser}>Utiliser ma récompense</button>
+                  : <button type="button" className="fd-btn" onClick={ajouter}>Scanner le QR code en caisse</button>}
+              </>
+            ) : (
+              <>
+                <ul className="fd-offers">
+                  {envoye && <li className="is-new"><span><strong>{envoye.message}</strong><small>Reçu par {envoye.canal} à l'instant</small></span><i>Nouveau</i></li>}
+                  <li><span><strong>−10 % ce week-end</strong><small>Sur toutes les boissons chaudes</small></span><i>Sam.–dim.</i></li>
+                  <li><span><strong>Un gâteau offert</strong><small>Pour votre anniversaire</small></span><i>Sur demande</i></li>
+                </ul>
+                <label className="fd-switch"><input type="checkbox" checked={whatsapp} onChange={(e) => setWhatsapp(e.target.checked)} /><span aria-hidden="true" /> Recevoir les offres par WhatsApp</label>
+              </>
+            )}
+          </div>
+        </Frame>
+      ) : (
+        <Frame marque="Espace commerçant" sous="Chez Lucie · Fidélité et offres" initiale="⚙" accent="#0f172a" variante="pro" note="Ce que vous voyez, vous seul : le client n'y a pas accès. Les réglages se retrouvent sur sa carte.">
+          <div className="fd-form">
             <ul className="fd-stats" aria-label="Statistiques">
               <li><b>128</b><small>cartes actives</small></li>
               <li><b>342</b><small>visites ce mois</small></li>
@@ -231,11 +239,11 @@ export function Fidelite() {
               </div>
               <Champ label="Message" id="fid-msg"><input id="fid-msg" value={message} onChange={(e) => { setMessage(e.target.value); setEnvoye(null); }} maxLength={70} /></Champ>
               <button type="submit" className="fd-btn" disabled={message.trim().length < 5}>Envoyer à 128 clients</button>
-              {envoye && <p className="fd-thanks" role="status">✓ Campagne envoyée par {envoye.canal}. Elle apparaît dans « Mes offres ».</p>}
+              {envoye && <p className="fd-thanks" role="status">✓ Campagne envoyée par {envoye.canal}. Vos clients la voient dans « Mes offres ».</p>}
             </form>
-          </>
-        )}
-      </div>
-    </Frame>
+          </div>
+        </Frame>
+      )}
+    </div>
   );
 }
