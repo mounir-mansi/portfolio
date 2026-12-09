@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Frame, Succes, Champ } from "./ui";
+import { Frame, Succes, Champ, Pas } from "./ui";
 import { telValide } from "./outils";
 
 // Affichage des avis : note moyenne, répartition, avis ; le visiteur peut aussi en laisser un. Avis d'exemple, pour la démonstration.
@@ -160,46 +160,79 @@ export function Devis() {
 export function Fidelite() {
   const [vue, setVue] = useState("carte");
   const [tampons, setTampons] = useState(6);
-  const [recompense, setRecompense] = useState(false);
+  const [objectif, setObjectif] = useState(10);
+  const [cadeau, setCadeau] = useState("Café offert");
   const [whatsapp, setWhatsapp] = useState(true);
+  const [canal, setCanal] = useState("WhatsApp");
+  const [message, setMessage] = useState("−10 % ce week-end sur les boissons chaudes");
+  const [envoye, setEnvoye] = useState(null);
 
-  const ajouter = () => {
-    if (recompense) return;
-    const n = tampons + 1;
-    setTampons(n);
-    if (n >= 10) setRecompense(true);
+  const gagne = tampons >= objectif;
+  const restant = objectif - tampons;
+  const ajouter = () => { if (!gagne) setTampons((t) => t + 1); };
+  const utiliser = () => setTampons(0);
+  const envoyer = (e) => {
+    e.preventDefault();
+    if (message.trim().length < 5) return;
+    setEnvoye({ canal, message: message.trim() });
   };
-  const utiliser = () => { setTampons(0); setRecompense(false); };
 
   return (
     <Frame marque="Chez Lucie" sous="Café · Toulouse" accent="#7c3aed" note="Démo : la carte vit dans le téléphone du client, rien n'est enregistré ici.">
       <div className="fd-form">
         <div className="fd-seg" role="tablist" aria-label="Sections">
-          <button type="button" role="tab" aria-selected={vue === "carte"} className={vue === "carte" ? "is-on" : ""} onClick={() => setVue("carte")}>Ma carte</button>
-          <button type="button" role="tab" aria-selected={vue === "offres"} className={vue === "offres" ? "is-on" : ""} onClick={() => setVue("offres")}>Mes offres</button>
+          {[["carte", "Ma carte"], ["offres", "Mes offres"], ["gestion", "Gestion"]].map(([id, nom]) => (
+            <button key={id} type="button" role="tab" aria-selected={vue === id} className={vue === id ? "is-on" : ""} onClick={() => setVue(id)}>{nom}</button>
+          ))}
         </div>
 
-        {vue === "carte" ? (
+        {vue === "carte" && (
           <>
-            <div className={`fd-loyalty${recompense ? " is-won" : ""}`}>
-              <div className="fd-loyalty-top"><strong>Carte de fidélité</strong><small>10 cafés, le 11ᵉ offert</small></div>
+            <div className={`fd-loyalty${gagne ? " is-won" : ""}`}>
+              <div className="fd-loyalty-top"><strong>Carte de fidélité</strong><small>{objectif} tampons : {cadeau.toLowerCase()}</small></div>
               <div className="fd-stamps">
-                {Array.from({ length: 10 }, (_, i) => <span key={i} className={`fd-stamp${i < tampons ? " is-on" : ""}`}>{i < tampons ? "✓" : i + 1}</span>)}
+                {Array.from({ length: objectif }, (_, i) => <span key={i} className={`fd-stamp${i < tampons ? " is-on" : ""}`}>{i < tampons ? "✓" : i + 1}</span>)}
               </div>
-              <p>{recompense ? "Bravo ! Votre café est offert." : `Plus que ${10 - tampons} tampon${10 - tampons > 1 ? "s" : ""} avant votre café offert.`}</p>
+              <p>{gagne ? `Bravo ! ${cadeau}.` : `Plus que ${restant} tampon${restant > 1 ? "s" : ""} avant : ${cadeau.toLowerCase()}.`}</p>
             </div>
-            {recompense
+            {gagne
               ? <button type="button" className="fd-btn" onClick={utiliser}>Utiliser ma récompense</button>
               : <button type="button" className="fd-btn" onClick={ajouter}>Scanner le QR code en caisse</button>}
           </>
-        ) : (
+        )}
+
+        {vue === "offres" && (
           <>
             <ul className="fd-offers">
+              {envoye && <li className="is-new"><span><strong>{envoye.message}</strong><small>Reçu par {envoye.canal} à l'instant</small></span><i>Nouveau</i></li>}
               <li><span><strong>−10 % ce week-end</strong><small>Sur toutes les boissons chaudes</small></span><i>Sam.–dim.</i></li>
               <li><span><strong>Un gâteau offert</strong><small>Pour votre anniversaire</small></span><i>Sur demande</i></li>
-              <li><span><strong>Happy hour</strong><small>Un café acheté, un café offert</small></span><i>16 h – 17 h</i></li>
             </ul>
             <label className="fd-switch"><input type="checkbox" checked={whatsapp} onChange={(e) => setWhatsapp(e.target.checked)} /><span aria-hidden="true" /> Recevoir les offres par WhatsApp</label>
+          </>
+        )}
+
+        {vue === "gestion" && (
+          <>
+            <ul className="fd-stats" aria-label="Statistiques">
+              <li><b>128</b><small>cartes actives</small></li>
+              <li><b>342</b><small>visites ce mois</small></li>
+              <li><b>14</b><small>récompenses</small></li>
+            </ul>
+            <p className="fd-label">Votre programme</p>
+            <div className="fd-split">
+              <div><small>Tampons pour une récompense</small><Pas valeur={objectif} min={5} max={15} onChange={(n) => setObjectif(n)} label="tampons" /></div>
+              <Champ label="Récompense" id="fid-cadeau"><input id="fid-cadeau" value={cadeau} onChange={(e) => setCadeau(e.target.value)} maxLength={26} /></Champ>
+            </div>
+            <form className="fd-form" onSubmit={envoyer}>
+              <p className="fd-label">Nouvelle campagne</p>
+              <div className="fd-seg" role="radiogroup" aria-label="Canal">
+                {["WhatsApp", "Email"].map((c) => <button key={c} type="button" role="radio" aria-checked={canal === c} className={canal === c ? "is-on" : ""} onClick={() => { setCanal(c); setEnvoye(null); }}>{c}</button>)}
+              </div>
+              <Champ label="Message" id="fid-msg"><input id="fid-msg" value={message} onChange={(e) => { setMessage(e.target.value); setEnvoye(null); }} maxLength={70} /></Champ>
+              <button type="submit" className="fd-btn" disabled={message.trim().length < 5}>Envoyer à 128 clients</button>
+              {envoye && <p className="fd-thanks" role="status">✓ Campagne envoyée par {envoye.canal}. Elle apparaît dans « Mes offres ».</p>}
+            </form>
           </>
         )}
       </div>

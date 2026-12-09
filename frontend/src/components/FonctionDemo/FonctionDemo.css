@@ -947,6 +947,39 @@ button.fd-google:hover {
   font-weight: 700;
 }
 
+.fd-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fd-stats li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.6rem 0.3rem;
+  border: 1px solid var(--fd-line);
+  border-radius: 12px;
+  background: var(--fd-soft);
+  text-align: center;
+}
+
+.fd-stats b {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.1;
+  color: var(--fd-accent);
+}
+
+.fd-offers li.is-new {
+  border-color: var(--fd-accent);
+  background: color-mix(in srgb, var(--fd-accent) 8%, #fff);
+  animation: fd-monte 0.4s var(--ease) both;
+}
+
 .fd-offers li {
   display: flex;
   justify-content: space-between;
