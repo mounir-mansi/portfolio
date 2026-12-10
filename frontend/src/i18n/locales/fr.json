@@ -2286,7 +2286,9 @@
         },
         {
           "name": "Paiement au retrait",
-          "text": "Pas de paiement en ligne dans cette version : le client paie en boutique. Pour le paiement par carte, voir la version à 490 €."
+          "text": "Pas de paiement en ligne dans cette version : le client paie en boutique. Pour le paiement par carte, voir la version à 490 €.",
+          "link": "commande-avec-paiement-en-ligne",
+          "link_label": "Voir la commande avec paiement"
         }
       ],
       "faq": [

@@ -136,6 +136,11 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
               <li key={point.name} className="fn-point reveal" style={{ "--delay": `${i * 70}ms` }}>
                 <h3>{point.name}</h3>
                 <p>{point.text}</p>
+                {point.link && (
+                  <Link to={`/${lang}/${point.link}`} className="svc-more">
+                    {point.link_label} <span aria-hidden="true">↗</span>
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
