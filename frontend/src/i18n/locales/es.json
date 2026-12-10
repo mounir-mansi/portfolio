@@ -15,6 +15,7 @@
     "aria_lang_group": "Elegir idioma",
     "theme_aria": "Tema",
     "theme_dark": "Oscuro",
+    "theme_encre": "Claro · Tinta y lima",
     "theme_foret": "Claro · Bosque",
     "theme_ardoise": "Claro · Pizarra",
     "aria_lang": "Idioma: {{code}}",

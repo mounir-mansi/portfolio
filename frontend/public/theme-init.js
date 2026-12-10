@@ -2,7 +2,7 @@
 // Chargé en tête de page, même origine : aucune règle de sécurité à assouplir.
 (function () {
   try {
-    var valides = { dark: "dark", foret: "foret", ardoise: "ardoise", light: "foret" };
+    var valides = { dark: "dark", foret: "foret", ardoise: "ardoise", encre: "encre", light: "foret" };
     var demande = new URLSearchParams(window.location.search).get("theme");
     var choix = valides[demande] || valides[window.localStorage.getItem("mandev-theme")];
     if (choix && choix !== "dark") document.documentElement.setAttribute("data-theme", choix);

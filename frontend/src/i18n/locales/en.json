@@ -15,6 +15,7 @@
     "aria_lang_group": "Choose language",
     "theme_aria": "Theme",
     "theme_dark": "Dark",
+    "theme_encre": "Light · Ink & lime",
     "theme_foret": "Light · Forest",
     "theme_ardoise": "Light · Slate",
     "aria_lang": "Language: {{code}}",

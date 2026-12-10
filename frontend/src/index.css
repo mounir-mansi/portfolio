@@ -197,6 +197,51 @@ p {
 
 /* Thèmes clairs (choisis avec le sélecteur de la barre du haut ; ?theme=foret ou ?theme=ardoise pour un aperçu) */
 
+/* Clair « encre & lime » : fond clair neutre, boutons noirs, le lime de la marque en surlignage et en badges */
+:root[data-theme="encre"] {
+  --bg: #f4f4f0;
+  --bg-raised: #ffffff;
+  --bg-sunken: #ecece6;
+  --fg: #101010;
+  --fg-muted: #55554f;
+  --fg-faint: #8a8a82;
+  --line: #deded6;
+  --line-strong: #bdbdb2;
+  --accent: #101010;
+  --accent-ink: #ffffff;
+  --accent-dim: rgba(212, 255, 58, 0.4);
+  --accent-text: #101010;
+  --nav-bg: #f4f4f0;
+  --danger: #c2371c;
+  --lime: #d4ff3a;
+  color-scheme: light;
+}
+
+/* Le lime n'est plus la couleur des boutons : il surligne le mot fort du titre, les badges, les pastilles et les repères */
+:root[data-theme="encre"] .hero-title em,
+:root[data-theme="encre"] .block-title em,
+:root[data-theme="encre"] .final-title em {
+  padding: 0 0.12em;
+  background: var(--lime);
+  color: #101010;
+  font-style: normal;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+:root[data-theme="encre"] .pulse,
+:root[data-theme="encre"] .svc-index-check,
+:root[data-theme="encre"] .ex-puces li span,
+:root[data-theme="encre"] .svc-plan-badge {
+  background: var(--lime);
+  color: #101010;
+}
+
+:root[data-theme="encre"] ::selection {
+  background: var(--lime);
+  color: #101010;
+}
+
 /* Clair « forêt » : blanc cassé, cartes blanches, vert sapin */
 :root[data-theme="foret"] {
   --bg: #f7f7f4;
@@ -235,6 +280,7 @@ p {
   color-scheme: light;
 }
 
+:root[data-theme="encre"] body::after,
 :root[data-theme="foret"] body::after,
 :root[data-theme="ardoise"] body::after {
   opacity: 0.05;
