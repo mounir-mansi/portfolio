@@ -2211,13 +2211,13 @@
       "final_text": "Dites-moi comment vous prenez vos rendez-vous aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
     },
     "commande": {
-      "meta_title": "Commande à retirer pour votre site, 190 €",
+      "meta_title": "Commande à retirer pour votre site, dès 190 €",
       "eyebrow": "Commande à retirer",
       "title_a": "Vos clients commandent en ligne,",
       "title_em": "vous préparez",
       "title_b": "et ils retirent en boutique.",
       "sub": "Une carte ou un catalogue en ligne, le choix du créneau de retrait et une notification à chaque commande. Le client paie au retrait, en boutique.",
-      "hero_price": "190 € · Prix exact donné avant de commencer · Paiement unique",
+      "hero_price": "Dès 190 € · Prix exact donné avant de commencer · Paiement unique",
       "aside_title": "Quatre étapes",
       "steps": [
         {
@@ -2246,7 +2246,7 @@
       "prices": [
         {
           "name": "Commande à retirer",
-          "price": "190 €",
+          "price": "dès 190 €",
           "unit": "une fois",
           "tagline": "Vos clients commandent en ligne et paient au retrait, en boutique.",
           "items": [
@@ -2317,13 +2317,13 @@
       "final_text": "Dites-moi ce que vous vendez et comment vos clients commandent aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
     },
     "paiement": {
-      "meta_title": "Commande à retirer avec paiement par carte, 490 €",
+      "meta_title": "Commande à retirer avec paiement par carte, dès 490 €",
       "eyebrow": "Paiement par carte",
       "title_a": "Vos clients paient",
       "title_em": "en ligne,",
       "title_b": "dès la commande.",
       "sub": "Même fonction que la commande à retirer, avec le paiement par carte au moment de la commande, de façon sécurisée avec Stripe.",
-      "hero_price": "490 € · Prix exact donné avant de commencer · Frais de Stripe facturés par Stripe",
+      "hero_price": "Dès 490 € · Prix exact donné avant de commencer · Frais de Stripe facturés par Stripe",
       "aside_title": "Quatre étapes",
       "steps": [
         {
@@ -2339,12 +2339,12 @@
         {
           "name": "Mise en place",
           "short": "Ajoutée à votre site",
-          "text": "J'ajoute la commande et le paiement à votre site, je configure Stripe avec vous et je teste un vrai paiement avant la mise en ligne."
+          "text": "J'ajoute la commande et le paiement à votre site, je configure Stripe avec vous et je teste un vrai paiement de test avant la mise en ligne."
         },
         {
           "name": "Utilisation",
           "short": "Vous êtes autonome",
-          "text": "Vous voyez arriver les commandes déjà payées. Si quelque chose bloque, vous m'appelez."
+          "text": "Vous voyez arriver les commandes déjà payées, avec le montant encaissé. Si quelque chose bloque, vous m'appelez."
         }
       ],
       "prices_eyebrow": "Prix",
@@ -2352,17 +2352,15 @@
       "prices": [
         {
           "name": "Commande à retirer avec paiement en ligne",
-          "price": "490 €",
+          "price": "dès 490 €",
           "unit": "une fois",
           "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
           "items": [
-            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
-            "Espace de gestion pour recevoir et suivre chaque commande",
-            "Notification de chaque commande",
-            "Emails automatiques au client et à vous",
+            "Formulaire de commande sur votre site : carte ou catalogue produits et choix du créneau de retrait",
+            "Paiement par carte bancaire sécurisé via Stripe au moment de la commande",
+            "Espace commerçant pour suivre les commandes déjà payées et gérer le retrait",
+            "Notifications et emails automatiques : confirmation de paiement au client et alerte de commande pour vous",
             "Accès et création de compte rapides avec Google",
-            "Paiement par carte sécurisé par Stripe",
-            "Confirmation envoyée au client",
             "Les frais de Stripe sont facturés par Stripe"
           ],
           "link_url": "/fr/commande-a-retirer",
@@ -2381,6 +2379,10 @@
         {
           "name": "Carte ou catalogue avec les produits",
           "text": "Vos produits disponibles, le choix du créneau de retrait, une notification à chaque commande et des emails automatiques, comme pour la commande à retirer."
+        },
+        {
+          "name": "Une commande déjà payée",
+          "text": "Chaque commande arrive déjà payée par carte, avec le montant encaissé : vous ne préparez jamais une commande dans le vide."
         },
         {
           "name": "Une confirmation au client",
