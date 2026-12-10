@@ -110,7 +110,7 @@ function ServiceDetailContent({ service, lang }) {
                     {row.note && <p className="svc-plan-note">{row.note}</p>}
                   {row.mode && (
                     <Link to={{ pathname: `/${lang}/${OFFRES_SLUG}`, search: `?mode=${row.mode}`, hash: "#simulateur" }} className={`svc-plan-cta ${row.badge ? "btn-primary" : "btn-outline"}`}>
-                      {c("plan_cta")} <span aria-hidden="true">↗</span>
+                      {row.cta || c("plan_cta")} <span aria-hidden="true">↗</span>
                     </Link>
                   )}
                   {row.demo_url && (

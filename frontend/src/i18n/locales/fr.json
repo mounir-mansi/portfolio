@@ -1823,7 +1823,7 @@
         "Contrat lu avant de payer",
         "Rachat possible à tout moment",
         "Nom de domaine à votre nom",
-        "Hébergement et maintenance compris"
+        "Hébergement et maintenance"
       ],
       "aside_title": "Comment ça marche",
       "steps": [
@@ -1853,6 +1853,8 @@
       "prices": [
         {
           "name": "Site 3 pages",
+          "mode": "mensuel",
+          "cta": "Choisir la formule 3 pages",
           "price": "49 €",
           "unit": "/ mois pendant 24 mois",
           "tagline": "Total sur 24 mois : 1 176 €, maintenance comprise.",
@@ -1865,6 +1867,8 @@
         },
         {
           "name": "Site 5 pages",
+          "mode": "mensuel",
+          "cta": "Choisir la formule 5 pages",
           "price": "69 €",
           "unit": "/ mois pendant 24 mois",
           "tagline": "Total sur 24 mois : 1 656 €, maintenance comprise.",
@@ -1877,7 +1881,7 @@
         }
       ],
       "points_eyebrow": "Les règles",
-      "points_title": "Ce qui est écrit, sans lettres minuscules",
+      "points_title": "Ce qui est écrit, sans petites lignes",
       "points": [
         {
           "name": "Ce que comprend la mensualité",
@@ -1893,11 +1897,11 @@
         },
         {
           "name": "Racheter le site à tout moment",
-          "text": "Prix du rachat : les mensualités restantes × 60 %. Exemple : à la 6ᵉ mensualité d'un site à 49 €, il reste 18 mensualités, soit 18 × 49 € × 60 % ≈ 529 €."
+          "text": "À tout moment pendant les 24 mois. Prix du rachat : les mensualités restantes × 60 %. Exemple : à la 6ᵉ mensualité d'un site à 49 €, il reste 18 mensualités, soit 18 × 49 € × 60 % = 529,20 €, environ 529 €."
         },
         {
           "name": "Si vous arrêtez avant la fin",
-          "text": "Après une relance puis une mise en demeure, le site est mis hors ligne. Vous gardez votre domaine, vos textes et vos photos. Une sauvegarde est conservée 90 jours : vous pouvez le remettre en ligne en réglant ce qui reste dû et 40 € de remise en ligne."
+          "text": "En cas d'impayé, après relance puis mise en demeure, le site est mis hors ligne. Vous gardez votre nom de domaine, vos textes et vos photos. Votre site reste sauvegardé 90 jours : vous pouvez le remettre en ligne en réglant le solde dû, plus 40 € de frais de remise en ligne."
         },
         {
           "name": "Un prix total affiché",
