@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import ExempleSite from "./ExempleSite";
 import Layout from "../../components/Layout/Layout";
 import useReveal from "../../utils/useReveal";
 import FonctionBody from "./FonctionBody";
@@ -13,6 +14,14 @@ import "../ServicesPage/ServicesPage.css";
 
 // Page dédiée à un service (refonte, maintenance, référencement local) : même structure pour les trois, textes dans fr.json (service_pages.<key>).
 // Les textes existent seulement en français : les autres langues renvoient vers la version française.
+// Site de démonstration montré en haut des pages « site »
+const DEMOS_HERO = {
+  site3: { slug: "boulangerie", name: "Maison Lévain" },
+  site5: { slug: "restaurant", name: "Maison Camille" },
+  formule24: { slug: "garage", name: "Garage du Canal" },
+  domaine: { slug: "plombier", name: "Garonne Plomberie Chauffage" },
+};
+
 export default function ServiceDetailPage({ service }) {
   const { lang = "fr" } = useParams();
   if (lang !== "fr" && !service.multilang) return <Navigate to={`/fr/${service.slug}`} replace />;
@@ -77,6 +86,58 @@ function ServiceDetailContent({ service, lang }) {
     return <FonctionBody service={service} lang={lang} p={p} c={c} t={t} prices={Array.isArray(prices) ? prices : []} points={points} steps={steps} faq={faq} />;
   }
 
+  // Pages « site » : demande d un site de démonstration en haut de page (au lieu de la liste d étapes)
+  const ordreSite = service.groupe === "site";
+  const puces = i18n.exists(`service_pages.${service.key}.hero_chips`) ? p("hero_chips", { returnObjects: true }) : null;
+  const demoHero = DEMOS_HERO[service.key];
+  const blocPrix = Array.isArray(prices) ? (
+    <section className="block block--raised metier-offer" aria-labelledby="service-prices-title">
+            <div className="container">
+              <header className="block-head reveal">
+                <p className="eyebrow">{p("prices_eyebrow")}</p>
+                <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>
+              </header>
+              <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
+                {prices.map((row, i) => (
+                  <article key={row.name} className={`svc-plan reveal${row.badge ? " svc-plan--featured" : ""}`} style={{ "--delay": `${i * 90}ms` }}>
+                    {row.badge && <span className="svc-plan-badge">{row.badge}</span>}
+                  <h3 className="svc-plan-name">{row.name}</h3>
+                    <p className="svc-plan-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
+                    <p className="svc-plan-tagline">{row.tagline}</p>
+                    <ul className="metier-checks svc-plan-items">
+                      {row.items.map((item) => <li key={item}>{item}</li>)}
+                    </ul>
+                    {row.demo_url && (
+                      <a className="svc-more svc-plan-demo" href={row.demo_url} target="_blank" rel="noopener noreferrer">
+                        {row.demo_label} <span aria-hidden="true">↗</span>
+                      </a>
+                    )}
+                  </article>
+                ))}
+              </div>
+              <p className="metier-note svc-plans-note">{t("home.price_note", { article: vatArticle() })}</p>
+            </div>
+          </section>
+  ) : null;
+  const blocPoints = (
+    <section className="block metier-points" aria-labelledby="service-points-title">
+          <div className="container">
+            <header className="block-head reveal">
+              <p className="eyebrow">{p("points_eyebrow")}</p>
+              <h2 id="service-points-title" className="block-title">{p("points_title")}</h2>
+            </header>
+            <ul className="metier-grid">
+              {points.map((point, i) => (
+                <li key={point.name} className="metier-card reveal" style={{ "--delay": `${i * 70}ms` }}>
+                  <h3>{point.name}</h3>
+                  <p>{point.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+  );
+
   return (
     <Layout hideFooterCta>
       {/* HERO : les étapes se cochent une par une à l'arrivée */}
@@ -104,70 +165,29 @@ function ServiceDetailContent({ service, lang }) {
             </div>
           </div>
 
-          <aside className="svc-index" aria-label={p("aside_title")}>
-            <p className="eyebrow svc-index-title">{p("aside_title")}</p>
-            <ol>
-              {steps.map((step, i) => (
-                <li key={step.name} style={{ "--i": i }}>
-                  <div className="svc-index-row">
-                    <span className="svc-index-check" aria-hidden="true">✓</span>
-                    <span className="svc-index-name">{step.name}</span>
-                    <span className="svc-index-price">{step.short}</span>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </aside>
+          {Array.isArray(puces) && demoHero ? (
+            <ExempleSite slug={demoHero.slug} legende={c("hero_demo_caption", { name: demoHero.name })} alt={c("hero_demo_alt", { name: demoHero.name })} puces={puces} />
+          ) : (
+            <aside className="svc-index" aria-label={p("aside_title")}>
+              <p className="eyebrow svc-index-title">{p("aside_title")}</p>
+              <ol>
+                {steps.map((step, i) => (
+                  <li key={step.name} style={{ "--i": i }}>
+                    <div className="svc-index-row">
+                      <span className="svc-index-check" aria-hidden="true">✓</span>
+                      <span className="svc-index-name">{step.name}</span>
+                      <span className="svc-index-price">{step.short}</span>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </aside>
+          )}
         </div>
       </section>
 
-      {/* PRIX, juste sous le hero : une liste d'offres avec leur contenu */}
-      {Array.isArray(prices) && (
-        <section className="block block--raised metier-offer" aria-labelledby="service-prices-title">
-          <div className="container">
-            <header className="block-head reveal">
-              <p className="eyebrow">{p("prices_eyebrow")}</p>
-              <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>
-            </header>
-            <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
-              {prices.map((row, i) => (
-                <article key={row.name} className="svc-plan reveal" style={{ "--delay": `${i * 90}ms` }}>
-                  <h3 className="svc-plan-name">{row.name}</h3>
-                  <p className="svc-plan-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
-                  <p className="svc-plan-tagline">{row.tagline}</p>
-                  <ul className="metier-checks svc-plan-items">
-                    {row.items.map((item) => <li key={item}>{item}</li>)}
-                  </ul>
-                  {row.demo_url && (
-                    <a className="svc-more svc-plan-demo" href={row.demo_url} target="_blank" rel="noopener noreferrer">
-                      {row.demo_label} <span aria-hidden="true">↗</span>
-                    </a>
-                  )}
-                </article>
-              ))}
-            </div>
-            <p className="metier-note svc-plans-note">{t("home.price_note", { article: vatArticle() })}</p>
-          </div>
-        </section>
-      )}
-
-      {/* CE QUE VOUS OBTENEZ */}
-      <section className="block metier-points" aria-labelledby="service-points-title">
-        <div className="container">
-          <header className="block-head reveal">
-            <p className="eyebrow">{p("points_eyebrow")}</p>
-            <h2 id="service-points-title" className="block-title">{p("points_title")}</h2>
-          </header>
-          <ul className="metier-grid">
-            {points.map((point, i) => (
-              <li key={point.name} className="metier-card reveal" style={{ "--delay": `${i * 70}ms` }}>
-                <h3>{point.name}</h3>
-                <p>{point.text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {/* Pages « site » : les bénéfices d abord, puis les prix. Les autres pages : prix, puis points */}
+      {ordreSite ? <>{blocPoints}{blocPrix}</> : <>{blocPrix}{blocPoints}</>}
 
       {/* COMMENT ÇA SE PASSE */}
       <section className="block block--raised metier-offer" aria-labelledby="service-steps-title">
