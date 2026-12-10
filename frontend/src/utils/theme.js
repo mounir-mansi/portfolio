@@ -1,8 +1,8 @@
 import { useSyncExternalStore } from "react";
 
-// Thèmes du site : sombre (par défaut), clair « encre & lime » (blanc cassé, boutons noirs, lime en surlignage), clair « forêt » (blanc cassé + vert sapin), clair « ardoise » (crème + bleu ardoise).
+// Thèmes du site : sombre (par défaut) et clair « encre & lime » (blanc cassé, boutons noirs, lime en surlignage).
 // Les couleurs de chaque thème sont dans index.css (:root[data-theme="…"]). Le choix est gardé dans le navigateur (localStorage).
-export const THEMES = ["dark", "encre", "foret", "ardoise"];
+export const THEMES = ["dark", "encre"];
 const CLE = "mandev-theme";
 const EVENEMENT = "mandev-theme";
 

@@ -195,7 +195,7 @@ p {
   text-wrap: pretty;
 }
 
-/* Thèmes clairs (choisis avec le sélecteur de la barre du haut ; ?theme=foret ou ?theme=ardoise pour un aperçu) */
+/* Thème clair (choisi avec le sélecteur de la barre du haut ; ?theme=encre pour un aperçu) */
 
 /* Clair « encre & lime » : fond clair neutre, boutons noirs, le lime de la marque en surlignage et en badges */
 :root[data-theme="encre"] {
@@ -254,47 +254,7 @@ p {
   color: #101010;
 }
 
-/* Clair « forêt » : blanc cassé, cartes blanches, vert sapin */
-:root[data-theme="foret"] {
-  --bg: #f7f7f4;
-  --bg-raised: #ffffff;
-  --bg-sunken: #efefea;
-  --fg: #141613;
-  --fg-muted: #52564e;
-  --fg-faint: #8b8f85;
-  --line: #e2e4de;
-  --line-strong: #c9ccc3;
-  --accent: #1e5631;
-  --accent-ink: #ffffff;
-  --accent-dim: rgba(30, 86, 49, 0.1);
-  --accent-text: #1e5631;
-  --nav-bg: #f7f7f4;
-  --danger: #b3361b;
-  color-scheme: light;
-}
-
-/* Clair « ardoise » : crème, cartes blanches, bleu ardoise */
-:root[data-theme="ardoise"] {
-  --bg: #faf8f5;
-  --bg-raised: #ffffff;
-  --bg-sunken: #f2efe9;
-  --fg: #111111;
-  --fg-muted: #55524c;
-  --fg-faint: #8d8980;
-  --line: #e6e1d8;
-  --line-strong: #cfc9bc;
-  --accent: #1d3557;
-  --accent-ink: #ffffff;
-  --accent-dim: rgba(29, 53, 87, 0.1);
-  --accent-text: #1d3557;
-  --nav-bg: #faf8f5;
-  --danger: #b3361b;
-  color-scheme: light;
-}
-
-:root[data-theme="encre"] body::after,
-:root[data-theme="foret"] body::after,
-:root[data-theme="ardoise"] body::after {
+:root[data-theme="encre"] body::after {
   opacity: 0.05;
   mix-blend-mode: multiply;
 }

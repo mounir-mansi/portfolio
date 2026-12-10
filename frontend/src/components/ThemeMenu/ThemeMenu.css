@@ -21,14 +21,6 @@
   background: linear-gradient(135deg, #f4f4f0 50%, #101010 50%);
 }
 
-.theme-swatch--foret {
-  background: linear-gradient(135deg, #f7f7f4 50%, #1e5631 50%);
-}
-
-.theme-swatch--ardoise {
-  background: linear-gradient(135deg, #faf8f5 50%, #1d3557 50%);
-}
-
 .theme-trigger {
   display: grid;
   place-items: center;
