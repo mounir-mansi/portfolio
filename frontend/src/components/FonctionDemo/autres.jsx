@@ -31,7 +31,7 @@ function AvisClient({ liste, onPublier }) {
   };
 
   return (
-    <Frame marque="Chez Lucie" sous="Coiffure · Toulouse" accent="#b45309" variante="client" note="Ce que voit votre client. Avis d'exemple : sur votre site, ce sont vos vrais avis.">
+    <Frame marque="Chez Lucie" sous="Coiffure · Toulouse" accent="#92400e" variante="client" note="Ce que voit votre client. Avis d'exemple : sur votre site, ce sont vos vrais avis.">
       {vue === "liste" ? (
         <div className="fd-form">
           <div className="fd-rating">

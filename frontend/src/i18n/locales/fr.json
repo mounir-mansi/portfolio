@@ -2455,7 +2455,7 @@
           "tagline": "Un nouveau visiteur hésite ? Les avis de vos clients le rassurent avant qu'il vous appelle.",
           "items": [
             "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
-            "Formulaire sur votre site pour que vos clients laissent un avis",
+            "Formulaire sur votre site : les avis de vos clients arrivent dans votre espace, et vous décidez de ceux qui s'affichent",
             "Espace de gestion : vous ajoutez, modifiez, masquez ou retirez vos avis vous-même",
             "Seulement de vrais avis, jamais inventés"
           ]
@@ -2480,7 +2480,7 @@
             "Réponses rédigées pour vos nouveaux avis, jusqu'à 10 par mois (25 € les 10 en plus)",
             "Rapport mensuel : nombre d'avis, note moyenne, avis sans réponse",
             "Je vous préviens en cas d'avis négatif, et je signale à Google les avis abusifs",
-            "Sans engagement, préavis d'un mois"
+            "Sans engagement, résiliable avec un préavis d'un mois"
           ]
         }
       ],
@@ -2508,6 +2508,10 @@
         {
           "q": "Pouvez-vous écrire de faux avis pour moi ?",
           "a": "Non. J'affiche seulement de vrais avis de vos clients, jamais inventés."
+        },
+        {
+          "q": "Qui peut publier un avis sur mon site ?",
+          "a": "Vos clients, avec le formulaire. Un avis laissé sur votre site apparaît dans votre espace de gestion, où vous pouvez le masquer ou le retirer à tout moment. Vous pouvez aussi ajouter vous-même les avis que vos clients vous ont donnés ailleurs, mais jamais d'avis inventé."
         },
         {
           "q": "Le suivi mensuel est-il un engagement ?",

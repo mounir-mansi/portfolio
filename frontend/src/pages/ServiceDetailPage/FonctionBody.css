@@ -390,3 +390,23 @@
     transform: none;
   }
 }
+
+/* Plusieurs offres côte à côte : la tête de chaque carte (nom, prix, accroche, bouton) a la même hauteur, le bouton est donc au même niveau */
+.fn-offers:not(.fn-offers--one) .fn-offer {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 1.5rem;
+}
+
+.fn-offers:not(.fn-offers--one) .fn-offer-cta {
+  margin-top: auto;
+}
+
+.fn-offers:not(.fn-offers--one) .fn-offer-head {
+  height: 100%;
+}
+
+.fn-offers:not(.fn-offers--one) .fn-offer-price strong {
+  font-size: var(--step-2);
+}
