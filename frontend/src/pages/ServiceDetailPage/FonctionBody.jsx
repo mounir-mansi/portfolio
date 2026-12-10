@@ -134,7 +134,6 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
           <ul className="fn-points" ref={frise} style={{ "--n": points.length }} tabIndex={defile ? 0 : undefined} aria-label={defile ? p("points_title") : undefined}>
             {points.map((point, i) => (
               <li key={point.name} className="fn-point reveal" style={{ "--delay": `${i * 70}ms` }}>
-                <span className="fn-point-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{point.name}</h3>
                 <p>{point.text}</p>
               </li>
