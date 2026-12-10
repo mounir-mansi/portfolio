@@ -65,7 +65,7 @@ function ServicesContent() {
   if (!ok) return null;
 
   return (
-    <Layout hideFooterCta>
+    <Layout hideFooterCta alterne>
       {/* HERO : le sommaire des six services se coche un par un à l'arrivée */}
       <section className="hero" aria-labelledby="services-title">
         <div className="container hero-grid svc-hero-grid">

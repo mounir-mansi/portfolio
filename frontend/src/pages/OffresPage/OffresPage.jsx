@@ -152,7 +152,7 @@ function OffresContent() {
   const supplement = (comptant, parMois) => (mensuel ? `+${euro(parMois)} / ${o("month_short")}` : `+${euro(comptant)}`);
 
   return (
-    <Layout hideFooterCta>
+    <Layout hideFooterCta alterne>
       {/* HERO */}
       <section className="hero" aria-labelledby="offres-title">
         <div className="container hero-grid">

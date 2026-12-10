@@ -55,7 +55,7 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
   }, [points.length]);
   const avancer = (sens) => frise.current?.scrollBy({ left: sens * frise.current.clientWidth * 0.8, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   return (
-    <Layout hideFooterCta>
+    <Layout hideFooterCta alterne>
       {/* HERO : le texte à gauche, l'aperçu animé de la fonction à droite */}
       <section className="hero fn-hero" aria-labelledby="service-title">
         <div className="container hero-grid fn-hero-grid">

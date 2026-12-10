@@ -144,7 +144,7 @@ function ServiceDetailContent({ service, lang }) {
   );
 
   return (
-    <Layout hideFooterCta>
+    <Layout hideFooterCta alterne>
       {/* HERO : les étapes se cochent une par une à l'arrivée */}
       <section className="hero" aria-labelledby="service-title">
         <div className="container hero-grid svc-hero-grid">

@@ -95,7 +95,7 @@ function MetierContent({ metier }) {
   }, [faq]);
 
   return (
-    <Layout hideFooterCta>
+    <Layout hideFooterCta alterne>
       {/* HERO : mêmes composants que l'accueil */}
       <section className="hero metier-hero" aria-labelledby="metier-title">
         <div className="container hero-grid">

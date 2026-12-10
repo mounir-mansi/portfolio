@@ -223,7 +223,7 @@ p {
 :root[data-theme="encre"] .final-title em {
   padding: 0 0.08em;
   /* surligneur : seulement le bas du mot, pour ne pas mordre sur la ligne du dessus */
-  background: linear-gradient(transparent 52%, var(--lime) 52%);
+  background: linear-gradient(transparent 58%, var(--lime) 58%, var(--lime) 88%, transparent 88%);
   color: #101010;
   font-style: normal;
   box-decoration-break: clone;
@@ -307,6 +307,17 @@ p {
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+}
+
+/* Pages à sections (services, métiers, offres) : le fond change à chaque section, une sur deux (la première est le haut de page) */
+.main-alterne > section.block:nth-child(odd) {
+  background: var(--bg);
+  border-block: 0;
+}
+
+.main-alterne > section.block:nth-child(even) {
+  background: var(--bg-raised);
+  border-block: 1px solid var(--line);
 }
 
 /* === Primitives réutilisables === */
