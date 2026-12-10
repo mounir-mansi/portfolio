@@ -2250,10 +2250,9 @@
           "unit": "une fois",
           "tagline": "Vos clients commandent en ligne et paient au retrait, en boutique.",
           "items": [
-            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
-            "Espace de gestion pour recevoir et suivre chaque commande",
-            "Notification de chaque commande",
-            "Emails automatiques au client et à vous",
+            "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, quantités et choix du créneau de retrait",
+            "Espace commerçant pour suivre les commandes et marquer une commande prête",
+            "Notifications et emails automatiques, pour vous et pour le client, y compris quand sa commande est prête",
             "Accès et création de compte rapides avec Google"
           ],
           "link_url": "/fr/commande-avec-paiement-en-ligne",
@@ -2275,7 +2274,11 @@
         },
         {
           "name": "Une notification par commande",
-          "text": "Vous êtes prévenu à chaque nouvelle commande, et le client reçoit une confirmation."
+          "text": "Vous êtes prévenu à chaque nouvelle commande, le client reçoit une confirmation, et il est prévenu quand sa commande est prête."
+        },
+        {
+          "name": "Zéro commission",
+          "text": "Aucun pourcentage n'est pris sur les commandes de vos clients : la mise en place se paie une seule fois."
         },
         {
           "name": "Un compte en un clic avec Google",
@@ -2290,6 +2293,10 @@
         {
           "q": "Quelle différence avec la version à 490 € ?",
           "a": "Avec la version à 190 €, le client commande en ligne et paie en boutique au retrait. Avec la version à 490 €, il paie en ligne par carte au moment de la commande, via Stripe."
+        },
+        {
+          "q": "Le client est-il prévenu quand sa commande est prête ?",
+          "a": "Oui. Vous marquez la commande « prête » depuis votre espace, et le client est prévenu : il sait quand passer, sans encombrer le comptoir ni le téléphone."
         },
         {
           "q": "Le prix est-il définitif ?",

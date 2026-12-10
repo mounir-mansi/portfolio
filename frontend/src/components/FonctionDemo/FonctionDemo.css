@@ -338,8 +338,11 @@
   box-shadow: 0 8px 20px color-mix(in srgb, var(--fd-accent) 40%, transparent);
 }
 
+/* Bouton pas encore utilisable : gris net et lisible, on comprend qu'il manque une action avant de cliquer */
 .fd-btn:disabled {
-  opacity: 0.45;
+  border-color: #e4dfd5;
+  background: #e4dfd5;
+  color: #5f5850;
   cursor: not-allowed;
 }
 
