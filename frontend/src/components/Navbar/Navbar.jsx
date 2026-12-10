@@ -3,6 +3,7 @@ import { Link, useLocation, useParams, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useAuth } from "../../utils/useAuth";
 import LangMenu from "../LangMenu/LangMenu";
+import ThemeMenu from "../ThemeMenu/ThemeMenu";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from "../../utils/contactInfo";
 import { ACTIVITES } from "../../data/metiers";
 import { OFFRES_SLUG, SERVICES_SLUG, SERVICE_PAGES, FONCTIONS_PAGE, pagesDuGroupe } from "../../data/services";
@@ -154,7 +155,10 @@ export default function Navbar() {
 
         {/* Mobile : le drapeau sort du menu et se place à côté des deux traits (caché sur ordinateur, voir Navbar.css) */}
         <div className="nav-lang-mobile">
-          <LangMenu lang={lang} langs={LANGS} onSelect={switchLang} listId="lang-menu-list-mobile" />
+          <div className="nav-prefs">
+            <ThemeMenu listId="theme-menu-list-mobile" />
+            <LangMenu lang={lang} langs={LANGS} onSelect={switchLang} listId="lang-menu-list-mobile" />
+          </div>
         </div>
 
         <button
@@ -227,7 +231,10 @@ export default function Navbar() {
             </>
           )}
           <li className="nav-lang-desktop">
-            <LangMenu lang={lang} langs={LANGS} onSelect={switchLang} />
+            <div className="nav-prefs">
+              <ThemeMenu />
+              <LangMenu lang={lang} langs={LANGS} onSelect={switchLang} />
+            </div>
           </li>
           <li className="nav-phone-item">
             <a className="nav-phone" href={`tel:${CONTACT_PHONE_HREF}`} onClick={close}>{CONTACT_PHONE_DISPLAY}</a>

@@ -11,11 +11,6 @@ import "@fontsource-variable/geist";
 import "@fontsource-variable/jetbrains-mono";
 import "./index.css";
 
-const theme = new URLSearchParams(window.location.search).get("theme");
-if (theme === "light" || theme === "dark") {
-  document.documentElement.dataset.theme = theme;
-}
-
 const app = (
   <StrictMode>
     <BrowserRouter>

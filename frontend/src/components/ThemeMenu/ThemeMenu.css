@@ -1,0 +1,110 @@
+/* Sélecteur de thème : même présentation que le sélecteur de langue */
+.theme-menu {
+  position: relative;
+}
+
+.theme-swatch {
+  display: inline-block;
+  width: 1.4rem;
+  height: 1.4rem;
+  flex: none;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--line-strong);
+}
+
+/* Moitié fond, moitié accent : on reconnaît le thème d'un coup d'œil (couleurs fixes, indépendantes du thème en cours) */
+.theme-swatch--dark {
+  background: linear-gradient(135deg, #0e0d0b 50%, #d4ff3a 50%);
+}
+
+.theme-swatch--foret {
+  background: linear-gradient(135deg, #f7f7f4 50%, #1e5631 50%);
+}
+
+.theme-swatch--ardoise {
+  background: linear-gradient(135deg, #faf8f5 50%, #1d3557 50%);
+}
+
+.theme-trigger {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.35s var(--ease);
+}
+
+.theme-trigger:hover,
+.theme-trigger[aria-expanded="true"] {
+  border-color: var(--accent);
+}
+
+.theme-trigger:hover {
+  transform: translateY(-1px);
+}
+
+@media (pointer: coarse) {
+  .theme-trigger {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.theme-list {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  z-index: 60;
+  min-width: 12rem;
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  background: var(--bg-raised);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.55rem 0.65rem;
+  border: none;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--fg-muted);
+  font-family: var(--font-body, inherit);
+  font-size: var(--step-0);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.theme-option:hover,
+.theme-option:focus-visible {
+  background: var(--accent-dim);
+  color: var(--fg);
+}
+
+.theme-option.is-active {
+  color: var(--accent-text);
+}
+
+.theme-option.is-active::after {
+  content: "✓";
+  margin-left: auto;
+  font-size: 0.85em;
+}
+
+/* Langue et thème côte à côte */
+.nav-prefs {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
