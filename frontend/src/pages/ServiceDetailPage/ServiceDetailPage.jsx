@@ -92,7 +92,7 @@ function ServiceDetailContent({ service, lang }) {
   const puces = i18n.exists(`service_pages.${service.key}.hero_chips`) ? p("hero_chips", { returnObjects: true }) : null;
   const demoHero = DEMOS_HERO[service.key];
   const blocPrix = Array.isArray(prices) ? (
-    <section className="block block--raised metier-offer" aria-labelledby="service-prices-title">
+    <section className={`block block--raised metier-offer${ordreSite ? " svc-prix" : ""}`} aria-labelledby="service-prices-title">
             <div className="container">
               <header className="block-head reveal">
                 <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>

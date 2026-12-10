@@ -367,3 +367,61 @@
 .svc-plan-note + .svc-plan-cta {
   margin-top: 0;
 }
+
+/* Pages « site » : l écran des deux cartes de prix tient dans la hauteur de l écran (cartes pleine largeur, tailles resserrées) */
+@media (min-width: 900px) and (min-height: 600px) {
+  .svc-prix {
+    padding-block: clamp(1.25rem, 3.5vh, 2.5rem);
+  }
+
+  .svc-prix .block-head {
+    margin-bottom: clamp(0.8rem, 2.4vh, 1.5rem);
+  }
+
+  .svc-prix .block-title {
+    font-size: clamp(1.8rem, 4.6vh, 2.8rem);
+  }
+
+  .svc-prix .svc-plans--two {
+    max-width: none;
+    gap: 1.25rem;
+  }
+
+  .svc-prix .svc-plan {
+    gap: 0.4rem;
+    padding: clamp(1rem, 2.6vh, 1.5rem) clamp(1.25rem, 2vw, 1.75rem);
+  }
+
+  .svc-prix .svc-plan-name {
+    font-size: var(--step-1);
+  }
+
+  .svc-prix .svc-plan-price strong {
+    font-size: clamp(2.2rem, 5.6vh, 3.2rem);
+  }
+
+  .svc-prix .svc-plan-tagline {
+    min-height: 0;
+    font-size: var(--step--1);
+  }
+
+  .svc-prix .svc-plan-items {
+    gap: 0.3rem;
+    margin-bottom: 0.7rem;
+    font-size: 0.84rem;
+  }
+
+  .svc-prix .svc-plan-note {
+    min-height: 4.6em;
+    padding-top: 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .svc-prix .svc-plan-cta {
+    padding-block: 0.7rem;
+  }
+
+  .svc-prix .svc-plans-note {
+    margin-top: 0.8rem;
+  }
+}
