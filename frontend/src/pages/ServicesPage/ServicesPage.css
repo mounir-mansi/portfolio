@@ -402,19 +402,16 @@
 
   .svc-prix .svc-plan-tagline {
     min-height: 0;
-    font-size: var(--step--1);
   }
 
   .svc-prix .svc-plan-items {
     gap: 0.3rem;
     margin-bottom: 0.7rem;
-    font-size: 0.84rem;
   }
 
   .svc-prix .svc-plan-note {
     min-height: 4.6em;
     padding-top: 0.6rem;
-    font-size: 0.8rem;
   }
 
   .svc-prix .svc-plan-cta {

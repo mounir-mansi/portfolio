@@ -411,54 +411,42 @@
   font-size: var(--step-2);
 }
 
-/* Écran des offres : il tient dans la hauteur de l écran (cartes resserrées, texte un peu plus petit) */
+/* Plusieurs offres côte à côte (avis, modifications) : l écran tient dans la hauteur de l écran. Les pages à une seule offre gardent leur mise en page d origine. */
 @media (min-width: 900px) and (min-height: 600px) {
-  #fonction-prix {
+  #fonction-prix:has(.fn-offers:not(.fn-offers--one)) {
     padding-block: clamp(1.25rem, 3.5vh, 2.5rem);
   }
 
-  #fonction-prix .block-head {
+  #fonction-prix:has(.fn-offers:not(.fn-offers--one)) .block-head {
     margin-bottom: clamp(0.8rem, 2.4vh, 1.5rem);
   }
 
-  #fonction-prix .block-title {
-    font-size: clamp(1.8rem, 4.6vh, 2.8rem);
-  }
-
-  #fonction-prix .fn-offers {
+  .fn-offers:not(.fn-offers--one) {
     gap: 1rem;
   }
 
-  #fonction-prix .fn-offer {
+  .fn-offers:not(.fn-offers--one) .fn-offer {
     gap: clamp(0.7rem, 1.8vh, 1.1rem);
     padding: clamp(1rem, 2.6vh, 1.5rem) clamp(1.1rem, 1.8vw, 1.6rem);
   }
 
-  #fonction-prix .fn-offer-head {
+  .fn-offers:not(.fn-offers--one) .fn-offer-head {
     gap: 0.45rem;
   }
 
-  #fonction-prix .fn-offer-name {
-    font-size: var(--step-0);
-  }
-
-  #fonction-prix .fn-offer-tagline {
-    font-size: 0.86rem;
-    line-height: 1.4;
-  }
-
-  #fonction-prix .fn-offer-cta {
+  .fn-offers:not(.fn-offers--one) .fn-offer-cta {
     margin-top: 0.2rem;
     padding-block: 0.6rem;
   }
 
-  #fonction-prix .fn-offer-items {
+  .fn-offers:not(.fn-offers--one) .fn-offer-items {
     gap: 0.4rem;
-    font-size: 0.82rem;
+    font-size: 0.9rem;
     line-height: 1.4;
   }
 
-  #fonction-prix .fn-note {
-    margin-top: 0.7rem;
+  .fn-offers:not(.fn-offers--one) .fn-offer-tagline {
+    font-size: 0.9rem;
+    line-height: 1.4;
   }
 }
