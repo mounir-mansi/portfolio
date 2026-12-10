@@ -2457,7 +2457,7 @@
             "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
             "Formulaire sur votre site : les avis de vos clients arrivent dans votre espace, et vous décidez de ceux qui s'affichent",
             "Espace de gestion : vous ajoutez, modifiez, masquez ou retirez vos avis vous-même",
-            "Vos avis Google repris sur votre site, avec un bouton « Laisser un avis sur Google » vers votre fiche",
+            "Un bouton « Laisser un avis sur Google » vers votre fiche, proposé à tous vos clients",
             "Seulement de vrais avis, jamais inventés"
           ]
         },
@@ -2498,7 +2498,7 @@
         },
         {
           "name": "Plus d'avis, sans effort",
-          "text": "Le kit de collecte et le bouton vers votre fiche Google donnent à vos clients contents l'occasion d'en laisser un. Chaque nouvel avis fait vivre votre site et votre fiche."
+          "text": "Le kit de collecte et le bouton vers votre fiche Google donnent à vos clients contents l'occasion d'en laisser un : chaque nouvel avis fait vivre votre fiche."
         },
         {
           "name": "Chaque avis reçoit une réponse",
@@ -2512,7 +2512,7 @@
         },
         {
           "q": "Mes avis Google s'affichent-ils sur mon site ?",
-          "a": "Oui : vos avis Google sont repris sur votre site avec la mention Google, et un bouton renvoie vos clients vers votre fiche pour en laisser de nouveaux. Il me faut votre accord pour accéder à la fiche, et Google limite ce qui peut être affiché (souvent une sélection d'avis). Le bouton est proposé à tous vos clients, sans tri : Google l'interdit."
+          "a": "Pas dans l'offre de base : le bouton renvoie vos clients vers votre fiche Google, proposé à tous sans tri (Google l'interdit), pour qu'ils y laissent un avis public. L'affichage de vos avis Google sur votre site se voit avec moi, selon votre fiche."
         },
         {
           "q": "Qui peut publier un avis sur mon site ?",

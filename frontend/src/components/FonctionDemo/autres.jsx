@@ -5,9 +5,9 @@ import { telValide } from "./outils";
 // Affichage des avis : note moyenne, répartition, avis ; le visiteur peut aussi en laisser un. Avis d'exemple, pour la démonstration.
 const AVIS = [
   { id: 1, nom: "Sophie L.", note: 5, texte: "Accueil chaleureux et délais respectés. Je recommande sans hésiter.", quand: "il y a 2 jours" },
-  { id: 2, nom: "Karim B.", note: 5, texte: "Travail soigné, et on m'a expliqué chaque étape. Très bon contact.", quand: "il y a 1 semaine", source: "Google" },
+  { id: 2, nom: "Karim B.", note: 5, texte: "Travail soigné, et on m'a expliqué chaque étape. Très bon contact.", quand: "il y a 1 semaine" },
   { id: 3, nom: "Hélène M.", note: 4, texte: "Très bien dans l'ensemble, un peu d'attente le samedi.", quand: "il y a 2 semaines" },
-  { id: 4, nom: "Julien R.", note: 5, texte: "Rapide, efficace, prix clair dès le départ.", quand: "il y a 1 mois", source: "Google" },
+  { id: 4, nom: "Julien R.", note: 5, texte: "Rapide, efficace, prix clair dès le départ.", quand: "il y a 1 mois" },
   { id: 5, nom: "Nadia F.", note: 3, texte: "Correct, mais j'aurais aimé être prévenue du retard.", quand: "il y a 1 mois" },
 ];
 
