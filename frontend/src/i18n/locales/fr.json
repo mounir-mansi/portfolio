@@ -1600,7 +1600,7 @@
           "unit": "une fois",
           "tagline": "Le site est à vous dès la livraison.",
           "items": [
-            "Accueil, Contact et une page de votre choix",
+            "Accueil en plusieurs sections, Contact avec carte Google Maps et une page de votre choix",
             "Design sur mesure, lisible sur téléphone, tablette et ordinateur",
             "Bouton d'appel et formulaire de contact",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
@@ -1630,15 +1630,15 @@
       "points": [
         {
           "name": "Une page Contact",
-          "text": "Votre numéro, votre adresse et un formulaire sont à un clic : vos visiteurs n'ont pas à défiler pour vous trouver."
+          "text": "Votre numéro, votre adresse, un formulaire et une carte Google Maps sont à un clic : vos visiteurs n'ont pas à défiler pour vous trouver."
         },
         {
           "name": "Une page de votre choix",
           "text": "Services, carte, galerie, à propos, tarifs : vous choisissez, sans liste imposée."
         },
         {
-          "name": "Un design pour votre activité",
-          "text": "Le site est dessiné avec vos couleurs et vos photos, pas copié d'un modèle générique."
+          "name": "Un accueil à votre image",
+          "text": "Votre accueil peut compter plusieurs sections : présentation, services, horaires, avis… Il est dessiné avec vos couleurs et vos photos, pas copié d'un modèle générique."
         },
         {
           "name": "Lisible sur mobile",
@@ -1763,7 +1763,7 @@
         },
         {
           "name": "Cinq pages ou plus",
-          "text": "Accueil, Contact et les pages de votre choix. Chaque page en plus coûte 150 €."
+          "text": "Un accueil en plusieurs sections, un Contact avec carte Google Maps et les pages de votre choix. Chaque page en plus coûte 150 €."
         },
         {
           "name": "Un blog en option",

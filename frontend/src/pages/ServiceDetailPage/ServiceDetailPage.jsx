@@ -126,7 +126,7 @@ function ServiceDetailContent({ service, lang }) {
           </section>
   ) : null;
   const blocPoints = (
-    <section className="block metier-points" aria-labelledby="service-points-title">
+    <section className={`block metier-points${ordreSite ? " svc-points" : ""}`} aria-labelledby="service-points-title">
           <div className="container">
             <header className="block-head reveal">
               <h2 id="service-points-title" className="block-title">{p("points_title")}</h2>

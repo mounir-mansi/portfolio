@@ -425,3 +425,8 @@
     margin-top: 0.8rem;
   }
 }
+
+/* Pages « site » : le titre des points garde de l'air avant la grille */
+.svc-points .block-head {
+  margin-bottom: clamp(1.75rem, 4vh, 2.75rem);
+}
