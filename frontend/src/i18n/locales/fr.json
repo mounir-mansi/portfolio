@@ -2063,8 +2063,8 @@
           "items": [
             "Formulaire de réservation sur votre site : choix de la date, de l'heure et du nombre de personnes",
             "Espace de gestion pour retrouver, suivre et gérer vos réservations",
-            "Confirmation par email",
-            "Emails automatiques au client et à vous"
+            "Emails automatiques de confirmation, pour le client et pour vous",
+            "Gestion des horaires et de la capacité par créneau : un créneau complet n'est plus proposé"
           ],
           "demo_url": "https://restaurant.mandev.fr",
           "demo_label": "Voir la démo (Maison Camille)"
@@ -2097,7 +2097,7 @@
         },
         {
           "q": "Le prix est-il définitif ?",
-          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+          "a": "Non, c'est un point de départ. 290 € correspond à la réservation simple : date, heure, nombre de personnes. Une option en plus (par exemple un acompte en ligne) se chiffre sur devis. Je vous donne le prix exact avant de commencer, et rien n'est fait sans votre accord."
         },
         {
           "q": "Puis-je l'ajouter à un site que vous n'avez pas fait ?",
@@ -2106,6 +2106,10 @@
         {
           "q": "Y a-t-il un abonnement à payer ?",
           "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Certains services tiers ont leurs propres frais : je vous les indique avant."
+        },
+        {
+          "q": "Comment gérer mes créneaux au quotidien ?",
+          "a": "Chaque créneau a une capacité, le nombre de couverts : quand elle est atteinte, il s'affiche complet sur votre site. Depuis votre espace de gestion, vous voyez les réservations de chaque créneau, vous ajoutez celles prises par téléphone, et vous marquez un client arrivé ou absent, ou vous annulez une réservation."
         }
       ],
       "final_title": "Parlons de vos réservations",
