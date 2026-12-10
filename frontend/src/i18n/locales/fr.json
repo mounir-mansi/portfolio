@@ -2339,7 +2339,7 @@
         {
           "name": "Mise en place",
           "short": "Ajoutée à votre site",
-          "text": "J'ajoute la commande et le paiement à votre site, je configure Stripe avec vous et je teste un vrai paiement de test avant la mise en ligne."
+          "text": "J'ajoute la commande et le paiement à votre site, je configure Stripe avec vous et je teste un paiement de test avant la mise en ligne."
         },
         {
           "name": "Utilisation",
