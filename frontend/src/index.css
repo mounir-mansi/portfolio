@@ -221,12 +221,24 @@ p {
 :root[data-theme="encre"] .hero-title em,
 :root[data-theme="encre"] .block-title em,
 :root[data-theme="encre"] .final-title em {
-  padding: 0 0.12em;
-  background: var(--lime);
+  padding: 0 0.08em;
+  /* surligneur : seulement le bas du mot, pour ne pas mordre sur la ligne du dessus */
+  background: linear-gradient(transparent 52%, var(--lime) 52%);
   color: #101010;
   font-style: normal;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+}
+
+/* Le point animé du sur-titre : bordure foncée, sinon le lime se voit à peine sur fond clair */
+:root[data-theme="encre"] .pulse {
+  border: 1px solid #101010;
+  box-sizing: border-box;
+}
+
+/* Halo de fond du haut de page : plus discret */
+:root[data-theme="encre"] .hero::before {
+  opacity: 0.5;
 }
 
 :root[data-theme="encre"] .pulse,
