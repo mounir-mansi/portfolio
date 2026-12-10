@@ -1652,3 +1652,18 @@ button.fd-google:hover {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Confirmation d'annulation dans l'agenda : le client est prévenu */
+.fd-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  max-width: 15rem;
+  text-align: right;
+}
+
+.fd-confirm small {
+  flex: 1 1 100%;
+}

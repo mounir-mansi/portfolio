@@ -347,22 +347,38 @@ function RendezVousClient({ rdvs, onAjouter }) {
 }
 
 function RendezVousPro({ rdvs, onAnnuler }) {
+  const [aConfirmer, setAConfirmer] = useState(null); // le rendez-vous dont on demande confirmation
+  const [prevenu, setPrevenu] = useState(null); // le dernier client prévenu
   const tries = [...rdvs].sort((a, b) => `${a.cle}${a.heure}`.localeCompare(`${b.cle}${b.heure}`));
+  const annuler = (r) => {
+    onAnnuler(r.id);
+    setAConfirmer(null);
+    setPrevenu(r.nom);
+  };
   return (
     <ProFrame sous="Garage du Canal · Agenda">
       <div className="fd-form">
         <Stats items={[[rdvs.length, "rendez-vous"], [rdvs.filter((r) => r.nouveau).length, "nouveaux"], ["Lun.–sam.", "ouvert"]]} />
+        {prevenu && <p className="fd-thanks" role="status">✓ Rendez-vous annulé. {prevenu} a reçu un email avec un lien pour choisir un autre créneau.</p>}
         <p className="fd-label">Votre agenda</p>
         <ul className="fd-rows">
           {tries.length === 0 && <li className="fd-empty">Aucun rendez-vous pour le moment.</li>}
           {tries.map((r) => (
             <li key={r.id} className={`fd-row${r.nouveau ? " is-new" : ""}`}>
               <span><strong>{libelleJour(r.cle)} · {r.heure}</strong><small>{r.prestation} · {r.nom}{r.plaque ? ` · ${r.plaque}` : ""}</small></span>
-              <button type="button" className="fd-mini" onClick={() => onAnnuler(r.id)}>Annuler</button>
+              {aConfirmer === r.id ? (
+                <span className="fd-confirm">
+                  <small>{r.nom} sera prévenu par email et pourra choisir un autre créneau.</small>
+                  <button type="button" className="fd-mini" onClick={() => annuler(r)}>Annuler et prévenir</button>
+                  <button type="button" className="fd-mini" onClick={() => setAConfirmer(null)}>Garder</button>
+                </span>
+              ) : (
+                <button type="button" className="fd-mini" onClick={() => { setPrevenu(null); setAConfirmer(r.id); }}>Annuler</button>
+              )}
             </li>
           ))}
         </ul>
-        <small>Annulez un rendez-vous : le créneau redevient disponible sur votre site.</small>
+        <small>Un rendez-vous annulé libère le créneau sur votre site, et le client est prévenu avec un lien pour en reprendre un autre.</small>
       </div>
     </ProFrame>
   );

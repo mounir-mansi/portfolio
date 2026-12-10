@@ -2192,7 +2192,7 @@
         },
         {
           "q": "Puis-je déplacer ou annuler un rendez-vous ?",
-          "a": "Vous annulez le rendez-vous depuis votre agenda : le créneau redevient aussitôt disponible sur votre site. Pour le décaler, le client reprend simplement un autre créneau libre."
+          "a": "Depuis votre agenda, vous annulez le rendez-vous : le client est aussitôt prévenu par email et reçoit un lien pour choisir un autre créneau libre. Le créneau annulé redevient disponible sur votre site. Rien ne se perd en silence : le client sait toujours où il en est."
         },
         {
           "q": "Le prix est-il définitif ?",
