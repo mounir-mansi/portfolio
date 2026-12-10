@@ -31,9 +31,10 @@
   box-sizing: border-box;
 }
 
-.fd button,
-.fd input,
-.fd textarea {
+/* :where() garde cette règle à la priorité la plus basse : les boutons à couleur propre (.fd-btn en blanc sur l accent…) l emportent */
+:where(.fd) button,
+:where(.fd) input,
+:where(.fd) textarea {
   font: inherit;
   color: inherit;
 }

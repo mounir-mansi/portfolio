@@ -2121,7 +2121,7 @@
       "title_a": "Vos clients prennent rendez-vous",
       "title_em": "quand ça leur convient,",
       "title_b": "sans vous appeler.",
-      "sub": "Vos disponibilités s'affichent en direct : le client choisit son créneau, vous recevez la demande par email et vous retrouvez tous vos rendez-vous dans une liste à jour.",
+      "sub": "Le client choisit une prestation et un créneau libre en quelques clics : le créneau est aussitôt bloqué, vous recevez un email et tout apparaît dans votre agenda.",
       "hero_price": "Dès 290 € · Prix exact donné avant de commencer · Paiement unique",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -2133,7 +2133,7 @@
         {
           "name": "Prix annoncé",
           "short": "Avant de commencer",
-          "text": "Je vous donne le prix exact avant de commencer. Le prix change selon votre site et ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+          "text": "Je vous donne le prix exact avant de commencer, selon vos besoins : 290 € est le tarif de base pour la prise de rendez-vous standard."
         },
         {
           "name": "Mise en place",
@@ -2157,6 +2157,7 @@
           "items": [
             "Formulaire de prise de rendez-vous sur votre site : vos disponibilités affichées en direct, le client choisit le créneau qui lui convient",
             "Espace de gestion pour régler vos jours, vos horaires, vos congés et la durée de chaque rendez-vous, et suivre votre agenda",
+            "Vos prestations sur mesure : chacune avec sa durée et un prix indicatif (par exemple 45 min · dès 69 €)",
             "Un créneau pris est bloqué : pas de double réservation",
             "Confirmation par email au client et à vous"
           ],
@@ -2188,6 +2189,10 @@
         {
           "q": "Puis-je bloquer mes congés ?",
           "a": "Oui. Vous réglez vos jours, vos horaires, vos congés et la durée de chaque rendez-vous."
+        },
+        {
+          "q": "Puis-je déplacer ou annuler un rendez-vous ?",
+          "a": "Vous annulez le rendez-vous depuis votre agenda : le créneau redevient aussitôt disponible sur votre site. Pour le décaler, le client reprend simplement un autre créneau libre."
         },
         {
           "q": "Le prix est-il définitif ?",
