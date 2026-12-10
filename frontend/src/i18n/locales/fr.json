@@ -1940,12 +1940,12 @@
       "title_em": "à votre nom",
       "title_b": "dès le premier jour.",
       "sub": "Je m'occupe de l'achat, des réglages et du renouvellement. Vous restez propriétaire : si nous arrêtons un jour de travailler ensemble, votre adresse reste à vous.",
-      "hero_price": "Offert avec la maintenance · Sinon au prix du fournisseur, sans marge",
+      "hero_price": "Offert avec la maintenance ou la formule 24 mois · Sinon au prix du fournisseur, sans marge",
       "hero_chips": [
         "Enregistré à votre nom",
         "Sur un compte à votre nom",
         "Vous le gardez si vous arrêtez",
-        "Renouvellement géré par mes soins"
+        "Renouvellement géré"
       ],
       "aside_title": "Quatre étapes",
       "steps": [
@@ -1957,7 +1957,7 @@
         {
           "name": "Achat à votre nom",
           "short": "Vos informations d'entreprise",
-          "text": "Vous me donnez votre nom ou raison sociale, votre SIRET, votre adresse, un email et un téléphone. J'achète le domaine à votre nom, sur un compte à votre nom."
+          "text": "Vous me transmettez les informations de votre entreprise (nom ou raison sociale, SIRET, adresse, email et téléphone) et j'enregistre le domaine directement à votre nom."
         },
         {
           "name": "Réglages",
@@ -1975,7 +1975,7 @@
       "points": [
         {
           "name": "Un compte à votre nom",
-          "text": "Le domaine est enregistré à votre nom, avec vos informations. Ce n'est pas le mien."
+          "text": "Le domaine est enregistré à votre nom et avec vos coordonnées, sur un compte à votre nom. Ce n'est pas le mien : accès ou transfert possible à tout moment."
         },
         {
           "name": "Un renouvellement suivi",
@@ -1983,11 +1983,13 @@
         },
         {
           "name": "Aucune marge",
-          "text": "Le domaine est facturé au prix du fournisseur, sans marge de ma part, et offert avec la maintenance."
+          "text": "Le domaine est facturé au prix du fournisseur, sans marge de ma part. Avec la maintenance ou la formule 24 mois, il est offert et son renouvellement est pris en charge."
         },
         {
           "name": "Vos emails professionnels",
-          "text": "Une adresse du type contact@votre-commerce.fr inspire plus confiance qu'une boîte gratuite. Mise en place : 90 €."
+          "text": "Une adresse à votre nom de domaine (ex. contact@votre-commerce.fr) pour inspirer confiance et éviter que vos messages partent en spam : je m'occupe de toute la configuration et de la mise en route sur vos appareils (90 €, paiement unique).",
+          "link": "emails-professionnels",
+          "link_label": "Voir les emails professionnels"
         },
         {
           "name": "Si vous arrêtez",
