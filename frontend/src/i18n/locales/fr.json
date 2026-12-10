@@ -2454,10 +2454,10 @@
           "unit": "une fois",
           "tagline": "Un nouveau visiteur hésite ? Les avis de vos clients le rassurent avant qu'il vous appelle.",
           "items": [
-            "Vos avis dès la page d'accueil, sans que le visiteur ait à les chercher sur Google",
-            "Formulaire sur votre site : les avis de vos clients arrivent dans votre espace, et vous décidez de ceux qui s'affichent",
-            "Espace de gestion : vous ajoutez, modifiez, masquez ou retirez vos avis vous-même",
-            "Un bouton « Laisser un avis sur Google » vers votre fiche, proposé à tous vos clients",
+            "Vos avis dès la page d'accueil, sans les chercher sur Google",
+            "Formulaire sur votre site : vous choisissez les avis qui s'affichent",
+            "Espace de gestion : ajoutez, modifiez, masquez ou retirez vos avis",
+            "Bouton « Laisser un avis sur Google » vers votre fiche, pour tous vos clients",
             "Seulement de vrais avis, jamais inventés"
           ]
         },
@@ -2467,9 +2467,9 @@
           "unit": "une fois",
           "tagline": "Vos clients contents n'y pensent pas. Je leur donne l'occasion de laisser un avis.",
           "items": [
-            "Un chevalet pour le comptoir avec puce NFC et QR code, lien vers votre fiche Google testé",
+            "Chevalet de comptoir avec puce NFC et QR code vers votre fiche Google (lien testé)",
             "Affichettes et autocollants prêts à imprimer, à vos couleurs",
-            "Modèles de SMS, d'e-mail et de réponses aux avis, et un mémo d'une page pour votre équipe"
+            "Modèles de SMS, d'e-mail et de réponses, et un mémo pour votre équipe"
           ]
         },
         {
@@ -2478,9 +2478,9 @@
           "unit": "/ mois",
           "tagline": "Chaque avis reçoit une réponse, sans que vous ayez à y penser.",
           "items": [
-            "Réponses rédigées pour vos nouveaux avis, jusqu'à 10 par mois (25 € les 10 en plus)",
+            "Réponses rédigées à vos nouveaux avis, 10 par mois (25 € les 10 en plus)",
             "Rapport mensuel : nombre d'avis, note moyenne, avis sans réponse",
-            "Je vous préviens en cas d'avis négatif, et je signale à Google les avis abusifs",
+            "Alerte en cas d'avis négatif, signalement à Google des avis abusifs",
             "Sans engagement, résiliable avec un préavis d'un mois"
           ]
         }

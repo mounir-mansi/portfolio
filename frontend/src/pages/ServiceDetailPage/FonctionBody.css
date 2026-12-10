@@ -407,11 +407,7 @@
   height: 100%;
 }
 
-.fn-offers:not(.fn-offers--one) .fn-offer-price strong {
-  font-size: var(--step-2);
-}
-
-/* Plusieurs offres côte à côte (avis, modifications) : l écran tient dans la hauteur de l écran. Les pages à une seule offre gardent leur mise en page d origine. */
+/* Plusieurs offres côte à côte (avis, modifications, panel admin) : marges resserrées, texte à sa taille normale. Les pages à une seule offre gardent leur mise en page d origine. */
 @media (min-width: 900px) and (min-height: 600px) {
   #fonction-prix:has(.fn-offers:not(.fn-offers--one)) {
     padding-block: clamp(1.25rem, 3.5vh, 2.5rem);
@@ -426,27 +422,19 @@
   }
 
   .fn-offers:not(.fn-offers--one) .fn-offer {
-    gap: clamp(0.7rem, 1.8vh, 1.1rem);
-    padding: clamp(1rem, 2.6vh, 1.5rem) clamp(1.1rem, 1.8vw, 1.6rem);
+    gap: clamp(0.6rem, 1.4vh, 0.9rem);
+    padding: clamp(0.9rem, 2.1vh, 1.3rem) clamp(1.1rem, 1.8vw, 1.6rem);
   }
 
   .fn-offers:not(.fn-offers--one) .fn-offer-head {
-    gap: 0.45rem;
+    gap: 0.35rem;
   }
 
   .fn-offers:not(.fn-offers--one) .fn-offer-cta {
-    margin-top: 0.2rem;
     padding-block: 0.6rem;
   }
 
   .fn-offers:not(.fn-offers--one) .fn-offer-items {
     gap: 0.4rem;
-    font-size: 0.9rem;
-    line-height: 1.4;
-  }
-
-  .fn-offers:not(.fn-offers--one) .fn-offer-tagline {
-    font-size: 0.9rem;
-    line-height: 1.4;
   }
 }
