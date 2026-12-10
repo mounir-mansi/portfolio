@@ -126,14 +126,14 @@
 }
 
 .hero-call-btn--wa {
-  background: #0f7a39;
-  border-color: #0f7a39;
-  color: #fff;
+  background: #25d366; /* vert officiel de WhatsApp ; texte foncé pour rester lisible */
+  border-color: #25d366;
+  color: #06281a;
 }
 
 .hero-call-btn--wa:hover,
 .hero-call-btn--wa:focus-visible {
-  background: #0c6a31;
+  background: #1ebe5b;
 }
 
 /* ===== BLOCS ===== */
