@@ -8,6 +8,7 @@ import FonctionBody from "./FonctionBody";
 import usePageTitle from "../../utils/usePageTitle";
 import { collecterJsonLd, faqJsonLd } from "../../utils/ssrHead";
 import { vatArticle } from "../../data/legal";
+import { OFFRES_SLUG } from "../../data/services";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF, CONTACT_WHATSAPP_HREF } from "../../utils/contactInfo";
 import "../MetierPage/MetierPage.css";
 import "../ServicesPage/ServicesPage.css";
@@ -106,9 +107,12 @@ function ServiceDetailContent({ service, lang }) {
                     <ul className="metier-checks svc-plan-items">
                       {row.items.map((item) => <li key={item}>{item}</li>)}
                     </ul>
-                    <Link to={{ pathname: `/${lang}`, hash: "#devis" }} className={`svc-plan-cta ${row.badge ? "btn-primary" : "btn-outline"}`}>
-                    {c("plan_cta")} <span aria-hidden="true">↗</span>
-                  </Link>
+                    {row.note && <p className="svc-plan-note">{row.note}</p>}
+                  {row.mode && (
+                    <Link to={{ pathname: `/${lang}/${OFFRES_SLUG}`, search: `?mode=${row.mode}`, hash: "#simulateur" }} className={`svc-plan-cta ${row.badge ? "btn-primary" : "btn-outline"}`}>
+                      {c("plan_cta")} <span aria-hidden="true">↗</span>
+                    </Link>
+                  )}
                   {row.demo_url && (
                       <a className="svc-more svc-plan-demo" href={row.demo_url} target="_blank" rel="noopener noreferrer">
                         {row.demo_label} <span aria-hidden="true">↗</span>

@@ -1539,7 +1539,7 @@
       "all_services": "Plus de services",
       "fn_caption": "Essayez-la : c'est une démo, rien n'est envoyé",
       "fn_see_price": "Voir le prix",
-      "plan_cta": "Recevoir ma maquette gratuite",
+      "plan_cta": "Calculer mon prix",
       "hero_demo_caption": "Site de démonstration : {{name}}",
       "hero_demo_alt": "Aperçu du site de démonstration {{name}}",
       "fn_prev": "Cartes précédentes",
@@ -1595,6 +1595,7 @@
       "prices": [
         {
           "name": "Paiement comptant",
+          "mode": "comptant",
           "price": "490 €",
           "unit": "une fois",
           "tagline": "Le site est à vous dès la livraison.",
@@ -1603,12 +1604,13 @@
             "Design sur mesure, lisible sur téléphone, tablette et ordinateur",
             "Bouton d'appel et formulaire de contact",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
-            "Maintenance en option : 29 € par mois, 1er mois offert",
-            "Avec la maintenance pendant 24 mois : 1 157 € au total"
-          ]
+            "Maintenance en option : 29 € par mois, 1er mois offert"
+          ],
+          "note": "Pour comparer : le site seul coûte 490 €. Avec la maintenance pendant 24 mois (29 € par mois, 1er mois offert), le total est de 1 157 €."
         },
         {
           "name": "24 mensualités",
+          "mode": "mensuel",
           "badge": "Zéro gestion technique",
           "price": "49 €",
           "unit": "/ mois pendant 24 mois",
@@ -1618,9 +1620,9 @@
             "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
             "Nom de domaine à votre nom dès le premier jour",
             "Rachat possible à tout moment",
-            "Sans sortir 490 € d'un coup : prélèvement automatique chaque mois",
-            "Total affiché : 1 176 € sur 24 mois, maintenance comprise"
-          ]
+            "Prélèvement automatique chaque mois"
+          ],
+          "note": "Pour comparer : 49 € par mois pendant 24 mois font 1 176 € au total, maintenance et hébergement compris, sans sortir 490 € d'un coup."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -1722,6 +1724,7 @@
       "prices": [
         {
           "name": "Paiement comptant",
+          "mode": "comptant",
           "price": "990 €",
           "unit": "une fois, pour 5 pages",
           "tagline": "Le site est à vous dès la livraison.",
@@ -1730,12 +1733,13 @@
             "Panel admin compris : vous modifiez vos textes et vos photos",
             "Page en plus : 150 €",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les pages",
-            "Maintenance en option : 29 € par mois, 1er mois offert",
-            "Avec la maintenance pendant 24 mois : 1 657 € au total"
-          ]
+            "Maintenance en option : 29 € par mois, 1er mois offert"
+          ],
+          "note": "Pour comparer : le site seul coûte 990 €. Avec la maintenance pendant 24 mois (29 € par mois, 1er mois offert), le total est de 1 657 €."
         },
         {
           "name": "24 mensualités",
+          "mode": "mensuel",
           "badge": "Zéro gestion technique",
           "price": "69 €",
           "unit": "/ mois pendant 24 mois",
@@ -1745,9 +1749,9 @@
             "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
             "Page en plus : 6 € par mois",
             "Rachat possible à tout moment",
-            "Sans sortir 990 € d'un coup : prélèvement automatique chaque mois",
-            "Total affiché : 1 656 € sur 24 mois, maintenance comprise"
-          ]
+            "Prélèvement automatique chaque mois"
+          ],
+          "note": "Pour comparer : 69 € par mois pendant 24 mois font 1 656 € au total, maintenance et hébergement compris, sans sortir 990 € d'un coup."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",

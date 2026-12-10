@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
@@ -66,7 +67,13 @@ function OffresContent() {
   const [admin, setAdmin] = useState(false);
   const [blog, setBlog] = useState(false);
   const [emailsPro, setEmailsPro] = useState(false);
-  const [mode, setMode] = useState("mensuel");
+  const { search, hash } = useLocation();
+  // Arrivée depuis une carte de prix (#simulateur) : on descend jusqu au simulateur
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash]);
+  // Les cartes de prix des pages « site » arrivent ici avec ?mode=comptant ou ?mode=mensuel
+  const [mode, setMode] = useState(() => (new URLSearchParams(search).get("mode") === "comptant" ? "comptant" : "mensuel"));
   const [copie, setCopie] = useState(false);
 
   const pages = 2 + choisies.size + perso.length;

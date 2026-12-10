@@ -352,3 +352,18 @@
   align-self: flex-start;
   margin-top: auto;
 }
+
+/* Note explicative en bas de carte : même niveau d'une carte à l'autre, sans coche (ce n'est pas un élément inclus) */
+.svc-plan-note {
+  min-height: 6.4em;
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  color: var(--fg-muted);
+  font-size: var(--step--1);
+  line-height: 1.5;
+}
+
+.svc-plan-note + .svc-plan-cta {
+  margin-top: 0;
+}
