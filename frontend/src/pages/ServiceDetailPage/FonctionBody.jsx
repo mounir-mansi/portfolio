@@ -89,7 +89,7 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
           <header className="block-head reveal">
             <h2 id="fn-prices-title" className="block-title">{p("prices_title")}</h2>
           </header>
-          <div className={`fn-offers${prices.length === 1 ? " fn-offers--one" : ""}`}>
+          <div className={`fn-offers${prices.length === 1 ? " fn-offers--one" : ""}${service.key === "avis" ? " fn-offers--dense" : ""}`}>
             {prices.map((row, i) => (
               <article key={row.name} className="fn-offer reveal" style={{ "--delay": `${i * 90}ms` }}>
                 <div className="fn-offer-head">

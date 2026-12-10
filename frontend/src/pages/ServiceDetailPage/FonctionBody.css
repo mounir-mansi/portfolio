@@ -407,34 +407,38 @@
   height: 100%;
 }
 
-/* Plusieurs offres côte à côte (avis, modifications, panel admin) : marges resserrées, texte à sa taille normale. Les pages à une seule offre gardent leur mise en page d origine. */
+/* Page avis (trois cartes côte à côte) : marges resserrées pour tenir dans l écran, texte à sa taille normale. Les autres pages gardent leur mise en page d origine. */
 @media (min-width: 900px) and (min-height: 600px) {
-  #fonction-prix:has(.fn-offers:not(.fn-offers--one)) {
+  #fonction-prix:has(.fn-offers--dense) {
     padding-block: clamp(1.25rem, 3.5vh, 2.5rem);
   }
 
-  #fonction-prix:has(.fn-offers:not(.fn-offers--one)) .block-head {
+  #fonction-prix:has(.fn-offers--dense) .block-head {
     margin-bottom: clamp(0.8rem, 2.4vh, 1.5rem);
   }
 
-  .fn-offers:not(.fn-offers--one) {
+  .fn-offers--dense {
     gap: 1rem;
   }
 
-  .fn-offers:not(.fn-offers--one) .fn-offer {
+  .fn-offers--dense .fn-offer {
     gap: clamp(0.6rem, 1.4vh, 0.9rem);
     padding: clamp(0.9rem, 2.1vh, 1.3rem) clamp(1.1rem, 1.8vw, 1.6rem);
   }
 
-  .fn-offers:not(.fn-offers--one) .fn-offer-head {
+  .fn-offers--dense .fn-offer-head {
     gap: 0.35rem;
   }
 
-  .fn-offers:not(.fn-offers--one) .fn-offer-cta {
+  .fn-offers--dense .fn-offer-cta {
     padding-block: 0.6rem;
   }
 
-  .fn-offers:not(.fn-offers--one) .fn-offer-items {
+  .fn-offers--dense .fn-offer-items {
     gap: 0.4rem;
   }
+}
+
+.fn-offers:not(.fn-offers--one) .fn-offer-price strong {
+  font-size: var(--step-2);
 }
