@@ -140,7 +140,6 @@ function ServicesContent() {
       {/* ALLER PLUS LOIN : lien vers la page des fonctions sur mesure */}
       <section className="block svc-beyond" aria-labelledby="services-beyond-title">
         <div className="container svc-beyond-inner reveal">
-          <p className="eyebrow">{s("beyond_eyebrow")}</p>
           <h2 id="services-beyond-title" className="block-title">{s("beyond_title")}</h2>
           <p className="svc-desc">{s("beyond_text")}</p>
           <Link to={`/fr/${FONCTIONS_PAGE}`} className="btn-outline">

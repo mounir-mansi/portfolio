@@ -63,9 +63,8 @@
 }
 
 .ex-puces {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem 0.6rem;
   margin: 0;
   padding: 0;
@@ -76,6 +75,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  min-height: 2.6rem;
   padding: 0.4rem 0.8rem 0.4rem 0.45rem;
   background: var(--bg-raised);
   border: 1px solid var(--line-strong);

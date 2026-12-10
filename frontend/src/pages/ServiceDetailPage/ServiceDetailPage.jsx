@@ -94,7 +94,6 @@ function ServiceDetailContent({ service, lang }) {
     <section className="block block--raised metier-offer" aria-labelledby="service-prices-title">
             <div className="container">
               <header className="block-head reveal">
-                <p className="eyebrow">{p("prices_eyebrow")}</p>
                 <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>
               </header>
               <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
@@ -123,7 +122,6 @@ function ServiceDetailContent({ service, lang }) {
     <section className="block metier-points" aria-labelledby="service-points-title">
           <div className="container">
             <header className="block-head reveal">
-              <p className="eyebrow">{p("points_eyebrow")}</p>
               <h2 id="service-points-title" className="block-title">{p("points_title")}</h2>
             </header>
             <ul className="metier-grid">
@@ -193,7 +191,6 @@ function ServiceDetailContent({ service, lang }) {
       <section className="block block--raised metier-offer" aria-labelledby="service-steps-title">
         <div className="container">
           <header className="block-head reveal">
-            <p className="eyebrow">{c("steps_eyebrow")}</p>
             <h2 id="service-steps-title" className="block-title">{c("steps_title")}</h2>
           </header>
           <dl className="metier-offer-list">
@@ -212,7 +209,6 @@ function ServiceDetailContent({ service, lang }) {
         <section className="block metier-offer" aria-labelledby="service-timeline-title">
           <div className="container">
             <header className="block-head reveal">
-              <p className="eyebrow">{p("timeline_eyebrow")}</p>
               <h2 id="service-timeline-title" className="block-title">{p("timeline_title")}</h2>
             </header>
             <dl className="metier-offer-list">

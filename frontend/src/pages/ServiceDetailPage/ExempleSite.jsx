@@ -1,7 +1,7 @@
 import { useState, useSyncExternalStore } from "react";
 import "./ExempleSite.css";
 
-// Haut de page des pages « site » : un site de démonstration dans une fenêtre de navigateur (la vidéo se joue seule), et trois puces de réassurance.
+// Haut de page des pages « site » : un site de démonstration dans une fenêtre de navigateur (la vidéo se joue une seule fois, à l'arrivée), et trois puces de réassurance.
 // Sans animation (mouvement réduit) ou avant le chargement : l'affiche seule.
 const REDUIT = "(prefers-reduced-motion: reduce)";
 const abonner = (rappel) => {
@@ -21,7 +21,7 @@ export default function ExempleSite({ slug, legende, alt, puces }) {
         <div className="ex-ecran">
           <img src={`/demos/${slug}.webp`} alt={alt} width="960" height="600" draggable="false" />
           {anime && (
-            <video key={slug} className={enLecture ? "is-playing" : ""} autoPlay muted loop playsInline disablePictureInPicture aria-hidden="true" tabIndex={-1} onPlaying={() => setEnLecture(true)}>
+            <video key={slug} className={enLecture ? "is-playing" : ""} autoPlay muted playsInline disablePictureInPicture aria-hidden="true" tabIndex={-1} onPlaying={() => setEnLecture(true)}>
               <source src={`/demos/${slug}-hero.webm`} type="video/webm" />
             </video>
           )}

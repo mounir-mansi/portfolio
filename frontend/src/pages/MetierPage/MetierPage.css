@@ -3,11 +3,9 @@
 .metier-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1px;
+  gap: 1rem;
   padding: 0;
   list-style: none;
-  background: var(--line);
-  border: 1px solid var(--line);
 }
 
 /* 6 cartes : 1 colonne sur mobile, 2 sur tablette, 3 sur grand écran (jamais de case vide) */
@@ -29,6 +27,8 @@
   gap: 0.6rem;
   padding: clamp(1.25rem, 2.2vw, 1.75rem);
   background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: calc(var(--radius) * 2);
 }
 
 .metier-card h3 {

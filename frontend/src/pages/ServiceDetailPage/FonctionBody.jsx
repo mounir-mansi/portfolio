@@ -87,7 +87,6 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
       <section id="fonction-prix" className="block block--raised fn-block" aria-labelledby="fn-prices-title">
         <div className="container">
           <header className="block-head reveal">
-            <p className="eyebrow">{p("prices_eyebrow")}</p>
             <h2 id="fn-prices-title" className="block-title">{p("prices_title")}</h2>
           </header>
           <div className={`fn-offers${prices.length === 1 ? " fn-offers--one" : ""}`}>
@@ -123,7 +122,6 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
         <div className="container">
           <header className="block-head block-head--row reveal">
             <div>
-              <p className="eyebrow">{p("points_eyebrow")}</p>
               <h2 id="fn-points-title" className="block-title">{p("points_title")}</h2>
             </div>
             {defile && (
@@ -150,7 +148,6 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
         <section className="block block--raised fn-block fn-demo" aria-labelledby="fn-demo-title">
           <div className="container fn-demo-grid">
             <div className="fn-demo-text reveal">
-              <p className="eyebrow">{c("fn_demo_eyebrow")}</p>
               <h2 id="fn-demo-title" className="block-title">{c("fn_demo_title")}</h2>
               <p className="svc-desc">{c("fn_demo_text", { name: demo.name })}</p>
               <a className="btn-primary" href={demo.url} target="_blank" rel="noopener noreferrer">
@@ -170,7 +167,6 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
       <section className="block fn-block" aria-labelledby="fn-steps-title">
         <div className="container">
           <header className="block-head reveal">
-            <p className="eyebrow">{c("steps_eyebrow")}</p>
             <h2 id="fn-steps-title" className="block-title">{c("fn_steps_title")}</h2>
           </header>
           <ol className="fn-steps">

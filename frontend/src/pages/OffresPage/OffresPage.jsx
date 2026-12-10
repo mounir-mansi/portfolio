@@ -174,7 +174,6 @@ function OffresContent() {
       <section id="simulateur" className="block block--raised off-block" aria-labelledby="off-sim-title">
         <div className="container">
           <header className="block-head reveal">
-            <p className="eyebrow">{o("sim_eyebrow")}</p>
             <h2 id="off-sim-title" className="block-title">{o("sim_title")}</h2>
           </header>
 
@@ -317,7 +316,6 @@ function OffresContent() {
       <section className="block metier-points" aria-labelledby="off-details-title">
         <div className="container">
           <header className="block-head reveal">
-            <p className="eyebrow">{o("details_eyebrow")}</p>
             <h2 id="off-details-title" className="block-title">{o("details_title")}</h2>
           </header>
           <ul className="metier-grid">

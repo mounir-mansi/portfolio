@@ -1562,8 +1562,8 @@
       "hero_price": "Dès 490 € (ou 49 € par mois) · Livré clé en main",
       "hero_chips": [
         "Maquette gratuite sous 48 h",
-        "Sans engagement avant validation",
-        "Domaine à votre nom",
+        "Sans engagement",
+        "Nom de domaine à votre nom",
         "Livré en 7 jours"
       ],
       "aside_title": "Quatre étapes",
@@ -1688,8 +1688,8 @@
       "hero_price": "Dès 990 € (ou 69 € par mois) · Panel admin compris",
       "hero_chips": [
         "Maquette gratuite sous 48 h",
-        "Sans engagement avant validation",
-        "Domaine à votre nom",
+        "Sans engagement",
+        "Nom de domaine à votre nom",
         "Livré en 2 semaines"
       ],
       "aside_title": "Quatre étapes",
@@ -1811,7 +1811,8 @@
       "hero_chips": [
         "Contrat lu avant de payer",
         "Rachat possible à tout moment",
-        "Domaine à votre nom dès le premier jour"
+        "Nom de domaine à votre nom",
+        "Hébergement et maintenance compris"
       ],
       "aside_title": "Comment ça marche",
       "steps": [
@@ -1928,7 +1929,8 @@
       "hero_chips": [
         "Enregistré à votre nom",
         "Sur un compte à votre nom",
-        "Vous le gardez si vous arrêtez"
+        "Vous le gardez si vous arrêtez",
+        "Renouvellement géré par mes soins"
       ],
       "aside_title": "Quatre étapes",
       "steps": [

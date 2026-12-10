@@ -128,7 +128,6 @@ function MetierContent({ metier }) {
         <section className="block metier-points" aria-labelledby="metier-points-title">
           <div className="container">
             <header className="block-head reveal">
-              <p className="eyebrow">{m("points_eyebrow")}</p>
               <h2 id="metier-points-title" className="block-title">{m("points_title")}</h2>
             </header>
             <ul className="metier-grid">
@@ -148,7 +147,6 @@ function MetierContent({ metier }) {
         <section className="block metier-guide" aria-labelledby="metier-guide-title">
           <div className="container">
             <header className="block-head reveal">
-              <p className="eyebrow">{guide.eyebrow}</p>
               <h2 id="metier-guide-title" className="block-title">{guide.title}</h2>
             </header>
             <div className="metier-guide-body reveal" style={{ "--delay": "80ms" }}>
@@ -178,7 +176,6 @@ function MetierContent({ metier }) {
       <section className="block block--raised metier-demo" aria-labelledby="metier-demo-title">
         <div className="container metier-demo-grid">
           <div className="metier-demo-text reveal">
-            <p className="eyebrow">{m("demo_eyebrow")}</p>
             <h2 id="metier-demo-title" className="block-title">{m("demo_title")}</h2>
             <p>{m("demo_text", { name: metier.demo.name })}</p>
             {Array.isArray(demoPoints) && (

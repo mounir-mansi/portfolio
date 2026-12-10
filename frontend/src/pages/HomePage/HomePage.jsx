@@ -252,7 +252,6 @@ export default function HomePage() {
       {/* APPEL FINAL */}
       <section className="block final">
         <div className="container final-inner reveal">
-          <p className="eyebrow">{t("home.final_eyebrow")}</p>
           <h2 className="final-title">{t("home.final_title")}</h2>
           <Link to={{ pathname: lp(""), hash: "#devis" }} className="btn-primary">
             {t("home.cta_quote")} <span aria-hidden="true">↗</span>
