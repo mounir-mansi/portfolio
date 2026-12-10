@@ -1539,6 +1539,7 @@
       "all_services": "Plus de services",
       "fn_caption": "Essayez-la : c'est une démo, rien n'est envoyé",
       "fn_see_price": "Voir le prix",
+      "plan_cta": "Recevoir ma maquette gratuite",
       "hero_demo_caption": "Site de démonstration : {{name}}",
       "hero_demo_alt": "Aperçu du site de démonstration {{name}}",
       "fn_prev": "Cartes précédentes",
@@ -1602,7 +1603,8 @@
             "Design sur mesure, lisible sur téléphone, tablette et ordinateur",
             "Bouton d'appel et formulaire de contact",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
-            "Maintenance en option : 29 € par mois, 1er mois offert"
+            "Maintenance en option : 29 € par mois, 1er mois offert",
+            "Avec la maintenance pendant 24 mois : 1 157 € au total"
           ]
         },
         {
@@ -1616,8 +1618,8 @@
             "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
             "Nom de domaine à votre nom dès le premier jour",
             "Rachat possible à tout moment",
-            "Comptant avec maintenance sur 24 mois : 1 157 €. Ici : 1 176 €, sans sortir 490 € d'un coup",
-            "Prélèvement automatique, total affiché : 1 176 € sur 24 mois"
+            "Sans sortir 490 € d'un coup : prélèvement automatique chaque mois",
+            "Total affiché : 1 176 € sur 24 mois, maintenance comprise"
           ]
         }
       ],
@@ -1728,7 +1730,8 @@
             "Panel admin compris : vous modifiez vos textes et vos photos",
             "Page en plus : 150 €",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les pages",
-            "Maintenance en option : 29 € par mois, 1er mois offert"
+            "Maintenance en option : 29 € par mois, 1er mois offert",
+            "Avec la maintenance pendant 24 mois : 1 657 € au total"
           ]
         },
         {
@@ -1742,8 +1745,8 @@
             "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
             "Page en plus : 6 € par mois",
             "Rachat possible à tout moment",
-            "Comptant avec maintenance sur 24 mois : 1 657 €. Ici : 1 656 €, sans sortir 990 € d'un coup",
-            "Prélèvement automatique, total affiché : 1 656 € sur 24 mois"
+            "Sans sortir 990 € d'un coup : prélèvement automatique chaque mois",
+            "Total affiché : 1 656 € sur 24 mois, maintenance comprise"
           ]
         }
       ],

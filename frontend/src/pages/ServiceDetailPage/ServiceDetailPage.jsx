@@ -106,7 +106,10 @@ function ServiceDetailContent({ service, lang }) {
                     <ul className="metier-checks svc-plan-items">
                       {row.items.map((item) => <li key={item}>{item}</li>)}
                     </ul>
-                    {row.demo_url && (
+                    <Link to={{ pathname: `/${lang}`, hash: "#devis" }} className={`svc-plan-cta ${row.badge ? "btn-primary" : "btn-outline"}`}>
+                    {c("plan_cta")} <span aria-hidden="true">↗</span>
+                  </Link>
+                  {row.demo_url && (
                       <a className="svc-more svc-plan-demo" href={row.demo_url} target="_blank" rel="noopener noreferrer">
                         {row.demo_label} <span aria-hidden="true">↗</span>
                       </a>
