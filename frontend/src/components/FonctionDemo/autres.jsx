@@ -5,9 +5,9 @@ import { telValide } from "./outils";
 // Affichage des avis : note moyenne, répartition, avis ; le visiteur peut aussi en laisser un. Avis d'exemple, pour la démonstration.
 const AVIS = [
   { id: 1, nom: "Sophie L.", note: 5, texte: "Accueil chaleureux et délais respectés. Je recommande sans hésiter.", quand: "il y a 2 jours" },
-  { id: 2, nom: "Karim B.", note: 5, texte: "Travail soigné, et on m'a expliqué chaque étape. Très bon contact.", quand: "il y a 1 semaine" },
+  { id: 2, nom: "Karim B.", note: 5, texte: "Travail soigné, et on m'a expliqué chaque étape. Très bon contact.", quand: "il y a 1 semaine", source: "Google" },
   { id: 3, nom: "Hélène M.", note: 4, texte: "Très bien dans l'ensemble, un peu d'attente le samedi.", quand: "il y a 2 semaines" },
-  { id: 4, nom: "Julien R.", note: 5, texte: "Rapide, efficace, prix clair dès le départ.", quand: "il y a 1 mois" },
+  { id: 4, nom: "Julien R.", note: 5, texte: "Rapide, efficace, prix clair dès le départ.", quand: "il y a 1 mois", source: "Google" },
   { id: 5, nom: "Nadia F.", note: 3, texte: "Correct, mais j'aurais aimé être prévenue du retard.", quand: "il y a 1 mois" },
 ];
 
@@ -20,6 +20,7 @@ function AvisClient({ liste, onPublier }) {
   const [nom, setNom] = useState("");
   const [texte, setTexte] = useState("");
   const [merci, setMerci] = useState(false);
+  const [google, setGoogle] = useState(false);
 
   const moyenne = liste.length ? liste.reduce((s, x) => s + x.note, 0) / liste.length : 0;
   const montres = filtre ? liste.filter((x) => x.note === filtre) : liste;
@@ -48,14 +49,16 @@ function AvisClient({ liste, onPublier }) {
           <ul className="fd-reviews">
             {montres.slice(0, 2).map((x) => (
               <li key={x.id} className="fd-review">
-                <div><b>{x.nom}</b><small>{x.quand}</small></div>
+                <div><b>{x.nom}</b><small>{x.quand}{x.source ? ` · ${x.source}` : ""}</small></div>
                 <Etoiles n={x.note} />
                 <p>{x.texte}</p>
               </li>
             ))}
             {montres.length === 0 && <li className="fd-review"><p>Aucun avis à afficher.</p></li>}
           </ul>
-          <button type="button" className="fd-btn" onClick={() => { setMerci(false); setVue("formulaire"); }}>Laisser un avis</button>
+          <button type="button" className="fd-btn" onClick={() => { setMerci(false); setGoogle(false); setVue("formulaire"); }}>Laisser un avis</button>
+          <button type="button" className="fd-btn fd-btn--ghost" onClick={() => setGoogle(true)}>Laisser un avis sur Google ↗</button>
+          {google && <small role="status">Sur votre site, ce bouton ouvre votre fiche Google : vos clients y écrivent leur avis public.</small>}
         </div>
       ) : (
         <form className="fd-form" onSubmit={publier}>
@@ -85,7 +88,7 @@ function AvisPro({ avis, onBascule }) {
         <ul className="fd-rows">
           {avis.map((x) => (
             <li key={x.id} className={`fd-row${x.nouveau ? " is-new" : ""}`}>
-              <span><strong>{x.nom} · <Etoiles n={x.note} />{x.nouveau ? " · nouveau" : ""}</strong><small>{x.texte}</small></span>
+              <span><strong>{x.nom} · <Etoiles n={x.note} />{x.source ? ` · ${x.source}` : ""}{x.nouveau ? " · nouveau" : ""}</strong><small>{x.texte}</small></span>
               <label className="fd-switch"><input type="checkbox" checked={x.visible} aria-label={`Afficher l'avis de ${x.nom}`} onChange={() => onBascule(x.id)} /><span aria-hidden="true" /></label>
             </li>
           ))}
