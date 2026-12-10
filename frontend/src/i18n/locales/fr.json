@@ -1610,7 +1610,7 @@
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
             "Maintenance en option : 29 € par mois, 1er mois offert"
           ],
-          "note": "Pour comparer : le site seul coûte 490 €. Avec la maintenance pendant 24 mois (29 € par mois, 1er mois offert), le total est de 1 157 €."
+          "note": "Pour comparer : le site seul coûte 490 €. Avec la maintenance pendant 24 mois (29 € par mois, 1er mois offert : 23 mois facturés sur 24), le total est de 1 157 €."
         },
         {
           "name": "24 mensualités",
@@ -1689,9 +1689,9 @@
     "site5": {
       "meta_title": "Site internet 5 pages et plus dès 990 €",
       "eyebrow": "Site 5 pages et plus",
-      "title_a": "Un site complet,",
-      "title_em": "que vous modifiez",
-      "title_b": "vous-même.",
+      "title_a": "Un site complet, évolutif et",
+      "title_em": "modifiable",
+      "title_b": "en toute autonomie.",
       "sub": "Cinq pages ou plus, avec un panel admin pour changer vos textes et vos photos sans me solliciter. Maquette gratuite de votre accueil sous 48 h, sans engagement.",
       "hero_price": "Dès 990 € (ou 69 € par mois) · Panel admin compris",
       "hero_chips": [
@@ -1715,7 +1715,7 @@
         {
           "name": "Construction",
           "short": "Vos pages et votre panel admin",
-          "text": "Je construis vos pages et l'espace privé qui vous permet de modifier vous-même vos textes et vos photos."
+          "text": "Je construis vos pages et votre espace d'administration, puis je vous forme à la modification de vos textes et photos."
         },
         {
           "name": "Prise en main",
@@ -1739,7 +1739,7 @@
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les pages",
             "Maintenance en option : 29 € par mois, 1er mois offert"
           ],
-          "note": "Pour comparer : le site seul coûte 990 €. Avec la maintenance pendant 24 mois (29 € par mois, 1er mois offert), le total est de 1 657 €."
+          "note": "Pour comparer : le site seul coûte 990 €. Avec la maintenance pendant 24 mois (29 € par mois, 1er mois offert : 23 mois facturés sur 24), le total est de 1 657 €."
         },
         {
           "name": "24 mensualités",
@@ -1763,7 +1763,7 @@
       "points": [
         {
           "name": "Cinq pages ou plus",
-          "text": "Un accueil en plusieurs sections, un Contact avec carte Google Maps et les pages de votre choix. Chaque page en plus coûte 150 €."
+          "text": "Un accueil en plusieurs sections, un Contact avec carte Google Maps et les pages de votre choix."
         },
         {
           "name": "Un panel admin",
@@ -1771,7 +1771,7 @@
         },
         {
           "name": "Un blog en option",
-          "text": "Le pack blog ajoute une page d'actualités, un modèle d'article, l'espace de publication dans l'admin et les bases du référencement : 190 €, paiement unique."
+          "text": "Ajoutez une page d'actualités, un modèle d'article et la gestion dans votre panel admin pour publier à votre rythme (190 €, paiement unique)."
         },
         {
           "name": "Pensé pour les recherches locales",
