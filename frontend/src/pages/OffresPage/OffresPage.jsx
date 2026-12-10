@@ -195,7 +195,7 @@ function OffresContent() {
                     <label key={cle} className="off-chip off-chip--locked">
                       <input type="checkbox" checked disabled readOnly />
                       <span>{o(`page_labels.${cle}`)}</span>
-                      <small>{o("locked")}</small>
+                      <small>{o(`locked_${cle}`)}</small>
                     </label>
                   ))}
                   {PAGES_CHOIX.map((cle) => (

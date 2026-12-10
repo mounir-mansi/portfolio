@@ -400,8 +400,9 @@
     "sim_eyebrow": "Simulateur",
     "sim_title": "Composez votre site",
     "pages_title": "Vos pages",
-    "pages_hint": "Accueil et Contact sont toujours là. Il vous reste une page incluse à choisir : cochez-en une, ou plusieurs (150 € chacune en plus).",
-    "locked": "Toujours incluse",
+    "pages_hint": "L'accueil (en plusieurs sections) et le Contact (avec carte Google Maps) sont toujours là. Il vous reste une page incluse à choisir : cochez-en une, ou plusieurs (150 € chacune en plus).",
+    "locked_accueil": "Plusieurs sections · toujours incluse",
+    "locked_contact": "Carte Google Maps · toujours incluse",
     "page_labels": {
       "accueil": "Accueil",
       "contact": "Contact",
@@ -454,12 +455,12 @@
       {
         "slug": "site-3-pages",
         "name": "Site 3 pages",
-        "text": "Accueil, Contact et une page de votre choix, dès 490 €."
+        "text": "Accueil en plusieurs sections, Contact avec carte Google Maps et une page de votre choix, dès 490 €."
       },
       {
         "slug": "site-5-pages",
         "name": "Site 5 pages et plus",
-        "text": "Cinq pages ou plus, panel admin compris, dès 990 €."
+        "text": "Cinq pages ou plus, accueil en plusieurs sections, Contact avec carte Google Maps, panel admin compris, dès 990 €."
       },
       {
         "slug": "formule-24-mois",
@@ -1629,6 +1630,10 @@
       "points_title": "Un petit site, mais complet",
       "points": [
         {
+          "name": "Un accueil à votre image",
+          "text": "Votre accueil peut compter plusieurs sections : présentation, services, horaires, avis… Il est dessiné avec vos couleurs et vos photos, pas copié d'un modèle générique."
+        },
+        {
           "name": "Une page Contact",
           "text": "Votre numéro, votre adresse, un formulaire et une carte Google Maps sont à un clic : vos visiteurs n'ont pas à défiler pour vous trouver."
         },
@@ -1637,16 +1642,12 @@
           "text": "Services, carte, galerie, à propos, tarifs : vous choisissez, sans liste imposée."
         },
         {
-          "name": "Un accueil à votre image",
-          "text": "Votre accueil peut compter plusieurs sections : présentation, services, horaires, avis… Il est dessiné avec vos couleurs et vos photos, pas copié d'un modèle générique."
+          "name": "Pensé pour les recherches locales",
+          "text": "Votre site est structuré pour ressortir sur votre ville et votre métier : titres, descriptions, vitesse, déclaration dans la Search Console. Aucune première place n'est promise : personne ne peut la garantir."
         },
         {
           "name": "Lisible sur mobile",
           "text": "La plupart de vos visiteurs viennent d'un téléphone : le site est pensé pour eux d'abord."
-        },
-        {
-          "name": "Pensé pour les recherches locales",
-          "text": "Votre site est structuré pour ressortir sur votre ville et votre métier : titres, descriptions, vitesse, déclaration dans la Search Console. Aucune première place n'est promise : personne ne peut la garantir."
         },
         {
           "name": "Votre domaine, à votre nom",
@@ -1758,24 +1759,24 @@
       "points_title": "Un site que vous faites vivre",
       "points": [
         {
-          "name": "Un panel admin",
-          "text": "Un espace privé pour modifier vos textes et vos photos quand vous voulez, sans attendre et sans payer chaque modification."
-        },
-        {
           "name": "Cinq pages ou plus",
           "text": "Un accueil en plusieurs sections, un Contact avec carte Google Maps et les pages de votre choix. Chaque page en plus coûte 150 €."
+        },
+        {
+          "name": "Un panel admin",
+          "text": "Un espace privé pour modifier vos textes et vos photos quand vous voulez, sans attendre et sans payer chaque modification."
         },
         {
           "name": "Un blog en option",
           "text": "Le pack blog ajoute une page d'actualités, un modèle d'article, l'espace de publication dans l'admin et les bases du référencement : 190 €, paiement unique."
         },
         {
-          "name": "Lisible sur mobile",
-          "text": "La plupart de vos visiteurs viennent d'un téléphone : le site est pensé pour eux d'abord."
-        },
-        {
           "name": "Pensé pour les recherches locales",
           "text": "Votre site est structuré pour ressortir sur votre ville et votre métier : titres, descriptions, vitesse, déclaration dans la Search Console. Aucune première place n'est promise : personne ne peut la garantir."
+        },
+        {
+          "name": "Lisible sur mobile",
+          "text": "La plupart de vos visiteurs viennent d'un téléphone : le site est pensé pour eux d'abord."
         },
         {
           "name": "Votre domaine, à votre nom",
