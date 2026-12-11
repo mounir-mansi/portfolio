@@ -2626,7 +2626,7 @@
       "title_a": "Faites revenir vos clients",
       "title_em": "et gardez le contact",
       "title_b": "avec eux.",
-      "sub": "Une carte de fidélité numérique, une base de vos clients et des campagnes d'offres envoyées par email ou WhatsApp, depuis votre espace.",
+      "sub": "Une carte de fidélité numérique, sans application à installer, la liste de vos clients et des offres envoyées par email ou WhatsApp depuis votre espace.",
       "hero_price": "Dès 490 € · Prix exact donné avant de commencer · Paiement unique",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -2673,30 +2673,34 @@
       "points_title": "Un client qui revient vaut mieux qu'un client à trouver",
       "points": [
         {
-          "name": "Une carte de fidélité numérique",
-          "text": "À tampons ou à points, à vos couleurs et à votre logo."
+          "name": "Plus de cartes perdues",
+          "text": "La carte est dans le téléphone de votre client : elle ne reste pas oubliée dans un tiroir. Il scanne un QR code en caisse et son tampon s'ajoute."
         },
         {
-          "name": "Vous réglez le programme",
-          "text": "Vous configurez vous-même le programme et les récompenses."
+          "name": "Vous fixez la récompense",
+          "text": "Tampons ou points : vous décidez à partir de combien un client est récompensé, et avec quoi."
         },
         {
-          "name": "Votre base de clients",
-          "text": "Vous gardez la liste de vos clients et le suivi de leurs visites."
+          "name": "Vos clients sans cahier",
+          "text": "Vous gardez la liste de vos clients et le suivi de leurs visites, sans rien noter à la main."
         },
         {
-          "name": "Des chiffres utiles",
-          "text": "Fréquentation, fidélité et récompenses distribuées : vous voyez ce qui fonctionne."
+          "name": "Voyez ce qui marche",
+          "text": "Fréquentation, fidélité et récompenses distribuées : vous voyez ce qui fait revenir."
         },
         {
-          "name": "Des offres qui partent",
-          "text": "Vous créez vos campagnes d'offres et de promotions, envoyées par email ou WhatsApp."
+          "name": "Des offres au bon moment",
+          "text": "Un jour creux en vue ? Vous envoyez une offre par email ou WhatsApp à ceux qui ont accepté d'en recevoir."
         }
       ],
       "faq": [
         {
           "q": "WhatsApp et l'envoi d'emails ont-ils des frais ?",
           "a": "Certains services tiers ont leurs propres frais, comme WhatsApp pour l'envoi de campagnes : je vous les indique avant de commencer."
+        },
+        {
+          "q": "Puis-je envoyer des offres à tous mes clients ?",
+          "a": "Seulement à ceux qui l'ont accepté : la carte propose une case à cocher pour recevoir les offres, que le client peut décocher à tout moment. C'est la règle pour tout message commercial, et cela évite de passer pour du spam."
         },
         {
           "q": "Le prix est-il définitif ?",
