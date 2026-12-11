@@ -2728,7 +2728,7 @@
       "title_a": "Modifiez votre site",
       "title_em": "vous-même,",
       "title_b": "quand vous voulez.",
-      "sub": "Un espace privé protégé par identifiant et mot de passe, pour changer vos textes et vos photos sans m'appeler pour chaque modification.",
+      "sub": "Un espace privé, protégé par identifiant et mot de passe, pour mettre à jour vos textes, vos photos et vos horaires vous-même, sans attendre.",
       "hero_price": "Compris à partir de 5 pages · Sur 3 ou 4 pages : 190 € ou 10 € par mois",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -2750,7 +2750,7 @@
         {
           "name": "Autonomie",
           "short": "Sans m'appeler",
-          "text": "Vous changez vos contenus quand vous voulez, avec un accès protégé par identifiant et mot de passe."
+          "text": "Vous changez vos contenus quand vous voulez, et vos propres modifications ne vous coûtent rien."
         }
       ],
       "prices_eyebrow": "Prix",
@@ -2764,7 +2764,7 @@
           "items": [
             "Vous modifiez vos textes et vos photos",
             "Accès protégé par identifiant et mot de passe",
-            "Page en plus : 150 €"
+            "En option : une page en plus à 150 €"
           ]
         },
         {
@@ -2775,7 +2775,7 @@
           "items": [
             "Vous modifiez vos textes et vos photos",
             "Accès protégé par identifiant et mot de passe",
-            "En 24 mensualités : 10 € par mois, pendant 24 mois"
+            "Paiement comptant ou en 24 mensualités"
           ]
         }
       ],
