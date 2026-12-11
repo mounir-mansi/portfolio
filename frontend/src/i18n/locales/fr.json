@@ -2699,6 +2699,10 @@
           "a": "Certains services tiers ont leurs propres frais, comme WhatsApp pour l'envoi de campagnes : je vous les indique avant de commencer."
         },
         {
+          "q": "Un client peut-il scanner plusieurs fois ?",
+          "a": "C'est vous qui décidez : un tampon par jour, par passage en caisse ou par service. Un client qui vient le midi puis le soir peut ainsi cumuler deux tampons, si vous le souhaitez."
+        },
+        {
           "q": "Puis-je envoyer des offres à tous mes clients ?",
           "a": "Seulement à ceux qui l'ont accepté : la carte propose une case à cocher pour recevoir les offres, que le client peut décocher à tout moment. C'est la règle pour tout message commercial, et cela évite de passer pour du spam."
         },
