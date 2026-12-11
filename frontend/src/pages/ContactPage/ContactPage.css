@@ -177,6 +177,18 @@
 
 /* Ordinateur : toute la page contact (titre, formulaire, coordonnées) tient dans la hauteur de l écran */
 @media (min-width: 1024px) and (min-height: 600px) {
+  /* La page remplit exactement l écran (sous la barre de 4,5 rem), contenu centré en hauteur */
+  .contact-view {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(100svh - 4.5rem);
+  }
+
+  .contact-view > .container {
+    width: 100%;
+  }
+
   .page-head.contact-head {
     padding-block: clamp(1rem, 3vh, 2.5rem) 0;
   }
