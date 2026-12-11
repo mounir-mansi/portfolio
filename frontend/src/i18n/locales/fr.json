@@ -2822,7 +2822,7 @@
       "title_a": "Un blog sur votre site,",
       "title_em": "prêt à publier,",
       "title_b": "avec les bases du référencement.",
-      "sub": "Une page d'actualités, un modèle d'article et l'espace pour publier, avec les bases techniques pour que vos articles puissent être trouvés.",
+      "sub": "Annoncez vos nouveautés et faites vivre votre site vous-même, avec les bases techniques pour que vos articles puissent être trouvés.",
       "hero_price": "190 € · Paiement unique · S'utilise avec le panel admin",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -2859,7 +2859,7 @@
             "Une page d'actualités reliée à votre site",
             "Un modèle d'article",
             "L'espace de publication dans votre admin",
-            "Les bases techniques d'indexation : adresses propres, mise à jour du plan du site, balises SEO essentielles"
+            "Les bases du référencement : adresses claires, plan du site mis à jour et balises essentielles pour Google"
           ]
         }
       ],
@@ -2867,20 +2867,20 @@
       "points_title": "Ce qui est ajouté à votre site",
       "points": [
         {
-          "name": "Une page d'actualités",
-          "text": "Un blog relié à votre site, où apparaissent vos articles."
+          "name": "Tenez vos clients au courant",
+          "text": "Congés, horaires des fêtes, nouveautés ou arrivages : vous les annoncez sur votre site."
         },
         {
-          "name": "Un modèle d'article",
-          "text": "Chaque article a la même mise en page claire, sans que vous ayez à la refaire."
+          "name": "Aucune mise en page à faire",
+          "text": "Chaque article reprend la même mise en page claire : vous écrivez, le reste est prêt."
         },
         {
-          "name": "Un espace de publication",
-          "text": "Vous écrivez et publiez vos articles depuis votre admin."
+          "name": "Vous publiez seul",
+          "text": "Vous écrivez et publiez vos articles depuis votre admin, sans m'attendre."
         },
         {
-          "name": "Les bases du référencement",
-          "text": "Adresses propres, plan du site à jour et balises essentielles : chaque article peut être trouvé."
+          "name": "Les bases pour être trouvé",
+          "text": "Adresses claires, plan du site à jour et balises essentielles : chaque article peut être trouvé."
         }
       ],
       "faq": [
