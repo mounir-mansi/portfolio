@@ -407,7 +407,7 @@
   height: 100%;
 }
 
-/* Page avis (trois cartes côte à côte) : marges resserrées pour tenir dans l écran, texte à sa taille normale. Les autres pages gardent leur mise en page d origine. */
+/* Pages avis et modifications (trois cartes côte à côte) : marges resserrées pour tenir dans l écran, texte à sa taille normale. Les autres pages gardent leur mise en page d origine. */
 @media (min-width: 900px) and (min-height: 600px) {
   #fonction-prix:has(.fn-offers--dense) {
     padding-block: clamp(1.25rem, 3.5vh, 2.5rem);

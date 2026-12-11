@@ -2936,7 +2936,7 @@
       "prices": [
         {
           "name": "Petite modification",
-          "cta": "Commander une modification",
+          "cta": "Commander",
           "price": "30 €",
           "unit": "l'unité",
           "tagline": "Un changement ponctuel, payé quand vous en avez besoin.",
