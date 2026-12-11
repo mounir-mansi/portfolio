@@ -150,7 +150,7 @@ export default function ContactPage() {
 
   return (
     <Layout hideFooterCta>
-      <header className="page-head container">
+      <header className="page-head container contact-head">
         <h1 className="page-title">{t("contact.title")}</h1>
         <p className="page-intro">{t("contact.intro")}</p>
       </header>

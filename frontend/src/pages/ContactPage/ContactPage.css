@@ -174,3 +174,55 @@
     margin-top: 0;
   }
 }
+
+/* Ordinateur : toute la page contact (titre, formulaire, coordonnées) tient dans la hauteur de l écran */
+@media (min-width: 1024px) and (min-height: 600px) {
+  .page-head.contact-head {
+    padding-block: clamp(1rem, 3vh, 2.5rem) 0;
+  }
+
+  .contact-head .page-title {
+    font-size: clamp(2rem, 6vh, 3.4rem);
+  }
+
+  .contact-head .page-intro {
+    margin-top: 0.6rem;
+    font-size: clamp(1rem, 2.2vh, 1.25rem);
+  }
+
+  .page-body.contact-layout {
+    padding-block: clamp(1rem, 3vh, 2rem);
+  }
+
+  .contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.7rem, 1.8vh, 1.2rem) 1rem;
+  }
+
+  .contact-form > * {
+    grid-column: 1 / -1;
+  }
+
+  .contact-form > .form-group:not(:has(textarea)) {
+    grid-column: auto;
+  }
+
+  .contact-form .form-group {
+    gap: 0.35rem;
+  }
+
+  .contact-form .form-group input,
+  .contact-form .form-group textarea {
+    padding: 0.65em 0.9em;
+  }
+
+  .contact-form .form-group textarea {
+    min-height: 6rem;
+    height: clamp(6rem, 22vh, 12rem);
+  }
+
+  .contact-form .contact-submit {
+    justify-self: start;
+  }
+}
