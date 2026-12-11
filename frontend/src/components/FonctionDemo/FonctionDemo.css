@@ -1671,3 +1671,10 @@ button.fd-google:hover {
 .fd-confirm small {
   flex: 1 1 100%;
 }
+
+/* Actions sur un article du blog */
+.fd-post-actions {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}

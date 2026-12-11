@@ -32,7 +32,10 @@ export function PanelAdmin() {
   );
 }
 
-// Pack blog : on écrit, on publie, l'article apparaît sur la page d'actualités.
+// Pack blog : on écrit, on publie, l'article apparaît sur la page d'actualités ; on peut le modifier ou le supprimer.
+let dernierArticle = 100;
+const nouvelArticle = () => ++dernierArticle;
+
 export function PackBlog() {
   const [articles, setArticles] = useState([
     { id: 1, titre: "Nos nouveautés de l'hiver", extrait: "Trois nouvelles recettes arrivent ce mois-ci, à découvrir en boutique.", date: "il y a 5 jours" },
@@ -40,25 +43,43 @@ export function PackBlog() {
   ]);
   const [titre, setTitre] = useState("");
   const [texte, setTexte] = useState("");
-  const [ok, setOk] = useState(false);
+  const [ok, setOk] = useState("");
+  const [edition, setEdition] = useState(null); // identifiant de l'article en cours de modification
 
   const publier = (e) => {
     e.preventDefault();
     if (titre.trim().length < 3 || texte.trim().length < 10) return;
-    setArticles((a) => [{ id: Date.now(), titre: titre.trim(), extrait: texte.trim().slice(0, 110) + (texte.trim().length > 110 ? "…" : ""), date: "à l'instant" }, ...a]);
-    setTitre(""); setTexte(""); setOk(true);
+    const extrait = texte.trim().slice(0, 110) + (texte.trim().length > 110 ? "…" : "");
+    if (edition === null) setArticles((a) => [{ id: nouvelArticle(), titre: titre.trim(), extrait, date: "à l'instant" }, ...a]);
+    else setArticles((a) => a.map((x) => (x.id === edition ? { ...x, titre: titre.trim(), extrait } : x)));
+    setOk(edition === null ? "✓ Article publié sur votre page d'actualités." : "✓ Article modifié.");
+    setTitre(""); setTexte(""); setEdition(null);
+  };
+  const modifier = (a) => { setEdition(a.id); setTitre(a.titre); setTexte(a.extrait); setOk(""); };
+  const supprimer = (id) => {
+    setArticles((a) => a.filter((x) => x.id !== id));
+    if (edition === id) { setEdition(null); setTitre(""); setTexte(""); }
+    setOk("✓ Article supprimé.");
   };
 
   return (
     <Frame marque="Actualités" sous="Votre blog, depuis votre admin" initiale="✎" accent="#0f766e" note="Démo : l'article publié apparaît dans la liste, comme sur votre site.">
       <form className="fd-form" onSubmit={publier}>
-        <Champ label="Titre de l'article" id="blog-titre"><input id="blog-titre" value={titre} onChange={(e) => { setTitre(e.target.value); setOk(false); }} maxLength={70} placeholder="Ex. : Notre menu de printemps" /></Champ>
-        <Champ label="Texte" id="blog-texte"><textarea id="blog-texte" rows={3} value={texte} onChange={(e) => { setTexte(e.target.value); setOk(false); }} placeholder="Écrivez votre article…" /></Champ>
-        <button type="submit" className="fd-btn" disabled={titre.trim().length < 3 || texte.trim().length < 10}>Publier l'article</button>
-        {ok && <p className="fd-thanks" role="status">✓ Article publié sur votre page d'actualités.</p>}
+        <Champ label="Titre de l'article" id="blog-titre"><input id="blog-titre" value={titre} onChange={(e) => { setTitre(e.target.value); setOk(""); }} maxLength={70} placeholder="Ex. : Notre menu de printemps" /></Champ>
+        <Champ label="Texte" id="blog-texte"><textarea id="blog-texte" rows={3} value={texte} onChange={(e) => { setTexte(e.target.value); setOk(""); }} placeholder="Écrivez votre article…" /></Champ>
+        <button type="submit" className="fd-btn" disabled={titre.trim().length < 3 || texte.trim().length < 10}>{edition === null ? "Publier l'article" : "Enregistrer la modification"}</button>
+        {ok && <p className="fd-thanks" role="status">{ok}</p>}
         <p className="fd-label">Votre page d'actualités</p>
         <ul className="fd-posts">
-          {articles.slice(0, 3).map((a, i) => <li key={a.id} className={i === 0 && ok ? "is-new" : ""}><strong>{a.titre}</strong><small>{a.date}</small><p>{a.extrait}</p></li>)}
+          {articles.slice(0, 3).map((a) => (
+            <li key={a.id} className={edition === a.id ? "is-new" : ""}>
+              <strong>{a.titre}</strong><small>{a.date}</small><p>{a.extrait}</p>
+              <span className="fd-post-actions">
+                <button type="button" className="fd-mini" onClick={() => modifier(a)}>Modifier</button>
+                <button type="button" className="fd-mini" onClick={() => supprimer(a.id)}>Supprimer</button>
+              </span>
+            </li>
+          ))}
         </ul>
       </form>
     </Frame>
