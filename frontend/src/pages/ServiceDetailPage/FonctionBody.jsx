@@ -97,7 +97,7 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
                   <p className="fn-offer-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
                   <p className="fn-offer-tagline">{row.tagline}</p>
                   <Link to={`/${lang}/contact`} className="btn-primary fn-offer-cta">
-                    {c("fn_offer_cta")} <span aria-hidden="true">↗</span>
+                    {row.cta || c("fn_offer_cta")} <span aria-hidden="true">↗</span>
                   </Link>
                 </div>
                 <div className="fn-offer-body">

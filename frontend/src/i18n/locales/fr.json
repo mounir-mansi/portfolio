@@ -2906,7 +2906,7 @@
       "title_a": "Vous m'écrivez,",
       "title_em": "c'est modifié,",
       "title_b": "sans ouvrir d'interface.",
-      "sub": "Horaires de vacances, nouveau prix, nouvelle photo : je fais la modification à votre place, au tarif d'une petite modification ou avec un pack mensuel.",
+      "sub": "Horaires de vacances, nouveau prix, nouvelle photo : je mets votre site à jour à votre place, à l'unité ou avec un forfait mensuel.",
       "hero_price": "Petite modification 30 € · Pack 2 modifications 40 € par mois · Grosse modification sur devis",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -2921,9 +2921,9 @@
           "text": "Je fais la modification, je recadre et j'allège vos photos avant publication."
         },
         {
-          "name": "Je relis",
+          "name": "Je contrôle",
           "short": "Avant la mise en ligne",
-          "text": "Le texte est rédigé à partir de vos informations et relu avant mise en ligne."
+          "text": "Je relis les textes, je vérifie les liens et le rendu avant la mise en ligne."
         },
         {
           "name": "C'est en ligne",
@@ -2936,6 +2936,7 @@
       "prices": [
         {
           "name": "Petite modification",
+          "cta": "Commander une modification",
           "price": "30 €",
           "unit": "l'unité",
           "tagline": "Un changement ponctuel, payé quand vous en avez besoin.",
@@ -2947,6 +2948,7 @@
         },
         {
           "name": "Pack modifications",
+          "cta": "Choisir ce pack",
           "price": "40 €",
           "unit": "/ mois",
           "tagline": "Jusqu'à 2 modifications par mois.",
@@ -2957,9 +2959,10 @@
         },
         {
           "name": "Grosse modification",
+          "cta": "Demander un devis",
           "price": "sur devis",
           "unit": "",
-          "tagline": "Un changement plus important que quelques minutes de travail.",
+          "tagline": "Un changement qui demande plus de 30 minutes de travail.",
           "items": [
             "Prix exact donné avant de commencer",
             "Une nouvelle page coûte 150 €"
