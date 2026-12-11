@@ -2566,7 +2566,7 @@
         {
           "name": "Utilisation",
           "short": "Vous êtes autonome",
-          "text": "Vous recevez les demandes par email et vous répondez quand vous le souhaitez."
+          "text": "Vous recevez des demandes complètes par email et vous répondez quand vous êtes disponible, pas au milieu d'un chantier."
         }
       ],
       "prices_eyebrow": "Prix",
@@ -2580,7 +2580,7 @@
           "items": [
             "Formulaire de demande de devis sur votre site, adapté à votre métier",
             "Photos jointes à la demande",
-            "Espace de gestion pour retrouver et suivre toutes vos demandes",
+            "Espace de gestion : vos demandes au même endroit, avec celles à traiter et celles déjà répondues",
             "Demande reçue par email"
           ],
           "demo_url": "https://plombier.mandev.fr",
@@ -2591,16 +2591,16 @@
       "points_title": "Des demandes déjà détaillées",
       "points": [
         {
-          "name": "Un formulaire adapté à votre métier",
-          "text": "Les questions posées sont celles dont vous avez besoin pour chiffrer, pas un formulaire générique."
+          "name": "Un chiffrage plus facile",
+          "text": "Les questions sont adaptées à votre métier : le client donne dès le départ ce qu'il vous faut pour chiffrer."
         },
         {
-          "name": "Des photos jointes",
-          "text": "Le client joint des photos à sa demande : vous voyez le chantier ou le problème avant de répondre."
+          "name": "Moins de déplacements inutiles",
+          "text": "Le client joint des photos : vous voyez le chantier ou le problème avant de vous déplacer."
         },
         {
-          "name": "Tout par email",
-          "text": "Vous recevez la demande complète dans votre boîte mail."
+          "name": "Rien à noter au téléphone",
+          "text": "La demande complète arrive dans votre boîte mail : vous la traitez quand ça vous arrange."
         }
       ],
       "faq": [
