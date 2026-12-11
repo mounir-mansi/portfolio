@@ -22,7 +22,7 @@ export function PanelAdmin() {
         </div>
         <Champ label="Titre de la page d'accueil" id="adm-titre"><input id="adm-titre" value={titre} onChange={modifier(setTitre)} maxLength={40} /></Champ>
         <Champ label="Horaires" id="adm-hor"><input id="adm-hor" value={horaires} onChange={modifier(setHoraires)} maxLength={40} /></Champ>
-        <p className="fd-label">Couleur du site</p>
+        <p className="fd-label">Couleur du site (sur demande)</p>
         <div className="fd-swatches" role="radiogroup" aria-label="Couleur du site">
           {COULEURS.map(([c, nom]) => <button key={c} type="button" role="radio" aria-checked={couleur === c} aria-label={nom} className={couleur === c ? "is-on" : ""} style={{ background: c }} onClick={() => { setCouleur(c); setPublie(false); }} />)}
         </div>
