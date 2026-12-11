@@ -2674,7 +2674,7 @@
       "points": [
         {
           "name": "Plus de cartes perdues",
-          "text": "La carte est dans le téléphone de votre client : elle ne reste pas oubliée dans un tiroir. Il scanne un QR code en caisse et son tampon s'ajoute."
+          "text": "La carte est dans le téléphone de votre client : elle ne reste pas oubliée dans un tiroir. En caisse, il scanne un QR code ou approche son téléphone d'une puce NFC, et son tampon s'ajoute."
         },
         {
           "name": "Vous fixez la récompense",
