@@ -35,7 +35,7 @@ const estDirective = (l) => RE_DIRECTIVE.test(l);
 const varianteEncadre = (texte) => {
   if (/^\*\*(à retenir|en bref|la solution)/i.test(texte)) return "retenir";
   if (/^\*\*(attention|à éviter|à ne pas)/i.test(texte)) return "attention";
-  if (/^\*\*(réponse à|un sms|un e-mail|exemple)/i.test(texte)) return "exemple"; // modèle de message ou de formulation à copier
+  if (/^\*\*(réponse à|un sms|un e-mail|exemple|à voix haute|par sms|par e-mail)/i.test(texte)) return "exemple"; // modèle de message ou de formulation à copier
   return "note";
 };
 const decouperLigne = (l) => l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());

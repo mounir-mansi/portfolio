@@ -1,99 +1,101 @@
-Vos clients repartent contents, vous remercient, promettent de revenir. Et votre fiche Google reste presque vide. Le problème n'est pas la qualité de votre travail : personne ne pense à noter si on ne lui demande pas, au bon moment et de la bonne façon.
+Vos clients repartent contents, vous remercient, promettent de revenir. Pourtant, votre fiche Google reste presque vide. Le problème ne vient pas de la qualité de votre travail : personne ne pense à laisser un avis si on ne lui demande pas, au bon moment et de la bonne façon.
 
-> **En bref.** Demandez à chaque client, juste après le service, avec un lien qui s'ouvre en un geste. N'achetez jamais d'avis et ne choisissez pas qui vous sollicitez. Répondez à tous ceux que vous recevez.
+> **En bref.** Demandez à chaque client dès que la prestation est réussie, avec un lien qui s'ouvre en un geste. N'achetez jamais d'avis, n'offrez rien en échange et ne triez pas ceux que vous sollicitez. Répondez à tous les avis reçus.
 
 ### 1. Pourquoi vos clients contents ne laissent pas d'avis
 
-Un client satisfait a eu ce qu'il voulait : il passe à autre chose. Un client mécontent, lui, a quelque chose à dire et cherche où le dire. Sans demande de votre part, votre fiche reflète surtout les mauvais jours.
+Un client satisfait a obtenu ce qu'il voulait : il passe à autre chose. Un client mécontent, lui, a quelque chose à dire et cherche où l'exprimer. Sans demande régulière de votre part, votre fiche Google reflète surtout les mauvais jours.
 
-Trois freins reviennent souvent :
+Trois freins reviennent presque toujours :
 
-- **Il n'y pense pas.** Personne ne lui en a parlé.
-- **C'est trop long.** Chercher votre fiche, trouver le bouton : il abandonne.
-- **Il ne sait pas quoi écrire.** Une page blanche décourage, même pour deux lignes.
+- **Il n'y pense pas.** Personne ne lui a glissé le sujet à l'oreille.
+- **C'est trop long.** Chercher votre établissement, cliquer au bon endroit, se connecter : il abandonne en route.
+- **Il ne sait pas quoi écrire.** Devant une page blanche, beaucoup hésitent, même pour deux lignes.
 
-Vous pouvez agir sur les trois : demander, donner un lien direct, et dire que deux mots suffisent.
+Vous pouvez lever ces trois freins simplement : demander clairement, donner un accès direct et préciser que deux mots suffisent.
 
 ### 2. Demander au bon moment
 
-Le bon moment est celui où le client voit le résultat et sourit. Ce moment change selon le métier.
+Le bon moment est celui où le client voit le résultat et sourit. Il varie selon votre métier.
 
 | Votre métier | Le moment pour demander |
 |---|---|
 | **Restaurant** | Au moment de l'addition, quand la table a passé un bon moment. |
 | **Coiffeur, institut** | Devant le miroir, à la fin de la prestation. |
 | **Garage** | À la remise des clés, après avoir expliqué ce qui a été fait. |
-| **Boulangerie, commerce** | À la remise d'une commande spéciale, plus que pour une baguette. |
+| **Boulangerie, commerce** | À la remise d'une commande spéciale, plutôt que sur un achat du quotidien. |
 | **Artisan sur chantier** | À la fin des travaux, une fois le client rassuré sur le résultat. |
 
-> **À retenir.** Demandez tant que l'expérience est fraîche. Une demande envoyée des semaines plus tard a peu de chances d'aboutir.
+> **À retenir.** Demandez tant que l'expérience est fraîche. Une relance envoyée plusieurs semaines plus tard a beaucoup moins de chances d'aboutir.
 
 ### 3. Choisir le bon support
 
-Plus le geste est court, plus vous recevez d'avis. Depuis votre fiche Google, récupérez le lien pour demander un avis, puis placez-le là où le client se trouve.
+Plus le geste est court, plus vous recevez d'avis. Depuis votre fiche Google, récupérez votre lien direct d'avis, puis placez-le là où le client se trouve naturellement.
 
 | Support | Pour qui |
 |---|---|
-| **Chevalet avec puce NFC et QR code** | Les commerces avec un comptoir ou une caisse. |
-| **QR code sur la facture ou le compte rendu** | Les artisans et les métiers qui interviennent chez le client. |
-| **SMS après le service** | Les métiers avec rendez-vous, avec le numéro que le client vous a donné. |
-| **E-mail après une commande** | La commande à retirer et la réservation en ligne. |
+| **Chevalet avec puce NFC et QR code** | Les commerces avec un comptoir, un accueil ou une caisse. |
+| **QR code sur facture ou compte rendu** | Les artisans et les métiers qui interviennent chez le client. |
+| **SMS après le service** | Les métiers sur rendez-vous, avec le numéro laissé par le client. |
+| **E-mail après commande ou réservation** | Les retraits de commande et les réservations en ligne. |
 
-Laissez le client écrire depuis son propre téléphone. Évitez de lui tendre le vôtre ou une tablette de la boutique : des avis envoyés du même appareil risquent d'être écartés.
+Laissez toujours le client écrire depuis son propre téléphone. Évitez de lui tendre le vôtre ou une tablette posée au comptoir : des avis envoyés depuis le même appareil ou la même connexion peuvent être écartés par Google.
 
 ### 4. Les phrases qui marchent
 
-Une demande simple et personnelle vaut mieux qu'une affiche. Dites ce que vous attendez et combien de temps ça prend.
+Une demande simple et naturelle vaut mieux qu'une grande affiche. Dites ce que vous attendez et rappelez que cela prend quelques secondes.
 
-> **Exemple.** À voix haute : « Si vous avez été content, un petit avis sur Google nous aide beaucoup. Deux mots suffisent, le code est juste là. »
+> **À voix haute :** « Si vous avez été content, un petit avis sur Google nous aide beaucoup. Deux mots suffisent, le code est juste là. »
 
-> **Un SMS après la visite.** « Bonjour Julie, merci pour votre visite. Si vous avez une minute, votre avis nous aide beaucoup : le lien est juste en dessous. STOP pour ne plus recevoir nos messages. »
+> **Par SMS après la visite :** « Bonjour Julie, merci pour votre visite. Si vous avez une minute, votre avis nous aide beaucoup : le lien est juste ici. STOP pour ne plus recevoir nos messages. »
 
-> **Un e-mail après une commande.** « Bonjour Karim, merci pour votre commande. Dites-nous comment ça s'est passé : quelques mots suffisent, et ils comptent pour un commerce comme le nôtre. »
+> **Par e-mail après une commande :** « Bonjour Karim, merci pour votre commande. Dites-nous comment ça s'est passé : quelques mots suffisent, et ils comptent énormément pour une activité locale comme la nôtre. »
 
 ### 5. Ce que Google interdit
 
-Certaines pratiques font supprimer des avis et peuvent pénaliser votre fiche :
+Certaines pratiques entraînent la suppression d'avis et peuvent pénaliser votre fiche :
 
-- les faux avis, y compris ceux écrits par vous, votre famille ou vos salariés ;
-- les avis achetés ;
-- un cadeau, une remise ou un tirage au sort en échange d'un avis ;
-- le tri : demander aux clients contents et détourner les autres vers un formulaire privé.
+- **Les faux avis**, y compris ceux rédigés par vous, votre famille, vos proches ou votre équipe.
+- **Les avis achetés** auprès de plateformes ou de prestataires.
+- **Les contreparties** : remise, cadeau, boisson offerte ou tirage au sort en échange d'un avis.
+- **Le tri** (review gating) : inviter uniquement les clients contents à noter sur Google et détourner les autres vers un formulaire privé.
 
-> **Attention.** Méfiez-vous des offres qui promettent un nombre d'avis en quelques jours. Vous risquez de perdre des avis, et la confiance de ceux qui les lisent.
+> **Attention.** Méfiez-vous des promesses qui annoncent un gros volume d'avis en quelques jours. Vous risquez de perdre des avis du jour au lendemain, ainsi que la confiance de vos futurs clients.
 
 ### 6. Répondre, même aux avis injustes
 
-Répondez à chaque avis. Les futurs clients lisent vos réponses autant que les notes.
+Répondez à chaque avis. Les prospects lisent vos réponses autant que les étoiles : elles montrent votre sérieux et votre façon de gérer les imprévus.
 
-> **Réponse à un avis positif.** « Merci Sophie, ravis que le résultat vous plaise. Toute l'équipe sera contente de vous lire. À bientôt. »
+> **Réponse à un avis positif :** « Merci Sophie, ravis que le résultat vous plaise. Toute l'équipe sera contente de vous lire. À très bientôt. »
 
-> **Réponse à un avis négatif.** « Bonjour, nous sommes désolés de lire cela et nous n'avons pas retrouvé votre passage. Pouvez-vous nous appeler ou nous écrire ? Nous voulons comprendre ce qui s'est passé. »
+> **Réponse à un avis négatif :** « Bonjour, nous sommes désolés de lire cela et nous n'avons pas retrouvé votre passage. Pouvez-vous nous appeler ou nous écrire ? Nous voulons comprendre ce qui s'est passé. »
 
-Un avis sévère mais sincère ne se supprime pas parce qu'il vous déplaît. En revanche, vous pouvez signaler à Google un avis qui enfreint ses règles : insulte, hors sujet, personne qui n'a jamais été cliente, concurrent. Google décide, sans garantie de retrait. Gardez une réponse calme en attendant.
+Un avis sévère mais sincère ne sera pas supprimé simplement parce qu'il vous déplaît. En revanche, vous pouvez signaler à Google un avis qui enfreint ses règles : propos insultants, hors sujet, personne inconnue ou concurrent. Google tranche, sans garantie de retrait. En attendant, gardez une réponse calme et factuelle.
 
 ### 7. Un plan sur 30 jours
 
 {frise}
-- **Jours 1 à 7 : le lien.** Vérifiez votre fiche Google, récupérez le lien d'avis et préparez le QR code.
-- **Jours 8 à 14 : les supports.** Posez le code au comptoir ou sur vos factures, et testez-le avec votre propre téléphone.
-- **Jours 15 à 21 : la demande.** Demandez à chaque client, avec la même phrase. Toute l'équipe fait pareil.
-- **Jours 22 à 30 : les réponses.** Répondez à tous les avis, notez ce qui revient souvent et corrigez-le.
+- **Jours 1 à 7 : le lien.** Vérifiez votre fiche Google, récupérez le lien d'avis et préparez votre QR code.
+- **Jours 8 à 14 : les supports.** Installez le support au comptoir ou intégrez-le sur vos factures, puis testez le parcours complet avec votre téléphone.
+- **Jours 15 à 21 : la demande.** Demandez systématiquement à chaque client avec la même phrase simple, et alignez toute l'équipe.
+- **Jours 22 à 30 : les réponses.** Répondez à tous les avis, repérez les remarques récurrentes et ajustez ce qui peut être amélioré.
 
-Ensuite, gardez le geste : une demande à chaque client, une réponse à chaque avis.
+Ensuite, gardez le rythme : une demande à chaque client, une réponse à chaque avis.
 
 ### Et si vous préférez qu'on vous aide
 
-Je propose un **kit de collecte d'avis à 119 €** : chevalet avec puce NFC et QR code, supports à imprimer, modèles de messages et de réponses. En option, je suis vos avis chaque mois pour **29 € par mois**, avec jusqu'à 10 réponses rédigées. Ce suivi est compris dans la maintenance Complet. Le détail est sur la page [fonctions sur mesure](/fr/fonctions-sur-mesure).
+En tant que créateur de sites web pour commerçants et artisans, j'aide les pros locaux à transformer leur visibilité Google et leur site en vrais contacts clients.
+
+Je propose un **kit de collecte d'avis à 119 €** : chevalet avec puce NFC et QR code, supports prêts à imprimer, modèles de messages et de réponses. En option, j'assure le suivi de vos avis chaque mois pour **29 € par mois** (jusqu'à 10 réponses rédigées). Ce suivi est également inclus dans la formule de maintenance Complet.
+
+Les avis attirent l'attention sur Google ; un site clair et rassurant aide le client à passer à l'action. Pour en discuter ou voir comment intégrer cela à votre présence en ligne, rendez-vous sur la page [fonctions sur mesure](/fr/fonctions-sur-mesure) (ou consultez [le système complet pour être choisi](/fr/blog/visibilite-locale-systeme-complet) pour aller plus loin sur votre visibilité locale).
 
 ### Questions fréquentes
 
-**Puis-je offrir un café contre un avis ?** Non. Google interdit tout avantage en échange d'un avis, même petit et même si l'avis reste libre.
+**Puis-je offrir un café ou une remise contre un avis ?** Non. Offrir un avantage en échange d'un avis va à l'encontre des règles de Google et expose votre fiche à des suppressions ou restrictions.
 
-**Combien d'avis faut-il ?** Il n'y a pas de seuil. Des avis réguliers et récents rassurent plus qu'une série reçue d'un coup puis plus rien.
+**Combien d'avis faut-il ?** Il n'y a pas de chiffre magique, mais la régularité compte plus que le volume brut : des avis récents et suivis de réponses rassurent davantage qu'une vieille note laissée sans suite.
 
-**Puis-je afficher mes avis sur mon site ?** Oui, à condition de montrer de vrais avis, sans les réécrire.
+**Puis-je afficher mes avis sur mon site ?** Oui, c'est même un excellent réflexe pour rassurer les visiteurs de votre site web avant qu'ils ne vous appellent ou demandent un devis.
 
-**Que faire d'un avis laissé par quelqu'un qui n'est jamais venu ?** Répondez calmement que vous ne retrouvez pas sa visite, puis signalez-le à Google depuis votre fiche.
-
-Les avis ne sont qu'une partie de la visibilité locale : le reste est dans [le système complet pour être choisi](/fr/blog/visibilite-locale-systeme-complet). Une question sur votre fiche ? [Contactez-moi](/fr/contact).
+**Que faire d'un avis laissé par quelqu'un qui n'est jamais venu ?** Répondez calmement pour indiquer que vous ne reconnaissez pas la prestation, puis signalez l'avis dans votre fiche Google pour non-respect des règles.
