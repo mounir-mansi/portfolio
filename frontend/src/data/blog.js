@@ -104,6 +104,14 @@ export const BLOG_ARTICLES = [
     "description": "Un site et une fiche Google ne suffisent pas : avis, réseaux, données clients, campagnes, fidélisation. Le système complet, étape par étape.",
     "keyword": "visibilité locale commerçant",
     "date": "2026-12-03"
+  },
+  {
+    "slug": "avis-google-comment-en-obtenir",
+    "title": "Avis Google : comment en obtenir plus sans les acheter",
+    "metaTitle": "Avis Google : en obtenir plus",
+    "description": "Vos clients sont contents mais ne notent pas ? Quand demander, quels supports utiliser, quoi dire et ce que Google interdit, métier par métier.",
+    "keyword": "obtenir des avis Google",
+    "date": "2026-12-14"
   }
 ];
 
