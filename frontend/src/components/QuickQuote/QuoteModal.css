@@ -2,6 +2,7 @@
 .quote-modal {
   width: min(100%, 34rem);
   max-width: 100%;
+  max-height: 94vh; /* repli pour les anciens navigateurs */
   max-height: 94dvh;
   margin: auto auto 0;
   padding: 0;
@@ -30,9 +31,18 @@
   }
 }
 
+@media (max-width: 639px) {
+  /* Téléphone : la feuille peut prendre tout l'écran visible, pour que le formulaire se voie en entier */
+  .quote-modal {
+    max-height: 100vh;
+    max-height: 100dvh;
+  }
+}
+
 @media (min-width: 640px) {
   .quote-modal {
     margin: auto;
+    max-height: 90vh;
     max-height: 90dvh;
     border-radius: 18px;
   }
@@ -71,8 +81,67 @@
 
 /* Contenu : même formulaire que la section, sans cadre (la modale en fait déjà un) */
 .quote.quote--modal {
-  padding: 0 clamp(1.1rem, 4vw, 1.75rem) 1.6rem;
+  padding: 0 clamp(1.1rem, 4vw, 1.75rem) max(1.6rem, env(safe-area-inset-bottom));
   margin-top: -2.5rem;
+}
+
+/* Écrans peu hauts (téléphones) : espacements réduits, uniquement dans la modale, pour que le formulaire tienne à l'écran sans défiler */
+@media (max-height: 820px) {
+  .quote.quote--modal {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .quote.quote--modal .quote-form {
+    gap: clamp(0.5rem, 1.7dvh, 1.5rem);
+  }
+
+  .quote.quote--modal .quote-field {
+    gap: 0.25rem;
+  }
+
+  .quote.quote--modal .quote-field label {
+    font-size: 0.9rem;
+  }
+
+  .quote.quote--modal .quote-field input {
+    padding: clamp(0.45em, 1.2dvh, 0.9em) 1em;
+  }
+
+  .quote-modal-intro {
+    margin-bottom: 0.5rem;
+  }
+
+  .quote-modal-title {
+    font-size: var(--step-1);
+  }
+}
+
+/* Très petits écrans (environ 640 px de haut ou moins) : encore un cran plus serré */
+@media (max-height: 700px) {
+  .quote.quote--modal .quote-form {
+    gap: 0.4rem;
+  }
+
+  .quote.quote--modal .quote-field {
+    gap: 0.2rem;
+  }
+
+  .quote.quote--modal .quote-field label {
+    font-size: 0.85rem;
+  }
+
+  .quote.quote--modal .quote-field input {
+    padding: 0.4em 0.9em;
+  }
+
+  .quote.quote--modal .quote-note {
+    font-size: 0.75rem;
+    line-height: 1.35;
+  }
+
+  .quote-modal-terms {
+    font-size: 0.7rem;
+  }
 }
 
 .quote.quote--modal .quote-form {
