@@ -1490,14 +1490,13 @@
       },
       {
         "name": "Référencement local",
-        "price": "mise en place : 290 € · suivi : 49 € / mois",
+        "price": "mise en place : 290 €",
         "desc": "Apparaître quand on cherche votre activité près de chez vous. Je m'engage sur le travail réalisé et un rapport chiffré, pas sur une place dans les résultats : personne ne peut la garantir.",
         "points": [
           "Création et optimisation de la fiche Google Business",
           "Réglages techniques du site et déclaration dans la Search Console",
           "Une page par service lorsque c'est utile, avec un vrai contenu",
-          "Un kit avis : carte QR code et modèles de messages pour recueillir de vrais avis",
-          "En option : suivi mensuel et rapport"
+          "Un kit avis : carte QR code et modèles de messages pour recueillir de vrais avis"
         ]
       }
     ],
