@@ -357,6 +357,8 @@
     "done_text": "I'll call you to talk about your mockup. It is sent within 48 hours after our conversation.",
     "type_title": "What type of website do you want?",
     "type_hint": "Choose what suits you, we'll adjust together.",
+    "type_vitrine-1": "1 page + Contact site",
+    "type_vitrine-1_desc": "Home and Contact, from €390",
     "type_vitrine": "3-page site",
     "type_vitrine_desc": "Home, Contact and one page of your choice",
     "type_vitrine-plus": "5+ page site",
@@ -392,6 +394,7 @@
     "step3_hint": "Everything is optional: if you're not sure, just move on to the next step.",
     "close": "Close",
     "modal_title": "Get your mockup",
+    "pages1_hint": "Home and Contact are included: there is nothing else to choose. An extra page is a matter for the 3-page site.",
     "pages3_hint": "Home and Contact are included. One page is left to choose."
   },
   "meta": {

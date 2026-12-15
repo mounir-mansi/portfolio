@@ -357,6 +357,8 @@
     "done_text": "Te llamo para hablar de tu maqueta. Te la envío en 48 horas tras nuestra conversación.",
     "type_title": "¿Qué tipo de sitio quieres?",
     "type_hint": "Elige lo que te convenga, lo ajustaremos juntos.",
+    "type_vitrine-1": "Sitio de 1 página + Contacto",
+    "type_vitrine-1_desc": "Inicio y Contacto, desde 390 €",
     "type_vitrine": "Sitio de 3 páginas",
     "type_vitrine_desc": "Inicio, Contacto y una página a tu elección",
     "type_vitrine-plus": "Sitio de 5 páginas o más",
@@ -392,6 +394,7 @@
     "step3_hint": "Todo es opcional: si no lo sabes, pasa simplemente al siguiente paso.",
     "close": "Cerrar",
     "modal_title": "Recibe tu maqueta",
+    "pages1_hint": "Inicio y Contacto están incluidos: no hay nada más que elegir. Una página más se valora con el sitio de 3 páginas.",
     "pages3_hint": "Inicio y Contacto están incluidos. Queda una página por elegir."
   },
   "meta": {

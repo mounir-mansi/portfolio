@@ -357,6 +357,8 @@
     "done_text": "Ti richiamo per parlare della tua bozza. Te la invio entro 48 ore dalla nostra conversazione.",
     "type_title": "Che tipo di sito desideri?",
     "type_hint": "Scegli ciò che fa per te, aggiusteremo insieme.",
+    "type_vitrine-1": "Sito da 1 pagina + Contatti",
+    "type_vitrine-1_desc": "Home e Contatti, da 390 €",
     "type_vitrine": "Sito da 3 pagine",
     "type_vitrine_desc": "Home, Contatti e una pagina a tua scelta",
     "type_vitrine-plus": "Sito da 5 pagine e più",
@@ -392,6 +394,7 @@
     "step3_hint": "Tutto è facoltativo: se non sai, vai semplicemente avanti.",
     "close": "Chiudi",
     "modal_title": "Ricevi la tua bozza",
+    "pages1_hint": "Home e Contatti sono inclusi: non c'è altro da scegliere. Una pagina in più si valuta con il sito da 3 pagine.",
     "pages3_hint": "Home e Contatti sono inclusi. Resta una pagina da scegliere."
   },
   "meta": {
