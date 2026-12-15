@@ -3090,7 +3090,7 @@
       "eyebrow": "Refonte de site",
       "title_a": "Votre site date ?",
       "title_em": "Reconstruisons-le",
-      "title_b": "sans perdre ce que Google connaît déjà.",
+      "title_b": "en préservant ce que Google connaît déjà.",
       "sub": "Je refais votre site pour qu'il soit rapide, lisible sur téléphone et pensé pour vous apporter des demandes de clients, en gardant vos textes utiles, vos photos et vos adresses connues de Google.",
       "hero_price": "Dès 590 € · Prix exact donné avant de commencer · Sans engagement",
       "aside_title": "Quatre étapes",
@@ -3113,7 +3113,7 @@
         {
           "name": "Mise en ligne",
           "short": "Sans coupure, puis contrôle",
-          "text": "L'ancien site reste en ligne jusqu'au basculement. Ensuite je contrôle les redirections et je déclare le site dans la Search Console."
+          "text": "L'ancien site reste en ligne jusqu'au basculement. Ensuite je contrôle les redirections et j'informe Google du changement (via la Search Console)."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -3129,7 +3129,7 @@
         },
         {
           "name": "Vos anciennes adresses redirigées",
-          "text": "Chaque ancienne page renvoie vers sa nouvelle version, pour que Google comprenne le changement et garde votre référencement."
+          "text": "Chaque ancienne page renvoie vers sa nouvelle version, pour que Google comprenne le changement et que votre référencement soit préservé au mieux."
         },
         {
           "name": "Un site plus rapide",
@@ -3151,7 +3151,7 @@
         },
         {
           "q": "Vais-je perdre mon référencement sur Google ?",
-          "a": "Pas si la refonte est préparée. Je dresse la liste de vos anciennes adresses et je les redirige vers les nouvelles. C'est cette étape qui évite de perdre vos positions."
+          "a": "Pas si la refonte est préparée. Je dresse la liste de vos anciennes adresses et je les redirige vers les nouvelles. C'est cette étape qui limite au maximum le risque de perdre vos positions."
         },
         {
           "q": "Mon site est sur Wix, WordPress ou une autre plateforme : c'est possible ?",
