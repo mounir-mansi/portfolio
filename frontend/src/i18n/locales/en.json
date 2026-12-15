@@ -22,7 +22,21 @@
     "mockup": "Free mockup",
     "aria_contact": "Quick contact",
     "offers": "My offers",
-    "custom": "Custom features"
+    "custom": "Custom features",
+    "menu_offers": "Offers",
+    "menu_trades": "My trade",
+    "work": "Work",
+    "blog": "Blog",
+    "col_create": "Create my site",
+    "col_custom": "Custom features",
+    "col_options": "Site options",
+    "col_after": "After launch",
+    "all_offers": "See all offers and calculate my price",
+    "all_functions": "All custom features",
+    "all_services": "All services",
+    "all_trades": "Websites by trade",
+    "custom_desc": "Booking, click and collect, card payment, automatic emails, customer reviews.",
+    "aria_submenu": "Open the submenu"
   },
   "home": {
     "eyebrow": "Web studio · Toulouse and all over France",
@@ -103,7 +117,8 @@
           "Backups and monitoring",
           "Security updates",
           "Reply within 48 hours",
-          "First month free, included in the 24-month plan"
+          "First month free, included in the 24-month plan",
+          "1st month free, included in the 24-month plan"
         ]
       }
     ],
@@ -167,7 +182,9 @@
     "final_eyebrow": "Next step",
     "final_title": "Your website, done right.",
     "hero_quote_continue": "Tell me more about my project",
-    "hero_quote_activity_ph": "Plumber, baker…"
+    "hero_quote_activity_ph": "Plumber, baker…",
+    "services_more": "Maintenance, redesign, updates, professional emails, local SEO: see all services",
+    "services_calc": "Choose my pages and calculate my price"
   },
   "about": {
     "title1": "Passionate about the web,",
@@ -416,10 +433,78 @@
     "big": "Let's talk",
     "zone": "Toulouse · all over France, remotely",
     "col_services": "Services",
-    "col_contact": "Contact"
+    "col_contact": "Contact",
+    "all_offers": "Offers and prices",
+    "col_functions": "Custom features",
+    "all_services": "All services",
+    "col_metiers": "Websites by trade",
+    "col_zones": "Around Toulouse",
+    "short": {
+      "pizzeria": "Pizzeria",
+      "barbier": "Hairdresser / barber",
+      "restaurant": "Restaurant",
+      "boulangerie": "Bakery / pastry shop",
+      "artisan": "Building tradesperson",
+      "garage": "Car garage",
+      "toulouse": "Toulouse",
+      "muret": "Muret",
+      "colomiers": "Colomiers",
+      "blagnac": "Blagnac",
+      "reservation": "Online booking",
+      "rendezvous": "Appointment booking",
+      "commande": "Click and collect",
+      "paiement": "Card payment",
+      "avis": "Customer reviews",
+      "devis": "Quote request",
+      "fidelite": "Loyalty and offers",
+      "paneladmin": "Admin panel",
+      "packblog": "Blog pack",
+      "modifications": "Edits",
+      "emailspro": "Professional emails",
+      "site1": "1 page + Contact site",
+      "site3": "3-page site",
+      "site5": "Site with 5 pages or more",
+      "formule24": "Pay over 24 months",
+      "domaine": "Domain in your name",
+      "maintenance": "Maintenance",
+      "refonte": "Website redesign",
+      "referencement": "Local SEO",
+      "fonctions": "Custom features"
+    }
   },
   "seo": {
-    "fonctions-sur-mesure": "Add the features your business needs to your website: online booking, click and collect, online payment, appointments, quotes, reviews and loyalty. Prices shown, no commitment."
+    "fonctions-sur-mesure": "Add the features your business needs to your website: online booking, click and collect, online payment, appointments, quotes, reviews and loyalty. Prices shown, no commitment.",
+    "reservation-en-ligne": "Online booking for your site: your customers book a table or a slot without calling you, confirmation by email. From €290.",
+    "prise-de-rendez-vous-en-ligne": "Online appointment booking for your site: live availability, no double booking, confirmation by email. From €290.",
+    "commande-a-retirer": "Click and collect for your site: your customers order online, choose their slot and pay at pick-up. €190.",
+    "commande-avec-paiement-en-ligne": "Click and collect with card payment secured by Stripe: your customers pay as soon as they order. €490, Stripe fees extra.",
+    "avis-clients-site-internet": "Customer reviews on your site: display from €290, collection kit €119, monthly follow-up €29 a month. Only real reviews.",
+    "demande-de-devis-en-ligne": "Online quote request for your site: form adapted to your trade, attached photos, request received by email. From €290.",
+    "fidelite-clients": "Loyalty, customer base and offers: digital loyalty card, visit tracking, campaigns by email or WhatsApp. From €490.",
+    "panel-admin": "Admin panel to edit your texts and photos yourself: included from 5 pages, €190 or €10 a month on 3 or 4 pages.",
+    "pack-blog": "Blog pack at €190: news page, article template, publishing area and SEO technical basics. No place on Google is promised.",
+    "modifications-de-site": "Edits to your website: €30 for a small edit, €40 a month for 2 edits, by quote for bigger ones.",
+    "emails-professionnels": "Professional emails on your domain name: set-up €90, SPF and DKIM settings, mailboxes at the provider's price with no margin.",
+    "offres": "Offers and prices: choose your pages and calculate the price of your website, up front or in 24 monthly payments. 1 page + Contact site from €390, 3-page site from €490, 5 pages or more from €990.",
+    "site-1-page": "1 page + Contact website from €390: a complete home page and a Contact page with a form. Free mockup within 48 hours, up front or in 24 monthly payments of €39.",
+    "site-3-pages": "3-page website from €490: Home, Contact and a page of your choice. Free mockup within 48 hours, up front or in 24 monthly payments of €49.",
+    "site-5-pages": "Website with 5 pages or more from €990, admin panel included to edit your texts and photos. Up front or in 24 monthly payments of €69.",
+    "formule-24-mois": "Pay for your website in 24 monthly payments: total price shown, site yours after the last payment, buy-out possible, domain name in your name from day one.",
+    "domaine-a-votre-nom": "Domain name in your name: I buy, pay for and renew your address, you remain the owner and keep access on simple request.",
+    "refonte-site-internet": "Website redesign from €590: audit, new design readable on mobile, redirects to keep your Google ranking. Your old site stays online during the work.",
+    "maintenance-site-internet": "Website maintenance at €19 a month: secure hosting, backups, monitoring, security updates and one small edit a month. 1st month free, included in the 24-month plan.",
+    "referencement-local": "Local SEO: Google Business listing, site settings, customer reviews and a report with figures. Set-up €290. No place on Google is promised.",
+    "services": "Services around your website: maintenance and hosting at €19 a month, redesign from €590, updates, professional emails, local SEO. Prices shown.",
+    "site-pizzeria": "Website for a pizzeria: your menu online, a call and order button, your opening hours and your address. Free mockup within 48 hours, from €390.",
+    "site-coiffeur-barbier": "Website for a hairdresser and barber: services, prices, gallery and online appointment booking. Free mockup within 48 hours, from €390.",
+    "site-restaurant": "Website for a restaurant: menu and dish of the day, photos, table booking and opening hours. Free mockup within 48 hours, from €390.",
+    "site-boulangerie-patisserie": "Website for a bakery and pastry shop: window in photos, cakes to order, pre-ordering and opening hours. Free mockup within 48 hours, from €390.",
+    "site-artisan-batiment": "Website for a building tradesperson: gallery of jobs, area served and online quote request. Free mockup within 48 hours, from €390.",
+    "site-garage": "Website for a garage: services, online appointment booking, quote request and opening hours. Free mockup within 48 hours, from €390.",
+    "creation-site-internet-toulouse": "Website creation in Toulouse and the surrounding area: free mockup within 48 hours, from €390. I travel to meet you.",
+    "creation-site-internet-muret": "Website creation in Muret and the Muretain area: free mockup within 48 hours, from €390. Remote conversations, travel on request.",
+    "creation-site-internet-colomiers": "Website creation in Colomiers for shopkeepers and tradespeople: free mockup within 48 hours, from €390. Remotely, travel on request.",
+    "creation-site-internet-blagnac": "Website creation in Blagnac for restaurants, shops and tradespeople: free mockup within 48 hours, from €390. Remotely, travel on request."
   },
   "service_pages": {
     "common": {
@@ -427,7 +512,22 @@
       "cta_question": "Ask a question",
       "steps_eyebrow": "Steps",
       "steps_title": "How it works",
-      "all_services": "More offers"
+      "all_services": "More offers",
+      "fn_caption": "Try it: it is a demo, nothing is sent",
+      "fn_see_price": "See the price",
+      "plan_cta": "Calculate my price",
+      "hero_demo_caption": "Demo site: {{name}}",
+      "hero_demo_alt": "Preview of the demo site {{name}}",
+      "fn_prev": "Previous cards",
+      "fn_next": "Next cards",
+      "fn_offer_cta": "Request this quote",
+      "fn_demo_eyebrow": "Demo",
+      "fn_demo_title": "See it on a real site",
+      "fn_demo_text": "{{name}} is a demo site I built with this feature. Open it and try it yourself, as your customer would.",
+      "fn_demo_cta": "Open the {{name}} demo",
+      "fn_demo_alt": "Preview of the demo site {{name}}",
+      "fn_demo_hint": "Hover to start the preview",
+      "fn_steps_title": "From your request to going online"
     },
     "fonctions": {
       "meta_title": "Custom features for your website",
@@ -490,7 +590,8 @@
             "Notification for every order",
             "Automatic emails to the customer and to you",
             "No online payment"
-          ]
+          ],
+          "page": "commande-a-retirer"
         },
         {
           "name": "Click and collect with online payment",
@@ -501,8 +602,13 @@
             "Everything in click and collect",
             "Secure payment by Stripe",
             "Confirmation sent to the customer",
-            "Stripe fees are charged by Stripe"
-          ]
+            "Stripe fees are charged by Stripe",
+            "Quick access and account creation with Google",
+            "Card payment secured by Stripe",
+            "Confirmation sent to the customer",
+            "Stripe fees are billed by Stripe"
+          ],
+          "page": "commande-avec-paiement-en-ligne"
         },
         {
           "name": "Online booking",
@@ -514,7 +620,8 @@
             "Confirmation by email",
             "List of bookings for you",
             "Automatic emails to the customer and to you"
-          ]
+          ],
+          "page": "reservation-en-ligne"
         },
         {
           "name": "Reviews display",
@@ -524,8 +631,10 @@
           "items": [
             "Your reviews right on the home page, so visitors do not have to look for them on Google",
             "Management area: you add, edit or remove your reviews yourself",
+            "Only real reviews, never invented",
             "Only real reviews, never invented"
-          ]
+          ],
+          "page": "avis-clients-site-internet"
         },
         {
           "name": "Appointment booking",
@@ -537,7 +646,8 @@
             "You set your days, hours, time off and the length of each appointment",
             "A booked slot is blocked: no double booking",
             "Email confirmation to the customer and to you, appointment list always up to date"
-          ]
+          ],
+          "page": "avis-clients-site-internet"
         },
         {
           "name": "Quote request",
@@ -547,8 +657,10 @@
           "items": [
             "Form adapted to your trade",
             "Photos attached to the request",
-            "Request received by email"
-          ]
+            "Request received by email",
+            "No commitment, one month's notice"
+          ],
+          "page": "avis-clients-site-internet"
         },
         {
           "name": "Loyalty, customer database and offers",
@@ -561,6 +673,35 @@
             "Customer database and tracking of their visits",
             "Statistics on visits, loyalty and rewards given out",
             "Create and manage your offer and promotion campaigns from your area, by email or WhatsApp"
+          ],
+          "page": "prise-de-rendez-vous-en-ligne"
+        },
+        {
+          "page": "demande-de-devis-en-ligne",
+          "unit": "",
+          "name": "Quote request",
+          "price": "from €290",
+          "tagline": "The customer describes their need from the site, you receive everything by email.",
+          "items": [
+            "Quote request form on your site, adapted to your trade",
+            "Photos attached to the request",
+            "Management area to find and follow all your requests",
+            "Request received by email"
+          ]
+        },
+        {
+          "page": "fidelite-clients",
+          "unit": "",
+          "name": "Loyalty, customer base and offers",
+          "price": "from €490",
+          "tagline": "Bring your customers back and keep in touch with them.",
+          "items": [
+            "Management area to run your loyalty programme and your offer and promotion campaigns",
+            "Digital loyalty card with stamps or points, in your shop's colours and logo",
+            "You set up the programme and the rewards yourself",
+            "Database of your customers and tracking of their visits",
+            "Statistics on visits, loyalty and rewards given out",
+            "Offer and promotion campaigns sent to your customers by email or WhatsApp"
           ]
         }
       ],
@@ -583,7 +724,3145 @@
         }
       ],
       "final_title": "Tell me what you would like to automate",
-      "final_text": "Describe your business and what you do by hand today. I will tell you what is possible and at what price, with no commitment."
+      "final_text": "Describe your business and what you do by hand today. I will tell you what is possible and at what price, with no commitment.",
+      "hub_link": "See the details"
+    },
+    "site1": {
+      "prices": [
+        {
+          "mode": "comptant",
+          "price": "390 €",
+          "name": "Payment up front",
+          "unit": "one-off",
+          "tagline": "The site is yours as soon as it is fully paid. Payment in 2 instalments possible.",
+          "items": [
+            "A one-page home page, up to 6 sections",
+            "A Contact page with a form and a Google Maps map",
+            "Custom design, readable on a phone, tablet and computer",
+            "Call button",
+            "Payment in 2 instalments: half when you order, half 30 days later",
+            "Legal notices, privacy policy and terms of sale in addition, not counted in the two pages",
+            "Optional maintenance: €19 a month, 1st month free, with one small edit a month"
+          ],
+          "note": "For comparison: the site alone costs €390. With maintenance for 24 months (€19 a month, 1st month free: 23 months billed out of 24), the total is €827."
+        },
+        {
+          "mode": "mensuel",
+          "price": "39 €",
+          "name": "24 monthly payments",
+          "badge": "Zero technical management",
+          "unit": "/ month for 24 months",
+          "tagline": "Hosting and maintenance included: nothing to manage on the technical side. The site is yours after the 24th payment.",
+          "items": [
+            "Everything included in the payment up front",
+            "Hosting, backups, monitoring and security updates included",
+            "One small edit a month included",
+            "Domain name in your name from day one",
+            "Buy-out possible at any time",
+            "Automatic direct debit every month"
+          ],
+          "note": "For comparison: €39 a month for 24 months comes to €936 in total, maintenance and hosting included, without paying €390 all at once."
+        }
+      ],
+      "meta_title": "1 page + Contact website from €390",
+      "eyebrow": "1 page + Contact site",
+      "title_a": "A clear page to be found,",
+      "title_em": "understood",
+      "title_b": "and called right away.",
+      "sub": "A complete home page in several sections and a Contact page with a form: the essentials to reassure your visitors and trigger calls from the first seconds. Free mockup of your home page within 48 hours, no commitment.",
+      "hero_price": "From €390 (or €39 a month) · Delivered turnkey",
+      "hero_chips": [
+        "Free mockup within 48 hours",
+        "No commitment",
+        "Domain name in your name",
+        "Delivered in 7 days"
+      ],
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Conversation",
+          "short": "We define your need",
+          "text": "A call to understand your business, your customers and what you want to show first on your home page: your services, your opening hours, your work…"
+        },
+        {
+          "name": "Mockup",
+          "short": "Your home page, free",
+          "text": "I send you a mockup of your home page within 48 hours after our conversation. You look at it calmly and you decide, with no commitment."
+        },
+        {
+          "name": "Build",
+          "short": "Home and Contact",
+          "text": "I create your home page and your Contact page from your texts and your photos. No texts yet? I write a first version from your answers, you proofread it. Two rounds of edits are included so that everything is perfect."
+        },
+        {
+          "name": "Going online",
+          "short": "Your address, in your name",
+          "text": "I put the site online on your domain name, registered in your name, and I submit it to Search Console so that Google picks it up."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "Up front or in 24 monthly payments",
+      "points_eyebrow": "What you get",
+      "points_title": "A small site, but a complete one",
+      "points": [
+        {
+          "name": "A home page that looks like you",
+          "text": "Your home page can have up to 6 sections: presentation, services, opening hours, reviews… It is designed with your colours and your photos, not copied from a generic template."
+        },
+        {
+          "name": "A Contact page with a form",
+          "text": "Your number, your address, a form and a Google Maps map are one click away: your visitors do not have to scroll to find you."
+        },
+        {
+          "name": "A site that can grow",
+          "text": "Add one page of your choice (services, menu, gallery, about, prices) and you move to the 3-page site. You have nothing to redo."
+        },
+        {
+          "name": "Built for local searches",
+          "text": "Your site is structured to show up for your town and your trade: titles, descriptions, speed, submission to Search Console. No first place is promised: nobody can guarantee it."
+        },
+        {
+          "name": "Readable on mobile",
+          "text": "Most of your visitors come from a phone: the site is designed for them first."
+        },
+        {
+          "name": "Your domain, in your name",
+          "text": "Your site's address is registered in your name. You always keep it, even if you stop."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What exactly does this plan include?",
+          "a": "Two pages: a home page split into sections that you read by scrolling (6 at most), and a Contact page with a form and a map. It does not include any particular feature (booking, shop…): those are custom features. The legal notices, privacy policy and terms of sale are mandatory and come in addition to the two pages."
+        },
+        {
+          "q": "What is the difference with the 3-page site?",
+          "a": "One more page of your choice: services, menu, gallery, about or prices. The 3-page site costs €100 more up front (€490 instead of €390) and €10 more a month over 24 months (€49 instead of €39)."
+        },
+        {
+          "q": "Can I add a page later?",
+          "a": "Yes. After delivery, an extra page costs €150. Before ordering, moving up to the 3-page site costs only €100 more."
+        },
+        {
+          "q": "Can I edit my site myself?",
+          "a": "With the admin panel, as an option: €190 up front, or €10 a month over 24 months. Without the panel, you write to me: one small edit a month is included in maintenance, the next ones cost €30, or €40 a month for 2 edits."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content (texts, photos, logo), the exact timeline is confirmed at our first conversation, before any commitment."
+        },
+        {
+          "q": "What is the difference between paying up front and over 24 months?",
+          "a": "Paying up front, you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later), then maintenance at €19 a month if you want it (1st month free). Over 24 months, everything is in the monthly payment, maintenance included, and the site is yours after the last one. Over 24 months, paying up front with maintenance comes to €827, versus €936 in monthly payments: the monthly payment saves you from paying €390 all at once."
+        },
+        {
+          "q": "What if I do not have my texts or photos yet?",
+          "a": "That is not a problem. You describe your business, your services, your town and what sets you apart, and I write a first version of your texts from your answers, using the words your customers type into Google (your trade, your town). You proofread and correct it: the corrections are part of the two rounds of edits included. For photos, yours are the best: a phone is enough, and I tell you what to photograph."
+        }
+      ],
+      "final_title": "Let's talk about your site",
+      "final_text": "Tell me your business and what you want to show on your home page. I reply with a precise price, with no commitment."
+    },
+    "site3": {
+      "prices": [
+        {
+          "mode": "comptant",
+          "price": "490 €",
+          "name": "Payment up front",
+          "unit": "one-off",
+          "tagline": "The site is yours as soon as it is fully paid. Payment in 2 instalments possible.",
+          "items": [
+            "Home page in several sections, Contact with a Google Maps map and a page of your choice",
+            "Custom design, readable on a phone, tablet and computer",
+            "Call button and contact form",
+            "Payment in 2 instalments: half when you order, half 30 days later",
+            "Legal notices, privacy policy and terms of sale in addition, not counted in the three pages",
+            "Optional maintenance: €19 a month, 1st month free, with one small edit a month"
+          ],
+          "note": "For comparison: the site alone costs €490. With maintenance for 24 months (€19 a month, 1st month free: 23 months billed out of 24), the total is €927."
+        },
+        {
+          "mode": "mensuel",
+          "price": "49 €",
+          "name": "24 monthly payments",
+          "badge": "Zero technical management",
+          "unit": "/ month for 24 months",
+          "tagline": "Hosting and maintenance included: nothing to manage on the technical side. The site is yours after the 24th payment.",
+          "items": [
+            "Everything included in the payment up front",
+            "Hosting, backups, monitoring and security updates included",
+            "Domain name in your name from day one",
+            "Buy-out possible at any time",
+            "Automatic direct debit every month"
+          ],
+          "note": "For comparison: €49 a month for 24 months comes to €1,176 in total, maintenance and hosting included, without paying €490 all at once."
+        }
+      ],
+      "meta_title": "3-page website from €490",
+      "eyebrow": "3-page site",
+      "title_a": "Three pages to be found,",
+      "title_em": "understood",
+      "title_b": "and called right away.",
+      "sub": "Home, Contact and a page of your choice: everything you need to reassure your visitors and trigger calls from the first seconds. Free mockup of your home page within 48 hours, no commitment.",
+      "hero_price": "From €490 (or €49 a month) · Delivered turnkey",
+      "hero_chips": [
+        "Free mockup within 48 hours",
+        "No commitment",
+        "Domain name in your name",
+        "Delivered in 7 days"
+      ],
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Conversation",
+          "short": "We define your need",
+          "text": "A call to understand your business, your customers and the third page you want: services, menu, gallery, about, prices… You choose freely."
+        },
+        {
+          "name": "Mockup",
+          "short": "Your home page, free",
+          "text": "I send you a mockup of your home page within 48 hours after our conversation. You look at it calmly and you decide, with no commitment."
+        },
+        {
+          "name": "Build",
+          "short": "Home, Contact, one page",
+          "text": "I create your three pages from your texts and your photos. No texts yet? I write a first version from your answers, you proofread it. Two rounds of edits are included so that everything is perfect."
+        },
+        {
+          "name": "Going online",
+          "short": "Your address, in your name",
+          "text": "I put the site online on your domain name, registered in your name, and I submit it to Search Console so that Google picks it up."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "Up front or in 24 monthly payments",
+      "points_eyebrow": "What you get",
+      "points_title": "A small site, but a complete one",
+      "points": [
+        {
+          "name": "A home page that looks like you",
+          "text": "Your home page can have several sections: presentation, services, opening hours, reviews… It is designed with your colours and your photos, not copied from a generic template."
+        },
+        {
+          "name": "A Contact page",
+          "text": "Your number, your address, a form and a Google Maps map are one click away: your visitors do not have to scroll to find you."
+        },
+        {
+          "name": "A page of your choice",
+          "text": "Services, menu, gallery, about, prices: you choose, with no imposed list."
+        },
+        {
+          "name": "Built for local searches",
+          "text": "Your site is structured to show up for your town and your trade: titles, descriptions, speed, submission to Search Console. No first place is promised: nobody can guarantee it."
+        },
+        {
+          "name": "Readable on mobile",
+          "text": "Most of your visitors come from a phone: the site is designed for them first."
+        },
+        {
+          "name": "Your domain, in your name",
+          "text": "Your site's address is registered in your name. You always keep it, even if you stop."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What exactly does a page include?",
+          "a": "A page is one page of the site, split into sections that you read by scrolling. It does not include any particular feature (booking, shop…): those are custom features. The legal notices, privacy policy and terms of sale are mandatory and come in addition to the three pages."
+        },
+        {
+          "q": "Can I add a page later?",
+          "a": "Yes. An extra page costs €150, or €6 a month in the 24-month plan. From 5 pages, the admin panel is included: see the site with 5 pages or more."
+        },
+        {
+          "q": "Can I edit my site myself?",
+          "a": "With the admin panel, optional on a site of 3 or 4 pages: €190 up front, or €10 a month over 24 months. Without the panel, you write to me: one small edit a month is included in maintenance, the next ones cost €30, or €40 a month for 2 edits."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content (texts, photos, logo), the exact timeline is confirmed at our first conversation, before any commitment."
+        },
+        {
+          "q": "What is the difference between paying up front and over 24 months?",
+          "a": "Paying up front, you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later), then maintenance at €19 a month if you want it (1st month free). Over 24 months, everything is in the monthly payment, maintenance included, and the site is yours after the last one. Over 24 months, paying up front with maintenance comes to €927, versus €1,176 in monthly payments: the monthly payment saves you from paying €490 all at once."
+        },
+        {
+          "q": "What if I do not have my texts or photos yet?",
+          "a": "That is not a problem. You describe your business, your services, your town and what sets you apart, and I write a first version of your texts from your answers, using the words your customers type into Google (your trade, your town). You proofread and correct it: the corrections are part of the two rounds of edits included. For photos, yours are the best: a phone is enough, and I tell you what to photograph."
+        }
+      ],
+      "final_title": "Let's talk about your site",
+      "final_text": "Tell me your business and the page you want in addition to Home and Contact. I reply with a precise price, with no commitment."
+    },
+    "site5": {
+      "prices": [
+        {
+          "mode": "comptant",
+          "price": "990 €",
+          "name": "Payment up front",
+          "unit": "once, for 5 pages",
+          "tagline": "The site is yours as soon as it is fully paid. Payment in 2 instalments possible.",
+          "items": [
+            "Five pages of your choice, including Home and Contact",
+            "Admin panel included: you edit your texts and your photos",
+            "Extra page: €150",
+            "Payment in 2 instalments: half when you order, half 30 days later",
+            "Legal notices, privacy policy and terms of sale in addition, not counted in the pages",
+            "Optional maintenance: €19 a month, 1st month free, with one small edit a month"
+          ],
+          "note": "For comparison: the site alone costs €990. With maintenance for 24 months (€19 a month, 1st month free: 23 months billed out of 24), the total is €1,427."
+        },
+        {
+          "mode": "mensuel",
+          "price": "69 €",
+          "name": "24 monthly payments",
+          "badge": "Zero technical management",
+          "unit": "/ month for 24 months",
+          "tagline": "Hosting and maintenance included: nothing to manage on the technical side. The site is yours after the 24th payment.",
+          "items": [
+            "Five pages of your choice, including Home and Contact, admin panel included",
+            "Hosting, backups, monitoring and security updates included",
+            "Extra page: €6 a month",
+            "Buy-out possible at any time",
+            "Automatic direct debit every month"
+          ],
+          "note": "For comparison: €69 a month for 24 months comes to €1,656 in total, maintenance and hosting included, without paying €990 all at once."
+        }
+      ],
+      "meta_title": "Website with 5 pages or more from €990",
+      "eyebrow": "Site with 5 pages or more",
+      "title_a": "A complete, scalable site that you can",
+      "title_em": "edit",
+      "title_b": "entirely on your own.",
+      "sub": "Five pages or more, with an admin panel to change your texts and photos without asking me. Free mockup of your home page within 48 hours, no commitment.",
+      "hero_price": "From €990 (or €69 a month) · Admin panel included",
+      "hero_chips": [
+        "Free mockup within 48 hours",
+        "No commitment",
+        "Domain name in your name",
+        "Delivered in 2 weeks"
+      ],
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Conversation",
+          "short": "We define your need",
+          "text": "A call to understand your business and choose your pages together: home, contact, services, gallery, about, prices… There is no imposed list."
+        },
+        {
+          "name": "Mockup",
+          "short": "Your home page, free",
+          "text": "I send you a mockup of your home page within 48 hours after our conversation. You approve it, or you ask for changes, with no commitment."
+        },
+        {
+          "name": "Build",
+          "short": "Your pages and your admin panel",
+          "text": "I build your pages and your admin area, then I train you to edit your texts and photos."
+        },
+        {
+          "name": "Getting started",
+          "short": "Going online, then a demonstration",
+          "text": "I put the site online on your domain name and I show you how to edit your content in the admin panel."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "Up front or in 24 monthly payments",
+      "points_eyebrow": "What you get",
+      "points_title": "A site you keep alive",
+      "points": [
+        {
+          "name": "Five pages or more",
+          "text": "A home page in several sections, a Contact page with a Google Maps map and the pages of your choice."
+        },
+        {
+          "name": "An admin panel",
+          "text": "A private area to edit your texts and photos whenever you want, without waiting and without paying for each edit."
+        },
+        {
+          "name": "A blog as an option",
+          "text": "Add a news page, an article template and management in your admin panel to publish at your own pace (€190, one-off payment)."
+        },
+        {
+          "name": "Built for local searches",
+          "text": "Your site is structured to show up for your town and your trade: titles, descriptions, speed, submission to Search Console. No first place is promised: nobody can guarantee it."
+        },
+        {
+          "name": "Readable on mobile",
+          "text": "Most of your visitors come from a phone: the site is designed for them first."
+        },
+        {
+          "name": "Your domain, in your name",
+          "text": "Your site's address is registered in your name. You always keep it, even if you stop."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What can I edit in the admin panel?",
+          "a": "The texts and photos of your pages, without touching the code. A change of structure (a new page, a new layout) stays on me: an extra page costs €150."
+        },
+        {
+          "q": "Can I have more than 5 pages?",
+          "a": "Yes. Each extra page costs €150 up front, or €6 a month over 24 months. You can calculate your price on the offers page."
+        },
+        {
+          "q": "What if I want online booking or ordering?",
+          "a": "These are custom features, with their price shown, that I add to your site. See the custom features page."
+        },
+        {
+          "q": "What is the difference between paying up front and over 24 months?",
+          "a": "Paying up front, you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later), then maintenance at €19 a month if you want it (1st month free). Over 24 months, everything is in the monthly payment, maintenance included, and the site is yours after the last one. Over 24 months, paying up front with maintenance comes to €1,427, versus €1,656 in monthly payments."
+        },
+        {
+          "q": "What if I do not have my texts or photos yet?",
+          "a": "That is not a problem. You describe your business, your services, your town and what sets you apart, and I write a first version of your texts from your answers, using the words your customers type into Google (your trade, your town). You proofread and correct it: the corrections are part of the two rounds of edits included. For photos, yours are the best: a phone is enough, and I tell you what to photograph."
+        }
+      ],
+      "final_title": "Let's talk about your site",
+      "final_text": "Tell me your business and the pages you want. I reply with a precise price, with no commitment."
+    },
+    "formule24": {
+      "prices": [
+        {
+          "mode": "mensuel",
+          "price": "49 €",
+          "name": "3-page site",
+          "cta": "Choose the 3-page plan",
+          "unit": "/ month for 24 months",
+          "tagline": "Total over 24 months: €1,176, maintenance included.",
+          "items": [
+            "Home, Contact and a page of your choice",
+            "Hosting, backups, monitoring and updates included",
+            "Admin panel optional: +€10 a month",
+            "Extra page: +€6 a month"
+          ]
+        },
+        {
+          "mode": "mensuel",
+          "price": "69 €",
+          "name": "5-page site",
+          "cta": "Choose the 5-page plan",
+          "unit": "/ month for 24 months",
+          "tagline": "Total over 24 months: €1,656, maintenance included.",
+          "items": [
+            "Five pages, admin panel included",
+            "Hosting, backups, monitoring and updates included",
+            "Extra page: +€6 a month",
+            "Blog pack: +€190, one-off payment"
+          ]
+        }
+      ],
+      "meta_title": "Pay for your website in 24 monthly payments",
+      "eyebrow": "24-month plan",
+      "title_a": "Your site in 24 monthly payments,",
+      "title_em": "clear rules",
+      "title_b": "from the start.",
+      "sub": "Instead of paying €490 or €990 all at once, you pay every month, hosting and maintenance included. After the 24th payment, the site is yours. Your domain name is yours from day one.",
+      "hero_price": "€49 a month for 3 pages · €69 a month for 5 pages · 24 months",
+      "hero_chips": [
+        "Contract read before you pay",
+        "Buy-out possible at any time",
+        "Domain name in your name",
+        "Hosting and maintenance"
+      ],
+      "aside_title": "How it works",
+      "steps": [
+        {
+          "name": "You read the contract",
+          "short": "Before any payment",
+          "text": "You receive the contract before paying anything: price, duration, buy-out, and what happens if you stop."
+        },
+        {
+          "name": "Automatic direct debit",
+          "short": "Every month, without thinking about it",
+          "text": "The monthly payments are debited automatically from your account. No transfer to remember."
+        },
+        {
+          "name": "24 monthly payments",
+          "short": "Hosting and maintenance included",
+          "text": "Your site is hosted, backed up, monitored and updated throughout the whole term."
+        },
+        {
+          "name": "The site is yours",
+          "short": "After the last payment",
+          "text": "You become the owner of the site. You can leave it with me (maintenance at €19 a month) or take the files to host it elsewhere."
+        }
+      ],
+      "prices_eyebrow": "Price and total",
+      "prices_title": "What you really pay",
+      "points_eyebrow": "The rules",
+      "points_title": "What is written, with no small print",
+      "points": [
+        {
+          "name": "What the monthly payment includes",
+          "text": "The site, hosting, the security certificate, backups, monitoring and security updates."
+        },
+        {
+          "name": "Your domain, from day one",
+          "text": "It is registered in your name, on an account in your name. If you stop, you keep it, along with your texts and photos."
+        },
+        {
+          "name": "The site is yours after 24 payments",
+          "text": "Until then, you use it through a usage licence and it is hosted with me. At the last payment, I transfer all the rights to you: you become the owner."
+        },
+        {
+          "name": "Buy out the site before the end",
+          "text": "At any time during the 24 months, as long as no payment is overdue. Buy-out price: 60% of the remaining payments. Example: at the 6th payment of a €49 site, 18 payments remain, i.e. 18 × €49 × 60% = €529.20, about €529."
+        },
+        {
+          "name": "If you stop before the end",
+          "text": "The first 6 payments are due no matter what. After that, you can stop with 30 days' notice: the site is taken offline and you keep your domain name, your texts and your photos. In case of non-payment, after a reminder and then a formal notice, the site is suspended and stays backed up for 30 days after a final warning: you can put it back online by paying the balance due, plus €40 reinstatement fee."
+        },
+        {
+          "name": "A total price shown",
+          "text": "€1,176 for 3 pages, €1,656 for 5 pages. The contract is sent to you before any payment."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why pay more than paying up front?",
+          "a": "Because the monthly payment includes hosting and maintenance for 24 months, and it spreads the payment out. Paying up front, you pay €490 then maintenance at €19 a month (1st month free): the total over 24 months is €927, versus €1,176 in monthly payments."
+        },
+        {
+          "q": "Can I stop whenever I want?",
+          "a": "After the first 6 payments, yes, with 30 days' notice. The site is then taken offline and the rights are not transferred to you, but you keep your domain, your texts and your photos. You can also buy it out as long as it is backed up."
+        },
+        {
+          "q": "What happens if a direct debit is refused?",
+          "a": "You get a message right away, a new attempt is made a few days later, then a reminder. If nothing is paid, a formal notice sent by registered letter gives you 15 days before any suspension. The fees and conditions are written in the contract."
+        },
+        {
+          "q": "Who owns the domain name?",
+          "a": "You do, from day one. I buy it in your name, on an account in your name, and I give you access on simple request, within 48 hours."
+        },
+        {
+          "q": "And after the 24 months?",
+          "a": "The site is yours. If you stay with me for hosting and maintenance, it is €19 a month, with one month's notice. Otherwise, I hand over the files."
+        }
+      ],
+      "final_title": "A question about the plan?",
+      "final_text": "Tell me your business and the number of pages you want. I send you the exact price and the contract to read before you decide."
+    },
+    "domaine": {
+      "points": [
+        {
+          "name": "An account in your name",
+          "text": "The domain is registered in your name and with your details, on an account in your name. It is not mine: access or transfer possible at any time."
+        },
+        {
+          "name": "Renewal tracked",
+          "text": "A domain is renewed every year. The expiry date is monitored, so that your site never goes dark by oversight."
+        },
+        {
+          "name": "No margin",
+          "text": "The domain is billed at the provider's price, with no margin from me. With maintenance or the 24-month plan, it is included and its renewal is covered."
+        },
+        {
+          "link": "emails-professionnels",
+          "name": "Your professional emails",
+          "text": "An address on your domain name (e.g. contact@your-business.com) to inspire trust and limit the risk of your messages going to spam: I take care of all the configuration and the setup on your devices (€90, one-off payment).",
+          "link_label": "See professional emails"
+        },
+        {
+          "name": "If you stop",
+          "text": "You keep your address, your texts and your photos. The site's content, for its part, follows the rules of your plan."
+        },
+        {
+          "name": "A single click on your side",
+          "text": "The provider sends you a verification email: you click the link, that is all."
+        }
+      ],
+      "meta_title": "Domain name in your name",
+      "eyebrow": "Domain name",
+      "title_a": "Your internet address,",
+      "title_em": "in your name",
+      "title_b": "from day one.",
+      "sub": "I take care of the purchase, the settings and the renewal. You remain the owner: if we ever stop working together, your address stays yours.",
+      "hero_price": "Included with maintenance or the 24-month plan · Otherwise at the provider's price, with no margin",
+      "hero_chips": [
+        "Registered in your name",
+        "On an account in your name",
+        "You keep it if you stop",
+        "Renewal handled"
+      ],
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Choosing the address",
+          "short": "A short, simple name",
+          "text": "We choose the address together (your-business.com), with a second idea in case the first is taken."
+        },
+        {
+          "name": "Purchase in your name",
+          "short": "Your business details",
+          "text": "You send me your business details (name or company name, SIRET, address, email and phone) and I register the domain directly in your name."
+        },
+        {
+          "name": "Settings",
+          "short": "Site, emails, security",
+          "text": "I connect the address to your site, set up the security certificate and, if you wish, your professional emails."
+        },
+        {
+          "name": "Access on request",
+          "short": "Within 48 hours",
+          "text": "At any time, on simple request, I give you access to your domain account, or I transfer it to an account of your choice."
+        }
+      ],
+      "points_eyebrow": "What you get",
+      "points_title": "An address that belongs to you",
+      "faq": [
+        {
+          "q": "What information do I need to give you?",
+          "a": "Your name or your company's registered name, your SIRET, your address, an email and a phone number. You will then receive a verification email from the provider: you just need to click the link."
+        },
+        {
+          "q": "How much does a domain name cost?",
+          "a": "The price shown by the provider at the time of purchase, with no margin from me. It is included with maintenance."
+        },
+        {
+          "q": "What if I want my own account with the provider?",
+          "a": "It is possible: the domain is in your name, you can ask for access at any time. I send it to you through a temporary link, never in plain text in a message, and you change the password at first login."
+        },
+        {
+          "q": "Does my site go dark if I stop?",
+          "a": "Your domain keeps existing: it is yours. The site itself depends on your plan: after a one-off payment, it is yours, and with 24 monthly payments it follows the rules of the plan."
+        }
+      ],
+      "final_title": "Let's talk about your address",
+      "final_text": "Tell me which address you want, I check that it is free and I explain the next steps."
+    },
+    "reservation": {
+      "prices": [
+        {
+          "demo_url": "https://restaurant.mandev.fr",
+          "name": "Online booking",
+          "price": "from €290",
+          "unit": "one-off",
+          "tagline": "Your customers book a table or a slot without calling you.",
+          "items": [
+            "Booking form on your site: choice of date, time and number of people",
+            "Management area to find, follow and manage your bookings",
+            "Automatic confirmation emails, for the customer and for you",
+            "Management of opening hours and capacity per slot: a full slot is no longer offered"
+          ],
+          "demo_label": "See the demo (Maison Camille)"
+        }
+      ],
+      "meta_title": "Online booking for your site, from €290",
+      "eyebrow": "Online booking",
+      "title_a": "Your customers book",
+      "title_em": "without calling you",
+      "title_b": "while you work.",
+      "sub": "Date, time, number of people: your customers book a table or a slot from your site, and you receive each request by email.",
+      "hero_price": "From €290 · Exact price given before starting · One-off payment",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting. The price changes depending on your site and what you want in the feature: the price on this page is a starting point."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I add booking to your site, I test it with you and I show you how to view your bookings."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You manage your bookings yourself. If something gets stuck, you call me."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "Simple booking, on both sides",
+      "points": [
+        {
+          "name": "The customer chooses alone",
+          "text": "Date, time, number of people: they book from their phone, without waiting for you to pick up."
+        },
+        {
+          "name": "A confirmation by email",
+          "text": "Your customer receives a confirmation, and you receive an email for each booking."
+        },
+        {
+          "name": "Your bookings in a list",
+          "text": "You find all the bookings in a list reserved for you."
+        },
+        {
+          "name": "Fewer missed calls",
+          "text": "During service, you no longer have to note down bookings over the phone or call back."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What does my customer receive after booking?",
+          "a": "A confirmation by email. You also receive an email for each new booking."
+        },
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. €290 corresponds to simple booking: date, time, number of people. An extra option (for example an online deposit) is priced by quote. I give you the exact price before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        },
+        {
+          "q": "How do I manage my slots day to day?",
+          "a": "Each slot has a capacity, the number of guests: when it is reached, it shows as full on your site. From your management area, you see the bookings for each slot, you add those taken by phone, and you mark a customer as arrived or absent, or you cancel a booking."
+        }
+      ],
+      "final_title": "Let's talk about your bookings",
+      "final_text": "Tell me how you take bookings today. I reply with the exact price, with no commitment."
+    },
+    "rendezvous": {
+      "prices": [
+        {
+          "demo_url": "https://garage.mandev.fr",
+          "name": "Appointment booking",
+          "price": "from €290",
+          "unit": "one-off",
+          "tagline": "Your customers or your patients book appointments without calling you.",
+          "items": [
+            "Appointment booking form on your site: your availability shown live, the customer picks the slot that suits them",
+            "Management area to set your days, your hours, your leave and the length of each appointment, and follow your calendar",
+            "Your services made to measure: each with its duration and an indicative price (for example 45 min · from €69)",
+            "A booked slot is blocked: no double booking",
+            "Email confirmation to the customer and to you"
+          ],
+          "demo_label": "See the demo (Garage du Canal)"
+        }
+      ],
+      "meta_title": "Online appointment booking for your site, from €290",
+      "eyebrow": "Appointment booking",
+      "title_a": "Your customers book appointments",
+      "title_em": "when it suits them,",
+      "title_b": "without calling you.",
+      "sub": "The customer picks a service and a free slot in a few clicks: the slot is blocked immediately, you receive an email and everything appears in your calendar.",
+      "hero_price": "From €290 · Exact price given before starting · One-off payment",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting, according to your needs: €290 is the base price for standard appointment booking."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I add appointment booking to your site, I set your opening hours with you and I test it before it goes online."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You manage your appointments yourself. If something gets stuck, you call me."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "A calendar that fills itself",
+      "points": [
+        {
+          "name": "Live availability",
+          "text": "The customer sees the free slots and picks the one that suits them."
+        },
+        {
+          "name": "Your rules, your hours",
+          "text": "You set your days, your hours, your leave and the length of each appointment."
+        },
+        {
+          "name": "No double booking",
+          "text": "A booked slot is blocked: two customers cannot book the same hour."
+        },
+        {
+          "name": "Automatic emails",
+          "text": "The customer and you receive a confirmation, and the list of your appointments is always up to date."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I block my leave?",
+          "a": "Yes. You set your days, your hours, your leave and the length of each appointment."
+        },
+        {
+          "q": "Can I move or cancel an appointment?",
+          "a": "From your calendar, you cancel the appointment: the customer is immediately notified by email and receives a link to pick another free slot. The cancelled slot becomes available again on your site. Nothing gets lost silently: the customer always knows where they stand."
+        },
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. The exact price depends on your site and what you want in the feature. I give it to you before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        }
+      ],
+      "final_title": "Let's talk about your calendar",
+      "final_text": "Tell me how you take your appointments today. I reply with the exact price, with no commitment."
+    },
+    "commande": {
+      "prices": [
+        {
+          "link_url": "/en/commande-avec-paiement-en-ligne",
+          "demo_url": "https://boulangerie.mandev.fr",
+          "name": "Click and collect",
+          "price": "from €190",
+          "unit": "one-off",
+          "tagline": "Your customers order online and pay at pick-up, in the shop.",
+          "items": [
+            "Order form on your site: menu or catalogue with the available products, quantities and choice of pick-up slot",
+            "Shopkeeper area to follow orders and mark an order as ready",
+            "Automatic notifications and emails, for you and for the customer, including when their order is ready",
+            "Quick access and account creation with Google"
+          ],
+          "link_label": "Do your customers pay online by card? See ordering with payment",
+          "demo_label": "See the demo (Maison Lévain)"
+        }
+      ],
+      "points": [
+        {
+          "name": "An online menu",
+          "text": "Your available products are shown, and the customer builds their order from their phone."
+        },
+        {
+          "name": "A pick-up slot",
+          "text": "The customer chooses the time they will come by: you prepare in advance."
+        },
+        {
+          "name": "A notification per order",
+          "text": "You are notified for each new order, the customer receives a confirmation, and they are notified when their order is ready."
+        },
+        {
+          "name": "Zero commission",
+          "text": "No percentage is taken on your customers' orders: the set-up is paid only once."
+        },
+        {
+          "name": "An account in one click with Google",
+          "text": "Your customers log in or create their account with Google in a few seconds: they find their details and their orders without retyping a password."
+        },
+        {
+          "link": "commande-avec-paiement-en-ligne",
+          "name": "Payment at pick-up",
+          "text": "No online payment in this version: the customer pays in the shop. For card payment, see the €490 version.",
+          "link_label": "See ordering with payment"
+        }
+      ],
+      "meta_title": "Click and collect for your site, from €190",
+      "eyebrow": "Click and collect",
+      "title_a": "Your customers order online,",
+      "title_em": "you prepare",
+      "title_b": "and they collect in the shop.",
+      "sub": "A menu or an online catalogue, the choice of pick-up slot and a notification for each order. The customer pays at pick-up, in the shop.",
+      "hero_price": "From €190 · Exact price given before starting · One-off payment",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting. The price changes depending on your site and what you want in the feature: the price on this page is a starting point."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I add click and collect to your site with your products, I test it with you and I show you how to follow the orders."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You receive the orders and you prepare them. If something gets stuck, you call me."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "Less queueing, more orders prepared",
+      "faq": [
+        {
+          "q": "What is the difference with the €490 version?",
+          "a": "With the €190 version, the customer orders online and pays in the shop at pick-up. With the €490 version, they pay online by card when they order, via Stripe."
+        },
+        {
+          "q": "Is the customer notified when their order is ready?",
+          "a": "Yes. You mark the order “ready” from your area, and the customer is notified: they know when to come by, without crowding the counter or the phone."
+        },
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. The exact price depends on your site and what you want in the feature. I give it to you before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        }
+      ],
+      "final_title": "Let's talk about your orders",
+      "final_text": "Tell me what you sell and how your customers order today. I reply with the exact price, with no commitment."
+    },
+    "paiement": {
+      "prices": [
+        {
+          "link_url": "/en/commande-a-retirer",
+          "demo_url": "https://ilsubito.mandev.fr",
+          "name": "Click and collect with online payment",
+          "price": "from €490",
+          "unit": "one-off",
+          "tagline": "Same feature, with card payment at the time of the order.",
+          "items": [
+            "Order form on your site: menu or product catalogue and choice of pick-up slot",
+            "Secure card payment via Stripe at the time of the order",
+            "Shopkeeper area to follow orders already paid and manage pick-up",
+            "Automatic notifications and emails: payment confirmation to the customer and order alert for you",
+            "Quick access and account creation with Google",
+            "Stripe fees are billed by Stripe"
+          ],
+          "link_label": "Do your customers pay in the shop? See click and collect",
+          "demo_label": "See the demo (Il Subito)"
+        }
+      ],
+      "meta_title": "Click and collect with card payment, from €490",
+      "eyebrow": "Card payment",
+      "title_a": "Your customers pay",
+      "title_em": "online,",
+      "title_b": "as soon as they order.",
+      "sub": "Same feature as click and collect, with card payment at the time of the order, securely with Stripe.",
+      "hero_price": "From €490 · Exact price given before starting · Stripe fees billed by Stripe",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting. The price changes depending on your site and what you want in the feature: the price on this page is a starting point."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I add ordering and payment to your site, I set up Stripe with you and I run a test payment before it goes online."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You see orders arrive already paid, with the amount collected. If something gets stuck, you call me."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "Paid before it is even prepared",
+      "points": [
+        {
+          "name": "Secure payment by Stripe",
+          "text": "The customer pays by card at the time of the order, on a secure payment interface."
+        },
+        {
+          "name": "Menu or catalogue with the products",
+          "text": "Your available products, the choice of pick-up slot, a notification for each order and automatic emails, as with click and collect."
+        },
+        {
+          "name": "An order already paid",
+          "text": "Each order arrives already paid by card, with the amount collected: you never prepare an order for nothing."
+        },
+        {
+          "name": "A confirmation to the customer",
+          "text": "The customer receives a confirmation once their order is paid."
+        },
+        {
+          "name": "Clear fees",
+          "text": "Payment fees are billed by Stripe, not by me: I tell you what they are before starting."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who takes the payment fees?",
+          "a": "Stripe, which processes the payments, bills its own fees. I tell you what they are before starting, and I add no margin."
+        },
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. The exact price depends on your site and what you want in the feature. I give it to you before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        }
+      ],
+      "final_title": "Let's talk about your payments",
+      "final_text": "Tell me what you sell and how your customers pay today. I reply with the exact price, with no commitment."
+    },
+    "avis": {
+      "prices": [
+        {
+          "name": "Review display",
+          "price": "from €290",
+          "unit": "one-off",
+          "tagline": "Is a new visitor hesitating? Your customers' reviews reassure them before they call you.",
+          "items": [
+            "Your reviews from the home page, without having to look for them on Google",
+            "Form on your site: you choose which reviews are displayed",
+            "Management area: add, edit, hide or remove your reviews",
+            "“Leave a review on Google” button to your listing, for all your customers",
+            "Only real reviews, never invented"
+          ]
+        },
+        {
+          "price": "119 €",
+          "name": "Review collection kit",
+          "unit": "one-off",
+          "tagline": "Your happy customers do not think of it. I give them the chance to leave a review.",
+          "items": [
+            "Counter stand with an NFC chip and a QR code to your Google listing (link tested)",
+            "Posters and stickers ready to print, in your colours",
+            "Templates for texts, emails and replies, and a memo for your team"
+          ]
+        },
+        {
+          "price": "29 €",
+          "name": "Monthly review follow-up",
+          "unit": "/ month",
+          "tagline": "Each review gets a reply, without you having to think about it.",
+          "items": [
+            "Replies written to your new reviews, 10 a month (€25 for 10 more)",
+            "Monthly report: number of reviews, average rating, reviews without a reply",
+            "Alert in case of a negative review, reporting abusive reviews to Google",
+            "No commitment, can be cancelled with one month's notice"
+          ]
+        }
+      ],
+      "meta_title": "Customer reviews on your site: display, collection and follow-up",
+      "eyebrow": "Customer reviews",
+      "title_a": "Your customers' reviews",
+      "title_em": "reassure",
+      "title_b": "before anyone calls you.",
+      "sub": "Show your real reviews right from the home page, collect more of them and reply to each one: three services, which can be taken together or separately.",
+      "hero_price": "Display from €290 · Collection kit €119 · Monthly follow-up €29 a month",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting. The price changes depending on your site and what you want in the feature: the price on this page is a starting point."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I display your reviews on your site, I prepare the collection kit if you want it and I show you how to manage your reviews."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You manage your reviews yourself, or I take care of them every month with the follow-up. Only real reviews, never invented."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "Three services for your reviews",
+      "points_eyebrow": "What you get",
+      "points_title": "Reviews that are real, visible and handled",
+      "points": [
+        {
+          "name": "Your reviews from the home page",
+          "text": "The visitor sees them right away, without having to look for them on Google."
+        },
+        {
+          "name": "You stay in control",
+          "text": "You add, edit or remove your reviews yourself, from your management area."
+        },
+        {
+          "name": "More reviews, without effort",
+          "text": "The collection kit and the button to your Google listing give your happy customers the chance to leave one: each new review keeps your listing alive."
+        },
+        {
+          "name": "Each review gets a reply",
+          "text": "With the monthly follow-up, I write the replies and I warn you in case of a negative review."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you write fake reviews for me?",
+          "a": "No. I only display real reviews from your customers, never invented ones."
+        },
+        {
+          "q": "Do my Google reviews show on my site?",
+          "a": "Not in the base offer: the button sends your customers to your Google listing, offered to all of them without filtering (Google forbids it), so that they leave a public review there. Displaying your Google reviews on your site is something we look at together, depending on your listing."
+        },
+        {
+          "q": "Who can post a review on my site?",
+          "a": "Your customers, with the form. A review left on your site appears in your management area, where you can hide or remove it at any time. You can also add yourself the reviews your customers gave you elsewhere, but never an invented review."
+        },
+        {
+          "q": "Is the monthly follow-up a commitment?",
+          "a": "No: it has no commitment, with one month's notice."
+        },
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. The exact price depends on your site and what you want in the feature. I give it to you before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        }
+      ],
+      "final_title": "Let's talk about your reviews",
+      "final_text": "Tell me where your reviews are today. I reply with the right service and the exact price, with no commitment."
+    },
+    "devis": {
+      "prices": [
+        {
+          "demo_url": "https://plombier.mandev.fr",
+          "name": "Quote request",
+          "price": "from €290",
+          "unit": "one-off",
+          "tagline": "The customer describes their need from the site, you receive everything by email.",
+          "items": [
+            "Quote request form on your site, adapted to your trade",
+            "Photos attached to the request",
+            "Management area: your requests in one place, with those to handle and those already answered",
+            "Request received by email"
+          ],
+          "demo_label": "See the demo (Garonne Plomberie)"
+        }
+      ],
+      "meta_title": "Online quote request for your site, from €290",
+      "eyebrow": "Quote request",
+      "title_a": "Your customers describe their need,",
+      "title_em": "you receive",
+      "title_b": "everything by email.",
+      "sub": "A form adapted to your trade, with attached photos: the customer explains their need from your site and you receive the complete request.",
+      "hero_price": "From €290 · Exact price given before starting · One-off payment",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting. The price changes depending on your site and what you want in the feature: the price on this page is a starting point."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I add the form to your site with the questions that are useful for your trade, and I test it with you."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You receive complete requests by email and you reply when you are available, not in the middle of a job."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "Requests that are already detailed",
+      "points": [
+        {
+          "name": "Easier pricing",
+          "text": "The questions are adapted to your trade: the customer gives from the start what you need to quote."
+        },
+        {
+          "name": "Fewer pointless trips",
+          "text": "The customer attaches photos: you see the job or the problem before travelling."
+        },
+        {
+          "name": "Nothing to note down over the phone",
+          "text": "The complete request arrives in your mailbox: you handle it when it suits you."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. The exact price depends on your site and what you want in the feature. I give it to you before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        }
+      ],
+      "final_title": "Let's talk about your quotes",
+      "final_text": "Tell me how your customers ask you for a quote today. I reply with the exact price, with no commitment."
+    },
+    "paneladmin": {
+      "prices": [
+        {
+          "unit": "",
+          "name": "Site with 5 pages or more",
+          "price": "understood",
+          "tagline": "The admin panel is included in the price of the site.",
+          "items": [
+            "You edit your texts and your photos",
+            "Access protected by username and password",
+            "Optional: an extra page at €150"
+          ]
+        },
+        {
+          "price": "190 €",
+          "name": "3 or 4-page site",
+          "unit": "or €10 / month in 24 monthly payments",
+          "tagline": "The admin panel is added as an option.",
+          "items": [
+            "You edit your texts and your photos",
+            "Access protected by username and password",
+            "Payment up front or in 24 monthly payments"
+          ]
+        }
+      ],
+      "meta_title": "Admin panel to edit your site yourself",
+      "eyebrow": "Admin panel",
+      "title_a": "Edit your site",
+      "title_em": "yourself,",
+      "title_b": "whenever you want.",
+      "sub": "A private area, protected by username and password, to update your texts, photos and opening hours yourself, without waiting.",
+      "hero_price": "Included from 5 pages · On 3 or 4 pages: €190 or €10 a month",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Choice",
+          "short": "Included or optional",
+          "text": "From 5 pages, the admin panel is included. On a site of 3 or 4 pages, you can add it as an option."
+        },
+        {
+          "name": "Build",
+          "short": "With your site",
+          "text": "I build the admin panel at the same time as your site, for the pages and content you want to edit."
+        },
+        {
+          "name": "Getting started",
+          "short": "A demonstration",
+          "text": "I show you how to edit your texts and your photos."
+        },
+        {
+          "name": "Independence",
+          "short": "Without calling me",
+          "text": "You change your content whenever you want, and your own edits cost you nothing."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "Included or optional, depending on the size of the site",
+      "points_eyebrow": "What you get",
+      "points_title": "What you can do on your own",
+      "points": [
+        {
+          "name": "Change your texts",
+          "text": "Opening hours, descriptions, prices: you edit them yourself, without waiting."
+        },
+        {
+          "name": "Change your photos",
+          "text": "You add or replace your photos when you have new ones."
+        },
+        {
+          "name": "Colour, on request",
+          "text": "I can add the choice of your site's main colour to your area: we decide it before starting."
+        },
+        {
+          "name": "Fewer edits to pay for",
+          "text": "The changes you make yourself cost you nothing. The ones I make for you are €30 for a small edit, or €40 a month for 2."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What can't be done in the admin panel?",
+          "a": "Structural changes: a new page, a new layout. An extra page costs €150."
+        },
+        {
+          "q": "Is the admin panel included in my site?",
+          "a": "From 5 pages, yes. On a site of 3 or 4 pages, it is optional: €190 up front, or €10 a month over 24 months."
+        },
+        {
+          "q": "Does the blog pack need an admin panel?",
+          "a": "Yes: the blog is published from the admin panel. It is included from 5 pages, and optional on 3 or 4 pages."
+        }
+      ],
+      "final_title": "Let's talk about your independence",
+      "final_text": "Tell me what you want to be able to change yourself. I reply with the right plan, with no commitment."
+    },
+    "packblog": {
+      "prices": [
+        {
+          "price": "190 €",
+          "name": "Blog pack",
+          "unit": "one-off",
+          "tagline": "One-off payment, whether paying up front or in 24 monthly payments.",
+          "items": [
+            "A news page linked to your site",
+            "An article template",
+            "The publishing area in your admin: write, edit and delete your articles",
+            "The SEO basics: clear addresses, updated site map and essential tags for Google"
+          ]
+        }
+      ],
+      "meta_title": "Blog pack for your site, €190",
+      "eyebrow": "Blog pack",
+      "title_a": "A blog on your site,",
+      "title_em": "ready to publish,",
+      "title_b": "with the SEO basics.",
+      "sub": "Announce your news and keep your site alive yourself, with the technical basics so that your articles can be found.",
+      "hero_price": "€190 · One-off payment · Used with the admin panel",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Choice",
+          "short": "On your site",
+          "text": "The blog pack is added to a site of 3 pages or more, with an admin panel to publish."
+        },
+        {
+          "name": "Build",
+          "short": "Page, template, area",
+          "text": "I add the news page, the article template and the publishing area in your admin."
+        },
+        {
+          "name": "Settings",
+          "short": "SEO basics",
+          "text": "I set up clean addresses, the site map update and the essential tags for each article."
+        },
+        {
+          "name": "Getting started",
+          "short": "Your first article",
+          "text": "I show you how to publish an article from your admin."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "What is added to your site",
+      "points": [
+        {
+          "name": "Keep your customers informed",
+          "text": "Holidays, festive hours, news or new arrivals: you announce them on your site."
+        },
+        {
+          "name": "No layout to do",
+          "text": "Each article uses the same clear layout: you write, the rest is ready."
+        },
+        {
+          "name": "You publish on your own",
+          "text": "You write and publish your articles from your admin, without waiting for me."
+        },
+        {
+          "name": "The basics to be found",
+          "text": "Clear addresses, updated site map and essential tags: each article can be found."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need an admin panel to publish?",
+          "a": "Yes: the blog is published from the admin panel. It is included from 5 pages, and optional on a site of 3 or 4 pages."
+        },
+        {
+          "q": "Who writes the articles?",
+          "a": "You do: the pack adds the tool and the layout, not the writing."
+        },
+        {
+          "q": "Does the blog guarantee me a better place on Google?",
+          "a": "No. The pack lays the technical basics, but actual indexing depends on the search engines and the quality of what you publish. No place is promised."
+        }
+      ],
+      "final_title": "Let's talk about your blog",
+      "final_text": "Tell me what you want to talk to your customers about. I reply with the right plan, with no commitment."
+    },
+    "modifications": {
+      "prices": [
+        {
+          "price": "30 €",
+          "name": "Small edit",
+          "cta": "Order",
+          "unit": "each",
+          "tagline": "A one-time change, paid when you need it.",
+          "items": [
+            "A text, a price, a photo or a link (about 30 minutes)",
+            "Photos cropped and optimised before publishing",
+            "Text written from your information, proofread before going online"
+          ]
+        },
+        {
+          "price": "40 €",
+          "name": "Edits pack",
+          "cta": "Choose this pack",
+          "unit": "/ month",
+          "tagline": "Up to 2 edits a month.",
+          "items": [
+            "2 small edits a month",
+            "They come in addition to the edit included in maintenance",
+            "Unused edits do not carry over from one month to the next"
+          ]
+        },
+        {
+          "unit": "",
+          "name": "Big edit",
+          "cta": "Request a quote",
+          "price": "by quote",
+          "tagline": "A change that takes more than 30 minutes of work.",
+          "items": [
+            "Exact price given before starting",
+            "A new page costs €150"
+          ]
+        }
+      ],
+      "meta_title": "Edits to your site: €30 or €40 a month",
+      "eyebrow": "Edits",
+      "title_a": "You write to me,",
+      "title_em": "it is edited,",
+      "title_b": "without opening any interface.",
+      "sub": "Holiday hours, new price, new photo: I update your site for you, one at a time or with a monthly plan.",
+      "hero_price": "Small edit €30 · Pack of 2 edits €40 a month · Big edit by quote",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "You write",
+          "short": "What you want to change",
+          "text": "You send me what you want to edit: a text, a price, a photo, a link."
+        },
+        {
+          "name": "I edit",
+          "short": "About 30 minutes",
+          "text": "I make the edit, I crop and lighten your photos before publishing."
+        },
+        {
+          "name": "I check",
+          "short": "Before going online",
+          "text": "I proofread the texts, I check the links and the result before it goes online."
+        },
+        {
+          "name": "It is online",
+          "short": "You receive the confirmation",
+          "text": "You see the edit online, without having opened any interface."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "Three ways to have your site edited",
+      "points_eyebrow": "What you get",
+      "points_title": "What counts as an edit",
+      "points": [
+        {
+          "name": "A text",
+          "text": "Changing a paragraph, a description, an opening time."
+        },
+        {
+          "name": "A price",
+          "text": "Updating a price or an item on your menu."
+        },
+        {
+          "name": "A photo",
+          "text": "Replacing or adding a photo, cropped and lightened before publishing."
+        },
+        {
+          "name": "A link",
+          "text": "Changing a link to a social network, a document, a page."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How long does a small edit take?",
+          "a": "About 30 minutes of work, and the edit is online within 48 hours. If the change is bigger, it is a big edit, by quote."
+        },
+        {
+          "q": "Can I make the edits myself?",
+          "a": "Yes, with an admin panel, included from 5 pages and optional on a site of 3 or 4 pages. Your own edits cost nothing."
+        },
+        {
+          "q": "Are unused edits carried over?",
+          "a": "No, they do not add up from one month to the next."
+        }
+      ],
+      "final_title": "A change to make?",
+      "final_text": "Tell me what you want to edit. I reply with the exact price before starting."
+    },
+    "emailspro": {
+      "prices": [
+        {
+          "price": "90 €",
+          "name": "Professional emails",
+          "unit": "set-up",
+          "tagline": "Mailboxes are billed at the provider's price, with no margin.",
+          "items": [
+            "Guided creation and setup of up to 3 mailboxes, on your phone and your computer",
+            "Your domain's signature (SPF and DKIM settings), so that Gmail, Outlook and the others recognise your emails"
+          ]
+        }
+      ],
+      "meta_title": "Professional emails on your domain name, €90",
+      "eyebrow": "Professional emails",
+      "title_a": "An address",
+      "title_em": "contact@your-business.com",
+      "title_b": "rather than a free mailbox.",
+      "steps_title": "From your request to going live",
+      "sub": "More trust from your customers, and emails configured to limit the risk of them ending up in spam.",
+      "hero_price": "Set-up €90 · Mailboxes billed at the provider's price, with no margin",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Choosing the addresses",
+          "short": "Your mailboxes",
+          "text": "We choose the addresses you need: contact@, a firstname@…"
+        },
+        {
+          "name": "Creation",
+          "short": "On your domain name",
+          "text": "I create the mailboxes on your domain name, with the provider."
+        },
+        {
+          "name": "Technical settings",
+          "short": "SPF and DKIM",
+          "text": "I set up your domain's signature (SPF and DKIM) so that Gmail, Outlook and the others recognise your emails."
+        },
+        {
+          "name": "Guided setup",
+          "short": "Phone and computer",
+          "text": "I guide you to set up your mailboxes on your phone and your computer."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "points_eyebrow": "What you get",
+      "points_title": "An address that inspires trust",
+      "points": [
+        {
+          "name": "Your name, not that of a free service",
+          "text": "contact@your-business.com inspires more trust than a free mailbox address."
+        },
+        {
+          "name": "Emails that arrive",
+          "text": "The SPF and DKIM settings help your messages land in your customers' inbox, not in their spam."
+        },
+        {
+          "name": "A guided setup",
+          "text": "I guide you to install your mailboxes on your phone and your computer."
+        },
+        {
+          "name": "No margin on mailboxes",
+          "text": "You pay the provider the price it shows. Me, only the set-up."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much do mailboxes cost?",
+          "a": "The provider's price, with no margin from me. The €90 set-up includes up to 3 mailboxes; beyond that, I tell you the price before starting."
+        },
+        {
+          "q": "Do I need a domain name?",
+          "a": "Yes, the addresses use your domain name. It is registered in your name, see the domain name page."
+        }
+      ],
+      "final_title": "Let's talk about your addresses",
+      "final_text": "Tell me the addresses you need. I reply with the exact price, with no commitment."
+    },
+    "maintenance": {
+      "prices": [
+        {
+          "price": "19 €",
+          "name": "Maintenance",
+          "unit": "/ month",
+          "tagline": "The site stays online and secure. 1st month free, included in the 24-month plan.",
+          "items": [
+            "Secure hosting and SSL certificate",
+            "Automatic backups",
+            "Site monitoring",
+            "Security updates",
+            "Reply within 48 hours",
+            "One small edit a month included; the next ones: €30 for a small one, or €40 a month for 2"
+          ]
+        }
+      ],
+      "meta_title": "Website maintenance",
+      "eyebrow": "Maintenance",
+      "title_a": "Your site stays online,",
+      "title_em": "up to date and protected",
+      "title_b": "without you thinking about it.",
+      "sub": "Secure hosting, backups, monitoring and updates: I take care of the technical side, you keep your trade. €19 a month, 1st month free, one small edit a month included, one month's notice. Included in the 24-month plan.",
+      "hero_price": "€19 a month · 1st month free · One small edit a month included · Included in the 24-month plan",
+      "prices_eyebrow": "Price",
+      "prices_title": "A single, clear offer",
+      "aside_title": "What runs for you",
+      "steps": [
+        {
+          "name": "Taking charge",
+          "short": "A review of your site",
+          "text": "I look at your site, I take it over (or I host it, if I created it) and I check that the backups work."
+        },
+        {
+          "name": "Monitoring",
+          "short": "Alert if the site goes down",
+          "text": "Your site is monitored continuously. If it stops responding, I am alerted and I deal with it, even on a Saturday night."
+        },
+        {
+          "name": "Updates",
+          "short": "Security and backups",
+          "text": "Security updates are done regularly and backups are automatic."
+        },
+        {
+          "name": "Your requests",
+          "short": "You write, I edit (one a month included)",
+          "text": "A change of opening hours, price, photo or text: you write to me, and it goes online. One small edit a month is included; the next ones cost €30, or €40 a month for 2 edits."
+        }
+      ],
+      "points_eyebrow": "What is included",
+      "points_title": "What maintenance includes",
+      "points": [
+        {
+          "name": "Secure hosting and SSL certificate",
+          "text": "Your site is hosted on a secure server, with a protected connection (HTTPS): this is what shows the padlock in the browser."
+        },
+        {
+          "name": "Domain name included",
+          "text": "Your address (your-business.com) is registered in your name, and you keep it if you stop maintenance."
+        },
+        {
+          "name": "Automatic backups",
+          "text": "A copy of your site and its data is kept, to put it back online in case of a problem."
+        },
+        {
+          "name": "Site monitoring",
+          "text": "An alert warns me if your site stops responding. You do not have to notice it yourself."
+        },
+        {
+          "name": "Security updates",
+          "text": "The server and the site's components are updated to avoid known vulnerabilities."
+        },
+        {
+          "name": "One edit a month",
+          "text": "One small edit a month (a text, an opening time, a price, a photo or a link) is included in the €19, and does not carry over from one month to the next. The next ones: €30 for a small edit, or €40 a month for 2 edits; by quote for bigger ones. With an admin panel, you edit yourself."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why pay for maintenance if my site is finished?",
+          "a": "A site is never “finished”: the server, the security certificate and the components must be updated, the backups checked, and someone must be alerted if the site goes down on a Saturday night. Without that, a site degrades or gets hacked. Maintenance is that follow-up, done for you."
+        },
+        {
+          "q": "What happens if my site goes down?",
+          "a": "I am warned by the monitoring alert and I deal with it. Depending on the cause, I put the site back online from a backup."
+        },
+        {
+          "q": "My site was created by someone else: can you maintain it?",
+          "a": "Yes for most of them, after a short audit. If the way it works does not allow it to be maintained properly, I tell you before billing you anything."
+        },
+        {
+          "q": "Can I stop whenever I want?",
+          "a": "After a one-off payment, yes: maintenance has no commitment, with one month's notice. In the 24-month plan, it is included in the monthly payment until the end. In all cases, your domain name stays yours."
+        },
+        {
+          "q": "What is an edit?",
+          "a": "A change of text, opening hours, price, photo or link, of about 30 minutes. A small edit costs €30. The €40 a month pack includes 2 edits; unused edits do not carry over from one month to the next. Bigger changes are done by quote."
+        }
+      ],
+      "final_title": "Let's talk about your site",
+      "final_text": "Tell me which site it is and what you need: I reply with the exact price, with no commitment."
+    },
+    "referencement": {
+      "prices": [
+        {
+          "name": "Set-up",
+          "price": "from €290",
+          "unit": "one time only",
+          "tagline": "Everything you need to be found and collect reviews. Pages per service are priced by quote.",
+          "items": [
+            "Google listing created or taken over and optimised",
+            "Technical site settings",
+            "Submission of your site to Google (Search Console)",
+            "QR code card to put on the counter",
+            "Message templates to ask for a review (SMS, email, WhatsApp)"
+          ]
+        },
+        {
+          "price": "149 €",
+          "name": "Monthly SEO",
+          "unit": "a month, optional",
+          "tagline": "I write and publish the articles for you, and I track your results.",
+          "items": [
+            "4 articles a month, written and published for you",
+            "Report with figures: visits, appearances in Google, calls",
+            "Adjustments to the listing and the site"
+          ]
+        }
+      ],
+      "meta_title": "Local SEO",
+      "eyebrow": "Local SEO",
+      "title_a": "Be found when people search",
+      "title_em": "for your business",
+      "title_b": "near them.",
+      "sub": "Google Business listing, site settings, customer reviews: I set up what makes a local business show up, and, with the follow-up, I show you the results in figures. I do not promise a place on Google: nobody can guarantee it.",
+      "hero_price": "Set-up from €290 · Monthly SEO €149 a month, optional",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Diagnosis",
+          "short": "Where you show up today",
+          "text": "I look at what Google shows when people search for your business and your name, and where your close competitors are."
+        },
+        {
+          "name": "Google listing",
+          "short": "Creation or takeover",
+          "text": "I create or take over your Google Business listing: categories, opening hours, photos, description, area served."
+        },
+        {
+          "name": "Your site",
+          "short": "Settings and useful pages",
+          "text": "Technical site settings, submission to Search Console, and one page per service when it answers a real search."
+        },
+        {
+          "name": "Reviews and follow-up",
+          "short": "Real reviews, a report",
+          "text": "A reviews kit (QR code card and message templates) to ask your real customers for reviews. With the monthly plan, a report with figures on visits and appearances in Google is added."
+        }
+      ],
+      "points_eyebrow": "What you get",
+      "points_title": "What makes a local business show up",
+      "points": [
+        {
+          "name": "A Google Business listing",
+          "text": "The listing that shows up with the map when people search for your business. It is one of the most effective levers for a local business."
+        },
+        {
+          "name": "A fast, readable site",
+          "text": "Technical settings: speed, mobile version, titles and descriptions, so that Google understands your site."
+        },
+        {
+          "name": "Pages per service",
+          "text": "One page per service when people really search for it, with real content, indicative prices and photos. Never pages copied from one another. They are not included in the €290: the quote depends on the number of services."
+        },
+        {
+          "name": "Your customers' reviews",
+          "text": "A kit to ask for them at the right time: a QR code card to put on the counter, and message templates (SMS, email, WhatsApp) to send just after the visit. I never publish fake ones."
+        },
+        {
+          "name": "Search Console",
+          "text": "The site is submitted, the pages are indexed, and you see the searches that bring you visitors."
+        },
+        {
+          "name": "A report with figures",
+          "text": "With the monthly plan: visits, appearances in Google, calls, what has moved, explained simply."
+        }
+      ],
+      "timeline_eyebrow": "Realistic timelines",
+      "timeline_title": "When to see results",
+      "timeline": [
+        {
+          "when": "A few days",
+          "text": "The Google listing is online and the site is submitted in Search Console."
+        },
+        {
+          "when": "4 to 8 weeks",
+          "text": "The first signs: the site shows up on some searches and the first clicks arrive."
+        },
+        {
+          "when": "3 to 6 months",
+          "text": "More stable positions on low-competition local searches."
+        }
+      ],
+      "timeline_note": "On a very competitive search, like “plumber Toulouse”, results can take longer, or not come. I tell you before starting.",
+      "prices_eyebrow": "Price",
+      "prices_title": "How much it costs",
+      "faq": [
+        {
+          "q": "Can you guarantee me first place on Google?",
+          "a": "No, and be wary of those who promise it: results depend on Google and on your competitors. What I guarantee is the work done and a report with figures."
+        },
+        {
+          "q": "Why a Google Business listing?",
+          "a": "When someone searches “bakery near me”, Google first shows a map with a few listings. Without an up-to-date listing (opening hours, photos, reviews), you are not there, or you are there badly."
+        },
+        {
+          "q": "Can you get me reviews?",
+          "a": "I give you a reviews kit: a QR code card for the counter and message templates to send to your real customers, just after their visit. I never publish fake reviews: Google detects and removes them, and you risk losing your listing."
+        },
+        {
+          "q": "I travel to my customers, I do not have a shop.",
+          "a": "Google lets you indicate an area served instead of an address. I set up the listing that way."
+        },
+        {
+          "q": "Do I already need a site?",
+          "a": "It is preferable: the listing points to the site. If you do not have one, I can create one for you first."
+        },
+        {
+          "q": "Why are pages per service and per town priced by quote?",
+          "a": "Because there can be a huge number. One page per service (heating, emergency repair, servicing…) and one page per town or village where you work, to be found even in the small towns around you: that can mean dozens of pages, or hundreds if you cross the two. They are therefore not included in the €290: I price them according to the number of pages requested."
+        },
+        {
+          "q": "Do I need to take the monthly SEO?",
+          "a": "No, it is optional. The set-up gets everything going. The monthly plan is for if you want me to publish articles for you and track your results."
+        },
+        {
+          "q": "What is the difference with the blog pack?",
+          "a": "The blog pack gives you the tool to write and publish your own articles yourself. With monthly SEO, I write and publish the articles for you."
+        }
+      ],
+      "final_title": "Let's see where you stand on Google",
+      "final_text": "Give me the name of your business and your town. I look at what Google shows today and I tell you what can be improved, with no commitment."
+    },
+    "fidelite": {
+      "meta_title": "Loyalty, customer base and offers for your shop, from €490",
+      "eyebrow": "Loyalty and offers",
+      "title_a": "Bring your customers back",
+      "title_em": "and keep in touch",
+      "title_b": "with them.",
+      "sub": "A digital loyalty card, with no app to install, the list of your customers and offers sent by email or WhatsApp from your area.",
+      "hero_price": "From €490 · Exact price given before starting · One-off payment",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Your need",
+          "short": "What you do by hand",
+          "text": "You tell me how you do it today, and what you want the site to do for you."
+        },
+        {
+          "name": "Price announced",
+          "short": "Before starting",
+          "text": "I give you the exact price before starting. The price changes depending on your site and what you want in the feature: the price on this page is a starting point."
+        },
+        {
+          "name": "Set-up",
+          "short": "Added to your site",
+          "text": "I add the loyalty programme to your site, I set it up with you and I show you how to follow your customers."
+        },
+        {
+          "name": "Use",
+          "short": "You are independent",
+          "text": "You manage your programme, your customers and your offers from your area."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the offer includes",
+      "prices": [
+        {
+          "name": "Loyalty, customer base and offers",
+          "price": "from €490",
+          "unit": "one-off",
+          "tagline": "Bring your customers back and keep in touch with them.",
+          "items": [
+            "Management area to run your loyalty programme and your offer and promotion campaigns",
+            "Digital loyalty card with stamps or points, in your shop's colours and logo",
+            "You set up the programme and the rewards yourself",
+            "Database of your customers and tracking of their visits",
+            "Statistics on visits, loyalty and rewards given out",
+            "Offer and promotion campaigns sent to your customers by email or WhatsApp"
+          ]
+        }
+      ],
+      "points_eyebrow": "What you get",
+      "points_title": "A customer who comes back is worth more than a customer to find",
+      "points": [
+        {
+          "name": "No more lost cards",
+          "text": "The card is in your customer's phone: it does not stay forgotten in a drawer. At the till, they scan a QR code or hold their phone to an NFC stand, and their stamp is added."
+        },
+        {
+          "name": "You set the reward",
+          "text": "Stamps or points: you decide from how many a customer is rewarded, and with what."
+        },
+        {
+          "name": "Your customers without a notebook",
+          "text": "You keep the list of your customers and the tracking of their visits, without writing anything by hand."
+        },
+        {
+          "name": "See what works",
+          "text": "Visits, loyalty and rewards given out: you see what makes people come back."
+        },
+        {
+          "name": "Offers at the right time",
+          "text": "A quiet day ahead? You send an offer by email or WhatsApp to those who agreed to receive them."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do WhatsApp and sending emails have fees?",
+          "a": "Some third-party services have their own fees, like WhatsApp for sending campaigns: I tell you what they are before starting."
+        },
+        {
+          "q": "Can a customer scan several times?",
+          "a": "It is up to you: one stamp per day, per visit to the till or per service. A customer who comes at lunch then in the evening can thus collect two stamps, if you wish."
+        },
+        {
+          "q": "Can I send offers to all my customers?",
+          "a": "Only to those who agreed to it: the card offers a checkbox to receive offers, which the customer can untick at any time. It is the rule for any commercial message, and it avoids looking like spam."
+        },
+        {
+          "q": "Is the price final?",
+          "a": "No, it is a starting point. The exact price depends on your site and what you want in the feature. I give it to you before starting, and nothing is done without your agreement."
+        },
+        {
+          "q": "Can I add it to a site you did not make?",
+          "a": "It depends on how your site is built. Send me your site's address: I take a look and tell you whether it is possible, or whether it is better to rebuild it."
+        },
+        {
+          "q": "Is there a subscription to pay?",
+          "a": "No, the set-up is paid once. Site maintenance is optional and chosen separately. Some third-party services have their own fees: I tell you about them beforehand."
+        }
+      ],
+      "final_title": "Let's talk about your loyal customers",
+      "final_text": "Tell me how you keep in touch with your customers today. I reply with the exact price, with no commitment."
+    },
+    "refonte": {
+      "meta_title": "Website redesign",
+      "eyebrow": "Website redesign",
+      "title_a": "Is your site out of date?",
+      "title_em": "Let's rebuild it",
+      "title_b": "while preserving what Google already knows.",
+      "sub": "I rebuild your site so that it is fast, readable on a phone and designed to bring you customer enquiries, keeping your useful texts, your photos and your addresses already known to Google.",
+      "hero_price": "From €590 · Exact price given before starting · No commitment",
+      "aside_title": "Four steps",
+      "steps": [
+        {
+          "name": "Audit of what exists",
+          "short": "What works, what is blocking",
+          "text": "I look at your current site: the pages that bring visitors, what is slow, what is missing on a phone. What works is kept."
+        },
+        {
+          "name": "Mockup",
+          "short": "The new home page",
+          "text": "I show you the new home page before rebuilding the rest. You approve it, or you ask for changes."
+        },
+        {
+          "name": "Rebuild",
+          "short": "Texts, photos, redirects",
+          "text": "I reuse your texts and your photos, I lighten the images and I list your old addresses to redirect them to the new ones."
+        },
+        {
+          "name": "Going online",
+          "short": "No downtime, then checks",
+          "text": "The old site stays online until the switch. Then I check the redirects and I inform Google of the change (via Search Console)."
+        }
+      ],
+      "prices_eyebrow": "Price",
+      "prices_title": "What the redesign includes",
+      "prices": [
+        {
+          "name": "Website redesign",
+          "price": "from €590",
+          "unit": "one-off",
+          "tagline": "Exact price given before starting, with no commitment.",
+          "items": [
+            "Audit of your current site: what you keep, what you change",
+            "Mockup of the new home page, approved before rebuilding the rest",
+            "Design readable on a phone, lighter images",
+            "Reuse of your useful texts and your photos",
+            "Redirect of your old addresses to the new ones",
+            "Going online, then check of the redirects"
+          ]
+        }
+      ],
+      "points_eyebrow": "What you get",
+      "points_title": "A rebuilt site, not just repainted",
+      "points": [
+        {
+          "name": "A review of the situation",
+          "text": "An audit of your current site: what you keep, what you change, and why."
+        },
+        {
+          "name": "A design readable on mobile",
+          "text": "Most of your visitors come from a phone. The new site is designed for them first."
+        },
+        {
+          "name": "Your old addresses redirected",
+          "text": "Each old page points to its new version, so that Google understands the change and your ranking is preserved as much as possible."
+        },
+        {
+          "name": "A faster site",
+          "text": "Lighter images, clean code: the site shows up fast, which matters to your visitors as much as to Google."
+        },
+        {
+          "name": "Your content reused",
+          "text": "Your useful texts and your photos are reused and touched up: you do not have to rewrite everything."
+        },
+        {
+          "name": "A go-live with no downtime",
+          "text": "The old site stays visible during the work. The switch happens all at once, when everything is ready."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does a redesign cost?",
+          "a": "From €590 for a showcase site of a few pages (presentation, services, contact). The exact price depends on the number of pages and what there is to reuse: I give it to you before starting. Prices in euros, VAT not applicable."
+        },
+        {
+          "q": "Will I lose my ranking on Google?",
+          "a": "Not if the redesign is prepared. I list your old addresses and I redirect them to the new ones. It is this step that limits as much as possible the risk of losing your positions."
+        },
+        {
+          "q": "My site is on Wix, WordPress or another platform: is that possible?",
+          "a": "Yes. I reuse your content whatever the original platform. I ask you for the necessary access, which you give me securely, to retrieve your texts, your photos and the list of your pages."
+        },
+        {
+          "q": "Will my site stay online during the work?",
+          "a": "Yes. The old site stays visible until the day the new one goes online. The switch happens all at once, when everything is checked."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "Once your content is retrieved and the mockup approved, allow 7 days to 2 weeks depending on the size of the site, as for a new site."
+        },
+        {
+          "q": "Why rebuild the site rather than fix it?",
+          "a": "When the site is based on an old template, is slow or unreadable on a phone, fixes often cost more than a clean rebuild. After the audit, I tell you frankly: if a few fixes are enough, I propose them instead."
+        },
+        {
+          "q": "Can I keep my domain name and my email addresses?",
+          "a": "Yes. Your site's address and your email addresses stay the same: nothing changes for your customers."
+        }
+      ],
+      "final_title": "Let's talk about your current site",
+      "final_text": "Send me its address. I take a look and I tell you honestly whether it needs rebuilding or fixing, with a price."
     }
+  },
+  "offres_page": {
+    "cards": [
+      {
+        "slug": "site-1-page",
+        "name": "1 page + Contact site",
+        "text": "A home page in several sections (up to 6) and a Contact page with a form, from €390."
+      },
+      {
+        "slug": "site-3-pages",
+        "name": "3-page site",
+        "text": "Home page in several sections, Contact with a Google Maps map and one page of your choice, from €490."
+      },
+      {
+        "slug": "site-5-pages",
+        "name": "Site with 5 pages or more",
+        "text": "Five pages or more, home page in several sections, Contact with a Google Maps map, admin panel included, from €990."
+      },
+      {
+        "slug": "formule-24-mois",
+        "name": "Pay over 24 months",
+        "text": "The domain is yours from day one, the site after the 24th payment. You can buy it out at any time."
+      },
+      {
+        "slug": "maintenance-site-internet",
+        "name": "Maintenance",
+        "text": "€19 a month: hosting, backups, monitoring, updates and one small edit."
+      },
+      {
+        "slug": "fonctions-sur-mesure",
+        "name": "Custom features",
+        "text": "Booking, click and collect, card payment, reviews."
+      },
+      {
+        "slug": "domaine-a-votre-nom",
+        "name": "Domain in your name",
+        "text": "Your internet address, registered in your name."
+      }
+    ],
+    "meta_title": "Offers and prices: work out the price of your website",
+    "eyebrow": "Offers and prices",
+    "title_a": "Choose your pages,",
+    "title_em": "see the price",
+    "title_b": "right away.",
+    "sub": "Tick the pages you need and choose to pay up front or in 24 monthly payments: the price shows up, nothing hidden. Free mockup of your home page within 48 hours, no commitment.",
+    "cta": "Request a quote",
+    "cta_call": "Ask a question",
+    "sim_eyebrow": "Calculator",
+    "sim_title": "Build your site",
+    "pages_title": "Your pages",
+    "pages_hint": "The home page (in several sections) and Contact (with a form and a Google Maps map) are always there: this is the entry plan. Tick one more page to get the 3-page site; each extra page after that costs €150.",
+    "locked_accueil": "Several sections · always included",
+    "locked_contact": "Google Maps map · always included",
+    "page_labels": {
+      "accueil": "Home",
+      "contact": "Contact",
+      "services": "My services",
+      "galerie": "Gallery",
+      "apropos": "About",
+      "tarifs": "Prices",
+      "carte": "Menu",
+      "equipe": "The team",
+      "avis": "Customer reviews",
+      "zone": "Area served"
+    },
+    "custom_add": "Add another page",
+    "custom_label": "Page name",
+    "custom_placeholder": "E.g.: News, Projects…",
+    "custom_remove": "Remove the page {{name}}",
+    "options_title": "Options",
+    "opt_admin": "Admin panel",
+    "opt_admin_text": "Edit your texts and photos yourself.",
+    "opt_admin_included": "Included from 5 pages",
+    "opt_admin_needed": "Added automatically: the blog is published from the admin panel.",
+    "opt_blog": "Blog pack",
+    "opt_blog_text": "News page, article template and publishing area. One-off payment.",
+    "opt_emails": "Professional emails",
+    "opt_emails_text": "Up to 3 mailboxes like contact@your-business.com, set up for you. One-off payment.",
+    "mode_title": "How would you like to pay?",
+    "mode_cash": "Up front",
+    "mode_24": "24 monthly payments",
+    "result_title": "Your site",
+    "pages_count_one": "{{count}} page",
+    "pages_count_other": "{{count}} pages",
+    "entry_note": "Entry plan: Home and Contact. Add one page of your choice and you get the 3-page site: +{{cash}} up front, +{{month}} per month.",
+    "month_short": "month",
+    "price_cash": "one-off",
+    "price_24": "/ month for 24 months",
+    "once_options": "Options paid once: {{amount}}",
+    "total_24": "Total over 24 months: {{amount}}, maintenance included.",
+    "note_cash": "Paying up front is done in 2 instalments: half when you order, half 30 days later. After that, maintenance is optional: €19 a month, 1st month free, with one small edit a month. The site is yours as soon as it is fully paid.",
+    "note_24": "Hosting and maintenance included. The site is yours after the 24th payment; your domain name is yours from day one.",
+    "admin_line": "Admin panel included",
+    "summary_cash": "Site of {{pages}} ({{list}}), paid up front: {{price}}.",
+    "summary_24": "Site of {{pages}} ({{list}}), 24 monthly payments of {{price}} a month.",
+    "summary_options": "Options: {{options}}.",
+    "quote": "Request this quote",
+    "copy": "Copy the summary",
+    "copied": "Summary copied",
+    "details_eyebrow": "The details",
+    "details_title": "Each offer, explained",
+    "faq": [
+      {
+        "q": "Is the displayed price final?",
+        "a": "It is the price for the setup you chose. After we talk, I confirm the exact price before any commitment: it does not change afterwards."
+      },
+      {
+        "q": "Why is the monthly payment higher than the price divided by 24?",
+        "a": "Because the monthly payment includes hosting and maintenance for 24 months, and it spreads the payment out. When paying up front, maintenance is optional at €19 a month: over 24 months, paying up front costs less (for example €927 versus €1,176 for a 3-page site)."
+      },
+      {
+        "q": "Are the legal notices included?",
+        "a": "Yes, they are mandatory and prepared with the site. They do not count towards the number of pages."
+      },
+      {
+        "q": "What if I want online booking or ordering?",
+        "a": "These are custom features, with their price shown, that I add to your site. See the custom features page."
+      }
+    ],
+    "final_title": "A question before you get started?",
+    "final_text": "Describe your business in two lines. I will reply with the exact price and honest advice."
+  },
+  "metiers": {
+    "toulouse": {
+      "guide": {
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "How much does a website cost in Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Web agency or freelancer in Toulouse"
+          },
+          {
+            "to": "/en/services",
+            "label": "My services"
+          },
+          {
+            "to": "/en/maintenance-site-internet",
+            "label": "Maintenance"
+          },
+          {
+            "to": "/en/refonte-site-internet",
+            "label": "Website redesign"
+          }
+        ],
+        "eyebrow": "The local guide",
+        "title": "Having your site made in Toulouse: what you need to know",
+        "sections": [
+          {
+            "h": "Why a local site matters in Toulouse",
+            "p": "In Toulouse, your customers search close to home: “hairdresser Carmes”, “restaurant Saint-Cyprien”, “garage Toulouse”. A site that clearly states your business, your neighbourhood or town, your opening hours and a way to reach you is easier for Google to find, and more reassuring for someone hesitating between three addresses. A site that is slow on a phone, or has no opening hours, loses that customer before they even call."
+          },
+          {
+            "h": "How much to budget for a showcase site",
+            "p": "The starting prices publicly advertised by agencies and freelancers in Toulouse for a simple showcase site are generally between €1,500 and €3,500 (survey of November 2026, to be checked with each one). My prices are shown before any conversation: 1 page + Contact site from €390, 3-page site from €490, site with 5 pages or more from €990, maintenance at €19 a month. I build your sites from A to Z, with a single contact person and the responsiveness of a lean setup."
+          },
+          {
+            "h": "How the project goes",
+            "p": "We first talk by phone about your business and your customers. I then send you, free of charge and within 48 hours, the mockup of your home page. If it suits you, you send me your texts and photos, or I help you prepare them. Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. I then train you for an hour by video call so you can edit your content yourself."
+          },
+          {
+            "h": "What you keep",
+            "p": "Your domain name is registered in your name: if you ever change provider, you keep your address. Maintenance, which includes hosting, backups and security updates, can be cancelled with one month's notice. And if the mockup does not suit you, you pay nothing."
+          },
+          {
+            "h": "For which businesses",
+            "p": "I have built examples for pizzerias, restaurants, hairdressers and barbers, bakeries, building tradespeople and garages. If your business is not on the list, the method is the same: a clear site, fast on mobile, with your prices, your opening hours and a way to contact you."
+          }
+        ],
+        "links_title": "Also worth reading"
+      },
+      "meta_title": "Website creation in Toulouse",
+      "seo_title": "Website creation in Toulouse from €390",
+      "eyebrow": "Website creation in Toulouse",
+      "title_a": "A turnkey website for the shops and businesses of",
+      "title_em": "Toulouse",
+      "title_b": "and the surrounding area.",
+      "sub": "I travel to Toulouse and the surrounding area to understand your business and prepare your site with you. Free mockup of your home page within 48 hours, no commitment, from €390.",
+      "cta": "Get my free mockup",
+      "points_eyebrow": "Why work with me",
+      "points_title": "A contact nearby, a site made for your customers",
+      "points": [
+        {
+          "name": "Someone you can meet in person",
+          "text": "I travel around Toulouse and its surrounding area, for example to Blagnac, Colomiers, Tournefeuille, Balma, L'Union, Ramonville-Saint-Agne, Cugnaux, Saint-Orens-de-Gameville or Castanet-Tolosan. I see your shop, your products and your customers instead of guessing everything from a distance."
+        },
+        {
+          "name": "Prices shown upfront",
+          "text": "1 page + Contact site from €390, 3-page site from €490, site with 5 pages or more from €990, maintenance at €19 a month. Prices are shown before any conversation."
+        },
+        {
+          "name": "A site designed for your trade",
+          "text": "Pizzeria, restaurant, hairdresser and barber, bakery, building tradesperson, garage: pages and examples adapted to your business, not a generic template."
+        },
+        {
+          "name": "Visible when people look for you",
+          "text": "A fast site on mobile, built to rank well when people search for a hairdresser, a bakery or a garage in your town. No promise of a position: it also depends on competition and time."
+        },
+        {
+          "name": "You stay in charge of your site",
+          "text": "With an admin panel (included from 5 pages), you edit your content yourself from an admin area. Hosting and domain name are included in maintenance."
+        },
+        {
+          "name": "The mockup first",
+          "text": "You see your home page before committing. If it does not suit you, you pay nothing."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a Toulouse business",
+      "demo_text": "{{name}}, a hairdresser and barber in Toulouse: services with their prices, a gallery, and online appointment booking on slots the owner manages himself.",
+      "demo_points": [
+        "Services and prices editable from the admin area",
+        "Online appointment booking on slots",
+        "Photo gallery you add to yourself",
+        "Customer messages and replies from the admin area"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional salon: yours will carry your name, your photos and your prices.",
+      "offer_plus": "Up to 5 pages, with appointment booking or online booking, online payment and an admin area to edit your content yourself.",
+      "faq": [
+        {
+          "q": "Which towns do you work in?",
+          "a": "In Toulouse and its surrounding area: Blagnac, Colomiers, Tournefeuille, Balma, L'Union, Ramonville-Saint-Agne, Cugnaux, Saint-Orens-de-Gameville, Castanet-Tolosan, Aucamville and neighbouring towns. I travel for the first meeting, then everything else can be done remotely if you prefer."
+        },
+        {
+          "q": "Do you have premises where I can come and see you?",
+          "a": "No, I do not have premises open to the public. I come to you, at your place of business, or we talk by phone or video call."
+        },
+        {
+          "q": "How much does a website cost in Toulouse?",
+          "a": "The 1 page + Contact site starts at €390, the 3-page site at €490 and the site with 5 pages or more at €990 (admin panel included). You can also pay in 24 monthly payments (€39, €49 or €69 a month, maintenance included). Maintenance alone, which includes hosting, the domain name, security updates, backups and one small edit a month, costs €19 a month, with one month's notice."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        },
+        {
+          "q": "Is a showcase site enough for my business in Toulouse?",
+          "a": "For most shops, restaurants, hairdressers and tradespeople, yes: present the business, the prices, the opening hours and let people contact you or book an appointment. An online shop is only useful if you want to sell your products remotely. We talk about it at the first conversation, before any commitment."
+        },
+        {
+          "q": "Will my site be visible on Google in Toulouse?",
+          "a": "It is built to be read well by Google from the start: fast pages, clear titles, local information. I do not promise a position, because Toulouse is a city where competition is strong and ranking takes time. A well-filled Google Business Profile and customer reviews also help."
+        },
+        {
+          "q": "What happens if I do not like the mockup?",
+          "a": "You pay nothing. The mockup of your home page is free and with no commitment: it is so you can see the result before deciding."
+        },
+        {
+          "q": "Will my domain name be in my name?",
+          "a": "Yes. The domain name is registered in your name, so you can keep it if you change provider."
+        }
+      ],
+      "final_title": "Get the mockup of your site",
+      "final_text": "Free and with no commitment. I call you to understand your business, then I send you the mockup of your home page."
+    },
+    "muret": {
+      "guide": {
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "How much does a website cost in Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Web agency or freelancer"
+          },
+          {
+            "to": "/en/creation-site-internet-toulouse",
+            "label": "Website creation in Toulouse"
+          },
+          {
+            "to": "/en/site-artisan-batiment",
+            "label": "Site for a building tradesperson"
+          },
+          {
+            "to": "/en/site-garage",
+            "label": "Site for a garage"
+          }
+        ],
+        "eyebrow": "The local guide",
+        "title": "Having your site made in Muret: what you need to know",
+        "sections": [
+          {
+            "h": "Why a local site matters in Muret",
+            "p": "People in Muret and the Muretain search close to home first: “bakery Muret”, “plumber Muret”, “hairdresser Muret”. When a business listing links to a clear site, with opening hours, prices and a call button, that is the one people choose. When there is nothing, or a site that displays badly on a phone, they move on to the next."
+          },
+          {
+            "h": "How much to budget for a showcase site",
+            "p": "The starting prices publicly advertised by agencies and freelancers in the Toulouse region for a simple showcase site are generally between €1,500 and €3,500 (survey of November 2026, to be checked with each one). My prices are shown before any conversation: 1 page + Contact site from €390, 3-page site from €490, site with 5 pages or more from €990, maintenance at €19 a month. I build your sites from A to Z, with a single contact person, by phone or video call, and the responsiveness of a lean setup."
+          },
+          {
+            "h": "How the project goes",
+            "p": "Everything is done by phone, WhatsApp or video call: no travel needed on your side, and I come to Muret if you prefer that we meet. I send you, free of charge and within 48 hours, the mockup of your home page. Once the mockup is approved and I have your content, a 3-page site is online in 7 days, a site with 5 pages or more in 2 weeks. An hour of training by video call makes you independent to edit your content."
+          },
+          {
+            "h": "What you keep",
+            "p": "The domain name is registered in your name, so your address belongs to you. Maintenance, which includes hosting, backups and security updates, can be cancelled with one month's notice. If the mockup does not suit you, you pay nothing."
+          },
+          {
+            "h": "For which shops and trades",
+            "p": "Old town shops, tradespeople based in industrial estates, restaurants, hairdressers, bakeries, garages: I have built examples for these businesses. Each site highlights what matters for your trade: a map and opening hours for a shop, your work and a quote request for a tradesperson."
+          }
+        ],
+        "links_title": "Also worth reading"
+      },
+      "meta_title": "Website creation in Muret",
+      "seo_title": "Website creation in Muret from €390",
+      "eyebrow": "Website creation in Muret",
+      "title_a": "Your website in",
+      "title_em": "Muret",
+      "title_b": "and the Muretain area, designed for shops and tradespeople.",
+      "sub": "Old town shop, tradesperson based in an industrial estate or local profession: I build your site remotely, by phone or video call, and I travel to Muret on request. Free mockup of your home page within 48 hours, no commitment, from €390.",
+      "cta": "Get my free mockup",
+      "points_eyebrow": "Why work with me",
+      "points_title": "A site made for the customers of Muret and the Muretain",
+      "points": [
+        {
+          "name": "For the old town as for the industrial estates",
+          "text": "Muret has an old town with its shopping streets and, around it, several industrial estates where tradespeople and small businesses work. A shopkeeper needs opening hours, products and a map to get there. A tradesperson needs to show their work and be easy to contact. I build the site to fit your case."
+        },
+        {
+          "name": "Remotely first, on site if you wish",
+          "text": "I mostly work by phone, WhatsApp and video call, which saves you time between two customers. Muret is about twenty minutes from Toulouse by car: if you prefer that we meet, I travel on request."
+        },
+        {
+          "name": "Prices shown upfront",
+          "text": "1 page + Contact site from €390, 3-page site from €490, site with 5 pages or more from €990, maintenance at €19 a month. Prices are shown before any conversation."
+        },
+        {
+          "name": "Found when people search close to home",
+          "text": "Customers type “bakery Muret”, “plumber Muret” or “hairdresser Muret”. Your site is built to answer these searches: a clear page, fast on a phone, with your town's information. No promise of a position: it also depends on competition and time."
+        },
+        {
+          "name": "You stay in charge of your site",
+          "text": "With an admin panel (included from 5 pages), you edit your opening hours, prices and photos yourself from an admin area. Hosting and domain name are included in maintenance."
+        },
+        {
+          "name": "The mockup first",
+          "text": "You see your home page before committing. If it does not suit you, you pay nothing."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a garage or a tradesperson",
+      "demo_text": "{{name}}, a car garage: services with their starting prices, online appointment booking on slots the owner manages himself, a quote request and a photo gallery. The same approach suits a building tradesperson based in an industrial estate.",
+      "demo_points": [
+        "Services and starting prices editable from the admin area",
+        "Online appointment booking on slots, with no double booking",
+        "Quote request with the make, the model and the problem",
+        "Customer messages and email replies from the admin area"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional garage: yours will carry your name, your photos and your prices.",
+      "offer_plus": "Up to 5 pages, with online appointment booking, quote request, online payment and an admin area to edit your content yourself.",
+      "faq": [
+        {
+          "q": "Do you work in Muret?",
+          "a": "Yes. I mostly work remotely, by phone, WhatsApp or video call. Muret is about twenty minutes from Toulouse by car: I travel on request if you prefer that we meet."
+        },
+        {
+          "q": "Do you work around Muret?",
+          "a": "Yes, in the Muretain and neighbouring towns, with the same way of working: remote conversations, travel possible on request."
+        },
+        {
+          "q": "Do you have premises where I can come and see you?",
+          "a": "No, I do not have premises open to the public. We talk remotely, or I come to you on request."
+        },
+        {
+          "q": "How much does a website cost in Muret?",
+          "a": "The 1 page + Contact site starts at €390, the 3-page site at €490 and the site with 5 pages or more at €990 (admin panel included). You can also pay in 24 monthly payments (€39, €49 or €69 a month, maintenance included). Maintenance alone, which includes hosting, the domain name, security updates, backups and one small edit a month, costs €19 a month, with one month's notice."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        },
+        {
+          "q": "Is a showcase site enough for my shop or business in Muret?",
+          "a": "For most shops, tradespeople and local professions, yes: present the business, the prices, the opening hours and let people contact you or ask for a quote. An online shop is only useful if you want to sell remotely. We talk about it at the first conversation, before any commitment."
+        },
+        {
+          "q": "Will my site be visible on Google in Muret?",
+          "a": "It is built to be read well by Google from the start: fast pages, clear titles, local information. I do not promise a position, because ranking depends on competition and takes time. A well-filled Google Business Profile and customer reviews also help."
+        },
+        {
+          "q": "What happens if I do not like the mockup?",
+          "a": "You pay nothing. The mockup of your home page is free and with no commitment: it is so you can see the result before deciding."
+        },
+        {
+          "q": "Will my domain name be in my name?",
+          "a": "Yes. The domain name is registered in your name, so you can keep it if you change provider."
+        }
+      ],
+      "final_title": "Get the mockup of your site in Muret",
+      "final_text": "Free and with no commitment. I call you to understand your business, then I send you the mockup of your home page within 48 hours."
+    },
+    "common": {
+      "offer_title": "What you get",
+      "villes_title": "We also work with shops and tradespeople in",
+      "offer": [
+        {
+          "name": "3-page site, from €490",
+          "text": "Home, Contact and one page of your choice: your presentation, your opening hours, your address, a call button and a contact form."
+        },
+        {
+          "name": "Site with 5 pages or more, from €990",
+          "text": "Five pages or more, with an admin panel so you can edit your content yourself. Booking, ordering or online payment: custom features to add."
+        },
+        {
+          "name": "Maintenance, €19 a month",
+          "text": "Hosting and domain name are free, along with security updates, backups and one small edit a month. 1st month free, one month's notice, included in the 24-month plan."
+        },
+        {
+          "name": "Timeline",
+          "text": "Once the mockup is approved and I have your content, 7 days for a 3-page site and 2 weeks for a site with 5 pages or more."
+        }
+      ],
+      "demo_link": "See the demo site",
+      "demo_note": "Site imagined by ManDev for a fictional restaurant: yours will carry your name, your photos and your prices."
+    },
+    "pizzeria": {
+      "meta_title": "Website for a pizzeria",
+      "eyebrow": "Websites for pizzerias",
+      "title_a": "A website for your pizzeria that",
+      "title_em": "fills",
+      "title_b": "your tables and your orders.",
+      "sub": "Your menu readable on a phone, a button to call or order, your opening hours and your address: your customers find you, look at the menu and decide within a minute.",
+      "cta": "Get the mockup of my pizzeria",
+      "points_eyebrow": "For your customers",
+      "points_title": "What your customers look for, they find in one click",
+      "points": [
+        {
+          "name": "Your menu",
+          "text": "Pizzas, prices, ingredients and allergens, readable on a phone. You update it when your prices or recipes change."
+        },
+        {
+          "name": "Call or order",
+          "text": "An always-visible call button and, if you want it, online ordering with secure card payment."
+        },
+        {
+          "name": "Hours and directions",
+          "text": "Your opening hours, your address and directions in one click. No more customers standing in front of a closed door."
+        },
+        {
+          "name": "Photos that make people hungry",
+          "text": "A gallery of your pizzas and your dining room, which you add to from your admin area."
+        },
+        {
+          "name": "Table booking",
+          "text": "Your customers book online and you get the request by email, to fill the room on quiet evenings."
+        },
+        {
+          "name": "A fast site, built for Google",
+          "text": "Readable on mobile, fast to load and built to rank well when people search for a pizzeria near them."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "A pizzeria site already built",
+      "demo_text": "{{name}}, a pizza and kebab restaurant: a menu the owner edits himself, online ordering with card payment, table booking and an admin area.",
+      "demo_points": [
+        "Interactive menu, updated from the admin area",
+        "Online ordering and card payment",
+        "Table booking",
+        "Opening hours, address and call buttons"
+      ],
+      "faq": [
+        {
+          "q": "Can I edit my menu and prices myself?",
+          "a": "Yes, with an admin panel (included from 5 pages): an admin area lets you change your dishes, prices, photos and opening hours without going through me."
+        },
+        {
+          "q": "Can my customers order and pay online?",
+          "a": "Yes, with the “online ordering” custom feature: secure card payment. You see the orders arrive in your admin area."
+        },
+        {
+          "q": "What if I don't have nice photos of my pizzas?",
+          "a": "Send me the ones you have, even taken with a phone: I will make the most of them. You can add more afterwards."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your pizzeria",
+      "final_text": "Free and with no commitment. I call you to understand your pizzeria, then I send you the mockup of your home page."
+    },
+    "barbier": {
+      "meta_title": "Website for a hairdresser and barber",
+      "eyebrow": "Websites for hairdressers and barbers",
+      "title_a": "A website for your salon that takes",
+      "title_em": "your appointments",
+      "title_b": "for you.",
+      "sub": "Your services and prices readable on a phone, your opening hours, your work in photos and online appointment booking: your customers pick their slot without calling you, even when the salon is closed.",
+      "cta": "Get the mockup of my salon",
+      "points_eyebrow": "For your customers",
+      "points_title": "What your customers want to know before walking in",
+      "points": [
+        {
+          "name": "Book an appointment",
+          "text": "Your customers pick a free slot online, at any hour. You get the request by email and find your appointments in your admin area."
+        },
+        {
+          "name": "Services and prices",
+          "text": "Cut, fade, beard trim, shave, packages: each service with its price and its photo, readable on a phone. You edit them when your prices change."
+        },
+        {
+          "name": "Your work",
+          "text": "Your best cuts and the atmosphere of the salon in photos, which you add yourself. A photo of a fade says more than any description."
+        },
+        {
+          "name": "Hours and directions",
+          "text": "Your opening hours, your address and directions in one click, with an always-visible call button. No more customers in front of a closed shutter."
+        },
+        {
+          "name": "You stay in control",
+          "text": "You open or close slots, cancel an appointment and answer messages from a single area, on a phone as on a computer."
+        },
+        {
+          "name": "A fast site, built for Google",
+          "text": "Readable on mobile, fast to load and built to rank well when people search for a hairdresser or a barber near them."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a salon",
+      "demo_text": "{{name}}, a hairdresser and barber in Toulouse: services with their prices, a gallery, and online appointment booking on slots the owner manages himself.",
+      "demo_points": [
+        "Services and prices editable from the admin area",
+        "Online appointment booking on slots",
+        "Photo gallery you add to yourself",
+        "Customer messages and replies from the admin area"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional salon: yours will carry your name, your photos and your prices.",
+      "offer": [
+        {
+          "name": "3-page site, from €490",
+          "text": "Home, Contact and one page of your choice: your presentation, your services, your opening hours, your address, a call button and a contact form."
+        },
+        {
+          "name": "Site with 5 pages or more, from €990",
+          "text": "Five pages or more, with an admin panel so you can edit your services, photos and content yourself. Online appointment booking is a custom feature to add."
+        },
+        {
+          "name": "Maintenance, €19 a month",
+          "text": "Hosting and domain name are free, along with security updates, backups and one small edit a month. 1st month free, one month's notice, included in the 24-month plan."
+        },
+        {
+          "name": "Timeline",
+          "text": "Once the mockup is approved and I have your content, 7 days for a 3-page site and 2 weeks for a site with 5 pages or more."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can my customers book appointments online?",
+          "a": "Yes, with online appointment booking (a custom feature): you open slots and your customers pick one. You get the request by email and find it in your admin area, where you can also cancel it."
+        },
+        {
+          "q": "Can I edit my prices and photos myself?",
+          "a": "Yes, with an admin panel (included from 5 pages): an admin area lets you change your services, prices, photos and slots without going through me."
+        },
+        {
+          "q": "What if I don't have nice photos of my cuts?",
+          "a": "Send me the ones you have, even taken with a phone: I will make the most of them. You can add more over the months."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your salon",
+      "final_text": "Free and with no commitment. I call you to understand your salon, then I send you the mockup of your home page."
+    },
+    "restaurant": {
+      "meta_title": "Website for a restaurant",
+      "eyebrow": "Websites for restaurants",
+      "title_a": "A website for your restaurant that makes",
+      "title_em": "people want to book",
+      "title_b": "from the very first image.",
+      "sub": "Your menu and your dish of the day up to date, your photos, your opening hours and a button to book or call: your customers decide in a few seconds from their phone, and you stop answering the same questions.",
+      "cta": "Get the mockup of my restaurant",
+      "points_eyebrow": "For your customers",
+      "points_title": "What your customers check before choosing where to dine",
+      "points": [
+        {
+          "name": "Your menu and the dish of the day",
+          "text": "Starters, mains, desserts and wines with their prices, readable on a phone. The dish of the day changes in a few minutes from your admin area."
+        },
+        {
+          "name": "Book a table",
+          "text": "Your customers choose a day, a time and the number of guests. You get the request by email and confirm or decline it."
+        },
+        {
+          "name": "Photos of the room and the dishes",
+          "text": "A gallery that shows the atmosphere, the terrace and your plates: it is what your customers look at before they read the price."
+        },
+        {
+          "name": "Opening hours, closures, directions",
+          "text": "Lunch service, dinner service, closing day and holidays: the information is always up to date, and directions open in one click."
+        },
+        {
+          "name": "Groups and events",
+          "text": "A page for group meals, birthdays and private hire of the room, with a quote request form."
+        },
+        {
+          "name": "A fast site, built for Google",
+          "text": "Readable on mobile, fast to load and built to rank well when people search for a restaurant near them."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a restaurant",
+      "demo_text": "{{name}}, a market bistro in Toulouse: table booking with a choice of service, slot and number of guests, the daily chalkboard the owner updates himself, and an area where he follows the day's bookings.",
+      "demo_points": [
+        "Online table booking, with a capacity per service that the owner sets or closes in one click",
+        "Menu and chalkboard editable from the admin area, with “sold out” crossed out everywhere right away",
+        "Allergens written out in full under each dish",
+        "Requests for an occasion: birthday, team meal, group, private hire"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional restaurant: yours will carry your name, your dishes, your photos and your opening hours.",
+      "offer_plus": "Up to 5 pages, with table booking, ordering or online payment if you want it, and an admin area to edit your menu, photos and opening hours yourself.",
+      "faq": [
+        {
+          "q": "Can I change my dish of the day myself?",
+          "a": "Yes, with an admin panel (included from 5 pages): from your admin area, you edit your dishes, prices, photos and opening hours, without going through me."
+        },
+        {
+          "q": "Can my customers book online?",
+          "a": "Yes, with online appointment booking (a custom feature): they choose a slot and you get the request by email. If you prefer to stay on the phone, the site puts your phone number front and centre."
+        },
+        {
+          "q": "I already have a Facebook or Instagram page, is that enough?",
+          "a": "It remains useful, and the site links to it. But a site of your own shows up in Google, displays your menu without the visitor needing an account, and does not depend on any social network."
+        },
+        {
+          "q": "Do you have an example of a restaurant site?",
+          "a": "Yes: the demo site of a bistro is online, with table booking, the daily chalkboard and the management area. The Il Subito pizzeria, presented on the “Website for a pizzeria” page, also shows online ordering. And the free mockup shows you your restaurant's home page, with your name and your photos, before any commitment."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your restaurant",
+      "final_text": "Free and with no commitment. I call you to understand your restaurant, then I send you the mockup of your home page."
+    },
+    "boulangerie": {
+      "meta_title": "Website for a bakery and pastry shop",
+      "eyebrow": "Websites for bakeries and pastry shops",
+      "title_a": "A website for your bakery that puts",
+      "title_em": "your creations",
+      "title_b": "in the window, day and night.",
+      "sub": "Your breads, viennoiseries and pastries in photos, your opening hours and closing days, and a simple way to order a cake for a celebration: your customers see what you make before they walk in.",
+      "cta": "Get the mockup of my bakery",
+      "points_eyebrow": "For your customers",
+      "points_title": "What your customers look for before coming to the shop",
+      "points": [
+        {
+          "name": "Your window in photos",
+          "text": "Breads, viennoiseries, tarts, cakes: lovely photos that make people want them, which you refresh yourself through the seasons."
+        },
+        {
+          "name": "Cakes and special orders",
+          "text": "Birthdays, weddings, galettes, yule logs: a form (date, number of servings, flavour) saves you scattered messages and calls during the rush."
+        },
+        {
+          "name": "Opening hours and closing days",
+          "text": "Opening hours, annual leave, closed on Sunday or Monday: the information is always right, and no one ends up in front of a closed door."
+        },
+        {
+          "name": "Order and collect in the shop",
+          "text": "With the “click and collect” custom feature, your customers pre-order and pick up their order in the shop, so the Saturday morning queue clears faster."
+        },
+        {
+          "name": "Ingredients and allergens",
+          "text": "Gluten, nuts, eggs, milk: your products list their allergens, which is what customers concerned look for first before coming."
+        },
+        {
+          "name": "A fast site, built for Google",
+          "text": "Readable on mobile, fast to load and built to rank well when people search for a bakery or a pastry shop near them."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a bakery",
+      "demo_text": "{{name}}, a bakery and pastry shop in Toulouse: the menu with its prices, click and collect in the shop on a slot chosen by the customer, and an area where the baker manages his products and prepares his orders.",
+      "demo_points": [
+        "Menu editable from the admin area, with “sold out today” in one click",
+        "Click and collect on slots, with no account and no online payment",
+        "“To prepare” list: the quantities to bake for each day",
+        "Email confirmation, photo gallery, opening hours and open/closed live"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional bakery: yours will carry your name, your products, your photos and your prices.",
+      "offer_plus": "Up to 5 pages, with pre-ordering for collection in the shop, requests for custom cakes and an admin area to edit your products, photos and opening hours yourself.",
+      "faq": [
+        {
+          "q": "Can I edit my products and photos myself?",
+          "a": "Yes, with an admin panel (included from 5 pages): from your admin area, you change your products, photos and opening hours whenever you like."
+        },
+        {
+          "q": "Can my customers order a cake online?",
+          "a": "Yes. A form collects the date, the number of servings and your details, and you reply by email or by phone. Online payment is possible with a custom feature."
+        },
+        {
+          "q": "I don't have time to update a site, is that a problem?",
+          "a": "The site is designed so that an update takes a few minutes. The essentials (opening hours, holidays) only change a few times a year. Maintenance at €19 a month covers hosting, security updates, backups and one small edit a month."
+        },
+        {
+          "q": "How does click and collect work?",
+          "a": "The customer picks their products, a pick-up day and time, then leaves their name and phone number: they pay in the shop, no online payment. You set the number of orders per slot, you get an email for each order and you see what needs preparing for the day. You can also mark a product as sold out in one click."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your bakery",
+      "final_text": "Free and with no commitment. I call you to understand your shop, then I send you the mockup of your home page."
+    },
+    "artisan": {
+      "meta_title": "Website for a building tradesperson",
+      "eyebrow": "Websites for building tradespeople",
+      "title_a": "A website for a tradesperson that shows",
+      "title_em": "your work",
+      "title_b": "and makes asking for a quote easy.",
+      "sub": "Your jobs in photos, your specialities, your area served and a quote request form: a homeowner hesitating between three tradespeople picks the one whose work they have seen and who they can write to in a minute.",
+      "cta": "Get the mockup of my tradesperson site",
+      "points_eyebrow": "For your future customers",
+      "points_title": "What your future customers want to see before calling you",
+      "points": [
+        {
+          "name": "Your jobs in photos",
+          "text": "Bathroom, roof, painting, renovation: a gallery of your work, with before and after photos if you have them, which you add to after each job."
+        },
+        {
+          "name": "Your specialities",
+          "text": "Plumbing, electrics, masonry, painting, joinery: each trade with a clear text, so the visitor knows right away that you do what they need."
+        },
+        {
+          "name": "Your area served",
+          "text": "The towns where you work are clearly shown: the customer knows before calling whether you come to them."
+        },
+        {
+          "name": "Online quote request",
+          "text": "A simple form (type of work, address, photos, desired timeframe): you get requests that are already precise, without the customer having to describe the job over the phone."
+        },
+        {
+          "name": "Insurance and qualifications",
+          "text": "Your ten-year warranty, your qualifications and your labels, if you have any, clearly visible: this is what reassures people before they entrust you with a job."
+        },
+        {
+          "name": "A fast site, built for Google",
+          "text": "Readable on mobile, with an always-visible call button, fast to load and built to rank well when people search for a tradesperson near them."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a building tradesperson",
+      "demo_text": "{{name}}, a plumber and heating engineer in Toulouse: a callback request in 10 seconds for emergencies, a quote request with photos of the problem, a gallery of before and after jobs and an area where the tradesperson follows his requests.",
+      "demo_points": [
+        "Callback request in a single field: the customer leaves their number, you call back",
+        "Quote request with up to 3 photos, kept private and visible only to you",
+        "Before and after jobs added from the admin area, without going through me",
+        "Email notification for each request, with tracking (new, in progress, handled)"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional plumber: yours will carry your name, your photos, your areas served and your prices.",
+      "offer_plus": "Up to 5 pages, with the jobs gallery, the quote request form with photos and an admin area to add your work yourself.",
+      "faq": [
+        {
+          "q": "Can I add my new jobs myself?",
+          "a": "Yes, with an admin panel (included from 5 pages): from your admin area, you add your photos and descriptions after each job, without going through me."
+        },
+        {
+          "q": "How do quote requests arrive?",
+          "a": "By email, with the information entered by the customer: type of work, address, photos and desired timeframe. You reply directly."
+        },
+        {
+          "q": "Do you have an example of a site for a building tradesperson?",
+          "a": "Yes: the demo site of a plumber and heating engineer is online, with the callback request, the quote request with photos and the before and after jobs. The free mockup then shows you your company's home page, with your name and your photos, before any commitment."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        },
+        {
+          "q": "What should go on a building tradesperson's site?",
+          "a": "The essentials to reassure a homeowner: your specialities, a few jobs in photos, your area served, your ten-year warranty and your qualifications if you have them, and a simple way to ask for a quote. I help you choose what matters before drawing the mockup."
+        },
+        {
+          "q": "Which building trades do you make sites for?",
+          "a": "For all trades, for example plumbing, heating, electrics, masonry, painting, joinery, tiling or roofing. If you work in several trades, each has its own section on the same page, with a clear text, so the visitor finds what they need right away."
+        },
+        {
+          "q": "I already get word of mouth: do I need a site?",
+          "a": "Word of mouth brings you customers, but many check online before calling. A site with your jobs, your insurance and a clearly visible number confirms the recommendation and avoids losing someone who is hesitating between two tradespeople."
+        },
+        {
+          "q": "Will my site show up when people search for a tradesperson near me?",
+          "a": "It is built to rank well: fast on mobile, with your specialities and your area served written out in full. I do not promise a position, which also depends on competition and time. A complete Google Business Profile is a very useful complement to the site for local searches."
+        }
+      ],
+      "final_title": "Get the mockup of your tradesperson site",
+      "final_text": "Free and with no commitment. I call you to understand your business, then I send you the mockup of your home page."
+    },
+    "garage": {
+      "meta_title": "Website for a car garage",
+      "eyebrow": "Websites for garages",
+      "title_a": "A website for your garage where people",
+      "title_em": "book an appointment",
+      "title_b": "in a few clicks.",
+      "sub": "Your servicing and repair services, your opening hours, your address and online appointment booking: the driver sees what you do, knows where to find you and books a slot without waiting for the workshop to pick up.",
+      "cta": "Get the mockup of my garage",
+      "points_eyebrow": "For your customers",
+      "points_title": "What drivers look for before choosing a garage",
+      "points": [
+        {
+          "name": "Your services",
+          "text": "Servicing and oil change, brakes, tyres, air conditioning, diagnostics: each service explained simply, with a starting price if you wish."
+        },
+        {
+          "name": "Book an appointment",
+          "text": "The customer picks a slot and states their vehicle and the service. You get the request by email and find it in your admin area."
+        },
+        {
+          "name": "Quote request",
+          "text": "For a bigger repair: a form with the make, the model and the problem observed, so you can reply without asking everything again over the phone."
+        },
+        {
+          "name": "Hours, address, directions",
+          "text": "Workshop hours, closing days, address and directions in one click, with an always-visible call button on mobile."
+        },
+        {
+          "name": "Brands and services",
+          "text": "The brands you work on, the courtesy car or pick-up service if you offer them: everything that makes people choose one garage over another."
+        },
+        {
+          "name": "A fast site, built for Google",
+          "text": "Readable on mobile, fast to load and built to rank well when people search for a garage near them."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a garage",
+      "demo_text": "{{name}}, a car garage in Toulouse: services with their starting prices, online appointment booking on slots the owner manages himself, a quote request and a photo gallery.",
+      "demo_points": [
+        "Services and starting prices editable from the admin area",
+        "Online appointment booking on slots, with no double booking",
+        "Quote request with the make, the model and the problem",
+        "Customer messages and email replies from the admin area"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional garage: yours will carry your name, your photos and your prices.",
+      "offer_plus": "Up to 5 pages, with online appointment booking, the quote form and an admin area to edit your services, opening hours and slots yourself.",
+      "faq": [
+        {
+          "q": "Can customers book appointments online?",
+          "a": "Yes, with online appointment booking (a custom feature): you open slots, your customers pick one and you get the request by email. You can cancel it from your admin area."
+        },
+        {
+          "q": "Can I edit my services and opening hours myself?",
+          "a": "Yes, with an admin panel (included from 5 pages): from your admin area, you change your services, opening hours, photos and slots without going through me."
+        },
+        {
+          "q": "Do you have an example of a site for a garage?",
+          "a": "Yes: Garage du Canal, a fictional garage in Toulouse, is online with its services, appointment booking, quote request and admin area. You can try it. For your own garage, the free mockup shows you your home page with your name and your photos, before any commitment."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your garage",
+      "final_text": "Free and with no commitment. I call you to understand your workshop, then I send you the mockup of your home page."
+    },
+    "colomiers": {
+      "meta_title": "Website creation in Colomiers",
+      "seo_title": "Website creation in Colomiers from €390",
+      "eyebrow": "Website creation in Colomiers",
+      "title_a": "Shopkeepers and tradespeople of",
+      "title_em": "Colomiers",
+      "title_b": ": a site that reflects you and sets you apart from the big chains.",
+      "sub": "Town-centre shopkeeper, independent next to the big chains or tradesperson in an industrial estate: I build your site with you, by phone or video call, and I travel to Colomiers on request. Free mockup of your home page within 48 hours, no commitment, from €390.",
+      "cta": "Get my free mockup",
+      "points_eyebrow": "Why work with me",
+      "points_title": "A site that sets you apart from the big chains",
+      "points": [
+        {
+          "name": "An independent facing the big chains",
+          "text": "In Colomiers, the Perget shopping area hosts big chains. An independent shop or a tradesperson stands out another way: a site that shows who you are, what you offer and how to reach you, and that shows up when people search close to home."
+        },
+        {
+          "name": "Town centre, neighbourhoods and industrial estates",
+          "text": "Colomiers has a town centre with shops, several neighbourhoods and industrial estates such as En Jacca, where tradespeople and small businesses are based. Each has its needs: opening hours and products for a shop, your work and a quote request for a tradesperson."
+        },
+        {
+          "name": "Remotely first, on site on request",
+          "text": "We talk by phone, WhatsApp or video call, whenever suits you. Colomiers being part of the Toulouse area, I travel easily if you would like to meet."
+        },
+        {
+          "name": "Prices shown upfront",
+          "text": "1 page + Contact site from €390, 3-page site from €490, site with 5 pages or more from €990, maintenance at €19 a month, shown before any conversation."
+        },
+        {
+          "name": "Visible in your town",
+          "text": "People search “bakery Colomiers”, “hairdresser Colomiers” or “garage Colomiers”. Your site answers these searches with a page that is fast on a phone and the useful information. No promise of a position: it also depends on competition and time."
+        },
+        {
+          "name": "The mockup first, your site in your hands",
+          "text": "You see your home page before committing, and with an admin panel (included from 5 pages) you edit your content yourself from an admin area."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a town-centre shop",
+      "demo_text": "{{name}}, a bakery and pastry shop: the menu with its prices, click and collect in the shop on a slot chosen by the customer, and an area where the baker manages his products and prepares his orders. An independent shop thus offers the essentials without going through a platform.",
+      "demo_points": [
+        "Menu editable from the admin area, with “sold out today” in one click",
+        "Click and collect on slots, with no account and no online payment",
+        "“To prepare” list: the quantities to bake for each day",
+        "Email confirmation, photo gallery, opening hours and open/closed live"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional bakery: yours will carry your name, your products, your photos and your prices.",
+      "offer_plus": "Up to 5 pages, with click and collect or appointment booking, online payment and an admin area to edit your content yourself.",
+      "faq": [
+        {
+          "q": "Do you work in Colomiers?",
+          "a": "Yes. I work remotely first, by phone, WhatsApp or video call, and I travel to Colomiers on request."
+        },
+        {
+          "q": "Why a site rather than a page on a social network?",
+          "a": "A site in your name belongs to you: you choose what you show, and your customers find you on Google without depending on a platform. It complements your Google listing and your social networks, it does not replace them."
+        },
+        {
+          "q": "Do you have premises where I can come and see you?",
+          "a": "No, I do not have premises open to the public. We talk remotely, or I come to you on request."
+        },
+        {
+          "q": "How much does a website cost in Colomiers?",
+          "a": "The 1 page + Contact site starts at €390, the 3-page site at €490 and the site with 5 pages or more at €990 (admin panel included). You can also pay in 24 monthly payments (€39, €49 or €69 a month, maintenance included). Maintenance alone, which includes hosting, the domain name, security updates, backups and one small edit a month, costs €19 a month, with one month's notice."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your site in Colomiers",
+      "final_text": "Free and with no commitment. I call you to understand your business, then I send you the mockup of your home page within 48 hours."
+    },
+    "blagnac": {
+      "meta_title": "Website creation in Blagnac",
+      "seo_title": "Website creation in Blagnac from €390",
+      "eyebrow": "Website creation in Blagnac",
+      "title_a": "In",
+      "title_em": "Blagnac",
+      "title_b": ": a website so your customers can find you, restaurant, shop or workshop.",
+      "sub": "Restaurant, hairdresser, old town shop or tradesperson: I build your site with you, by phone or video call, and I travel to Blagnac on request. Free mockup of your home page within 48 hours, no commitment, from €390.",
+      "cta": "Get my free mockup",
+      "points_eyebrow": "Why work with me",
+      "points_title": "A site for the customers of Blagnac",
+      "points": [
+        {
+          "name": "Local shops to showcase",
+          "text": "The old town of Blagnac has its shopkeepers and tradespeople, who come together for example at an annual street sale. A site lets you exist all year round, not just on event days, and makes people want to come."
+        },
+        {
+          "name": "Customers searching from their phone",
+          "text": "Blagnac has many jobs around the airport and the aerospace industry, so many people pass through the town to work. For a restaurant, a hairdresser or a shop, opening hours, booking or click and collect must be found in one click."
+        },
+        {
+          "name": "Remotely first, on site on request",
+          "text": "We talk by phone, WhatsApp or video call. Blagnac being part of the Toulouse area, I travel easily if you prefer that we meet."
+        },
+        {
+          "name": "Prices shown upfront",
+          "text": "1 page + Contact site from €390, 3-page site from €490, site with 5 pages or more from €990, maintenance at €19 a month, shown before any conversation."
+        },
+        {
+          "name": "Visible when people search in Blagnac",
+          "text": "People search “restaurant Blagnac”, “hairdresser Blagnac” or “bakery Blagnac”. Your site answers these searches with a page that is fast on a phone and the useful information. No promise of a position: it also depends on competition and time."
+        },
+        {
+          "name": "The mockup first, your site in your hands",
+          "text": "You see your home page before committing, and with an admin panel (included from 5 pages) you update your content yourself from an admin area."
+        }
+      ],
+      "demo_eyebrow": "An example",
+      "demo_title": "An example of a site for a restaurant",
+      "demo_text": "{{name}}, a market bistro: table booking with a choice of service, slot and number of guests, the daily chalkboard the owner updates himself, and an area where he follows the day's bookings.",
+      "demo_points": [
+        "Online table booking, with a capacity per service that the owner sets or closes in one click",
+        "Menu and chalkboard editable from the admin area, with “sold out” crossed out everywhere right away",
+        "Allergens written out in full under each dish",
+        "Requests for an occasion: birthday, team meal, group, private hire"
+      ],
+      "demo_note": "Site imagined by ManDev for a fictional restaurant: yours will carry your name, your dishes, your photos and your opening hours.",
+      "offer_plus": "Up to 5 pages, with table booking or online appointment booking, online payment and an admin area to edit your content yourself.",
+      "faq": [
+        {
+          "q": "Do you work in Blagnac?",
+          "a": "Yes. I work remotely first, by phone, WhatsApp or video call, and I travel to Blagnac on request."
+        },
+        {
+          "q": "My shop is in the old town: what should I put on my site?",
+          "a": "The essentials for your customers: what you offer, your opening hours, your address with a map, and a way to reach you or book. I help you choose what matters before drawing the mockup."
+        },
+        {
+          "q": "Do you have premises where I can come and see you?",
+          "a": "No, I do not have premises open to the public. We talk remotely, or I come to you on request."
+        },
+        {
+          "q": "How much does a website cost in Blagnac?",
+          "a": "The 1 page + Contact site starts at €390, the 3-page site at €490 and the site with 5 pages or more at €990 (admin panel included). You can also pay in 24 monthly payments (€39, €49 or €69 a month, maintenance included). Maintenance alone, which includes hosting, the domain name, security updates, backups and one small edit a month, costs €19 a month, with one month's notice."
+        },
+        {
+          "q": "How long until my site is online?",
+          "a": "Once the mockup is approved and I have your content, a 3-page site is online in 7 days and a site with 5 pages or more in 2 weeks. The exact timeline is confirmed at our first conversation, before any commitment."
+        }
+      ],
+      "final_title": "Get the mockup of your site in Blagnac",
+      "final_text": "Free and with no commitment. I call you to understand your business, then I send you the mockup of your home page within 48 hours."
+    }
+  },
+  "services_page": {
+    "meta_title": "Services around your website",
+    "eyebrow": "After launch",
+    "title_a": "Having a site online is just the start.",
+    "title_em": "I take care of the rest",
+    "title_b": "so you can stay focused on your trade.",
+    "sub": "Maintenance, redesign, updates, professional emails, local SEO: each service can be taken alone or with a site I created, with a displayed price.",
+    "cta": "Request a quote",
+    "cta_call": "Ask a question",
+    "index_title": "Five services, clear prices",
+    "index_aria": "Go to a service",
+    "more": "Learn more about this service",
+    "items": [
+      {
+        "name": "Maintenance and hosting",
+        "price": "€19 / month",
+        "desc": "Your site stays online, fast and up to date, without you having to think about it. A single offer, included in the 24-month plan.",
+        "points": [
+          "Secure hosting and SSL certificate",
+          "Domain name included",
+          "Automatic backups",
+          "Site monitoring: I am alerted if it goes down",
+          "Security updates",
+          "One small edit a month included",
+          "One month's notice"
+        ]
+      },
+      {
+        "name": "Website redesign",
+        "price": "from €590",
+        "desc": "Is your current site slow, dated or unreadable on a phone? I rebuild it while preserving what Google already knows about it.",
+        "points": [
+          "Audit of what exists: what works is kept",
+          "New design, readable on mobile",
+          "Redirects from the old addresses, to preserve your ranking as much as possible",
+          "Lighter images: a site that loads faster",
+          "Reuse of your texts and your photos"
+        ]
+      },
+      {
+        "name": "Content update",
+        "price": "€30 for a small edit · €40 a month for 2",
+        "desc": "Holiday hours, new menu, prices, photos, news: you send it to me, it goes online, without you opening any interface.",
+        "points": [
+          "One edit = one text, one price, one photo or one link (about 30 minutes)",
+          "Text written from your information, proofread before going online",
+          "Photos cropped and optimised before publishing",
+          "Bigger changes are done by quote"
+        ]
+      },
+      {
+        "name": "Professional emails",
+        "price": "set-up: €90",
+        "desc": "An address like contact@your-business.com rather than a free mailbox: more trust, and emails configured to limit the risk of them ending up in spam.",
+        "points": [
+          "Guided creation and setup of up to 3 mailboxes, on your phone and your computer",
+          "Your domain's signature (SPF and DKIM settings), so that Gmail, Outlook and the others recognise your emails",
+          "Mailboxes are billed at the provider's price, with no margin"
+        ]
+      },
+      {
+        "name": "Local SEO",
+        "price": "set-up: from €290",
+        "desc": "Show up when people search for your business near them. I commit to the work done and a report with figures, not to a place in the results: nobody can guarantee that.",
+        "points": [
+          "Creation and optimisation of the Google Business listing",
+          "Technical site settings and submission to Google (Search Console)",
+          "Pages per service on quote, with real content",
+          "A reviews kit: QR code card and message templates to collect real reviews"
+        ]
+      }
+    ],
+    "beyond_eyebrow": "Go further",
+    "beyond_title": "Custom features for your site",
+    "beyond_text": "Online booking, click and collect, card payment, automatic emails, reviews: I can add to your site the features your business needs.",
+    "beyond_cta": "See the features and prices",
+    "faq": [
+      {
+        "q": "Why pay for maintenance if my site is finished?",
+        "a": "A site is never “finished”: the server, the security certificate and the components must be updated, the backups checked, and someone must be alerted if the site goes down on a Saturday night. Without that, a site degrades or gets hacked. Maintenance is that follow-up, done for you."
+      },
+      {
+        "q": "Can you guarantee me first place on Google?",
+        "a": "No, and be wary of those who promise it: results depend on Google and on your competitors. What I guarantee is the work done and a report with figures. The first signs generally appear after 4 to 8 weeks, and stable positions on low-competition local searches take more like 3 to 6 months."
+      },
+      {
+        "q": "Will a redesign make me lose my ranking?",
+        "a": "Not if it is prepared: I list your old addresses and redirect them to the new ones so that Google understands the change. It is the step that avoids unpleasant surprises."
+      },
+      {
+        "q": "Will the domain name be in my name?",
+        "a": "Yes. The domain is registered in your name, you remain the owner. It is included with maintenance; without maintenance, I buy it in your name, at cost. If you ever leave maintenance, you keep your address."
+      },
+      {
+        "q": "How much do edits cost?",
+        "a": "A small edit (text, opening hours, price, photo or link, about 30 minutes) costs €30, except one a month which is included in maintenance. The €40 a month pack includes 2 edits; unused edits do not carry over from one month to the next. Bigger changes are done by quote."
+      },
+      {
+        "q": "Can I take these services without you having created my site?",
+        "a": "Yes for most of them, after a short audit of your current site. If the way it works does not allow it to be maintained properly, I tell you before billing you anything."
+      }
+    ],
+    "final_title": "Tell me what your site needs",
+    "final_text": "Describe your situation in two lines. I reply with the right service and a precise price, with no commitment."
   }
 }
