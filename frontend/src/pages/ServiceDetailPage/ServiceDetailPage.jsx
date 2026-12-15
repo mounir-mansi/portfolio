@@ -107,7 +107,7 @@ function ServiceDetailContent({ service, lang }) {
                         <h3 className="fn-offer-name">{row.name}</h3>
                         <p className="fn-offer-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
                         <p className="fn-offer-tagline">{row.tagline}</p>
-                        <Link to={{ pathname: `/${lang}`, hash: "#devis" }} className="btn-primary fn-offer-cta">
+                        <Link to={`/${lang}/contact`} className="btn-primary fn-offer-cta">
                           {c("fn_offer_cta")} <span aria-hidden="true">↗</span>
                         </Link>
                       </div>
