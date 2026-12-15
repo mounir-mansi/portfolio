@@ -70,12 +70,12 @@ test("controler : détecte doublons, page vide, undefined et langue", () => {
   assert.throws(() => controler("/fr/contact", bonne), /lang absent/);
 });
 
-test("routes : 4 langues × 6 pages + pages par métier en français seulement", () => {
+test("routes : 4 langues × 6 pages + pages de l'offre et par métier dans les 4 langues", () => {
   const r = routes();
   assert.ok(r.includes("/fr") || r.includes("/fr/") === false);
   for (const lang of ["fr", "en", "it", "es"]) for (const p of ["", "/a-propos", "/contact", "/mentions-legales", "/confidentialite", "/cgv"]) assert.ok(r.includes(`/${lang}${p}`), `${lang}${p}`);
-  assert.ok(r.includes("/fr/site-pizzeria") && r.includes("/fr/site-coiffeur-barbier"));
-  assert.ok(!r.some((u) => /^\/(en|it|es)\/site-/.test(u)), "pas de page métier hors français");
+  for (const lang of ["fr", "en", "it", "es"]) for (const p of ["/offres", "/services", "/site-pizzeria", "/site-coiffeur-barbier", "/maintenance-site-internet"]) assert.ok(r.includes(`/${lang}${p}`), `${lang}${p}`);
+  assert.ok(!r.some((u) => /^\/(en|it|es)\/blog/.test(u)), "le blog reste en français seulement");
   assert.ok(!r.some((u) => u.includes("projets")), "pages dépendant de la base : non prérendues");
 });
 

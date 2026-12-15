@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
 import useReveal from "../../utils/useReveal";
@@ -46,10 +46,8 @@ function Montant({ valeur }) {
   return <>{euro(reduit ? valeur : affiche)}</>;
 }
 
-// Page « Offres » : le simulateur de prix. Les textes existent seulement en français : les autres langues renvoient vers la version française.
+// Page « Offres » : le simulateur de prix, dans les quatre langues.
 export default function OffresPage() {
-  const { lang = "fr" } = useParams();
-  if (lang !== "fr") return <Navigate to={`/fr/${OFFRES_SLUG}`} replace />;
   return <OffresContent />;
 }
 

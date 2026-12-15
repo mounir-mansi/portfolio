@@ -2,22 +2,14 @@
 // (scripts/prerender.mjs) et son contrôle. Les balises hreflang ne doivent relier que des pages qui EXISTENT :
 // pour une page française seule, /en/… répond 200 mais renvoie l'accueil français (canonical /fr), pas une vraie traduction.
 // Imports avec extension .js : ce fichier est aussi chargé directement par Node (prérendu et tests).
-import { METIERS } from "../data/metiers.js";
-import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../data/services.js";
 import { BLOG_SLUG } from "../data/blog.js";
 
 export const LANGS = ["fr", "en", "it", "es"];
 
-// Premier segment des pages qui n'existent qu'en français : Services, services non traduits, pages par métier et zone, blog.
-// Tout le reste (accueil, projets, contact, pages légales, services traduits…) est considéré comme traduit : liste « français seulement »
+// Premier segment des pages qui n'existent qu'en français : le blog.
+// Tout le reste (accueil, projets, contact, pages légales, offres, services, métiers et zones…) est traduit : liste « français seulement »
 // plutôt que liste « traduit », pour qu'une page inconnue garde le comportement habituel (4 langues).
-const FRANCAIS_SEULEMENT = new Set([
-  SERVICES_SLUG,
-  OFFRES_SLUG,
-  ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug),
-  ...METIERS.map((m) => m.slug),
-  BLOG_SLUG,
-]);
+const FRANCAIS_SEULEMENT = new Set([BLOG_SLUG]);
 
 // route : chemin sans le segment de langue ("", "contact", "projets/7", "blog/mon-article")
 export function languesDisponibles(route) {

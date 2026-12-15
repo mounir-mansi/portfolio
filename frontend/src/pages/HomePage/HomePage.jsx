@@ -201,16 +201,12 @@ export default function HomePage() {
             <p>{t("home.services_shop_text")}</p>
             <Link to={lp("/fonctions-sur-mesure")}>{t("home.services_shop_link")} <span aria-hidden="true">→</span></Link>
           </aside>
-          {lang === "fr" && (
-            <p className="services-more">
-              <Link to="/fr/offres">{t("home.services_calc")} <span aria-hidden="true">→</span></Link>
-            </p>
-          )}
-          {lang === "fr" && (
-            <p className="services-more">
-              <Link to="/fr/services">{t("home.services_more")} <span aria-hidden="true">→</span></Link>
-            </p>
-          )}
+          <p className="services-more">
+            <Link to={lp("/offres")}>{t("home.services_calc")} <span aria-hidden="true">→</span></Link>
+          </p>
+          <p className="services-more">
+            <Link to={lp("/services")}>{t("home.services_more")} <span aria-hidden="true">→</span></Link>
+          </p>
         </div>
       </section>
 
