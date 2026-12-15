@@ -96,6 +96,22 @@ export const BLOG_ARTICLES = [
     "description": "Agence web ou développeur freelance à Toulouse ? Les différences de prix, de suivi et de risques, et les questions à poser avant de choisir.",
     "keyword": "agence web ou freelance Toulouse",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "visibilite-locale-systeme-complet",
+    "title": "Visibilité locale : au-delà du site et de la fiche Google, le système complet pour être choisi",
+    "metaTitle": "Visibilité locale : le système complet",
+    "description": "Un site et une fiche Google ne suffisent pas : avis, réseaux, données clients, campagnes, fidélisation. Le système complet, étape par étape.",
+    "keyword": "visibilité locale commerçant",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "avis-google-comment-en-obtenir",
+    "title": "Avis Google : comment en obtenir plus sans les acheter",
+    "metaTitle": "Avis Google : en obtenir plus",
+    "description": "Vos clients sont contents mais ne notent pas ? Quand demander, quels supports utiliser, quoi dire et ce que Google interdit, métier par métier.",
+    "keyword": "obtenir des avis Google",
+    "date": "2026-12-14"
   }
 ];
 

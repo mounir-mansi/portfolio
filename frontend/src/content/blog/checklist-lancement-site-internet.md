@@ -1,5 +1,7 @@
 Le lancement d'un site internet est un moment excitant, mais la précipitation entraîne des oublis qui coûtent cher en image et en référencement. Voici la liste de contrôle à parcourir avant de mettre un site en ligne : 10 points essentiels, avec pour chacun la façon de le vérifier.
 
+> **En bref.** Dix points à vérifier avant la mise en ligne, regroupés en trois familles : technique, sécurité et légalité, référencement.
+
 ### Technique et affichage
 
 - [ ] **1. Compatibilité mobile :** toutes les pages s'affichent bien sur smartphone et tablette, sans texte coupé ni bouton trop petit. *À vérifier :* ouvrez chaque page sur votre téléphone.

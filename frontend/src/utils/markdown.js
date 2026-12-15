@@ -1,5 +1,8 @@
 // Convertisseur Markdown minimal pour les articles du blog (aucune dépendance).
-// Blocs : titres (#), paragraphes, listes à puces, listes numérotées, cases à cocher, tableaux.
+// Blocs : titres (#), paragraphes, listes à puces, listes numérotées, cases à cocher, tableaux,
+// encadrés (lignes commençant par « > » ; le premier mot en gras donne le type : « À retenir »/« En bref », « Attention »).
+// Une ligne « {frise} » seule avant une liste l'affiche en frise (colonnes côte à côte sur grand écran).
+// « {fiche-google} » et « {carte-fidelite} » insèrent une illustration dessinée (components/BlogContent/Illustrations.jsx).
 // En ligne : **gras**, *italique*, `code`, [texte](adresse). Tout le reste est du texte brut.
 // Le résultat est une liste de blocs simples (objets) : l'affichage se fait dans components/BlogContent.
 
@@ -26,6 +29,15 @@ const estNumero = (l) => /^\d+\.\s+/.test(l);
 const estLigneTableau = (l) => /^\|.*\|\s*$/.test(l);
 const estSeparateurTableau = (l) => /^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(l);
 const estRegle = (l) => /^---+\s*$/.test(l);
+const estCitation = (l) => /^>/.test(l);
+const RE_DIRECTIVE = /^\{(frise|fiche-google|carte-fidelite)\}\s*$/;
+const estDirective = (l) => RE_DIRECTIVE.test(l);
+const varianteEncadre = (texte) => {
+  if (/^\*\*(à retenir|en bref|la solution)/i.test(texte)) return "retenir";
+  if (/^\*\*(attention|à éviter|à ne pas)/i.test(texte)) return "attention";
+  if (/^\*\*(réponse à|un sms|un e-mail|exemple|à voix haute|par sms|par e-mail)/i.test(texte)) return "exemple"; // modèle de message ou de formulation à copier
+  return "note";
+};
 const decouperLigne = (l) => l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
 
 // Adresse d'ancre d'un titre (sans accents, en minuscules, tirets) ; un titre répété reçoit -2, -3…
@@ -42,10 +54,32 @@ export function parseMarkdown(md) {
   };
   const debutTableau = (i) => estLigneTableau(lignes[i]) && i + 1 < lignes.length && estSeparateurTableau(lignes[i + 1]);
   const blocs = [];
+  let frise = false; // « {frise} » rencontré : s'applique à la prochaine liste
   let i = 0;
   while (i < lignes.length) {
     const l = lignes[i];
     if (!l.trim() || estRegle(l)) { i++; continue; }
+    if (estDirective(l)) {
+      const nom = l.match(RE_DIRECTIVE)[1];
+      if (nom === "frise") frise = true;
+      else blocs.push({ type: "illustration", nom }); // schéma dessiné à la main : voir components/BlogContent
+      i++;
+      continue;
+    }
+
+    if (estCitation(l)) {
+      const paragraphes = [];
+      let courant = [];
+      while (i < lignes.length && estCitation(lignes[i])) {
+        const texte = lignes[i].replace(/^>\s?/, "").trim();
+        if (texte) courant.push(texte);
+        else if (courant.length) { paragraphes.push(courant.join(" ")); courant = []; }
+        i++;
+      }
+      if (courant.length) paragraphes.push(courant.join(" "));
+      if (paragraphes.length) blocs.push({ type: "encadre", variante: varianteEncadre(paragraphes[0]), paragraphes });
+      continue;
+    }
 
     const titre = l.match(/^(#{1,6})\s+(.+?)\s*$/);
     if (titre) { blocs.push({ type: "titre", niveau: titre[1].length, texte: titre[2], id: idUnique(titre[2]) }); i++; continue; }
@@ -76,12 +110,13 @@ export function parseMarkdown(md) {
           i++;
         } else break;
       }
-      blocs.push({ type: "liste", ordonnee, items });
+      blocs.push({ type: "liste", ordonnee, items, ...(frise ? { variante: "frise" } : {}) });
+      frise = false;
       continue;
     }
 
     const morceaux = [];
-    while (i < lignes.length && lignes[i].trim() && !estTitre(lignes[i]) && !estPuce(lignes[i]) && !estNumero(lignes[i]) && !estRegle(lignes[i]) && !debutTableau(i)) {
+    while (i < lignes.length && lignes[i].trim() && !estTitre(lignes[i]) && !estPuce(lignes[i]) && !estNumero(lignes[i]) && !estRegle(lignes[i]) && !estCitation(lignes[i]) && !estDirective(lignes[i]) && !debutTableau(i)) {
       morceaux.push(lignes[i].trim());
       i++;
     }
@@ -115,6 +150,6 @@ export function extraireFaq(blocs) {
 
 // Typographie française : espace insécable avant « : ; ! ? » et autour des guillemets, pour qu'un titre ne coupe pas
 // la ligne juste avant un deux-points ou un point d'interrogation
-export const typoFr = (texte) => texte.replace(/ ([:;!?»])/g, " $1").replace(/« /g, "« ");
+export const typoFr = (texte) => texte.replace(/ ([:;!?»])/g, " $1").replace(/« /g, "« ").replace(/(\d) €/g, "$1 €");
 
 export const compterMots =(md) => md.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;

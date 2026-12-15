@@ -13,7 +13,7 @@ const texteArticle = (slug) => readFileSync(new URL(`${slug}.md`, DOSSIER), "utf
 test("blog : chaque article de la liste a son fichier de texte, et inversement", () => {
   const fichiers = readdirSync(DOSSIER).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, "")).sort();
   assert.deepEqual(fichiers, BLOG_ARTICLES.map((a) => a.slug).sort());
-  assert.equal(BLOG_ARTICLES.length, 10);
+  assert.equal(BLOG_ARTICLES.length, 12);
 });
 
 test("blog : titres, descriptions et dates des articles sont corrects et uniques", () => {
@@ -137,4 +137,39 @@ test("blogDescription : liste, article, et pages hors blog", () => {
 
 test("dateLongue : date lisible, la même quel que soit le fuseau", () => {
   assert.equal(dateLongue("2026-11-21"), "21 novembre 2026");
+});
+
+test("markdown : encadrés (« > ») et frise (« {frise} »)", () => {
+  const md = [
+    "Intro.", "",
+    "> **En bref.** Premier", "> paragraphe.", ">", "> Second paragraphe.", "",
+    "> **Attention.** Danger.", "",
+    "> Une note.", "",
+    "{frise}", "- **A.** un", "- **B.** deux", "",
+    "- simple", "",
+  ].join("\n");
+  const blocs = parseMarkdown(md);
+  assert.deepEqual(blocs[1], { type: "encadre", variante: "retenir", paragraphes: ["**En bref.** Premier paragraphe.", "Second paragraphe."] });
+  assert.equal(blocs[2].variante, "attention");
+  assert.equal(blocs[3].variante, "note");
+  assert.equal(blocs[4].type, "liste");
+  assert.equal(blocs[4].variante, "frise");
+  assert.equal(blocs[5].variante, undefined); // le marqueur ne vaut que pour la liste qui le suit
+  assert.ok(!blocs.some((b) => b.type === "paragraphe" && /frise/.test(b.texte)), "le marqueur n'apparaît pas dans le texte");
+});
+
+test("markdown : illustrations et modèles de message", () => {
+  const md = [
+    "Intro.", "",
+    "{fiche-google}", "",
+    "> **Réponse à un avis négatif.** « Bonjour. »", "",
+    "> **Un SMS pour une offre.** « Bonjour. »", "",
+    "{carte-fidelite}", "",
+  ].join("\n");
+  const blocs = parseMarkdown(md);
+  assert.deepEqual(blocs[1], { type: "illustration", nom: "fiche-google" });
+  assert.equal(blocs[2].variante, "exemple");
+  assert.equal(blocs[3].variante, "exemple");
+  assert.deepEqual(blocs[4], { type: "illustration", nom: "carte-fidelite" });
+  assert.ok(!blocs.some((b) => b.type === "paragraphe" && /fiche-google|carte-fidelite/.test(b.texte)), "les marqueurs n'apparaissent pas dans le texte");
 });

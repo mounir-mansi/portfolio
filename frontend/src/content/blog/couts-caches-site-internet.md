@@ -1,6 +1,18 @@
 Lorsque l'on demande un devis pour la création d'un site internet, on se concentre souvent sur le prix de conception. Pourtant, tout comme une voiture a besoin d'essence et de révisions, un site web a des frais de fonctionnement. Ils sont modestes comparés au prix de création, mais ils reviennent chaque année, et mieux vaut les connaître avant de signer.
 
+> **En bref.** Un site a des frais qui reviennent chaque année : le nom de domaine (15 à 30 € par an), l'hébergement (2 à 10 € par mois en mutualisé), la maintenance, et quelques petits coûts qu'on oublie.
+
 Voici un tour d'horizon transparent des coûts à prévoir pour faire vivre un site sur le long terme, avec les fourchettes habituelles du marché et ce que je pratique.
+
+### Les frais en un coup d'œil
+
+| Poste | Ordre de grandeur | Chez moi |
+|---|---|---|
+| **Nom de domaine** | 15 à 30 € par an | Offert avec la maintenance, enregistré à votre nom |
+| **Hébergement** | 2 à 10 € par mois en mutualisé, 5 à 35 € par mois en VPS | Inclus dans la maintenance |
+| **Certificat SSL** | Souvent inclus dans l'hébergement | Inclus |
+| **Maintenance** | Selon le prestataire | 19 € par mois (1er mois offert), préavis d'un mois |
+| **Adresses e-mail pro** | Environ 7 à 8 € par mois et par adresse (Google Workspace) | Création et configuration : 90 € |
 
 ### 1. Le nom de domaine : votre adresse sur le web
 
@@ -37,9 +49,11 @@ Un site web n'est pas figé. Les technologies évoluent et des failles de sécur
 
 **Combien ça coûte ?** Chez moi, une seule offre :
 
-- **Maintenance, 19 € par mois (1er mois offert) :** le site reste en ligne et en sécurité (hébergement, certificat, sauvegardes, surveillance, mises à jour de sécurité, une petite modification par mois), avec un préavis d'un mois. Dans la formule en [24 mensualités](/fr/formule-24-mois), elle est comprise dans la mensualité.
+| Formule | Par mois | Ce qui est inclus |
+|---|---|---|
+| **Maintenance** | 19 € (1er mois offert) | Le site reste en ligne et en sécurité : hébergement, certificat, sauvegardes, surveillance, mises à jour de sécurité et une petite modification par mois. Préavis d'un mois. Dans la formule en [24 mensualités](/fr/formule-24-mois), elle est comprise dans la mensualité. |
 
-À titre d'illustration, la maintenance représente 228 € par an (19 € × 12), nom de domaine et hébergement compris.
+> **À retenir.** La maintenance représente 228 € par an (19 € × 12), nom de domaine et hébergement compris.
 
 ### 5. Les petits coûts qu'on oublie souvent
 

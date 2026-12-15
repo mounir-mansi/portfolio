@@ -1,16 +1,22 @@
 Attirer des visiteurs sur son site est une première victoire, mais les transformer en clients est le véritable objectif. Si presque aucun visiteur ne vous contacte, le problème vient généralement de ce qu'il vit sur vos pages. La bonne nouvelle : ce sont presque toujours des corrections simples.
 
+> **En bref.** Quand presque personne ne vous contacte, le problème vient souvent de ce que le visiteur vit sur vos pages. Ce sont presque toujours des corrections simples.
+
 ### Le test des 5 secondes
 
 Montrez votre page d'accueil à quelqu'un qui ne vous connaît pas pendant 5 secondes, puis demandez-lui ce que vous faites et ce qu'il peut y faire. S'il hésite, vos futurs clients hésitent aussi.
 
 ### 1. On ne comprend pas ce que vous faites en 5 secondes
 
-Dès l'arrivée sur votre page d'accueil, le visiteur doit comprendre ce que vous proposez, à qui cela s'adresse et ce qu'il va y gagner. Évitez les slogans vagues comme « L'excellence au service de vos projets » et préférez une phrase claire : « Création de sites web sur mesure pour les commerçants et artisans ».
+Dès l'arrivée sur votre page d'accueil, le visiteur doit comprendre ce que vous proposez, à qui cela s'adresse et ce qu'il va y gagner. Évitez les slogans vagues et préférez une phrase claire.
+
+> **Exemple.** Au lieu de « L'excellence au service de vos projets », écrivez « Création de sites web sur mesure pour les commerçants et artisans ».
 
 ### 2. Vos appels à l'action sont cachés ou flous
 
-Ne laissez pas le visiteur chercher comment vous joindre. Chaque page doit comporter un bouton visible. Remplacez les boutons génériques « Envoyer » ou « En savoir plus » par une action précise : « Demander mon devis » ou « Me contacter ». Sur téléphone, un bouton « Appeler » qui compose directement votre numéro fait souvent la différence.
+Ne laissez pas le visiteur chercher comment vous joindre. Chaque page doit comporter un bouton visible. Sur téléphone, un bouton « Appeler » qui compose directement votre numéro fait souvent la différence.
+
+> **Exemple.** Remplacez les boutons génériques « Envoyer » ou « En savoir plus » par une action précise : « Demander mon devis » ou « Me contacter ».
 
 ### 3. Vos informations pratiques sont difficiles à trouver
 
@@ -24,7 +30,7 @@ Sur internet, la méfiance est naturelle. Avant de vous confier leur argent, vos
 - des exemples concrets de vos réalisations ;
 - vos assurances, certifications ou labels, si vous en avez.
 
-Ne publiez jamais de faux avis : ils se repèrent vite et ils abîment votre crédibilité.
+> **Attention.** Ne publiez jamais de faux avis : ils se repèrent vite et ils abîment votre crédibilité.
 
 ### 5. Votre formulaire de contact est un interrogatoire
 

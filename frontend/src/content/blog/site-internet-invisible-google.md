@@ -1,5 +1,7 @@
 Mettre un site en ligne ne suffit pas pour attirer des visiteurs. C'est comme ouvrir une boutique au milieu du désert sans panneau indicateur. Si votre site est introuvable sur Google, voici les causes les plus fréquentes, de la plus simple à la plus longue à corriger.
 
+> **En bref.** Un site peut être invisible parce que Google ne le connaît pas, ou parce qu'il se classe mal. Vérifiez d'abord s'il est connu, puis passez en revue les causes, de la plus simple à la plus longue à corriger.
+
 ### D'abord, vérifier si votre site est connu de Google
 
 Tapez `site:votredomaine.fr` dans Google (en remplaçant par votre adresse). Si des pages de votre site s'affichent, Google les connaît : le problème est alors un problème de classement. Si rien ne s'affiche, Google ne connaît pas votre site, et le blocage est technique.
@@ -8,25 +10,25 @@ Tapez `site:votredomaine.fr` dans Google (en remplaçant par votre adresse). Si 
 
 Pendant la création d'un site, on coche souvent une option pour empêcher Google de l'indexer pendant les travaux. Il arrive que cette case reste cochée après la mise en ligne.
 
-**La solution :** vérifier le fichier robots.txt et envoyer le plan du site (sitemap) via l'outil gratuit Google Search Console.
+> **La solution :** vérifier le fichier robots.txt et envoyer le plan du site (sitemap) via l'outil gratuit Google Search Console.
 
 ### 2. Vous ne ciblez pas les mots que tapent vos clients
 
 Google ne peut pas deviner ce que vous faites si vous n'utilisez pas les mots de vos clients. Parler de « solutions de génie thermique » au lieu de « plombier chauffagiste à Toulouse » vous rend invisible.
 
-**La solution :** utiliser naturellement les recherches de vos clients dans vos titres et vos paragraphes, avec le nom de votre ville.
+> **La solution :** utiliser naturellement les recherches de vos clients dans vos titres et vos paragraphes, avec le nom de votre ville.
 
 ### 3. Votre contenu est trop pauvre
 
 Une page d'accueil avec trois phrases et deux photos ne donne pas assez d'informations à Google pour juger de votre savoir-faire.
 
-**La solution :** créer une page dédiée à chacun de vos services principaux, avec assez de texte pour expliquer clairement ce que vous faites, pour qui et où. Si vous travaillez dans plusieurs villes, une page par ville aide aussi.
+> **La solution :** créer une page dédiée à chacun de vos services principaux, avec assez de texte pour expliquer clairement ce que vous faites, pour qui et où. Si vous travaillez dans plusieurs villes, une page par ville aide aussi.
 
 ### 4. Votre site manque de recommandations (liens d'autres sites)
 
 Google fait davantage confiance aux sites recommandés par d'autres sites sérieux. Un site isolé met beaucoup plus de temps à monter.
 
-**La solution :** créer votre fiche Google Business Profile (anciennement Google My Business), vous inscrire dans les annuaires professionnels de votre secteur et obtenir des liens depuis vos partenaires et vos réseaux (LinkedIn, Facebook, Instagram).
+> **La solution :** créer votre fiche Google Business Profile (anciennement Google My Business), vous inscrire dans les annuaires professionnels de votre secteur et obtenir des liens depuis vos partenaires et vos réseaux (LinkedIn, Facebook, Instagram).
 
 ### 5. Vous n'avez pas de fiche Google Business Profile
 

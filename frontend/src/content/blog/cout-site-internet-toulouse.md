@@ -1,12 +1,16 @@
 Vous voulez un site pour votre commerce, votre restaurant ou votre entreprise à Toulouse, et vous recevez des devis qui vont du simple au décuple. Voici des repères pour comprendre ces écarts, ce qui fait varier un prix, et comment comparer deux propositions sans vous tromper.
 
+> **En bref.** Les prix de départ relevés pour un site vitrine simple vont de 500 € à plusieurs milliers d'euros, selon la source. Chez moi, le pack Vitrine démarre à 490 €, avec la maquette gratuite avant tout engagement.
+
 ### Les repères de prix pour un site vitrine
 
 Un site vitrine présente votre activité, vos services, vos horaires et un moyen de vous contacter. Voici les fourchettes que j'ai relevées en novembre 2026 sur des sources publiques. Elles changent, et un devis reste le seul prix réel.
 
-- **Les experts cités par France Num** (le portail de l'État pour la transition numérique des entreprises) : de 500 à 2 000 € pour un site d'une page (carte de visite), de 900 à 5 000 € pour un site basique.
-- **Des agences toulousaines qui publient leurs tarifs** : un site vitrine simple démarre en général entre 1 500 et 3 500 € chez l'une, autour de 2 000 € chez une autre.
-- **Une consultante indépendante toulousaine** : un site vitrine « à partir de 2 500 € ».
+| Source | Prix de départ annoncé |
+|---|---|
+| **Les experts cités par France Num** (le portail de l'État pour la transition numérique des entreprises) | De 500 à 2 000 € pour un site d'une page (carte de visite), de 900 à 5 000 € pour un site basique. |
+| **Des agences toulousaines qui publient leurs tarifs** | Un site vitrine simple démarre en général entre 1 500 et 3 500 € chez l'une, autour de 2 000 € chez une autre. |
+| **Une consultante indépendante toulousaine** | Un site vitrine « à partir de 2 500 € ». |
 
 Ces chiffres ne sont pas des prix du marché au sens strict : ce sont les prix de départ annoncés par ces acteurs, pour un site simple. Plus le projet est complet, plus la facture monte.
 
@@ -22,12 +26,17 @@ Ces chiffres ne sont pas des prix du marché au sens strict : ce sont les prix d
 
 Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère. Mes tarifs sont affichés avant tout échange :
 
-- **Site 3 pages, dès 490 €** : Accueil, Contact et une page de votre choix, pour présenter votre activité et être contacté. Vous pouvez aussi le payer en [24 mensualités](/fr/formule-24-mois), à partir de 49 € par mois.
-- **Site 5 pages et plus, dès 990 €** : cinq pages ou plus, avec un panel admin pour modifier vos contenus vous-même. La prise de rendez-vous, la réservation ou le paiement en ligne sont des [fonctions sur mesure](/fr/fonctions-sur-mesure) à ajouter.
-- **Refonte d'un site existant, dès 590 €** : je commence par un audit, et si quelques corrections suffisent, je vous les propose à la place.
-- **Maintenance, 19 € par mois**, avec un préavis d'un mois : hébergement sécurisé, sauvegardes, mises à jour de sécurité et une petite modification par mois. Le détail est sur la page [services](/fr/services).
+| Offre | Prix | Ce que ça comprend |
+|---|---|---|
+| **Site 1 page + Contact** | Dès 390 € (ou 39 € par mois en [24 mensualités](/fr/formule-24-mois)) | Un accueil complet en plusieurs sections et une page Contact avec formulaire, pour être trouvé et appelé. |
+| **Site 3 pages** | Dès 490 € (ou 49 € par mois) | Accueil, Contact et une page de votre choix, pour présenter votre activité et être contacté. |
+| **Site 5 pages et plus** | Dès 990 € (ou 69 € par mois) | Cinq pages ou plus, avec un panel admin pour modifier vos contenus vous-même. La prise de rendez-vous, la réservation ou le paiement en ligne sont des [fonctions sur mesure](/fr/fonctions-sur-mesure) à ajouter. |
+| **Refonte d'un site existant** | Dès 590 € | Je commence par un audit, et si quelques corrections suffisent, je vous les propose à la place. |
+| **Maintenance** | 19 € par mois (1er mois offert), préavis d'un mois | Hébergement sécurisé, sauvegardes, mises à jour de sécurité et une petite modification par mois. Le détail est sur la page [services](/fr/services). |
 
-Dans tous les cas, **la maquette de votre page d'accueil est gratuite, sous 48 h**, et vous ne payez rien si elle ne vous convient pas. Vous trouverez la version complète pour votre ville sur la page [création de site internet à Toulouse](/fr/creation-site-internet-toulouse).
+> **À retenir.** Dans tous les cas, la maquette de votre page d'accueil est gratuite, sous 48 h, et vous ne payez rien si elle ne vous convient pas.
+
+Vous trouverez la version complète pour votre ville sur la page [création de site internet à Toulouse](/fr/creation-site-internet-toulouse).
 
 ### Comment comparer deux devis
 
