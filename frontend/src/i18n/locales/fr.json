@@ -3303,7 +3303,7 @@
       "title_em": "votre activité",
       "title_b": "près de chez vous.",
       "sub": "Fiche Google Business, réglages du site, avis de vos clients : je mets en place ce qui fait apparaître un commerce local, et, avec le suivi, je vous montre les résultats chiffrés. Je ne promets pas une place sur Google : personne ne peut la garantir.",
-      "hero_price": "Mise en place 290 € · Suivi du référencement en option, 49 € par mois",
+      "hero_price": "Mise en place 290 € · Référencement mensuel 149 € par mois, facultatif",
       "aside_title": "Quatre étapes",
       "steps": [
         {
@@ -3324,7 +3324,7 @@
         {
           "name": "Avis et suivi",
           "short": "De vrais avis, un rapport",
-          "text": "Un kit avis (carte QR code et modèles de messages) pour demander des avis à vos vrais clients, puis, avec le suivi, un rapport chiffré des visites et des apparitions dans Google."
+          "text": "Les avis de vos vrais clients se demandent avec le kit de la page avis. Avec la formule mensuelle, un rapport chiffré des visites et des apparitions dans Google s'y ajoute."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -3344,7 +3344,7 @@
         },
         {
           "name": "Les avis de vos clients",
-          "text": "Un kit pour les demander au bon moment : une carte QR code à poser sur le comptoir, et des modèles de messages (SMS, email, WhatsApp) à envoyer juste après la visite. Je n'en publie jamais de faux."
+          "text": "Les avis comptent pour Google. Le kit de collecte et le suivi des avis sont présentés sur la page avis. Je n'en publie jamais de faux."
         },
         {
           "name": "La Search Console",
@@ -3352,7 +3352,7 @@
         },
         {
           "name": "Un rapport chiffré",
-          "text": "Avec le suivi mensuel : visites, apparitions dans Google, appels, ce qui a bougé, expliqué simplement."
+          "text": "Avec la formule mensuelle : visites, apparitions dans Google, appels, ce qui a bougé, expliqué simplement."
         }
       ],
       "timeline_eyebrow": "Délais réalistes",
@@ -3379,24 +3379,22 @@
           "name": "Mise en place",
           "price": "290 €",
           "unit": "une seule fois",
-          "tagline": "Tout ce qu'il faut pour être trouvé et recueillir des avis.",
+          "tagline": "Tout ce qu'il faut pour être trouvé sur Google dans votre ville.",
           "items": [
             "Fiche Google créée ou reprise et optimisée",
             "Réglages techniques du site",
-            "Déclaration de votre site à Google (Search Console)",
-            "Carte QR code à poser sur le comptoir",
-            "Modèles de messages pour demander un avis (SMS, email, WhatsApp)"
+            "Déclaration de votre site à Google (Search Console)"
           ]
         },
         {
-          "name": "Suivi du référencement",
-          "price": "49 €",
+          "name": "Référencement mensuel",
+          "price": "149 €",
           "unit": "par mois, facultatif",
-          "tagline": "Pour suivre les résultats et ajuster chaque mois.",
+          "tagline": "Je rédige et publie les articles pour vous, et je suis vos résultats.",
           "items": [
+            "4 articles par mois, rédigés et publiés pour vous",
             "Rapport chiffré : visites, apparitions dans Google, appels",
-            "Ajustements de la fiche et du site",
-            "Réponses à vos avis, rédigées pour vous (jusqu'à 10 par mois)"
+            "Ajustements de la fiche et du site"
           ]
         }
       ],
@@ -3410,12 +3408,8 @@
           "a": "Quand quelqu'un cherche « boulangerie près de moi », Google affiche d'abord une carte avec quelques fiches. Sans fiche à jour (horaires, photos, avis), vous n'y êtes pas, ou vous y êtes mal."
         },
         {
-          "q": "Comment se passent les réponses à mes avis ?",
-          "a": "Vous m'ajoutez comme gestionnaire de votre fiche Google : vous gardez la main et pouvez me retirer à tout moment, sans me donner de mot de passe. Je rédige une réponse à chaque nouvel avis, jusqu'à 10 par mois, sous 2 à 3 jours. Pour un avis positif, je publie directement ; pour un avis négatif ou délicat, je vous envoie ma réponse avant de la publier. Si vous souhaitez davantage de réponses, c'est possible : au-delà de 10 réponses par mois, chaque lot de 10 réponses supplémentaires est facturé 25 €."
-        },
-        {
           "q": "Pouvez-vous m'obtenir des avis ?",
-          "a": "Je vous fournis un kit avis : une carte QR code pour le comptoir et des modèles de messages à envoyer à vos clients réels, juste après leur visite. Je ne publie jamais de faux avis : Google les détecte et les supprime, et vous risquez de perdre votre fiche."
+          "a": "Avec le kit de collecte d'avis, présenté sur la page avis : une carte et des modèles de messages à envoyer à vos clients réels, juste après leur visite. Je ne publie jamais de faux avis : Google les détecte et les supprime, et vous risquez de perdre votre fiche."
         },
         {
           "q": "Je me déplace chez mes clients, je n'ai pas de boutique.",
@@ -3426,8 +3420,12 @@
           "a": "C'est préférable : la fiche renvoie vers le site. Si vous n'en avez pas, je peux d'abord vous en créer un."
         },
         {
-          "q": "Faut-il prendre le suivi du référencement ?",
-          "a": "Non, il est facultatif. La mise en place met tout en route. Le suivi sert si vous voulez des rapports et des ajustements réguliers."
+          "q": "Faut-il prendre le référencement mensuel ?",
+          "a": "Non, il est facultatif. La mise en place met tout en route. La formule mensuelle sert si vous voulez que je publie des articles pour vous et que je suive vos résultats."
+        },
+        {
+          "q": "Quelle différence avec le pack blog ?",
+          "a": "Le pack blog vous donne l'outil pour écrire et publier vous-même vos articles. Avec le référencement mensuel, c'est moi qui rédige et publie les articles à votre place."
         }
       ],
       "final_title": "Voyons où vous en êtes sur Google",
