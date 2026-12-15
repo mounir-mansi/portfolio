@@ -3303,7 +3303,7 @@
       "title_a": "Soyez trouvé quand on cherche",
       "title_em": "votre activité",
       "title_b": "près de chez vous.",
-      "sub": "Fiche Google Business, réglages du site, avis de vos clients : je mets en place ce qui fait apparaître un commerce local, et je vous montre les résultats chiffrés. Je ne promets pas une place sur Google : personne ne peut la garantir.",
+      "sub": "Fiche Google Business, réglages du site, avis de vos clients : je mets en place ce qui fait apparaître un commerce local, et, avec le suivi, je vous montre les résultats chiffrés. Je ne promets pas une place sur Google : personne ne peut la garantir.",
       "hero_price": "Mise en place 290 € · Suivi du référencement en option, 49 € par mois",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -3325,7 +3325,7 @@
         {
           "name": "Avis et suivi",
           "short": "De vrais avis, un rapport",
-          "text": "Un kit avis (carte QR code et modèles de messages) pour demander des avis à vos vrais clients, puis un rapport chiffré des visites et des apparitions dans Google."
+          "text": "Un kit avis (carte QR code et modèles de messages) pour demander des avis à vos vrais clients, puis, avec le suivi, un rapport chiffré des visites et des apparitions dans Google."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -3333,7 +3333,7 @@
       "points": [
         {
           "name": "Une fiche Google Business",
-          "text": "La fiche qui s'affiche avec la carte quand on cherche votre activité. C'est le levier le plus rentable pour un commerce local."
+          "text": "La fiche qui s'affiche avec la carte quand on cherche votre activité. C'est l'un des leviers les plus efficaces pour un commerce local."
         },
         {
           "name": "Un site rapide et lisible",
@@ -3353,7 +3353,7 @@
         },
         {
           "name": "Un rapport chiffré",
-          "text": "Visites, apparitions dans Google, appels : ce qui a bougé, expliqué simplement."
+          "text": "Avec le suivi mensuel : visites, apparitions dans Google, appels, ce qui a bougé, expliqué simplement."
         }
       ],
       "timeline_eyebrow": "Délais réalistes",
@@ -3384,7 +3384,7 @@
           "items": [
             "Fiche Google créée ou reprise et optimisée",
             "Réglages techniques du site",
-            "Déclaration dans la Search Console",
+            "Déclaration de votre site à Google (Search Console)",
             "Carte QR code à poser sur le comptoir",
             "Modèles de messages pour demander un avis (SMS, email, WhatsApp)"
           ]
