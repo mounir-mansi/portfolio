@@ -38,7 +38,7 @@ Je vous détaille d'autres critères dans l'article sur [créer son site soi-mê
 
 ### Comment je travaille
 
-Je travaille pour les commerces et les entreprises de Toulouse et de son agglomération. Je travaille surtout à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace sur demande. Vous voyez la maquette de votre page d'accueil sous 48 h, gratuitement, avant de vous engager. Votre nom de domaine est enregistré à votre nom, et la [maintenance](/fr/maintenance-site-internet), à 29 € par mois, se fait avec un préavis d'un mois.
+Je travaille pour les commerces et les entreprises de Toulouse et de son agglomération. Je travaille surtout à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace sur demande. Vous voyez la maquette de votre page d'accueil sous 48 h, gratuitement, avant de vous engager. Votre nom de domaine est enregistré à votre nom, et la [maintenance](/fr/maintenance-site-internet), à 19 € par mois, se fait avec un préavis d'un mois.
 
 ### Questions fréquentes
 

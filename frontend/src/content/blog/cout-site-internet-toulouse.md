@@ -25,7 +25,7 @@ Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité
 - **Site 3 pages, dès 490 €** : Accueil, Contact et une page de votre choix, pour présenter votre activité et être contacté. Vous pouvez aussi le payer en [24 mensualités](/fr/formule-24-mois), à partir de 49 € par mois.
 - **Site 5 pages et plus, dès 990 €** : cinq pages ou plus, avec un panel admin pour modifier vos contenus vous-même. La prise de rendez-vous, la réservation ou le paiement en ligne sont des [fonctions sur mesure](/fr/fonctions-sur-mesure) à ajouter.
 - **Refonte d'un site existant, dès 590 €** : je commence par un audit, et si quelques corrections suffisent, je vous les propose à la place.
-- **Maintenance, 29 € par mois**, avec un préavis d'un mois : hébergement sécurisé, sauvegardes, mises à jour de sécurité. Le détail est sur la page [services](/fr/services).
+- **Maintenance, 19 € par mois**, avec un préavis d'un mois : hébergement sécurisé, sauvegardes, mises à jour de sécurité et une petite modification par mois. Le détail est sur la page [services](/fr/services).
 
 Dans tous les cas, **la maquette de votre page d'accueil est gratuite, sous 48 h**, et vous ne payez rien si elle ne vous convient pas. Vous trouverez la version complète pour votre ville sur la page [création de site internet à Toulouse](/fr/creation-site-internet-toulouse).
 

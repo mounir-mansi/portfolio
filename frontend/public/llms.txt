@@ -6,10 +6,12 @@ Responsable : Mounir Mansi, développeur web indépendant. Contact : contact@man
 
 ## Offres et prix de départ
 
+- Site 1 page + Contact, dès 390 € (ou 39 € par mois pendant 24 mois) : un accueil en plusieurs sections (6 au plus) et une page Contact avec formulaire. Mis en ligne en 7 jours après validation de la maquette et réception des contenus.
 - Site 3 pages, dès 490 € (ou 49 € par mois pendant 24 mois) : Accueil, Contact et une page au choix (présentation, horaires, adresse, bouton d'appel, formulaire de contact). Mis en ligne en 7 jours après validation de la maquette et réception des contenus.
 - Site 5 pages et plus, dès 990 € (ou 69 € par mois pendant 24 mois) : cinq pages ou plus (150 € la page en plus), panel admin compris pour modifier soi-même ses textes et ses photos. Mis en ligne en 2 semaines. Réservation, commande ou paiement en ligne : fonctions sur mesure à ajouter.
 - Formule 24 mois : mensualités tout compris (hébergement et maintenance), prix total affiché, site à soi après la 24e mensualité, rachat possible, nom de domaine à son nom dès le premier jour.
-- Maintenance, 29 € par mois (1er mois offert) : hébergement et nom de domaine offerts, mises à jour de sécurité et sauvegardes, préavis d'un mois. Comprise dans la formule 24 mois.
+- Maintenance, 19 € par mois (1er mois offert) : hébergement et nom de domaine offerts, mises à jour de sécurité, sauvegardes et une petite modification par mois, préavis d'un mois. Comprise dans la formule 24 mois.
+- Paiement comptant en 2 fois possible : la moitié à la commande, la moitié 30 jours après.
 
 ## Pages principales
 
@@ -17,6 +19,7 @@ Responsable : Mounir Mansi, développeur web indépendant. Contact : contact@man
 - [Projets réalisés](https://mandev.fr/fr/projets) : sites et applications livrés
 - [À propos](https://mandev.fr/fr/a-propos) : parcours et méthode
 - [Offres et prix](https://mandev.fr/fr/offres) : simulateur du prix d'un site selon les pages choisies, au comptant ou en 24 mensualités
+- [Site internet 1 page + Contact](https://mandev.fr/fr/site-1-page) : dès 390 €
 - [Site internet 3 pages](https://mandev.fr/fr/site-3-pages) : dès 490 €
 - [Site internet 5 pages et plus](https://mandev.fr/fr/site-5-pages) : dès 990 €, panel admin compris
 - [Payer son site en 24 mensualités](https://mandev.fr/fr/formule-24-mois) : propriété, rachat et règles en cas d'arrêt
@@ -32,8 +35,8 @@ Responsable : Mounir Mansi, développeur web indépendant. Contact : contact@man
 - [Pack blog](https://mandev.fr/fr/pack-blog) : 190 €, s'utilise avec le panel admin
 - [Modifications de site](https://mandev.fr/fr/modifications-de-site) : 30 € la petite modification, 40 € par mois pour 2, grosses sur devis
 - [Emails professionnels](https://mandev.fr/fr/emails-professionnels) : mise en place 90 €
-- [Services autour du site](https://mandev.fr/fr/services) : maintenance et hébergement (29 € par mois), refonte dès 590 €, mises à jour de contenu, emails professionnels, référencement local
-- [Maintenance de site internet](https://mandev.fr/fr/maintenance-site-internet) : une seule offre à 29 € par mois, 1er mois offert
+- [Services autour du site](https://mandev.fr/fr/services) : maintenance et hébergement (19 € par mois), refonte dès 590 €, mises à jour de contenu, emails professionnels, référencement local
+- [Maintenance de site internet](https://mandev.fr/fr/maintenance-site-internet) : une seule offre à 19 € par mois, 1er mois offert, une petite modification par mois comprise
 - [Refonte de site internet](https://mandev.fr/fr/refonte-site-internet) : dès 590 €, avec redirections pour garder le référencement
 - [Référencement local](https://mandev.fr/fr/referencement-local) : mise en place dès 290 € (pages par service sur devis), référencement mensuel facultatif 149 € par mois (articles rédigés pour vous, rapport chiffré), aucun classement promis
 - [Fonctions sur mesure](https://mandev.fr/fr/fonctions-sur-mesure) : commande à retirer 190 €, avec paiement en ligne 490 €, réservation en ligne dès 290 €, affichage des avis avec espace de gestion dès 290 €, prise de rendez-vous dès 290 €, demande de devis dès 290 €, fidélité, base clients et offres dès 490 €

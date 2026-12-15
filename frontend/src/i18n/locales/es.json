@@ -77,7 +77,7 @@
         "tag": "Pack 03",
         "name": "Mantenimiento",
         "price_prefix": "",
-        "price": "29 € / mes",
+        "price": "19 € / mes",
         "desc": "Una opción para más tranquilidad y seguridad: alojo tu sitio, lo protejo y lo mantengo actualizado. Tú te centras en tu negocio.",
         "items": [
           "Alojamiento seguro y nombre de dominio incluidos",
@@ -252,7 +252,7 @@
       },
       {
         "q": "¿Cuánto cuesta una web?",
-        "a": "El sitio de 3 páginas (Inicio, Contacto y una página a tu elección) empieza en 490 € y el de 5 páginas o más en 990 €, con panel de administración incluido. También puedes pagar en 24 cuotas mensuales: 49 € al mes por 3 páginas, 69 € por 5 páginas, mantenimiento incluido. El mantenimiento solo cuesta 29 € al mes, primer mes gratis. Te doy el precio exacto antes de empezar."
+        "a": "El sitio de 1 página + Contacto (un inicio en varias secciones y una página de contacto con formulario) empieza en 390 €, el de 3 páginas (Inicio, Contacto y una página a tu elección) en 490 € y el de 5 páginas o más en 990 €, con panel de administración incluido. También puedes pagar en 24 cuotas mensuales: 39 € al mes por el sitio de 1 página + Contacto, 49 € por 3 páginas, 69 € por 5 páginas, mantenimiento incluido. El pago al contado se puede hacer en 2 veces: la mitad al encargar, la mitad 30 días después. El mantenimiento solo cuesta 19 € al mes, primer mes gratis. Te doy el precio exacto antes de empezar."
       },
       {
         "q": "¿En cuánto tiempo estará mi web en línea?",
@@ -264,7 +264,7 @@
       },
       {
         "q": "¿Qué incluye el mantenimiento?",
-        "a": "Con el auge de las IA, los ataques automatizados detectan los fallos de seguridad mucho más rápido: un sitio que ya no se actualiza se convierte pronto en un objetivo. El mantenimiento es una opción para estar tranquilo. Incluye las actualizaciones de seguridad, las copias de seguridad periódicas, la vigilancia del sitio y un soporte ágil en caso de problema. El alojamiento y el nombre de dominio son gratuitos con cualquier contrato de mantenimiento. El contrato es sin compromiso y se puede cancelar con un mes de preaviso. Cuesta 29 € al mes, primer mes gratis, y está incluido en la fórmula de 24 meses."
+        "a": "Con el auge de las IA, los ataques automatizados detectan los fallos de seguridad mucho más rápido: un sitio que ya no se actualiza se convierte pronto en un objetivo. El mantenimiento es una opción para estar tranquilo. Incluye las actualizaciones de seguridad, las copias de seguridad periódicas, la vigilancia del sitio y un soporte ágil en caso de problema. El alojamiento y el nombre de dominio son gratuitos con cualquier contrato de mantenimiento. El contrato es sin compromiso y se puede cancelar con un mes de preaviso. Cuesta 19 € al mes, primer mes gratis, con una pequeña modificación de contenido al mes incluida, y está incluido en la fórmula de 24 meses."
       },
       {
         "q": "¿El sitio es realmente mío?",

@@ -17,6 +17,7 @@ import "../ServicesPage/ServicesPage.css";
 // Les textes existent seulement en français : les autres langues renvoient vers la version française.
 // Site de démonstration montré en haut des pages « site »
 const DEMOS_HERO = {
+  site1: { slug: "plombier", name: "Garonne Plomberie Chauffage" },
   site3: { slug: "boulangerie", name: "Maison Lévain" },
   site5: { slug: "restaurant", name: "Maison Camille" },
   formule24: { slug: "garage", name: "Garage du Canal" },

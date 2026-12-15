@@ -19,6 +19,7 @@ export const OFFRES_SLUG = "offres";
 // groupe : colonne du menu et du pied de page : « site » (créer mon site), « fonction » (fonctions sur mesure),
 // « option » (options du site), « apres » (après la mise en ligne), « hub » (la page qui liste toutes les fonctions).
 export const SERVICE_PAGES = [
+  { slug: "site-1-page", key: "site1", groupe: "site" },
   { slug: "site-3-pages", key: "site3", groupe: "site" },
   { slug: "site-5-pages", key: "site5", groupe: "site" },
   { slug: "formule-24-mois", key: "formule24", groupe: "site" },
@@ -46,16 +47,18 @@ export const pagesDuGroupe = (groupe) => SERVICE_PAGES.filter((p) => p.groupe ==
 // Page « Aller plus loin » liée depuis /fr/services
 export const FONCTIONS_PAGE = "fonctions-sur-mesure";
 
-// Grille de prix du simulateur et des pages (une seule source, comme dans les textes : Site 3 pages dès 490 €, 5 pages et plus dès 990 €).
+// Grille de prix du simulateur et des pages (une seule source, comme dans les textes : Site 1 page + Contact dès 390 €, Site 3 pages dès 490 €, 5 pages et plus dès 990 €).
 export const TARIFS = {
-  base3: 490, // comptant, 3 pages (ou moins : la 3e page est incluse)
+  base2: 390, // comptant, formule d'entrée : Accueil (une page en 6 sections) + Contact avec formulaire (décidé le 15/12/2026)
+  base3: 490, // comptant, 3 pages
   page4: 640, // comptant, 4 pages
   base5: 990, // comptant, 5 pages, panel admin inclus
   pageEnPlus: 150, // comptant, chaque page supplémentaire
   adminComptant: 190, // panel admin sur 3 ou 4 pages
   blog: 190, // pack blog, paiement unique
   emailsPro: 90, // mise en place des emails pro, paiement unique
-  maintenance: 29, // par mois, en comptant (1er mois offert) ; comprise dans la mensualité en 24 mois
+  maintenance: 19, // par mois, en comptant (1er mois offert) ; comprise dans la mensualité en 24 mois. Une petite modification par mois incluse.
+  mensuel2: 39, // 24 mois, formule d'entrée (Accueil + Contact), maintenance comprise
   mensuel3: 49, // 24 mois, 3 pages, maintenance comprise
   mensuel4: 55, // 24 mois, 4 pages
   mensuel5: 69, // 24 mois, 5 pages, panel admin inclus
@@ -74,7 +77,10 @@ export function prixSite({ pages, admin = false, blog = false, emailsPro = false
   const avecAdmin = adminInclus || admin || adminImpose;
   let comptant;
   let mensuel;
-  if (n <= 3) {
+  if (n <= 2) {
+    comptant = TARIFS.base2;
+    mensuel = TARIFS.mensuel2;
+  } else if (n === 3) {
     comptant = TARIFS.base3;
     mensuel = TARIFS.mensuel3;
   } else if (n === 4) {

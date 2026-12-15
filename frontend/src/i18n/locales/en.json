@@ -77,7 +77,7 @@
         "tag": "Pack 03",
         "name": "Maintenance",
         "price_prefix": "",
-        "price": "€29 / month",
+        "price": "€19 / month",
         "desc": "An option for extra peace of mind and security: I host your site, protect it and keep it up to date, so you can focus on your business.",
         "items": [
           "Secure hosting and domain name included",
@@ -252,7 +252,7 @@
       },
       {
         "q": "How much does a website cost?",
-        "a": "The 3-page site (Home, Contact and one page of your choice) starts at €490 and the 5+ page site at €990, admin panel included. You can also pay in 24 monthly instalments: €49 a month for 3 pages, €69 for 5 pages, maintenance included. Maintenance alone is €29 a month, first month free. I give you the exact price before we start."
+        "a": "The 1-page + Contact site (a home page in several sections and a Contact page with a form) starts at €390, the 3-page site (Home, Contact and one page of your choice) at €490 and the 5+ page site at €990, admin panel included. You can also pay in 24 monthly instalments: €39 a month for the 1-page + Contact site, €49 for 3 pages, €69 for 5 pages, maintenance included. A one-off payment can be made in 2 instalments: half at the order, half 30 days later. Maintenance alone is €19 a month, first month free. I give you the exact price before we start."
       },
       {
         "q": "How long until my site is live?",
@@ -264,7 +264,7 @@
       },
       {
         "q": "What does maintenance include?",
-        "a": "With the rise of AI, automated attacks find security flaws much faster: a site that is no longer updated quickly becomes a target. Maintenance is an option for peace of mind. It includes security updates, regular backups, site monitoring and responsive support if anything goes wrong. Hosting and the domain name are free with any maintenance contract. The contract has no commitment and can be cancelled with one month's notice. It costs €29 a month, first month free, and is included in the 24-month plan."
+        "a": "With the rise of AI, automated attacks find security flaws much faster: a site that is no longer updated quickly becomes a target. Maintenance is an option for peace of mind. It includes security updates, regular backups, site monitoring and responsive support if anything goes wrong. Hosting and the domain name are free with any maintenance contract. The contract has no commitment and can be cancelled with one month's notice. It costs €19 a month, first month free, with one small content change per month included, and is included in the 24-month plan."
       },
       {
         "q": "Does the site really belong to me?",

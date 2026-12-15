@@ -37,14 +37,14 @@ Un site web n'est pas figé. Les technologies évoluent et des failles de sécur
 
 **Combien ça coûte ?** Chez moi, une seule offre :
 
-- **Maintenance, 29 € par mois (1er mois offert) :** le site reste en ligne et en sécurité (hébergement, certificat, sauvegardes, surveillance, mises à jour de sécurité), avec un préavis d'un mois. Dans la formule en [24 mensualités](/fr/formule-24-mois), elle est comprise dans la mensualité.
+- **Maintenance, 19 € par mois (1er mois offert) :** le site reste en ligne et en sécurité (hébergement, certificat, sauvegardes, surveillance, mises à jour de sécurité, une petite modification par mois), avec un préavis d'un mois. Dans la formule en [24 mensualités](/fr/formule-24-mois), elle est comprise dans la mensualité.
 
-À titre d'illustration, la maintenance représente 348 € par an (29 € × 12), nom de domaine et hébergement compris.
+À titre d'illustration, la maintenance représente 228 € par an (19 € × 12), nom de domaine et hébergement compris.
 
 ### 5. Les petits coûts qu'on oublie souvent
 
 - **Les adresses e-mail professionnelles** (contact@votreentreprise.fr plutôt qu'une boîte gratuite) : plus de confiance, et vos messages arrivent mieux dans la boîte de vos clients. Elles ne sont pas incluses dans l'hébergement : la location de la boîte est un abonnement chez le fournisseur de votre choix, à votre charge. Je recommande Google Workspace, le plus fiable et le plus pratique à mon avis, à environ 7 à 8 € par mois et par adresse. Chez moi, la création des boîtes et leur configuration sont à 90 €.
-- **Les modifications de contenu** : changer un tarif, ajouter une photo ou une page. Selon les prestataires, c'est inclus ou facturé à l'unité. Chez moi, une petite modification coûte 30 €, ou 40 € par mois pour 2 modifications. Avec un panel admin, compris dès 5 pages, vous modifiez vous-même vos contenus.
+- **Les modifications de contenu** : changer un tarif, ajouter une photo ou une page. Selon les prestataires, c'est inclus ou facturé à l'unité. Chez moi, une petite modification par mois est comprise dans la maintenance ; les suivantes coûtent 30 €, ou 40 € par mois pour 2 modifications. Avec un panel admin, compris dès 5 pages, vous modifiez vous-même vos contenus.
 
 ### Questions fréquentes
 

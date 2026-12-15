@@ -2,10 +2,11 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { prixSite, TARIFS } from "../src/data/services.js";
 
-// Grille validée le 08/12/2026 : Site 3 pages 490 € / 49 € par mois, 4 pages 640 € / 55 €, 5 pages et plus (panel admin inclus) 990 € / 69 €,
-// page supplémentaire 150 € (6 € par mois), panel admin sur 3 ou 4 pages +190 € ou +10 € par mois.
+// Grille validée le 08/12/2026, complétée le 15/12/2026 : Site 1 page + Contact 390 € / 39 € par mois, Site 3 pages 490 € / 49 € par mois,
+// 4 pages 640 € / 55 €, 5 pages et plus (panel admin inclus) 990 € / 69 €, page supplémentaire 150 € (6 € par mois),
+// panel admin sur 3 ou 4 pages +190 € ou +10 € par mois. Maintenance 19 € par mois en comptant (1er mois offert).
 const cas = [
-  { pages: 2, comptant: 490, mensuel: 49 },
+  { pages: 2, comptant: 390, mensuel: 39 },
   { pages: 3, comptant: 490, mensuel: 49 },
   { pages: 4, comptant: 640, mensuel: 55 },
   { pages: 5, comptant: 990, mensuel: 69 },
@@ -64,10 +65,21 @@ test("prixSite : options uniques et total sur 24 mois", () => {
   assert.equal(prixSite({ pages: 3 }).total24, 1176);
 });
 
-test("prixSite : en comptant avec la maintenance à 29 €, l'écart avec les 24 mois reste faible", () => {
+test("maintenance à 19 € : en comptant avec la maintenance, le total sur 24 mois reste inférieur aux 24 mensualités", () => {
+  assert.equal(TARIFS.maintenance, 19);
   for (const c of cas) {
     const comptantEtMaintenance = c.comptant + TARIFS.maintenance * (TARIFS.mois - 1); // 1er mois offert
     const mensualites = c.mensuel * TARIFS.mois;
-    assert.ok(Math.abs(comptantEtMaintenance - mensualites) <= 60, `${c.pages} pages : ${comptantEtMaintenance} contre ${mensualites}`);
+    assert.ok(comptantEtMaintenance < mensualites, `${c.pages} pages : ${comptantEtMaintenance} contre ${mensualites}`);
   }
+});
+
+test("formule d'entrée : Accueil + Contact à 390 € ou 39 € par mois, 100 € de moins que le site 3 pages", () => {
+  const entree = prixSite({ pages: 2 });
+  assert.equal(entree.comptant, 390);
+  assert.equal(entree.mensuel, 39);
+  assert.equal(entree.total24, 936);
+  assert.equal(prixSite({ pages: 3 }).comptant - entree.comptant, 100);
+  // 390 € + 23 mois de maintenance (1er mois offert) = 827 €
+  assert.equal(entree.comptant + TARIFS.maintenance * (TARIFS.mois - 1), 827);
 });

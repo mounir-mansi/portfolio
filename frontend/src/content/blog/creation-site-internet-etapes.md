@@ -30,7 +30,7 @@ Une fois votre validation finale obtenue, le site est mis en ligne. Mon accompag
 
 ### Et après la mise en ligne ?
 
-Un site a besoin d'être entretenu : hébergement, sauvegardes, mises à jour de sécurité. C'est le rôle de la [maintenance](/fr/maintenance-site-internet), à 29 € par mois, avec un préavis d'un mois.
+Un site a besoin d'être entretenu : hébergement, sauvegardes, mises à jour de sécurité. C'est le rôle de la [maintenance](/fr/maintenance-site-internet), à 19 € par mois, avec un préavis d'un mois.
 
 ### Questions fréquentes
 

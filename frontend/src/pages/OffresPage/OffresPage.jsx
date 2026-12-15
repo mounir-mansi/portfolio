@@ -295,7 +295,11 @@ function OffresContent() {
               <p className="eyebrow" id="off-result-title">{o("result_title")}</p>
               <p className="off-count">{libellePages}</p>
               <p className="off-names">{nomsPages.join(" · ")}</p>
-              {pages < 3 && <p className="off-warn">{o("third_missing")}</p>}
+              {pages < 3 && (
+                <p className="off-warn">
+                  {o("entry_note", { cash: euro(TARIFS.base3 - TARIFS.base2), month: euro(TARIFS.mensuel3 - TARIFS.mensuel2) })}
+                </p>
+              )}
 
               <p className="off-price">
                 <strong><Montant valeur={mensuel ? prix.mensuel : prix.comptant} /></strong>

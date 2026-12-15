@@ -25,21 +25,22 @@ export default function CgvPage() {
       <h2>3. Devis et commande</h2>
       <p>
         Un devis est établi gratuitement. La commande devient ferme lorsque vous acceptez le devis par écrit (un
-        email suffit) et que l'acompte est réglé.
+        email suffit) et que le premier versement est réglé.
       </p>
 
       <h2>4. Prix</h2>
       <p>
         Les prix sont exprimés en euros. {vatMention()}. Les tarifs « à partir de » sont indicatifs : le prix définitif est
-        celui du devis accepté. À titre indicatif : site 3 pages à partir de 490 €, site 5 pages et plus à partir de
-        990 € (panel admin compris), page supplémentaire 150 €, maintenance à 29 € par mois.
+        celui du devis accepté. À titre indicatif : site 1 page + Contact à partir de 390 €, site 3 pages à partir de
+        490 €, site 5 pages et plus à partir de 990 € (panel admin compris), page supplémentaire 150 €, maintenance à
+        19 € par mois.
       </p>
 
       <h2>5. Paiement</h2>
       <ul>
-        <li>Acompte de <strong>30 %</strong> à la commande, c'est-à-dire après la maquette gratuite, une fois le devis accepté.</li>
-        <li>Solde de <strong>70 %</strong> à la livraison du site.</li>
-        <li>Règlement par virement bancaire ou tout autre moyen convenu par écrit.</li>
+        <li>Paiement comptant en <strong>2 fois</strong> : <strong>50 %</strong> à la commande, c'est-à-dire après la maquette gratuite, une fois le devis accepté, et <strong>50 %</strong> 30 jours après. Le client peut aussi régler la totalité à la commande.</li>
+        <li>Règlement par prélèvement, carte bancaire, virement bancaire ou tout autre moyen convenu par écrit.</li>
+        <li>Le site est mis en ligne à la livraison. Il reste la propriété de {LEGAL.brand} jusqu'au paiement du second versement ; les droits prévus à l'article 9 sont cédés au client à ce moment-là.</li>
       </ul>
       <p>
         Tout retard de paiement entraîne de plein droit des pénalités égales à trois fois le taux d'intérêt légal, ainsi
@@ -94,22 +95,24 @@ export default function CgvPage() {
 
       <h2>12. Maintenance</h2>
       <p>
-        La maintenance, à 29 € par mois (premier mois offert en cas de paiement comptant), comprend les sauvegardes et la
-        surveillance, les mises à jour de sécurité et un support avec réponse sous 72 heures. L'hébergement sécurisé et
+        La maintenance, à 19 € par mois (premier mois offert en cas de paiement comptant), comprend les sauvegardes et la
+        surveillance, les mises à jour de sécurité, une petite modification de contenu par mois (environ 30 minutes),
+        non reportable d'un mois sur l'autre, et un support avec réponse sous 72 heures. L'hébergement sécurisé et
         le nom de domaine (voir l'article 10) sont offerts avec tout contrat de maintenance. Hors formule en 24
         mensualités, le contrat est sans engagement de durée : il est facturé mensuellement et se renouvelle chaque
         mois, et chaque partie peut y mettre fin par email, sans frais, moyennant un{" "}
         <strong>préavis d'un mois</strong>. Le site reste hébergé jusqu'à la fin du préavis ; le client l'héberge ensuite
-        où il le souhaite, avec les fichiers remis selon l'article 11. Les modifications de contenu ne sont pas
-        comprises : une petite modification (environ 30 minutes) coûte 30 €, ou 40 € par mois pour 2 modifications
-        non reportables d'un mois sur l'autre ; les modifications plus importantes, les nouvelles fonctionnalités et les
-        refontes font l'objet d'un devis distinct.
+        où il le souhaite, avec les fichiers remis selon l'article 11. Les modifications de contenu supplémentaires ne
+        sont pas comprises : une petite modification (environ 30 minutes) coûte 30 €, ou 40 € par mois pour 2
+        modifications non reportables d'un mois sur l'autre ; les modifications plus importantes, les nouvelles
+        fonctionnalités et les refontes font l'objet d'un devis distinct.
       </p>
 
       <h2>13. Formule en 24 mensualités</h2>
       <p>
-        Le client peut régler son site en 24 mensualités au lieu d'un paiement comptant. À titre indicatif : 49 € par
-        mois pour un site de 3 pages, 69 € par mois pour un site de 5 pages, 6 € par mois pour chaque page supplémentaire
+        Le client peut régler son site en 24 mensualités au lieu d'un paiement comptant. À titre indicatif : 39 € par
+        mois pour un site 1 page + Contact, 49 € par mois pour un site de 3 pages, 69 € par mois pour un site de
+        5 pages, 6 € par mois pour chaque page supplémentaire
         et 10 € par mois pour le panel admin sur un site de 3 ou 4 pages. Les options payées en une fois (pack blog,
         emails professionnels) sont facturées à la commande. La mensualité comprend l'hébergement sécurisé, les
         sauvegardes, la surveillance et les mises à jour de sécurité décrits à l'article 12. Elle est prélevée
@@ -145,7 +148,7 @@ export default function CgvPage() {
           ses photos.
         </li>
         <li>
-          <strong>Après la 24ᵉ mensualité.</strong> Le site est à lui. La maintenance peut se poursuivre à 29 € par mois,
+          <strong>Après la 24ᵉ mensualité.</strong> Le site est à lui. La maintenance peut se poursuivre à 19 € par mois,
           avec un préavis d'un mois, ou le client récupère ses fichiers selon l'article 11.
         </li>
       </ul>
@@ -160,8 +163,8 @@ export default function CgvPage() {
 
       <h2>15. Résiliation avant livraison</h2>
       <p>
-        Si le client met fin à la commande avant la livraison, l'acompte reste acquis en contrepartie du travail déjà
-        engagé ; le travail réalisé au-delà de l'acompte est facturé au prorata de son avancement.
+        Si le client met fin à la commande avant la livraison, le premier versement reste acquis en contrepartie du
+        travail déjà engagé ; le travail réalisé au-delà du premier versement est facturé au prorata de son avancement.
       </p>
 
       <h2>16. Données personnelles</h2>
