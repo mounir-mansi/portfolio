@@ -94,6 +94,8 @@ function ServiceDetailContent({ service, lang }) {
   // La maintenance et la refonte n'ont qu'une offre : même carte large que les pages de fonctions
   // Maintenance et refonte : le bouton du haut de page mène à la page contact (les autres pages ouvrent le formulaire de devis)
   const versContact = ["maintenance", "refonte"].includes(service.key);
+  // Page « fonctions sur mesure » : neuf fonctions en vignettes (nom, prix, accroche, lien vers leur page)
+  const hub = service.key === "fonctions";
   const uneCarteLarge = ["maintenance", "refonte"].includes(service.key) && Array.isArray(prices) && prices.length === 1;
   const blocPrix = Array.isArray(prices) ? (
     <section className={`block block--raised metier-offer${ordreSite ? " svc-prix" : ""}`} aria-labelledby="service-prices-title">
@@ -122,16 +124,22 @@ function ServiceDetailContent({ service, lang }) {
                   ))}
                 </div>
               ) : (
-              <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
+              <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}${hub ? " svc-plans--hub" : ""}`}>
                 {prices.map((row, i) => (
                   <article key={row.name} className={`svc-plan reveal${row.badge ? " svc-plan--featured" : ""}`} style={{ "--delay": `${i * 90}ms` }}>
                     {row.badge && <span className="svc-plan-badge">{row.badge}</span>}
                   <h3 className="svc-plan-name">{row.name}</h3>
                     <p className="svc-plan-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
                     <p className="svc-plan-tagline">{row.tagline}</p>
-                    <ul className="metier-checks svc-plan-items">
-                      {row.items.map((item) => <li key={item}>{item}</li>)}
-                    </ul>
+                    {hub ? (
+                      <Link to={`/${lang}/${row.page}`} className="svc-more svc-plan-demo">
+                        {p("hub_link")} <span aria-hidden="true">→</span>
+                      </Link>
+                    ) : (
+                      <ul className="metier-checks svc-plan-items">
+                        {row.items.map((item) => <li key={item}>{item}</li>)}
+                      </ul>
+                    )}
                     {row.note && <p className="svc-plan-note">{row.note}</p>}
                   {row.mode && (
                     <Link to={{ pathname: `/${lang}/${OFFRES_SLUG}`, search: `?mode=${row.mode}`, hash: "#simulateur" }} className={`svc-plan-cta ${row.badge ? "btn-primary" : "btn-outline"}`}>

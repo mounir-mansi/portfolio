@@ -3482,9 +3482,11 @@
       ],
       "prices_eyebrow": "Les fonctions",
       "prices_title": "Ce que je peux ajouter à votre site",
+      "hub_link": "Voir le détail",
       "prices": [
         {
           "name": "Commande à retirer",
+          "page": "commande-a-retirer",
           "price": "190 €",
           "unit": "",
           "tagline": "Vos clients commandent en ligne et paient au retrait, en boutique.",
@@ -3498,9 +3500,10 @@
         },
         {
           "name": "Commande à retirer avec paiement en ligne",
+          "page": "commande-avec-paiement-en-ligne",
           "price": "490 €",
           "unit": "",
-          "tagline": "Même fonction, avec le paiement par carte au moment de la commande.",
+          "tagline": "La commande à retirer, avec le paiement par carte (Stripe) au moment de la commande.",
           "items": [
             "Formulaire de commande sur votre site : carte ou catalogue avec les produits disponibles, choix du créneau de retrait",
             "Espace de gestion pour recevoir et suivre chaque commande",
@@ -3514,9 +3517,10 @@
         },
         {
           "name": "Réservation en ligne",
+          "page": "reservation-en-ligne",
           "price": "dès 290 €",
           "unit": "",
-          "tagline": "Vos clients réservent une table ou un créneau sans vous appeler.",
+          "tagline": "Pour restaurants et lieux d'accueil : vos clients réservent sans vous appeler.",
           "items": [
             "Formulaire de réservation sur votre site : choix de la date, de l'heure et du nombre de personnes",
             "Espace de gestion pour retrouver, suivre et gérer vos réservations",
@@ -3526,6 +3530,7 @@
         },
         {
           "name": "Affichage des avis",
+          "page": "avis-clients-site-internet",
           "price": "dès 290 €",
           "unit": "",
           "tagline": "Un nouveau visiteur hésite ? Les avis de vos clients le rassurent avant qu'il vous appelle.",
@@ -3538,6 +3543,7 @@
         },
         {
           "name": "Kit de collecte d'avis",
+          "page": "avis-clients-site-internet",
           "price": "119 €",
           "unit": "",
           "tagline": "Vos clients contents n'y pensent pas. Je leur donne l'occasion de laisser un avis.",
@@ -3549,6 +3555,7 @@
         },
         {
           "name": "Suivi mensuel des avis",
+          "page": "avis-clients-site-internet",
           "price": "29 €",
           "unit": "/ mois",
           "tagline": "Chaque avis reçoit une réponse, sans que vous ayez à y penser.",
@@ -3561,9 +3568,10 @@
         },
         {
           "name": "Prise de rendez-vous",
+          "page": "prise-de-rendez-vous-en-ligne",
           "price": "dès 290 €",
           "unit": "",
-          "tagline": "Vos clients ou vos patients prennent rendez-vous sans vous appeler.",
+          "tagline": "Pour artisans, garages, salons et santé : vos clients choisissent un créneau sans vous appeler.",
           "items": [
             "Formulaire de prise de rendez-vous sur votre site : vos disponibilités affichées en direct, le client choisit le créneau qui lui convient",
             "Espace de gestion pour régler vos jours, vos horaires, vos congés et la durée de chaque rendez-vous, et suivre votre agenda",
@@ -3573,6 +3581,7 @@
         },
         {
           "name": "Demande de devis",
+          "page": "demande-de-devis-en-ligne",
           "price": "dès 290 €",
           "unit": "",
           "tagline": "Le client décrit son besoin depuis le site, vous recevez tout par email.",
@@ -3585,6 +3594,7 @@
         },
         {
           "name": "Fidélité, base clients et offres",
+          "page": "fidelite-clients",
           "price": "dès 490 €",
           "unit": "",
           "tagline": "Faites revenir vos clients et gardez le contact avec eux.",
