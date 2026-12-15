@@ -3183,8 +3183,8 @@
       "title_a": "Votre site reste en ligne,",
       "title_em": "à jour et protégé",
       "title_b": "sans que vous y pensiez.",
-      "sub": "Hébergement sécurisé, sauvegardes, surveillance et mises à jour : je m'occupe de la partie technique, vous gardez votre métier. 29 € par mois, 1er mois offert, préavis d'un mois. Comprise dans la formule 24 mois.",
-      "hero_price": "29 € par mois · 1er mois offert · Comprise dans la formule 24 mois",
+      "sub": "Hébergement sécurisé, sauvegardes, surveillance et mises à jour : je m'occupe de la partie technique, vous gardez votre métier. 29 € par mois, 1er mois offert après un paiement comptant, préavis d'un mois. Comprise dans la formule 24 mois.",
+      "hero_price": "29 € par mois · 1er mois offert après un paiement comptant · Comprise dans la formule 24 mois",
       "prices_eyebrow": "Prix",
       "prices_title": "Une seule offre, claire",
       "prices": [
@@ -3222,7 +3222,7 @@
         },
         {
           "name": "Vos demandes",
-          "short": "Vous écrivez, c'est fait",
+          "short": "Vous écrivez, je modifie (en option)",
           "text": "Un changement d'horaires, de prix, de photo ou de texte : vous m'écrivez, et c'est mis en ligne. Une petite modification coûte 30 €, ou 40 € par mois pour 2 modifications."
         }
       ],
@@ -3231,7 +3231,7 @@
       "points": [
         {
           "name": "Hébergement sécurisé et certificat SSL",
-          "text": "Votre site est hébergé sur un serveur sécurisé, avec le certificat qui affiche le cadenas dans le navigateur."
+          "text": "Votre site est hébergé sur un serveur sécurisé, avec une connexion protégée (HTTPS) : c'est elle qui affiche le cadenas dans le navigateur."
         },
         {
           "name": "Nom de domaine offert",
