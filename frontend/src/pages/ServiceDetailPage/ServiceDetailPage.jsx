@@ -92,6 +92,8 @@ function ServiceDetailContent({ service, lang }) {
   const puces = i18n.exists(`service_pages.${service.key}.hero_chips`) ? p("hero_chips", { returnObjects: true }) : null;
   const demoHero = DEMOS_HERO[service.key];
   // La maintenance et la refonte n'ont qu'une offre : même carte large que les pages de fonctions
+  // Maintenance et refonte : le bouton du haut de page mène à la page contact (les autres pages ouvrent le formulaire de devis)
+  const versContact = ["maintenance", "refonte"].includes(service.key);
   const uneCarteLarge = ["maintenance", "refonte"].includes(service.key) && Array.isArray(prices) && prices.length === 1;
   const blocPrix = Array.isArray(prices) ? (
     <section className={`block block--raised metier-offer${ordreSite ? " svc-prix" : ""}`} aria-labelledby="service-prices-title">
@@ -186,7 +188,7 @@ function ServiceDetailContent({ service, lang }) {
             </h1>
             <p className="hero-sub reveal" style={{ "--delay": "160ms" }}>{p("sub")}</p>
             <div className="hero-ctas reveal" style={{ "--delay": "240ms" }}>
-              <Link to={{ pathname: `/${lang}`, hash: "#devis" }} className="btn-primary">
+              <Link to={versContact ? `/${lang}/contact` : { pathname: `/${lang}`, hash: "#devis" }} className="btn-primary">
                 {c("cta")} <span aria-hidden="true">↗</span>
               </Link>
               <Link to={`/${lang}/contact`} className="btn-outline">{c("cta_question")}</Link>
