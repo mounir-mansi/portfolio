@@ -1451,17 +1451,17 @@
           "Sauvegardes automatiques",
           "Surveillance du site : je suis prévenu s'il tombe",
           "Mises à jour de sécurité",
-          "Après un paiement comptant : préavis d'un mois"
+          "Préavis d'un mois"
         ]
       },
       {
         "name": "Refonte de site",
         "price": "dès 590 €",
-        "desc": "Votre site actuel est lent, daté ou illisible sur téléphone ? Je le reconstruis sans perdre ce que Google connaît déjà de lui.",
+        "desc": "Votre site actuel est lent, daté ou illisible sur téléphone ? Je le reconstruis en préservant ce que Google connaît déjà de lui.",
         "points": [
           "Audit de l'existant : ce qui marche est conservé",
           "Nouveau design, lisible sur mobile",
-          "Redirections des anciennes adresses, pour garder votre référencement",
+          "Redirections des anciennes adresses, pour préserver au mieux votre référencement",
           "Images allégées : un site plus rapide à charger",
           "Reprise de vos textes et de vos photos"
         ]
@@ -1480,11 +1480,10 @@
       {
         "name": "Emails professionnels",
         "price": "mise en place : 90 €",
-        "desc": "Une adresse du type contact@votre-commerce.fr plutôt qu'une boîte gratuite : plus de confiance, et vos messages arrivent dans la boîte de vos clients, pas dans leurs indésirables.",
+        "desc": "Une adresse du type contact@votre-commerce.fr plutôt qu'une boîte gratuite : plus de confiance, et des emails configurés pour limiter les risques qu'ils finissent dans les indésirables.",
         "points": [
           "Création des boîtes mail et configuration guidée sur votre téléphone et votre ordinateur",
-          "Réglages techniques (SPF, DKIM) pour que les emails que vous envoyez arrivent bien chez vos clients",
-          "Reprise de votre ancienne adresse si vous en aviez une",
+          "La signature de votre domaine (réglages SPF et DKIM), pour que Gmail, Outlook et les autres reconnaissent vos envois",
           "Les boîtes mail sont facturées au prix du fournisseur, sans marge"
         ]
       },
@@ -1494,7 +1493,7 @@
         "desc": "Apparaître quand on cherche votre activité près de chez vous. Je m'engage sur le travail réalisé et un rapport chiffré, pas sur une place dans les résultats : personne ne peut la garantir.",
         "points": [
           "Création et optimisation de la fiche Google Business",
-          "Réglages techniques du site et déclaration dans la Search Console",
+          "Réglages techniques du site et déclaration à Google (Search Console)",
           "Une page par service lorsque c'est utile, avec un vrai contenu",
           "Un kit avis : carte QR code et modèles de messages pour recueillir de vrais avis"
         ]
