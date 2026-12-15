@@ -430,7 +430,7 @@
     "opt_blog": "Pack blog",
     "opt_blog_text": "Page d'actualités, modèle d'article et espace de publication. Paiement unique.",
     "opt_emails": "Emails professionnels",
-    "opt_emails_text": "Boîtes mail du type contact@votre-commerce.fr, mise en place. Paiement unique.",
+    "opt_emails_text": "Jusqu'à 3 boîtes mail du type contact@votre-commerce.fr, mise en place. Paiement unique.",
     "mode_title": "Comment payer ?",
     "mode_cash": "Comptant",
     "mode_24": "24 mensualités",
@@ -1482,7 +1482,7 @@
         "price": "mise en place : 90 €",
         "desc": "Une adresse du type contact@votre-commerce.fr plutôt qu'une boîte gratuite : plus de confiance, et des emails configurés pour limiter les risques qu'ils finissent dans les indésirables.",
         "points": [
-          "Création des boîtes mail et configuration guidée sur votre téléphone et votre ordinateur",
+          "Création et configuration guidée de jusqu'à 3 boîtes mail, sur votre téléphone et votre ordinateur",
           "La signature de votre domaine (réglages SPF et DKIM), pour que Gmail, Outlook et les autres reconnaissent vos envois",
           "Les boîtes mail sont facturées au prix du fournisseur, sans marge"
         ]
@@ -3045,7 +3045,7 @@
           "unit": "mise en place",
           "tagline": "Les boîtes mail sont facturées au prix du fournisseur, sans marge.",
           "items": [
-            "Création des boîtes mail et configuration guidée sur votre téléphone et votre ordinateur",
+            "Création et configuration guidée de jusqu'à 3 boîtes mail, sur votre téléphone et votre ordinateur",
             "La signature de votre domaine (réglages SPF et DKIM), pour que Gmail, Outlook et les autres reconnaissent vos envois"
           ]
         }
@@ -3073,7 +3073,7 @@
       "faq": [
         {
           "q": "Combien coûtent les boîtes mail ?",
-          "a": "Le prix du fournisseur, sans marge de ma part. Je vous l'indique avant de commencer."
+          "a": "Le prix du fournisseur, sans marge de ma part. La mise en place à 90 € comprend jusqu'à 3 boîtes ; au-delà, je vous indique le prix avant de commencer."
         },
         {
           "q": "Faut-il un nom de domaine ?",
@@ -3419,6 +3419,10 @@
         {
           "q": "Dois-je déjà avoir un site ?",
           "a": "C'est préférable : la fiche renvoie vers le site. Si vous n'en avez pas, je peux d'abord vous en créer un."
+        },
+        {
+          "q": "Pourquoi les pages par service et par ville sont-elles sur devis ?",
+          "a": "Parce qu'il peut y en avoir beaucoup. Une page par service (chauffage, dépannage urgent, entretien…) et une page par ville ou village où vous intervenez, pour être trouvé jusque dans les petites communes autour de chez vous : dix services et vingt communes, cela peut représenter des centaines de pages si on croise les deux. Elles ne sont donc pas comprises dans les 290 € : je les chiffre selon le nombre de pages demandé. Mon propre site a démarré avec quelques pages de services et trois villes ; il a maintenant une page par prestation que je propose, et j'ajoute de nouvelles villes."
         },
         {
           "q": "Faut-il prendre le référencement mensuel ?",
