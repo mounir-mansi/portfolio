@@ -3116,6 +3116,24 @@
           "text": "L'ancien site reste en ligne jusqu'au basculement. Ensuite je contrôle les redirections et j'informe Google du changement (via la Search Console)."
         }
       ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient la refonte",
+      "prices": [
+        {
+          "name": "Refonte de site",
+          "price": "dès 590 €",
+          "unit": "une fois",
+          "tagline": "Prix exact donné avant de commencer, sans engagement.",
+          "items": [
+            "Audit de votre site actuel : ce que vous gardez, ce que vous changez",
+            "Maquette de la nouvelle page d'accueil, validée avant de reconstruire le reste",
+            "Design lisible sur téléphone, images allégées",
+            "Reprise de vos textes utiles et de vos photos",
+            "Redirection de vos anciennes adresses vers les nouvelles",
+            "Mise en ligne, puis contrôle des redirections"
+          ]
+        }
+      ],
       "points_eyebrow": "Ce que vous obtenez",
       "points_title": "Un site refait, pas seulement repeint",
       "points": [
