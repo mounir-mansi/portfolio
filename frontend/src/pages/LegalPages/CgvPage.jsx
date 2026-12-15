@@ -6,7 +6,7 @@ export default function CgvPage() {
   const { lang = "fr" } = useParams();
 
   return (
-    <LegalPage titleKey="legal.terms">
+    <LegalPage titleKey="legal.terms" updated="15 décembre 2026">
       <h2>1. Objet</h2>
       <p>
         Les présentes conditions générales de vente s'appliquent aux prestations de création, de refonte et de
@@ -40,7 +40,7 @@ export default function CgvPage() {
       <ul>
         <li>Paiement comptant en <strong>2 fois</strong> : <strong>50 %</strong> à la commande, c'est-à-dire après la maquette gratuite, une fois le devis accepté, et <strong>50 %</strong> 30 jours après. Le client peut aussi régler la totalité à la commande.</li>
         <li>Règlement par prélèvement, carte bancaire, virement bancaire ou tout autre moyen convenu par écrit.</li>
-        <li>Le site est mis en ligne à la livraison. Il reste la propriété de {LEGAL.brand} jusqu'au paiement du second versement ; les droits prévus à l'article 9 sont cédés au client à ce moment-là.</li>
+        <li>Le site est mis en ligne à la livraison. Jusqu'au paiement du second versement, le client utilise le site dans le cadre de la licence d'usage prévue à l'article 9 ; les droits sont cédés au client à ce moment-là.</li>
       </ul>
       <p>
         Tout retard de paiement entraîne de plein droit des pénalités égales à trois fois le taux d'intérêt légal, ainsi
@@ -69,10 +69,14 @@ export default function CgvPage() {
 
       <h2>9. Propriété intellectuelle</h2>
       <p>
-        À compter du paiement intégral, les droits d'exploitation des éléments créés spécialement pour le client
-        (maquette retenue, design, textes rédigés, code spécifique) lui sont cédés. Les composants tiers et logiciels
-        libres restent soumis à leurs licences. Sauf refus écrit du client, {LEGAL.brand} peut citer le projet comme
-        référence.
+        Jusqu'au paiement intégral, le client dispose d'une licence d'utilisation du site, personnelle, non exclusive et
+        non transmissible, pour la promotion de son activité professionnelle. À compter du paiement intégral (second
+        versement, 24ᵉ mensualité ou rachat), {LEGAL.brand} lui cède les droits d'exploitation des éléments créés
+        spécialement pour lui (maquette retenue, design, textes rédigés, code spécifique) : droit de reproduction, de
+        représentation et d'adaptation, pour le monde entier, pour la durée de protection légale de ces droits, et pour
+        les besoins de son activité. Les composants tiers et logiciels libres (thèmes, extensions, polices, banques
+        d'images) ne sont pas cédés : ils restent soumis à leurs licences. Le client garde ses droits sur les textes,
+        images et marques qu'il fournit. Sauf refus écrit du client, {LEGAL.brand} peut citer le projet comme référence.
       </p>
 
       <h2>10. Nom de domaine</h2>
@@ -87,17 +91,19 @@ export default function CgvPage() {
 
       <h2>11. Remise du site</h2>
       <p>
-        À la livraison ou à tout moment sur simple demande, je remets au client, sans frais, les fichiers de son site :
-        dépôt de code privé transféré dans son compte GitHub, ou archive, avec les instructions de mise en ligne et, le
-        cas échéant, un export de ses données. Les composants techniques réutilisables, non spécifiques au client,
-        restent ma propriété ; le client en conserve le droit d'usage pour son site.
+        Après le paiement intégral du site (second versement, 24ᵉ mensualité ou rachat), et à tout moment sur simple
+        demande, je remets au client, sans frais, les fichiers de son site : dépôt de code privé transféré dans son
+        compte GitHub, ou archive, avec les instructions de mise en ligne et, le cas échéant, un export de ses données.
+        Avant le paiement intégral, le site reste hébergé chez moi ; le client peut toutefois récupérer à tout moment
+        ses textes et ses photos. Les composants techniques réutilisables, non spécifiques au client, restent ma
+        propriété ; le client en conserve le droit d'usage pour son site.
       </p>
 
       <h2>12. Maintenance</h2>
       <p>
         La maintenance, à 19 € par mois (premier mois offert en cas de paiement comptant), comprend les sauvegardes et la
         surveillance, les mises à jour de sécurité, une petite modification de contenu par mois (environ 30 minutes),
-        non reportable d'un mois sur l'autre, et un support avec réponse sous 72 heures. L'hébergement sécurisé et
+        non reportable d'un mois sur l'autre, et un support avec réponse sous 48 heures. L'hébergement sécurisé et
         le nom de domaine (voir l'article 10) sont offerts avec tout contrat de maintenance. Hors formule en 24
         mensualités, le contrat est sans engagement de durée : il est facturé mensuellement et se renouvelle chaque
         mois, et chaque partie peut y mettre fin par email, sans frais, moyennant un{" "}
@@ -121,34 +127,48 @@ export default function CgvPage() {
       </p>
       <ul>
         <li>
-          <strong>Propriété du site.</strong> Le site reste la propriété de {LEGAL.brand} jusqu'au paiement de la 24ᵉ
-          mensualité (réserve de propriété) ; les droits prévus à l'article 9 sont cédés au client à ce moment-là. Le
-          nom de domaine est au nom du client dès le premier jour (article 10), ainsi que ses textes et ses photos.
+          <strong>Licence puis cession des droits.</strong> Pendant le contrat, le client utilise son site dans le cadre
+          de la licence d'usage prévue à l'article 9. Les droits d'exploitation lui sont cédés au paiement de la 24ᵉ
+          mensualité, ou au rachat. Le nom de domaine est au nom du client dès le premier jour (article 10), ainsi que
+          ses textes et ses photos.
         </li>
         <li>
-          <strong>Rachat.</strong> Le client peut devenir propriétaire avant la fin en réglant les mensualités restantes
-          multipliées par 60 %.
+          <strong>Engagement et arrêt avant la fin.</strong> Les 6 premières mensualités sont dues quoi qu'il arrive
+          (engagement ferme de 6 mois). Passé ces 6 mois, le client peut mettre fin à la formule par email, moyennant un
+          préavis de 30 jours ; les mensualités restent dues jusqu'à la fin du préavis. Le site est alors mis hors ligne
+          et les droits prévus à l'article 9 ne sont pas cédés.
+        </li>
+        <li>
+          <strong>Rachat.</strong> Tant qu'aucune mensualité n'est impayée, le client peut acquérir les droits avant la
+          fin en payant un prix de rachat fixé à l'avance : 60 % des mensualités restant à courir jusqu'à la 24ᵉ. Ce
+          prix tient compte de l'hébergement et de la maintenance que je n'ai plus à fournir après le rachat. Le
+          transfert intervient après l'encaissement intégral du prix. Il porte sur les éléments créés spécialement pour
+          le client (article 9). Après le rachat, le client prend ma maintenance (article 12) ou héberge lui-même son
+          site avec les fichiers remis selon l'article 11.
         </li>
         <li>
           <strong>Prélèvement refusé.</strong> En cas de prélèvement rejeté, le client est prévenu par email et une
           nouvelle tentative est faite quelques jours plus tard, suivie d'une relance. À partir du deuxième rejet, des
-          frais de 13 € sont dus. Si rien n'est réglé, une mise en demeure laisse au client 15 jours pour régler ; à
-          l'issue de ce délai, le site peut être suspendu.
+          frais de 13 € sont dus. Si rien n'est réglé, une mise en demeure par lettre recommandée laisse au client 15 jours pour régler ;
+          à l'issue de ce délai, le site peut être suspendu.
         </li>
         <li>
-          <strong>Suspension.</strong> Le site suspendu est mis hors ligne et affiche une page d'indisponibilité. Une
-          sauvegarde complète (données, images, configuration) est conservée 90 jours. Le client conserve son nom de
-          domaine, ses textes et ses photos.
+          <strong>Suspension.</strong> Le site suspendu est mis hors ligne et affiche une page d'indisponibilité. Je
+          préviens alors le client par une seconde notification (email et lettre recommandée) que la sauvegarde sera
+          détruite. Une sauvegarde complète (données, images, configuration) est conservée 30 jours à compter de cette
+          notification. Le client conserve son nom de domaine, ses textes et ses photos. Avant la destruction, il peut
+          demander la restitution de ses textes et de ses photos et un export standard des données collectées par son
+          site.
         </li>
         <li>
-          <strong>Reprise.</strong> Dans les 90 jours, le client peut remettre son site en ligne en réglant la mensualité
-          impayée, les frais de rejet éventuels et 40 € de remise en ligne. Les mois pendant lesquels le site était hors
-          ligne ne sont pas facturés, et les 24 mensualités se comptent en mensualités payées. Passé ce délai, la
-          sauvegarde est supprimée : le client peut racheter le site ou faire créer un nouveau site avec ses textes et
-          ses photos.
+          <strong>Reprise.</strong> Tant que la sauvegarde est conservée, le client peut remettre son site en ligne en
+          réglant la mensualité impayée, les frais de rejet éventuels et 40 € de remise en ligne. Les mois pendant
+          lesquels le site était hors ligne ne sont pas facturés, et les 24 mensualités se comptent en mensualités
+          payées. Passé ce délai, la sauvegarde est supprimée et le rachat n'est plus possible : le client peut faire
+          créer un nouveau site avec ses textes et ses photos.
         </li>
         <li>
-          <strong>Après la 24ᵉ mensualité.</strong> Le site est à lui. La maintenance peut se poursuivre à 19 € par mois,
+          <strong>Après la 24ᵉ mensualité.</strong> Les droits sont cédés au client (article 9). La maintenance peut se poursuivre à 19 € par mois,
           avec un préavis d'un mois, ou le client récupère ses fichiers selon l'article 11.
         </li>
       </ul>
@@ -158,7 +178,7 @@ export default function CgvPage() {
         {LEGAL.brand} est tenu à une obligation de moyens. Aucun résultat commercial ni positionnement dans les moteurs
         de recherche n'est garanti. La responsabilité est limitée au montant payé pour la prestation concernée et ne
         couvre pas les interruptions dues à un cas de force majeure ou à un tiers (hébergeur, fournisseur de noms de
-        domaine, etc.).
+        domaine, etc.). Cette limitation ne s'applique pas en cas de faute lourde ou dolosive.
       </p>
 
       <h2>15. Résiliation avant livraison</h2>
@@ -170,7 +190,10 @@ export default function CgvPage() {
       <h2>16. Données personnelles</h2>
       <p>
         Les données collectées sont traitées conformément à la{" "}
-        <Link to={`/${lang}/confidentialite`}>politique de confidentialité</Link>.
+        <Link to={`/${lang}/confidentialite`}>politique de confidentialité</Link>. Pour les données collectées par le
+        site du client auprès de ses propres clients (formulaires, réservations), le client est responsable de
+        traitement et {LEGAL.brand} agit comme sous-traitant : je les héberge pour son compte et je les lui remets en
+        export sur demande. À la fin du contrat, je les supprime après leur restitution.
       </p>
 
       <h2>17. Droit applicable et litiges</h2>

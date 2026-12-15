@@ -22,7 +22,21 @@
     "mockup": "Bozza gratuita",
     "aria_contact": "Contatto rapido",
     "offers": "Le mie proposte",
-    "custom": "Funzioni su misura"
+    "custom": "Funzioni su misura",
+    "menu_offers": "Offerte",
+    "menu_trades": "Il mio mestiere",
+    "work": "Lavori",
+    "blog": "Blog",
+    "col_create": "Crea il mio sito",
+    "col_custom": "Funzioni su misura",
+    "col_options": "Opzioni del sito",
+    "col_after": "Dopo la messa online",
+    "all_offers": "Vedi tutte le offerte e calcola il mio prezzo",
+    "all_functions": "Tutte le funzioni su misura",
+    "all_services": "Tutti i servizi",
+    "all_trades": "Siti per mestiere",
+    "custom_desc": "Prenotazione, ordine da ritirare, pagamento con carta, email automatiche, recensioni dei clienti.",
+    "aria_submenu": "Apri il sottomenu"
   },
   "home": {
     "eyebrow": "Studio web · Tolosa e in tutta la Francia",
@@ -102,8 +116,9 @@
           "Hosting sicuro e nome di dominio inclusi",
           "Backup e monitoraggio",
           "Aggiornamenti di sicurezza",
-          "Risposta entro 72 ore",
-          "Primo mese gratuito, compresa nella formula a 24 mesi"
+          "Risposta entro 48 ore",
+          "Primo mese gratuito, compresa nella formula a 24 mesi",
+          "1º mese gratis, compresa nella formula a 24 mesi"
         ]
       }
     ],
@@ -167,7 +182,9 @@
     "final_eyebrow": "Prossimo passo",
     "final_title": "Il tuo sito, fatto bene.",
     "hero_quote_continue": "Descrivi il tuo progetto",
-    "hero_quote_activity_ph": "Idraulico, fornaio…"
+    "hero_quote_activity_ph": "Idraulico, fornaio…",
+    "services_more": "Manutenzione, rifacimento, aggiornamenti, email professionali, SEO locale: vedi tutti i servizi",
+    "services_calc": "Scegli le mie pagine e calcola il mio prezzo"
   },
   "about": {
     "title1": "Appassionato del web,",
@@ -419,10 +436,78 @@
     "big": "Parliamone",
     "zone": "Tolosa · in tutta la Francia, a distanza",
     "col_services": "Servizi",
-    "col_contact": "Contatto"
+    "col_contact": "Contatto",
+    "all_offers": "Offerte e prezzi",
+    "col_functions": "Funzioni su misura",
+    "all_services": "Tutti i servizi",
+    "col_metiers": "Siti per mestiere",
+    "col_zones": "Intorno a Tolosa",
+    "short": {
+      "pizzeria": "Pizzeria",
+      "barbier": "Parrucchiere / barbiere",
+      "restaurant": "Ristorante",
+      "boulangerie": "Panetteria / pasticceria",
+      "artisan": "Artigiano edile",
+      "garage": "Officina auto",
+      "toulouse": "Tolosa",
+      "muret": "Muret",
+      "colomiers": "Colomiers",
+      "blagnac": "Blagnac",
+      "reservation": "Prenotazione online",
+      "rendezvous": "Prenotazione di appuntamenti",
+      "commande": "Ordine da ritirare",
+      "paiement": "Pagamento con carta",
+      "avis": "Recensioni dei clienti",
+      "devis": "Richiesta di preventivo",
+      "fidelite": "Fedeltà e offerte",
+      "paneladmin": "Pannello admin",
+      "packblog": "Pacchetto blog",
+      "modifications": "Modifiche",
+      "emailspro": "Email professionali",
+      "site1": "Sito da 1 pagina + Contatti",
+      "site3": "Sito da 3 pagine",
+      "site5": "Sito da 5 pagine e più",
+      "formule24": "Paga in 24 mesi",
+      "domaine": "Dominio a tuo nome",
+      "maintenance": "Manutenzione",
+      "refonte": "Rifacimento del sito",
+      "referencement": "SEO locale",
+      "fonctions": "Funzioni su misura"
+    }
   },
   "seo": {
-    "fonctions-sur-mesure": "Aggiungi al tuo sito le funzioni di cui la tua attività ha bisogno: prenotazione online, ordine da ritirare, pagamento online, appuntamenti, preventivi, recensioni e fidelizzazione. Prezzi indicati, senza impegno."
+    "fonctions-sur-mesure": "Aggiungi al tuo sito le funzioni di cui la tua attività ha bisogno: prenotazione online, ordine da ritirare, pagamento online, appuntamenti, preventivi, recensioni e fidelizzazione. Prezzi indicati, senza impegno.",
+    "reservation-en-ligne": "Prenotazione online per il tuo sito: i tuoi clienti prenotano un tavolo o un orario senza chiamarti, conferma per email. Da 290 €.",
+    "prise-de-rendez-vous-en-ligne": "Prenotazione online degli appuntamenti per il tuo sito: disponibilità in diretta, nessuna doppia prenotazione, conferma per email. Da 290 €.",
+    "commande-a-retirer": "Ordine da ritirare per il tuo sito: i tuoi clienti ordinano online, scelgono l'orario e pagano al ritiro. 190 €.",
+    "commande-avec-paiement-en-ligne": "Ordine da ritirare con pagamento con carta protetto da Stripe: i tuoi clienti pagano fin dall'ordine. 490 €, costi di Stripe a parte.",
+    "avis-clients-site-internet": "Recensioni dei clienti sul tuo sito: visualizzazione da 290 €, kit di raccolta 119 €, monitoraggio mensile 29 € al mese. Solo recensioni vere.",
+    "demande-de-devis-en-ligne": "Richiesta di preventivo online per il tuo sito: modulo adatto al tuo mestiere, foto allegate, richiesta ricevuta per email. Da 290 €.",
+    "fidelite-clients": "Fedeltà, base clienti e offerte: carta fedeltà digitale, monitoraggio delle visite, campagne per email o WhatsApp. Da 490 €.",
+    "panel-admin": "Pannello admin per modificare tu stesso testi e foto: incluso da 5 pagine, 190 € o 10 € al mese su 3 o 4 pagine.",
+    "pack-blog": "Pacchetto blog a 190 €: pagina di novità, modello di articolo, spazio di pubblicazione e basi tecniche della SEO. Nessun posto su Google è promesso.",
+    "modifications-de-site": "Modifiche del tuo sito internet: 30 € la piccola modifica, 40 € al mese per 2 modifiche, su preventivo per quelle più grandi.",
+    "emails-professionnels": "Email professionali sul tuo nome di dominio: configurazione 90 €, impostazioni SPF e DKIM, caselle email al prezzo del fornitore senza margine.",
+    "offres": "Offerte e prezzi: scegli le tue pagine e calcola il prezzo del tuo sito internet, in un'unica soluzione o in 24 rate mensili. Sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, da 5 pagine e più da 990 €.",
+    "site-1-page": "Sito internet da 1 pagina + Contatti da 390 €: una home completa e una pagina Contatti con modulo. Bozza gratuita entro 48 ore, in un'unica soluzione o in 24 rate mensili da 39 €.",
+    "site-3-pages": "Sito internet da 3 pagine da 490 €: Home, Contatti e una pagina a tua scelta. Bozza gratuita entro 48 ore, in un'unica soluzione o in 24 rate mensili da 49 €.",
+    "site-5-pages": "Sito internet da 5 pagine e più da 990 €, pannello admin incluso per modificare testi e foto. In un'unica soluzione o in 24 rate mensili da 69 €.",
+    "formule-24-mois": "Paga il tuo sito internet in 24 rate mensili: prezzo totale indicato, sito tuo dopo l'ultima rata, riscatto possibile, nome di dominio a tuo nome fin dal primo giorno.",
+    "domaine-a-votre-nom": "Nome di dominio a tuo nome: acquisto, pago e rinnovo il tuo indirizzo, resti proprietario e ne conservi l'accesso a semplice richiesta.",
+    "refonte-site-internet": "Rifacimento del sito internet da 590 €: audit, nuovo design leggibile da mobile, reindirizzamenti per mantenere il tuo posizionamento su Google. Il tuo vecchio sito resta online durante i lavori.",
+    "maintenance-site-internet": "Manutenzione del sito internet a 19 € al mese: hosting sicuro, backup, monitoraggio, aggiornamenti di sicurezza e una piccola modifica al mese. 1º mese gratis, compresa nella formula a 24 mesi.",
+    "referencement-local": "SEO locale: scheda Google Business, impostazioni del sito, recensioni dei clienti e rapporto con i numeri. Configurazione 290 €. Nessun posto su Google è promesso.",
+    "services": "Servizi intorno al tuo sito: manutenzione e hosting a 19 € al mese, rifacimento da 590 €, aggiornamenti, email professionali, SEO locale. Prezzi indicati.",
+    "site-pizzeria": "Sito internet per pizzeria: il tuo menu online, un pulsante per chiamare e ordinare, i tuoi orari e il tuo indirizzo. Bozza gratuita entro 48 ore, da 390 €.",
+    "site-coiffeur-barbier": "Sito internet per parrucchiere e barbiere: servizi, prezzi, galleria e prenotazione online degli appuntamenti. Bozza gratuita entro 48 ore, da 390 €.",
+    "site-restaurant": "Sito internet per ristorante: menu e piatto del giorno, foto, prenotazione del tavolo e orari. Bozza gratuita entro 48 ore, da 390 €.",
+    "site-boulangerie-patisserie": "Sito internet per panetteria e pasticceria: vetrina in foto, torte su ordinazione, preordine e orari. Bozza gratuita entro 48 ore, da 390 €.",
+    "site-artisan-batiment": "Sito internet per artigiano edile: galleria dei cantieri, zona di intervento e richiesta di preventivo online. Bozza gratuita entro 48 ore, da 390 €.",
+    "site-garage": "Sito internet per officina: servizi, prenotazione online degli appuntamenti, richiesta di preventivo e orari. Bozza gratuita entro 48 ore, da 390 €.",
+    "creation-site-internet-toulouse": "Creazione di siti internet a Tolosa e nell'hinterland: bozza gratuita entro 48 ore, da 390 €. Mi sposto per incontrarti.",
+    "creation-site-internet-muret": "Creazione di siti internet a Muret e nel Muretain: bozza gratuita entro 48 ore, da 390 €. Confronti a distanza, spostamento su richiesta.",
+    "creation-site-internet-colomiers": "Creazione di siti internet a Colomiers per commercianti e artigiani: bozza gratuita entro 48 ore, da 390 €. A distanza, spostamento su richiesta.",
+    "creation-site-internet-blagnac": "Creazione di siti internet a Blagnac per ristoranti, negozi e artigiani: bozza gratuita entro 48 ore, da 390 €. A distanza, spostamento su richiesta."
   },
   "service_pages": {
     "common": {
@@ -430,7 +515,22 @@
       "cta_question": "Fai una domanda",
       "steps_eyebrow": "Passaggi",
       "steps_title": "Come funziona",
-      "all_services": "Altre proposte"
+      "all_services": "Altre proposte",
+      "fn_caption": "Provala: è una demo, non viene inviato nulla",
+      "fn_see_price": "Vedi il prezzo",
+      "plan_cta": "Calcola il mio prezzo",
+      "hero_demo_caption": "Sito dimostrativo: {{name}}",
+      "hero_demo_alt": "Anteprima del sito dimostrativo {{name}}",
+      "fn_prev": "Schede precedenti",
+      "fn_next": "Schede successive",
+      "fn_offer_cta": "Richiedi questo preventivo",
+      "fn_demo_eyebrow": "Dimostrazione",
+      "fn_demo_title": "Guardala su un sito vero",
+      "fn_demo_text": "{{name}} è un sito dimostrativo che ho costruito con questa funzione. Aprilo e provalo tu stesso, come farebbe il tuo cliente.",
+      "fn_demo_cta": "Apri la demo di {{name}}",
+      "fn_demo_alt": "Anteprima del sito dimostrativo {{name}}",
+      "fn_demo_hint": "Passa il mouse per avviare l'anteprima",
+      "fn_steps_title": "Dalla tua richiesta alla messa online"
     },
     "fonctions": {
       "meta_title": "Funzioni su misura per il tuo sito",
@@ -493,7 +593,8 @@
             "Notifica di ogni ordine",
             "Email automatiche al cliente e a te",
             "Nessun pagamento online"
-          ]
+          ],
+          "page": "commande-a-retirer"
         },
         {
           "name": "Ordine da ritirare con pagamento online",
@@ -504,8 +605,13 @@
             "Tutto ciò che contiene l'ordine da ritirare",
             "Pagamento sicuro con Stripe",
             "Conferma inviata al cliente",
-            "Le commissioni di Stripe sono addebitate da Stripe"
-          ]
+            "Le commissioni di Stripe sono addebitate da Stripe",
+            "Accesso e creazione dell'account rapidi con Google",
+            "Pagamento con carta protetto da Stripe",
+            "Conferma inviata al cliente",
+            "I costi di Stripe sono fatturati da Stripe"
+          ],
+          "page": "commande-avec-paiement-en-ligne"
         },
         {
           "name": "Prenotazione online",
@@ -517,7 +623,8 @@
             "Conferma via email",
             "Elenco delle prenotazioni per te",
             "Email automatiche al cliente e a te"
-          ]
+          ],
+          "page": "reservation-en-ligne"
         },
         {
           "name": "Visualizzazione delle recensioni",
@@ -527,8 +634,10 @@
           "items": [
             "Le tue recensioni già nella home page, senza che il visitatore debba cercarle su Google",
             "Area di gestione: aggiungi, modifichi o togli tu stesso le tue recensioni",
+            "Solo recensioni vere, mai inventate",
             "Solo recensioni vere, mai inventate"
-          ]
+          ],
+          "page": "avis-clients-site-internet"
         },
         {
           "name": "Prenotazione di appuntamenti",
@@ -540,7 +649,8 @@
             "Imposti tu giorni, orari, ferie e durata di ogni appuntamento",
             "Una fascia prenotata è bloccata: nessuna doppia prenotazione",
             "Conferma via email al cliente e a te, elenco degli appuntamenti sempre aggiornato"
-          ]
+          ],
+          "page": "avis-clients-site-internet"
         },
         {
           "name": "Richiesta di preventivo",
@@ -550,8 +660,10 @@
           "items": [
             "Modulo adattato al tuo mestiere",
             "Foto allegate alla richiesta",
-            "Richiesta ricevuta via email"
-          ]
+            "Richiesta ricevuta via email",
+            "Senza impegno, preavviso di un mese"
+          ],
+          "page": "avis-clients-site-internet"
         },
         {
           "name": "Fidelizzazione, database clienti e offerte",
@@ -564,6 +676,35 @@
             "Database dei tuoi clienti e monitoraggio delle loro visite",
             "Statistiche su frequentazione, fedeltà e premi distribuiti",
             "Crea e gestisci le tue campagne di offerte e promozioni dalla tua area, via email o WhatsApp"
+          ],
+          "page": "prise-de-rendez-vous-en-ligne"
+        },
+        {
+          "page": "demande-de-devis-en-ligne",
+          "unit": "",
+          "name": "Richiesta di preventivo",
+          "price": "da 290 €",
+          "tagline": "Il cliente descrive la sua esigenza dal sito, tu ricevi tutto per email.",
+          "items": [
+            "Modulo di richiesta di preventivo sul tuo sito, adatto al tuo mestiere",
+            "Foto allegate alla richiesta",
+            "Spazio di gestione per ritrovare e seguire tutte le tue richieste",
+            "Richiesta ricevuta per email"
+          ]
+        },
+        {
+          "page": "fidelite-clients",
+          "unit": "",
+          "name": "Fedeltà, base clienti e offerte",
+          "price": "da 490 €",
+          "tagline": "Fai tornare i tuoi clienti e mantieni il contatto con loro.",
+          "items": [
+            "Spazio di gestione per guidare il tuo programma fedeltà e le tue campagne di offerte e promozioni",
+            "Carta fedeltà digitale a timbri o a punti, con i colori e il logo del tuo negozio",
+            "Configuri tu stesso il programma e i premi",
+            "Database dei tuoi clienti e monitoraggio delle loro visite",
+            "Statistiche di frequentazione, di fedeltà e di premi distribuiti",
+            "Campagne di offerte e promozioni inviate ai tuoi clienti per email o WhatsApp"
           ]
         }
       ],
@@ -586,7 +727,3145 @@
         }
       ],
       "final_title": "Dimmi cosa vorresti automatizzare",
-      "final_text": "Descrivimi la tua attività e ciò che fai a mano oggi. Ti dico cosa è possibile e a quale prezzo, senza impegno."
+      "final_text": "Descrivimi la tua attività e ciò che fai a mano oggi. Ti dico cosa è possibile e a quale prezzo, senza impegno.",
+      "hub_link": "Vedi il dettaglio"
+    },
+    "site1": {
+      "prices": [
+        {
+          "mode": "comptant",
+          "price": "390 €",
+          "name": "Pagamento in un'unica soluzione",
+          "unit": "una tantum",
+          "tagline": "Il sito è tuo non appena è pagato per intero. Pagamento in 2 volte possibile.",
+          "items": [
+            "Una home su una pagina, fino a 6 sezioni",
+            "Una pagina Contatti con modulo e mappa Google Maps",
+            "Design su misura, leggibile da telefono, tablet e computer",
+            "Pulsante per chiamare",
+            "Pagamento in 2 volte: metà all'ordine, metà 30 giorni dopo",
+            "Note legali, privacy e condizioni di vendita in più, non contate nelle due pagine",
+            "Manutenzione facoltativa: 19 € al mese, 1º mese gratis, con una piccola modifica al mese"
+          ],
+          "note": "Per confrontare: il solo sito costa 390 €. Con la manutenzione per 24 mesi (19 € al mese, 1º mese gratis: 23 mesi fatturati su 24), il totale è 827 €."
+        },
+        {
+          "mode": "mensuel",
+          "price": "39 €",
+          "name": "24 rate mensili",
+          "badge": "Zero gestione tecnica",
+          "unit": "/ mese per 24 mesi",
+          "tagline": "Hosting e manutenzione inclusi: niente da gestire dal lato tecnico. Il sito è tuo dopo la 24ª rata.",
+          "items": [
+            "Tutto ciò che è compreso nel pagamento in un'unica soluzione",
+            "Hosting, backup, monitoraggio e aggiornamenti di sicurezza inclusi",
+            "Una piccola modifica al mese inclusa",
+            "Nome di dominio a tuo nome fin dal primo giorno",
+            "Riscatto possibile in qualsiasi momento",
+            "Addebito automatico ogni mese"
+          ],
+          "note": "Per confrontare: 39 € al mese per 24 mesi fanno 936 € in totale, manutenzione e hosting inclusi, senza tirare fuori 390 € in un colpo solo."
+        }
+      ],
+      "meta_title": "Sito internet da 1 pagina + Contatti da 390 €",
+      "eyebrow": "Sito da 1 pagina + Contatti",
+      "title_a": "Una pagina chiara per essere trovato,",
+      "title_em": "capito",
+      "title_b": "e chiamato subito.",
+      "sub": "Una home completa in più sezioni e una pagina Contatti con modulo: l'essenziale per rassicurare i visitatori e far partire le chiamate fin dai primi secondi. Bozza gratuita della tua home entro 48 ore, senza impegno.",
+      "hero_price": "Da 390 € (o 39 € al mese) · Consegnato chiavi in mano",
+      "hero_chips": [
+        "Bozza gratuita entro 48 ore",
+        "Senza impegno",
+        "Nome di dominio a tuo nome",
+        "Consegnato in 7 giorni"
+      ],
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Confronto",
+          "short": "Definiamo la tua esigenza",
+          "text": "Una telefonata per capire la tua attività, i tuoi clienti e cosa vuoi mostrare per primo nella tua home: i tuoi servizi, i tuoi orari, i tuoi lavori…"
+        },
+        {
+          "name": "Bozza",
+          "short": "La tua home, gratis",
+          "text": "Ti mando una bozza della tua home entro 48 ore dal confronto. La guardi con calma e decidi, senza impegno."
+        },
+        {
+          "name": "Realizzazione",
+          "short": "Home e Contatti",
+          "text": "Creo la tua home e la tua pagina Contatti a partire dai tuoi testi e dalle tue foto. Non hai ancora i testi? Scrivo una prima versione a partire dalle tue risposte, tu la rileggi. Sono incluse due serie di modifiche perché tutto sia perfetto."
+        },
+        {
+          "name": "Messa online",
+          "short": "Il tuo indirizzo, a tuo nome",
+          "text": "Metto il sito online sul tuo nome di dominio, registrato a tuo nome, e lo dichiaro in Search Console perché venga individuato da Google."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Pagamento unico o in 24 rate mensili",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un piccolo sito, ma completo",
+      "points": [
+        {
+          "name": "Una home a tua immagine",
+          "text": "La tua home può avere fino a 6 sezioni: presentazione, servizi, orari, recensioni… È disegnata con i tuoi colori e le tue foto, non copiata da un modello generico."
+        },
+        {
+          "name": "Una pagina Contatti con modulo",
+          "text": "Il tuo numero, il tuo indirizzo, un modulo e una mappa Google Maps sono a un clic: i tuoi visitatori non devono scorrere per trovarti."
+        },
+        {
+          "name": "Un sito che può crescere",
+          "text": "Una pagina a tua scelta in più (servizi, menu, galleria, chi sono, prezzi) e passi al sito da 3 pagine. Non devi rifare nulla."
+        },
+        {
+          "name": "Pensato per le ricerche locali",
+          "text": "Il tuo sito è strutturato per emergere sulla tua città e sul tuo mestiere: titoli, descrizioni, velocità, dichiarazione in Search Console. Nessun primo posto è promesso: nessuno può garantirlo."
+        },
+        {
+          "name": "Leggibile da mobile",
+          "text": "La maggior parte dei tuoi visitatori arriva da un telefono: il sito è pensato prima di tutto per loro."
+        },
+        {
+          "name": "Il tuo dominio, a tuo nome",
+          "text": "L'indirizzo del tuo sito è registrato a tuo nome. Lo conservi sempre, anche se smetti."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cosa comprende esattamente questa formula?",
+          "a": "Due pagine: una home divisa in sezioni che si leggono scorrendo (6 al massimo) e una pagina Contatti con un modulo e una mappa. Non comprende funzioni particolari (prenotazione, negozio…): quelle sono funzioni su misura. Le note legali, la privacy e le condizioni di vendita sono obbligatorie e si aggiungono alle due pagine."
+        },
+        {
+          "q": "Che differenza c'è con il sito da 3 pagine?",
+          "a": "Una pagina a tua scelta in più: servizi, menu, galleria, chi sono o prezzi. Il sito da 3 pagine costa 100 € in più in un'unica soluzione (490 € invece di 390 €) e 10 € in più al mese in 24 rate (49 € invece di 39 €)."
+        },
+        {
+          "q": "Posso aggiungere una pagina più tardi?",
+          "a": "Sì. Dopo la consegna, una pagina in più costa 150 €. Prima dell'ordine, passare al sito da 3 pagine costa solo 100 € in più."
+        },
+        {
+          "q": "Posso modificare io stesso il mio sito?",
+          "a": "Con il pannello admin, facoltativo: 190 € in un'unica soluzione, o 10 € al mese in 24 rate. Senza pannello, mi scrivi: una piccola modifica al mese è compresa nella manutenzione, le successive costano 30 €, o 40 € al mese per 2 modifiche."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti (testi, foto, logo), il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Che differenza c'è tra pagare in un'unica soluzione e in 24 mesi?",
+          "a": "In un'unica soluzione, paghi il sito una volta (in 2 volte se vuoi: metà all'ordine, metà 30 giorni dopo), poi la manutenzione a 19 € al mese se la desideri (1º mese gratis). In 24 mesi, tutto è nella rata, manutenzione inclusa, e il sito è tuo dopo l'ultima. Su 24 mesi, il pagamento unico con manutenzione costa 827 €, contro 936 € in rate: la rata ti evita di tirare fuori 390 € in un colpo solo."
+        },
+        {
+          "q": "Cosa succede se non ho ancora i testi o le foto?",
+          "a": "Non è un problema. Mi descrivi la tua attività, i tuoi servizi, la tua città e ciò che ti distingue, e scrivo una prima versione dei tuoi testi a partire dalle tue risposte, usando le parole che i tuoi clienti scrivono su Google (il tuo mestiere, la tua città). La rileggi e la correggi: le correzioni fanno parte delle due serie di modifiche incluse. Per le foto, le tue sono le migliori: basta un telefono, e ti dico cosa fotografare."
+        }
+      ],
+      "final_title": "Parliamo del tuo sito",
+      "final_text": "Dimmi la tua attività e cosa vuoi mostrare nella tua home. Ti rispondo con un prezzo preciso, senza impegno."
+    },
+    "site3": {
+      "prices": [
+        {
+          "mode": "comptant",
+          "price": "490 €",
+          "name": "Pagamento in un'unica soluzione",
+          "unit": "una tantum",
+          "tagline": "Il sito è tuo non appena è pagato per intero. Pagamento in 2 volte possibile.",
+          "items": [
+            "Home in più sezioni, Contatti con mappa Google Maps e una pagina a tua scelta",
+            "Design su misura, leggibile da telefono, tablet e computer",
+            "Pulsante per chiamare e modulo di contatto",
+            "Pagamento in 2 volte: metà all'ordine, metà 30 giorni dopo",
+            "Note legali, privacy e condizioni di vendita in più, non contate nelle tre pagine",
+            "Manutenzione facoltativa: 19 € al mese, 1º mese gratis, con una piccola modifica al mese"
+          ],
+          "note": "Per confrontare: il solo sito costa 490 €. Con la manutenzione per 24 mesi (19 € al mese, 1º mese gratis: 23 mesi fatturati su 24), il totale è 927 €."
+        },
+        {
+          "mode": "mensuel",
+          "price": "49 €",
+          "name": "24 rate mensili",
+          "badge": "Zero gestione tecnica",
+          "unit": "/ mese per 24 mesi",
+          "tagline": "Hosting e manutenzione inclusi: niente da gestire dal lato tecnico. Il sito è tuo dopo la 24ª rata.",
+          "items": [
+            "Tutto ciò che è compreso nel pagamento in un'unica soluzione",
+            "Hosting, backup, monitoraggio e aggiornamenti di sicurezza inclusi",
+            "Nome di dominio a tuo nome fin dal primo giorno",
+            "Riscatto possibile in qualsiasi momento",
+            "Addebito automatico ogni mese"
+          ],
+          "note": "Per confrontare: 49 € al mese per 24 mesi fanno 1.176 € in totale, manutenzione e hosting inclusi, senza tirare fuori 490 € in un colpo solo."
+        }
+      ],
+      "meta_title": "Sito internet da 3 pagine da 490 €",
+      "eyebrow": "Sito da 3 pagine",
+      "title_a": "Tre pagine per essere trovato,",
+      "title_em": "capito",
+      "title_b": "e chiamato subito.",
+      "sub": "Home, Contatti e una pagina a scelta: tutto ciò che serve per rassicurare i visitatori e far partire le chiamate fin dai primi secondi. Bozza gratuita della tua home entro 48 ore, senza impegno.",
+      "hero_price": "Da 490 € (o 49 € al mese) · Consegnato chiavi in mano",
+      "hero_chips": [
+        "Bozza gratuita entro 48 ore",
+        "Senza impegno",
+        "Nome di dominio a tuo nome",
+        "Consegnato in 7 giorni"
+      ],
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Confronto",
+          "short": "Definiamo la tua esigenza",
+          "text": "Una telefonata per capire la tua attività, i tuoi clienti e la terza pagina che vuoi: servizi, menu, galleria, chi sono, prezzi… Scegli liberamente."
+        },
+        {
+          "name": "Bozza",
+          "short": "La tua home, gratis",
+          "text": "Ti mando una bozza della tua home entro 48 ore dal confronto. La guardi con calma e decidi, senza impegno."
+        },
+        {
+          "name": "Realizzazione",
+          "short": "Home, Contatti, una pagina",
+          "text": "Creo le tue tre pagine a partire dai tuoi testi e dalle tue foto. Non hai ancora i testi? Scrivo una prima versione a partire dalle tue risposte, tu la rileggi. Sono incluse due serie di modifiche perché tutto sia perfetto."
+        },
+        {
+          "name": "Messa online",
+          "short": "Il tuo indirizzo, a tuo nome",
+          "text": "Metto il sito online sul tuo nome di dominio, registrato a tuo nome, e lo dichiaro in Search Console perché venga individuato da Google."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Pagamento unico o in 24 rate mensili",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un piccolo sito, ma completo",
+      "points": [
+        {
+          "name": "Una home a tua immagine",
+          "text": "La tua home può avere più sezioni: presentazione, servizi, orari, recensioni… È disegnata con i tuoi colori e le tue foto, non copiata da un modello generico."
+        },
+        {
+          "name": "Una pagina Contatti",
+          "text": "Il tuo numero, il tuo indirizzo, un modulo e una mappa Google Maps sono a un clic: i tuoi visitatori non devono scorrere per trovarti."
+        },
+        {
+          "name": "Una pagina a tua scelta",
+          "text": "Servizi, menu, galleria, chi sono, prezzi: scegli tu, senza un elenco imposto."
+        },
+        {
+          "name": "Pensato per le ricerche locali",
+          "text": "Il tuo sito è strutturato per emergere sulla tua città e sul tuo mestiere: titoli, descrizioni, velocità, dichiarazione in Search Console. Nessun primo posto è promesso: nessuno può garantirlo."
+        },
+        {
+          "name": "Leggibile da mobile",
+          "text": "La maggior parte dei tuoi visitatori arriva da un telefono: il sito è pensato prima di tutto per loro."
+        },
+        {
+          "name": "Il tuo dominio, a tuo nome",
+          "text": "L'indirizzo del tuo sito è registrato a tuo nome. Lo conservi sempre, anche se smetti."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cosa comprende esattamente una pagina?",
+          "a": "Una pagina è una pagina del sito, divisa in sezioni che si leggono scorrendo. Non comprende funzioni particolari (prenotazione, negozio…): quelle sono funzioni su misura. Le note legali, la privacy e le condizioni di vendita sono obbligatorie e si aggiungono alle tre pagine."
+        },
+        {
+          "q": "Posso aggiungere una pagina più tardi?",
+          "a": "Sì. Una pagina in più costa 150 €, o 6 € al mese nella formula a 24 mesi. Da 5 pagine, il pannello admin è incluso: vedi il sito da 5 pagine e più."
+        },
+        {
+          "q": "Posso modificare io stesso il mio sito?",
+          "a": "Con il pannello admin, facoltativo su un sito da 3 o 4 pagine: 190 € in un'unica soluzione, o 10 € al mese in 24 rate. Senza pannello, mi scrivi: una piccola modifica al mese è compresa nella manutenzione, le successive costano 30 €, o 40 € al mese per 2 modifiche."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti (testi, foto, logo), il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Che differenza c'è tra pagare in un'unica soluzione e in 24 mesi?",
+          "a": "In un'unica soluzione, paghi il sito una volta (in 2 volte se vuoi: metà all'ordine, metà 30 giorni dopo), poi la manutenzione a 19 € al mese se la desideri (1º mese gratis). In 24 mesi, tutto è nella rata, manutenzione inclusa, e il sito è tuo dopo l'ultima. Su 24 mesi, il pagamento unico con manutenzione costa 927 €, contro 1.176 € in rate: la rata ti evita di tirare fuori 490 € in un colpo solo."
+        },
+        {
+          "q": "Cosa succede se non ho ancora i testi o le foto?",
+          "a": "Non è un problema. Mi descrivi la tua attività, i tuoi servizi, la tua città e ciò che ti distingue, e scrivo una prima versione dei tuoi testi a partire dalle tue risposte, usando le parole che i tuoi clienti scrivono su Google (il tuo mestiere, la tua città). La rileggi e la correggi: le correzioni fanno parte delle due serie di modifiche incluse. Per le foto, le tue sono le migliori: basta un telefono, e ti dico cosa fotografare."
+        }
+      ],
+      "final_title": "Parliamo del tuo sito",
+      "final_text": "Dimmi la tua attività e la pagina che vuoi in più rispetto a Home e Contatti. Ti rispondo con un prezzo preciso, senza impegno."
+    },
+    "site5": {
+      "prices": [
+        {
+          "mode": "comptant",
+          "price": "990 €",
+          "name": "Pagamento in un'unica soluzione",
+          "unit": "una volta, per 5 pagine",
+          "tagline": "Il sito è tuo non appena è pagato per intero. Pagamento in 2 volte possibile.",
+          "items": [
+            "Cinque pagine a scelta, tra cui Home e Contatti",
+            "Pannello admin incluso: modifichi tu stesso testi e foto",
+            "Pagina in più: 150 €",
+            "Pagamento in 2 volte: metà all'ordine, metà 30 giorni dopo",
+            "Note legali, privacy e condizioni di vendita in più, non contate nelle pagine",
+            "Manutenzione facoltativa: 19 € al mese, 1º mese gratis, con una piccola modifica al mese"
+          ],
+          "note": "Per confrontare: il solo sito costa 990 €. Con la manutenzione per 24 mesi (19 € al mese, 1º mese gratis: 23 mesi fatturati su 24), il totale è 1.427 €."
+        },
+        {
+          "mode": "mensuel",
+          "price": "69 €",
+          "name": "24 rate mensili",
+          "badge": "Zero gestione tecnica",
+          "unit": "/ mese per 24 mesi",
+          "tagline": "Hosting e manutenzione inclusi: niente da gestire dal lato tecnico. Il sito è tuo dopo la 24ª rata.",
+          "items": [
+            "Cinque pagine a scelta, tra cui Home e Contatti, pannello admin incluso",
+            "Hosting, backup, monitoraggio e aggiornamenti di sicurezza inclusi",
+            "Pagina in più: 6 € al mese",
+            "Riscatto possibile in qualsiasi momento",
+            "Addebito automatico ogni mese"
+          ],
+          "note": "Per confrontare: 69 € al mese per 24 mesi fanno 1.656 € in totale, manutenzione e hosting inclusi, senza tirare fuori 990 € in un colpo solo."
+        }
+      ],
+      "meta_title": "Sito internet da 5 pagine e più da 990 €",
+      "eyebrow": "Sito da 5 pagine e più",
+      "title_a": "Un sito completo, scalabile e",
+      "title_em": "modificabile",
+      "title_b": "in totale autonomia.",
+      "sub": "Cinque pagine o più, con un pannello admin per cambiare testi e foto senza chiedermelo. Bozza gratuita della tua home entro 48 ore, senza impegno.",
+      "hero_price": "Da 990 € (o 69 € al mese) · Pannello admin incluso",
+      "hero_chips": [
+        "Bozza gratuita entro 48 ore",
+        "Senza impegno",
+        "Nome di dominio a tuo nome",
+        "Consegnato in 2 settimane"
+      ],
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Confronto",
+          "short": "Definiamo la tua esigenza",
+          "text": "Una telefonata per capire la tua attività e scegliere insieme le tue pagine: home, contatti, servizi, galleria, chi sono, prezzi… Non c'è un elenco imposto."
+        },
+        {
+          "name": "Bozza",
+          "short": "La tua home, gratis",
+          "text": "Ti mando una bozza della tua home entro 48 ore dal confronto. La approvi, o chiedi modifiche, senza impegno."
+        },
+        {
+          "name": "Realizzazione",
+          "short": "Le tue pagine e il tuo pannello admin",
+          "text": "Costruisco le tue pagine e il tuo spazio di amministrazione, poi ti formo a modificare testi e foto."
+        },
+        {
+          "name": "Primi passi",
+          "short": "Messa online, poi dimostrazione",
+          "text": "Metto il sito online sul tuo nome di dominio e ti mostro come modificare i contenuti nel pannello admin."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Pagamento unico o in 24 rate mensili",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un sito che fai vivere",
+      "points": [
+        {
+          "name": "Cinque pagine o più",
+          "text": "Una home in più sezioni, Contatti con mappa Google Maps e le pagine a tua scelta."
+        },
+        {
+          "name": "Un pannello admin",
+          "text": "Uno spazio privato per modificare testi e foto quando vuoi, senza aspettare e senza pagare ogni modifica."
+        },
+        {
+          "name": "Un blog facoltativo",
+          "text": "Aggiungi una pagina di novità, un modello di articolo e la gestione nel tuo pannello admin per pubblicare ai tuoi ritmi (190 €, pagamento unico)."
+        },
+        {
+          "name": "Pensato per le ricerche locali",
+          "text": "Il tuo sito è strutturato per emergere sulla tua città e sul tuo mestiere: titoli, descrizioni, velocità, dichiarazione in Search Console. Nessun primo posto è promesso: nessuno può garantirlo."
+        },
+        {
+          "name": "Leggibile da mobile",
+          "text": "La maggior parte dei tuoi visitatori arriva da un telefono: il sito è pensato prima di tutto per loro."
+        },
+        {
+          "name": "Il tuo dominio, a tuo nome",
+          "text": "L'indirizzo del tuo sito è registrato a tuo nome. Lo conservi sempre, anche se smetti."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cosa posso modificare nel pannello admin?",
+          "a": "I testi e le foto delle tue pagine, senza toccare il codice. Un cambio di struttura (una nuova pagina, un nuovo layout) resta a mio carico: una pagina in più costa 150 €."
+        },
+        {
+          "q": "Posso avere più di 5 pagine?",
+          "a": "Sì. Ogni pagina in più costa 150 € in un'unica soluzione, o 6 € al mese in 24 rate. Puoi calcolare il tuo prezzo nella pagina delle offerte."
+        },
+        {
+          "q": "E se voglio una prenotazione o un ordine online?",
+          "a": "Sono funzioni su misura, con il loro prezzo indicato, che aggiungo al tuo sito. Vedi la pagina delle funzioni su misura."
+        },
+        {
+          "q": "Che differenza c'è tra pagare in un'unica soluzione e in 24 mesi?",
+          "a": "In un'unica soluzione, paghi il sito una volta (in 2 volte se vuoi: metà all'ordine, metà 30 giorni dopo), poi la manutenzione a 19 € al mese se la desideri (1º mese gratis). In 24 mesi, tutto è nella rata, manutenzione inclusa, e il sito è tuo dopo l'ultima. Su 24 mesi, il pagamento unico con manutenzione costa 1.427 €, contro 1.656 € in rate."
+        },
+        {
+          "q": "Cosa succede se non ho ancora i testi o le foto?",
+          "a": "Non è un problema. Mi descrivi la tua attività, i tuoi servizi, la tua città e ciò che ti distingue, e scrivo una prima versione dei tuoi testi a partire dalle tue risposte, usando le parole che i tuoi clienti scrivono su Google (il tuo mestiere, la tua città). La rileggi e la correggi: le correzioni fanno parte delle due serie di modifiche incluse. Per le foto, le tue sono le migliori: basta un telefono, e ti dico cosa fotografare."
+        }
+      ],
+      "final_title": "Parliamo del tuo sito",
+      "final_text": "Dimmi la tua attività e le pagine che vuoi. Ti rispondo con un prezzo preciso, senza impegno."
+    },
+    "formule24": {
+      "prices": [
+        {
+          "mode": "mensuel",
+          "price": "49 €",
+          "name": "Sito da 3 pagine",
+          "cta": "Scegli la formula da 3 pagine",
+          "unit": "/ mese per 24 mesi",
+          "tagline": "Totale su 24 mesi: 1.176 €, manutenzione inclusa.",
+          "items": [
+            "Home, Contatti e una pagina a tua scelta",
+            "Hosting, backup, monitoraggio e aggiornamenti inclusi",
+            "Pannello admin facoltativo: +10 € al mese",
+            "Pagina in più: +6 € al mese"
+          ]
+        },
+        {
+          "mode": "mensuel",
+          "price": "69 €",
+          "name": "Sito da 5 pagine",
+          "cta": "Scegli la formula da 5 pagine",
+          "unit": "/ mese per 24 mesi",
+          "tagline": "Totale su 24 mesi: 1.656 €, manutenzione inclusa.",
+          "items": [
+            "Cinque pagine, pannello admin incluso",
+            "Hosting, backup, monitoraggio e aggiornamenti inclusi",
+            "Pagina in più: +6 € al mese",
+            "Pacchetto blog: +190 €, pagamento unico"
+          ]
+        }
+      ],
+      "meta_title": "Paga il tuo sito internet in 24 rate mensili",
+      "eyebrow": "Formula a 24 mesi",
+      "title_a": "Il tuo sito in 24 rate mensili,",
+      "title_em": "regole chiare",
+      "title_b": "fin dall'inizio.",
+      "sub": "Invece di pagare 490 € o 990 € in un colpo solo, paghi ogni mese, hosting e manutenzione inclusi. Dopo la 24ª rata, il sito è tuo. Il tuo nome di dominio lo è dal primo giorno.",
+      "hero_price": "49 € al mese per 3 pagine · 69 € al mese per 5 pagine · 24 mesi",
+      "hero_chips": [
+        "Contratto letto prima di pagare",
+        "Riscatto possibile in qualsiasi momento",
+        "Nome di dominio a tuo nome",
+        "Hosting e manutenzione"
+      ],
+      "aside_title": "Come funziona",
+      "steps": [
+        {
+          "name": "Leggi il contratto",
+          "short": "Prima di qualsiasi pagamento",
+          "text": "Ricevi il contratto prima di pagare qualsiasi cosa: prezzo, durata, riscatto e cosa succede se smetti."
+        },
+        {
+          "name": "Addebito automatico",
+          "short": "Ogni mese, senza pensarci",
+          "text": "Le rate vengono addebitate automaticamente sul tuo conto. Nessun bonifico a cui pensare."
+        },
+        {
+          "name": "24 rate mensili",
+          "short": "Hosting e manutenzione inclusi",
+          "text": "Il tuo sito è ospitato, salvato, monitorato e aggiornato per tutta la durata."
+        },
+        {
+          "name": "Il sito è tuo",
+          "short": "Dopo l'ultima rata",
+          "text": "Diventi proprietario del sito. Puoi lasciarlo da me (manutenzione a 19 € al mese) o recuperare i file per ospitarlo altrove."
+        }
+      ],
+      "prices_eyebrow": "Prezzo e totale",
+      "prices_title": "Quello che paghi davvero",
+      "points_eyebrow": "Le regole",
+      "points_title": "Quello che è scritto, senza clausole nascoste",
+      "points": [
+        {
+          "name": "Cosa comprende la rata",
+          "text": "Il sito, l'hosting, il certificato di sicurezza, i backup, il monitoraggio e gli aggiornamenti di sicurezza."
+        },
+        {
+          "name": "Il tuo dominio, fin dal primo giorno",
+          "text": "È registrato a tuo nome, su un account a tuo nome. Se smetti, lo conservi, con i tuoi testi e le tue foto."
+        },
+        {
+          "name": "Il sito è tuo dopo 24 rate",
+          "text": "Fino ad allora, lo usi grazie a una licenza d'uso ed è ospitato da me. All'ultima rata ti cedo tutti i diritti: ne diventi proprietario."
+        },
+        {
+          "name": "Riscattare il sito prima della fine",
+          "text": "In qualsiasi momento durante i 24 mesi, finché nessuna rata è insoluta. Prezzo di riscatto: 60 % delle rate rimanenti. Esempio: alla 6ª rata di un sito da 49 €, restano 18 rate, cioè 18 × 49 € × 60 % = 529,20 €, circa 529 €."
+        },
+        {
+          "name": "Se smetti prima della fine",
+          "text": "Le prime 6 rate sono dovute in ogni caso. Poi puoi smettere con un preavviso di 30 giorni: il sito viene messo offline e conservi il tuo nome di dominio, i tuoi testi e le tue foto. In caso di mancato pagamento, dopo un sollecito e poi una diffida, il sito viene sospeso e resta salvato per 30 giorni dopo un ultimo avviso: puoi rimetterlo online pagando il saldo dovuto, più 40 € di spese di rimessa online."
+        },
+        {
+          "name": "Un prezzo totale indicato",
+          "text": "1.176 € per 3 pagine, 1.656 € per 5 pagine. Il contratto ti viene mandato prima di qualsiasi pagamento."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Perché pagare più che in un'unica soluzione?",
+          "a": "Perché la rata comprende hosting e manutenzione per 24 mesi, e distribuisce il pagamento nel tempo. In un'unica soluzione, paghi 490 € poi la manutenzione a 19 € al mese (1º mese gratis): il totale su 24 mesi è 927 €, contro 1.176 € in rate."
+        },
+        {
+          "q": "Posso smettere quando voglio?",
+          "a": "Dopo le prime 6 rate, sì, con un preavviso di 30 giorni. Il sito viene allora messo offline e i diritti non ti vengono ceduti, ma conservi il tuo dominio, i tuoi testi e le tue foto. Puoi anche riscattarlo finché è salvato."
+        },
+        {
+          "q": "Cosa succede se un addebito viene rifiutato?",
+          "a": "Ricevi subito un messaggio, viene fatto un nuovo tentativo qualche giorno dopo, poi un sollecito. Se non viene pagato nulla, una diffida inviata con lettera raccomandata ti lascia 15 giorni prima di qualsiasi sospensione. Le spese e le condizioni sono scritte nel contratto."
+        },
+        {
+          "q": "Di chi è il nome di dominio?",
+          "a": "Tuo, fin dal primo giorno. Lo acquisto a tuo nome, su un account a tuo nome, e ti do l'accesso a semplice richiesta, entro 48 ore."
+        },
+        {
+          "q": "E dopo i 24 mesi?",
+          "a": "Il sito è tuo. Se resti da me per hosting e manutenzione, sono 19 € al mese, con un preavviso di un mese. Altrimenti, ti consegno i file."
+        }
+      ],
+      "final_title": "Una domanda sulla formula?",
+      "final_text": "Dimmi la tua attività e il numero di pagine che vuoi. Ti mando il prezzo esatto e il contratto da leggere prima di decidere."
+    },
+    "domaine": {
+      "points": [
+        {
+          "name": "Un account a tuo nome",
+          "text": "Il dominio è registrato a tuo nome e con i tuoi dati, su un account a tuo nome. Non è il mio: accesso o trasferimento possibile in qualsiasi momento."
+        },
+        {
+          "name": "Un rinnovo seguito",
+          "text": "Un dominio si rinnova ogni anno. La data di scadenza è monitorata, perché il tuo sito non si spenga mai per dimenticanza."
+        },
+        {
+          "name": "Nessun margine",
+          "text": "Il dominio è fatturato al prezzo del fornitore, senza margine da parte mia. Con la manutenzione o la formula a 24 mesi, è offerto e il suo rinnovo è a carico mio."
+        },
+        {
+          "link": "emails-professionnels",
+          "name": "Le tue email professionali",
+          "text": "Un indirizzo sul tuo nome di dominio (es. contatto@tuaattivita.it) per ispirare fiducia e ridurre il rischio che i tuoi messaggi finiscano nello spam: mi occupo io di tutta la configurazione e dell'avvio sui tuoi dispositivi (90 €, pagamento unico).",
+          "link_label": "Vedi le email professionali"
+        },
+        {
+          "name": "Se smetti",
+          "text": "Conservi il tuo indirizzo, i tuoi testi e le tue foto. I contenuti del sito, invece, seguono le regole della tua formula."
+        },
+        {
+          "name": "Un solo clic da parte tua",
+          "text": "Il fornitore ti manda un'email di verifica: clicchi sul link, tutto qui."
+        }
+      ],
+      "meta_title": "Nome di dominio a tuo nome",
+      "eyebrow": "Nome di dominio",
+      "title_a": "Il tuo indirizzo su internet,",
+      "title_em": "a tuo nome",
+      "title_b": "fin dal primo giorno.",
+      "sub": "Mi occupo io dell'acquisto, delle impostazioni e del rinnovo. Resti proprietario: se un giorno smettiamo di lavorare insieme, il tuo indirizzo resta tuo.",
+      "hero_price": "Offerto con la manutenzione o la formula a 24 mesi · Altrimenti al prezzo del fornitore, senza margine",
+      "hero_chips": [
+        "Registrato a tuo nome",
+        "Su un account a tuo nome",
+        "Lo conservi se smetti",
+        "Rinnovo gestito"
+      ],
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Scelta dell'indirizzo",
+          "short": "Un nome corto e semplice",
+          "text": "Scegliamo insieme l'indirizzo (tuaattivita.it), con una seconda idea nel caso la prima sia già presa."
+        },
+        {
+          "name": "Acquisto a tuo nome",
+          "short": "I dati della tua azienda",
+          "text": "Mi mandi i dati della tua azienda (nome o ragione sociale, SIRET, indirizzo, email e telefono) e registro il dominio direttamente a tuo nome."
+        },
+        {
+          "name": "Impostazioni",
+          "short": "Sito, email, sicurezza",
+          "text": "Collego l'indirizzo al tuo sito, imposto il certificato di sicurezza e, se vuoi, le tue email professionali."
+        },
+        {
+          "name": "Accesso su richiesta",
+          "short": "Entro 48 ore",
+          "text": "In qualsiasi momento, a semplice richiesta, ti do l'accesso all'account del tuo dominio, oppure lo trasferisco su un account a tua scelta."
+        }
+      ],
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un indirizzo che ti appartiene",
+      "faq": [
+        {
+          "q": "Quali informazioni devo darvi?",
+          "a": "Il tuo nome o la ragione sociale della tua azienda, il tuo SIRET, il tuo indirizzo, un'email e un numero di telefono. Riceverai poi un'email di verifica dal fornitore: basta cliccare sul link."
+        },
+        {
+          "q": "Quanto costa un nome di dominio?",
+          "a": "Il prezzo mostrato dal fornitore al momento dell'acquisto, senza margine da parte mia. È offerto con la manutenzione."
+        },
+        {
+          "q": "E se voglio un mio account presso il fornitore?",
+          "a": "È possibile: il dominio è a tuo nome, puoi chiedere l'accesso in qualsiasi momento. Te lo mando tramite un link temporaneo, mai in chiaro in un messaggio, e cambi la password al primo accesso."
+        },
+        {
+          "q": "Il mio sito si spegne se smetto?",
+          "a": "Il tuo dominio continua a esistere: è tuo. Il sito, invece, dipende dalla tua formula: dopo un pagamento unico, è tuo, e in 24 rate segue le regole della formula."
+        }
+      ],
+      "final_title": "Parliamo del tuo indirizzo",
+      "final_text": "Dimmi quale indirizzo vuoi, controllo che sia libero e ti spiego i passi successivi."
+    },
+    "reservation": {
+      "prices": [
+        {
+          "demo_url": "https://restaurant.mandev.fr",
+          "name": "Prenotazione online",
+          "price": "da 290 €",
+          "unit": "una tantum",
+          "tagline": "I tuoi clienti prenotano un tavolo o un orario senza chiamarti.",
+          "items": [
+            "Modulo di prenotazione sul tuo sito: scelta di data, ora e numero di persone",
+            "Spazio di gestione per ritrovare, seguire e gestire le tue prenotazioni",
+            "Email automatiche di conferma, per il cliente e per te",
+            "Gestione di orari e capienza per fascia: una fascia piena non viene più proposta"
+          ],
+          "demo_label": "Vedi la demo (Maison Camille)"
+        }
+      ],
+      "meta_title": "Prenotazione online per il tuo sito, da 290 €",
+      "eyebrow": "Prenotazione online",
+      "title_a": "I tuoi clienti prenotano",
+      "title_em": "senza chiamarti",
+      "title_b": "mentre lavori.",
+      "sub": "Data, ora, numero di persone: i tuoi clienti prenotano un tavolo o un orario dal tuo sito e tu ricevi ogni richiesta per email.",
+      "hero_price": "Da 290 € · Prezzo esatto dato prima di iniziare · Pagamento unico",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare. Il prezzo cambia in base al tuo sito e a ciò che vuoi nella funzione: il prezzo di questa pagina è un punto di partenza."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Aggiungo la prenotazione al tuo sito, la provo con te e ti mostro come consultare le tue prenotazioni."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Gestisci tu stesso le tue prenotazioni. Se qualcosa si blocca, mi chiami."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Una prenotazione semplice, da entrambe le parti",
+      "points": [
+        {
+          "name": "Il cliente sceglie da solo",
+          "text": "Data, ora, numero di persone: prenota dal telefono, senza aspettare che tu risponda."
+        },
+        {
+          "name": "Una conferma per email",
+          "text": "Il tuo cliente riceve una conferma, e tu ricevi un'email per ogni prenotazione."
+        },
+        {
+          "name": "Le tue prenotazioni in elenco",
+          "text": "Ritrovi tutte le prenotazioni in un elenco riservato a te."
+        },
+        {
+          "name": "Meno chiamate perse",
+          "text": "Durante il servizio, non devi più annotare prenotazioni al telefono né richiamare."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cosa riceve il mio cliente dopo la prenotazione?",
+          "a": "Una conferma per email. Ricevi anche un'email per ogni nuova prenotazione."
+        },
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. 290 € corrisponde alla prenotazione semplice: data, ora, numero di persone. Un'opzione in più (per esempio una caparra online) si quantifica su preventivo. Ti do il prezzo esatto prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        },
+        {
+          "q": "Come gestisco i miei orari ogni giorno?",
+          "a": "Ogni fascia ha una capienza, il numero di coperti: quando viene raggiunta, appare come completa sul tuo sito. Dal tuo spazio di gestione vedi le prenotazioni di ogni fascia, aggiungi quelle prese per telefono e segni un cliente come arrivato o assente, oppure annulli una prenotazione."
+        }
+      ],
+      "final_title": "Parliamo delle tue prenotazioni",
+      "final_text": "Dimmi come prendi le prenotazioni oggi. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "rendezvous": {
+      "prices": [
+        {
+          "demo_url": "https://garage.mandev.fr",
+          "name": "Prenotazione di appuntamenti",
+          "price": "da 290 €",
+          "unit": "una tantum",
+          "tagline": "I tuoi clienti o i tuoi pazienti prenotano un appuntamento senza chiamarti.",
+          "items": [
+            "Modulo di prenotazione degli appuntamenti sul tuo sito: le tue disponibilità mostrate in diretta, il cliente sceglie l'orario che gli fa comodo",
+            "Spazio di gestione per impostare giorni, orari, ferie e durata di ogni appuntamento, e seguire la tua agenda",
+            "I tuoi servizi su misura: ognuno con la sua durata e un prezzo indicativo (per esempio 45 min · da 69 €)",
+            "Un orario prenotato è bloccato: nessuna doppia prenotazione",
+            "Conferma per email al cliente e a te"
+          ],
+          "demo_label": "Vedi la demo (Garage du Canal)"
+        }
+      ],
+      "meta_title": "Prenotazione online degli appuntamenti per il tuo sito, da 290 €",
+      "eyebrow": "Prenotazione di appuntamenti",
+      "title_a": "I tuoi clienti prenotano un appuntamento",
+      "title_em": "quando fa loro comodo,",
+      "title_b": "senza chiamarti.",
+      "sub": "Il cliente sceglie un servizio e un orario libero in pochi clic: l'orario viene subito bloccato, tu ricevi un'email e tutto appare nella tua agenda.",
+      "hero_price": "Da 290 € · Prezzo esatto dato prima di iniziare · Pagamento unico",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare, in base alle tue esigenze: 290 € è la tariffa base per la prenotazione standard degli appuntamenti."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Aggiungo la prenotazione degli appuntamenti al tuo sito, imposto i tuoi orari con te e la provo prima della messa online."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Gestisci tu stesso i tuoi appuntamenti. Se qualcosa si blocca, mi chiami."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un'agenda che si riempie da sola",
+      "points": [
+        {
+          "name": "Disponibilità in diretta",
+          "text": "Il cliente vede gli orari liberi e sceglie quello che gli fa comodo."
+        },
+        {
+          "name": "Le tue regole, i tuoi orari",
+          "text": "Imposti i tuoi giorni, i tuoi orari, le tue ferie e la durata di ogni appuntamento."
+        },
+        {
+          "name": "Nessuna doppia prenotazione",
+          "text": "Un orario prenotato è bloccato: due clienti non possono prenotare la stessa ora."
+        },
+        {
+          "name": "Email automatiche",
+          "text": "Il cliente e tu ricevete una conferma, e l'elenco dei tuoi appuntamenti è sempre aggiornato."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Posso bloccare le mie ferie?",
+          "a": "Sì. Imposti i tuoi giorni, i tuoi orari, le tue ferie e la durata di ogni appuntamento."
+        },
+        {
+          "q": "Posso spostare o annullare un appuntamento?",
+          "a": "Dalla tua agenda, annulli l'appuntamento: il cliente viene subito avvisato per email e riceve un link per scegliere un altro orario libero. L'orario annullato torna disponibile sul tuo sito. Niente si perde in silenzio: il cliente sa sempre a che punto è."
+        },
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. Il prezzo esatto dipende dal tuo sito e da ciò che vuoi nella funzione. Te lo do prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        }
+      ],
+      "final_title": "Parliamo della tua agenda",
+      "final_text": "Dimmi come prendi i tuoi appuntamenti oggi. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "commande": {
+      "prices": [
+        {
+          "link_url": "/it/commande-avec-paiement-en-ligne",
+          "demo_url": "https://boulangerie.mandev.fr",
+          "name": "Ordine da ritirare",
+          "price": "da 190 €",
+          "unit": "una tantum",
+          "tagline": "I tuoi clienti ordinano online e pagano al ritiro, in negozio.",
+          "items": [
+            "Modulo d'ordine sul tuo sito: menu o catalogo con i prodotti disponibili, quantità e scelta dell'orario di ritiro",
+            "Spazio per il commerciante per seguire gli ordini e segnare un ordine come pronto",
+            "Notifiche ed email automatiche, per te e per il cliente, anche quando il suo ordine è pronto",
+            "Accesso e creazione dell'account rapidi con Google"
+          ],
+          "link_label": "I tuoi clienti pagano online con carta? Vedi l'ordine con pagamento",
+          "demo_label": "Vedi la demo (Maison Lévain)"
+        }
+      ],
+      "points": [
+        {
+          "name": "Un menu online",
+          "text": "I tuoi prodotti disponibili sono mostrati e il cliente compone l'ordine dal telefono."
+        },
+        {
+          "name": "Un orario di ritiro",
+          "text": "Il cliente sceglie l'ora in cui passa: tu prepari in anticipo."
+        },
+        {
+          "name": "Una notifica per ordine",
+          "text": "Sei avvisato a ogni nuovo ordine, il cliente riceve una conferma ed è avvisato quando il suo ordine è pronto."
+        },
+        {
+          "name": "Zero commissioni",
+          "text": "Nessuna percentuale viene trattenuta sugli ordini dei tuoi clienti: la configurazione si paga una sola volta."
+        },
+        {
+          "name": "Un account in un clic con Google",
+          "text": "I tuoi clienti accedono o creano il loro account con Google in pochi secondi: ritrovano i loro dati e i loro ordini senza digitare di nuovo la password."
+        },
+        {
+          "link": "commande-avec-paiement-en-ligne",
+          "name": "Pagamento al ritiro",
+          "text": "Nessun pagamento online in questa versione: il cliente paga in negozio. Per il pagamento con carta, vedi la versione da 490 €.",
+          "link_label": "Vedi l'ordine con pagamento"
+        }
+      ],
+      "meta_title": "Ordine da ritirare per il tuo sito, da 190 €",
+      "eyebrow": "Ordine da ritirare",
+      "title_a": "I tuoi clienti ordinano online,",
+      "title_em": "tu prepari",
+      "title_b": "e loro ritirano in negozio.",
+      "sub": "Un menu o un catalogo online, la scelta dell'orario di ritiro e una notifica a ogni ordine. Il cliente paga al ritiro, in negozio.",
+      "hero_price": "Da 190 € · Prezzo esatto dato prima di iniziare · Pagamento unico",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare. Il prezzo cambia in base al tuo sito e a ciò che vuoi nella funzione: il prezzo di questa pagina è un punto di partenza."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Aggiungo l'ordine da ritirare al tuo sito con i tuoi prodotti, lo provo con te e ti mostro come seguire gli ordini."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Ricevi gli ordini e li prepari. Se qualcosa si blocca, mi chiami."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Meno coda, più ordini preparati",
+      "faq": [
+        {
+          "q": "Che differenza c'è con la versione da 490 €?",
+          "a": "Con la versione da 190 €, il cliente ordina online e paga in negozio al ritiro. Con la versione da 490 €, paga online con carta al momento dell'ordine, tramite Stripe."
+        },
+        {
+          "q": "Il cliente viene avvisato quando il suo ordine è pronto?",
+          "a": "Sì. Segni l'ordine come «pronto» dal tuo spazio e il cliente viene avvisato: sa quando passare, senza ingombrare il banco né il telefono."
+        },
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. Il prezzo esatto dipende dal tuo sito e da ciò che vuoi nella funzione. Te lo do prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        }
+      ],
+      "final_title": "Parliamo dei tuoi ordini",
+      "final_text": "Dimmi cosa vendi e come ordinano oggi i tuoi clienti. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "paiement": {
+      "prices": [
+        {
+          "link_url": "/it/commande-a-retirer",
+          "demo_url": "https://ilsubito.mandev.fr",
+          "name": "Ordine da ritirare con pagamento online",
+          "price": "da 490 €",
+          "unit": "una tantum",
+          "tagline": "Stessa funzione, con il pagamento con carta al momento dell'ordine.",
+          "items": [
+            "Modulo d'ordine sul tuo sito: menu o catalogo prodotti e scelta dell'orario di ritiro",
+            "Pagamento con carta sicuro tramite Stripe al momento dell'ordine",
+            "Spazio per il commerciante per seguire gli ordini già pagati e gestire il ritiro",
+            "Notifiche ed email automatiche: conferma di pagamento al cliente e avviso di ordine per te",
+            "Accesso e creazione dell'account rapidi con Google",
+            "I costi di Stripe sono fatturati da Stripe"
+          ],
+          "link_label": "I tuoi clienti pagano in negozio? Vedi l'ordine da ritirare",
+          "demo_label": "Vedi la demo (Il Subito)"
+        }
+      ],
+      "meta_title": "Ordine da ritirare con pagamento con carta, da 490 €",
+      "eyebrow": "Pagamento con carta",
+      "title_a": "I tuoi clienti pagano",
+      "title_em": "online,",
+      "title_b": "fin dall'ordine.",
+      "sub": "Stessa funzione dell'ordine da ritirare, con il pagamento con carta al momento dell'ordine, in modo sicuro con Stripe.",
+      "hero_price": "Da 490 € · Prezzo esatto dato prima di iniziare · Costi di Stripe fatturati da Stripe",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare. Il prezzo cambia in base al tuo sito e a ciò che vuoi nella funzione: il prezzo di questa pagina è un punto di partenza."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Aggiungo l'ordine e il pagamento al tuo sito, configuro Stripe con te e provo un pagamento di prova prima della messa online."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Vedi arrivare gli ordini già pagati, con l'importo incassato. Se qualcosa si blocca, mi chiami."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Pagato prima ancora di essere preparato",
+      "points": [
+        {
+          "name": "Pagamento sicuro con Stripe",
+          "text": "Il cliente paga con carta al momento dell'ordine, su un'interfaccia di pagamento sicura."
+        },
+        {
+          "name": "Menu o catalogo con i prodotti",
+          "text": "I tuoi prodotti disponibili, la scelta dell'orario di ritiro, una notifica a ogni ordine ed email automatiche, come per l'ordine da ritirare."
+        },
+        {
+          "name": "Un ordine già pagato",
+          "text": "Ogni ordine arriva già pagato con carta, con l'importo incassato: non prepari mai un ordine a vuoto."
+        },
+        {
+          "name": "Una conferma al cliente",
+          "text": "Il cliente riceve una conferma una volta pagato l'ordine."
+        },
+        {
+          "name": "Costi chiari",
+          "text": "I costi di pagamento sono fatturati da Stripe, non da me: te li indico prima di iniziare."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Chi trattiene i costi di pagamento?",
+          "a": "Stripe, che gestisce i pagamenti, fattura i propri costi. Te li indico prima di iniziare e non vi aggiungo alcun margine."
+        },
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. Il prezzo esatto dipende dal tuo sito e da ciò che vuoi nella funzione. Te lo do prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        }
+      ],
+      "final_title": "Parliamo dei tuoi pagamenti",
+      "final_text": "Dimmi cosa vendi e come pagano oggi i tuoi clienti. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "avis": {
+      "prices": [
+        {
+          "name": "Visualizzazione delle recensioni",
+          "price": "da 290 €",
+          "unit": "una tantum",
+          "tagline": "Un nuovo visitatore esita? Le recensioni dei tuoi clienti lo rassicurano prima che ti chiami.",
+          "items": [
+            "Le tue recensioni fin dalla home, senza cercarle su Google",
+            "Modulo sul tuo sito: scegli tu le recensioni da mostrare",
+            "Spazio di gestione: aggiungi, modifichi, nascondi o rimuovi le tue recensioni",
+            "Pulsante «Lascia una recensione su Google» verso la tua scheda, per tutti i tuoi clienti",
+            "Solo recensioni vere, mai inventate"
+          ]
+        },
+        {
+          "price": "119 €",
+          "name": "Kit di raccolta delle recensioni",
+          "unit": "una tantum",
+          "tagline": "I tuoi clienti soddisfatti non ci pensano. Io do loro l'occasione di lasciare una recensione.",
+          "items": [
+            "Espositore da banco con chip NFC e QR code verso la tua scheda Google (link testato)",
+            "Locandine e adesivi pronti da stampare, nei tuoi colori",
+            "Modelli di SMS, email e risposte, e un promemoria per il tuo team"
+          ]
+        },
+        {
+          "price": "29 €",
+          "name": "Monitoraggio mensile delle recensioni",
+          "unit": "/ mese",
+          "tagline": "Ogni recensione riceve una risposta, senza che tu debba pensarci.",
+          "items": [
+            "Risposte scritte alle tue nuove recensioni, 10 al mese (25 € ogni 10 in più)",
+            "Rapporto mensile: numero di recensioni, voto medio, recensioni senza risposta",
+            "Avviso in caso di recensione negativa, segnalazione a Google delle recensioni abusive",
+            "Senza impegno, disdicibile con un preavviso di un mese"
+          ]
+        }
+      ],
+      "meta_title": "Recensioni dei clienti sul tuo sito: visualizzazione, raccolta e monitoraggio",
+      "eyebrow": "Recensioni dei clienti",
+      "title_a": "Le recensioni dei tuoi clienti",
+      "title_em": "rassicurano",
+      "title_b": "prima che ti chiamino.",
+      "sub": "Mostra le tue vere recensioni fin dalla home, raccoglierne di più e rispondere a ciascuna: tre servizi, che si prendono insieme o separatamente.",
+      "hero_price": "Visualizzazione da 290 € · Kit di raccolta 119 € · Monitoraggio mensile 29 € al mese",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare. Il prezzo cambia in base al tuo sito e a ciò che vuoi nella funzione: il prezzo di questa pagina è un punto di partenza."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Mostro le tue recensioni sul tuo sito, preparo il kit di raccolta se vuoi e ti mostro come gestire le tue recensioni."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Gestisci tu stesso le tue recensioni, oppure me ne occupo io ogni mese con il monitoraggio. Solo recensioni vere, mai inventate."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Tre servizi per le tue recensioni",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Recensioni vere, visibili e gestite",
+      "points": [
+        {
+          "name": "Le tue recensioni fin dalla home",
+          "text": "Il visitatore le vede subito, senza doverle cercare su Google."
+        },
+        {
+          "name": "Hai tutto sotto controllo",
+          "text": "Aggiungi, modifichi o rimuovi tu stesso le tue recensioni, dal tuo spazio di gestione."
+        },
+        {
+          "name": "Più recensioni, senza fatica",
+          "text": "Il kit di raccolta e il pulsante verso la tua scheda Google danno ai tuoi clienti soddisfatti l'occasione di lasciarne una: ogni nuova recensione fa vivere la tua scheda."
+        },
+        {
+          "name": "Ogni recensione riceve una risposta",
+          "text": "Con il monitoraggio mensile, scrivo le risposte e ti avviso in caso di recensione negativa."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Potete scrivere false recensioni per me?",
+          "a": "No. Mostro solo vere recensioni dei tuoi clienti, mai inventate."
+        },
+        {
+          "q": "Le mie recensioni Google compaiono sul mio sito?",
+          "a": "Non nell'offerta base: il pulsante rimanda i tuoi clienti alla tua scheda Google, proposto a tutti senza selezione (Google lo vieta), perché lasciano lì una recensione pubblica. La visualizzazione delle tue recensioni Google sul tuo sito si valuta insieme, in base alla tua scheda."
+        },
+        {
+          "q": "Chi può pubblicare una recensione sul mio sito?",
+          "a": "I tuoi clienti, con il modulo. Una recensione lasciata sul tuo sito compare nel tuo spazio di gestione, dove puoi nasconderla o rimuoverla in qualsiasi momento. Puoi anche aggiungere tu stesso le recensioni che i tuoi clienti ti hanno dato altrove, ma mai una recensione inventata."
+        },
+        {
+          "q": "Il monitoraggio mensile è un impegno?",
+          "a": "No: è senza impegno, con un preavviso di un mese."
+        },
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. Il prezzo esatto dipende dal tuo sito e da ciò che vuoi nella funzione. Te lo do prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        }
+      ],
+      "final_title": "Parliamo delle tue recensioni",
+      "final_text": "Dimmi dove si trovano oggi le tue recensioni. Ti rispondo con il servizio adatto e il prezzo esatto, senza impegno."
+    },
+    "devis": {
+      "prices": [
+        {
+          "demo_url": "https://plombier.mandev.fr",
+          "name": "Richiesta di preventivo",
+          "price": "da 290 €",
+          "unit": "una tantum",
+          "tagline": "Il cliente descrive la sua esigenza dal sito, tu ricevi tutto per email.",
+          "items": [
+            "Modulo di richiesta di preventivo sul tuo sito, adatto al tuo mestiere",
+            "Foto allegate alla richiesta",
+            "Spazio di gestione: le tue richieste nello stesso posto, con quelle da trattare e quelle già evase",
+            "Richiesta ricevuta per email"
+          ],
+          "demo_label": "Vedi la demo (Garonne Plomberie)"
+        }
+      ],
+      "meta_title": "Richiesta di preventivo online per il tuo sito, da 290 €",
+      "eyebrow": "Richiesta di preventivo",
+      "title_a": "I tuoi clienti descrivono la loro esigenza,",
+      "title_em": "tu ricevi",
+      "title_b": "tutto per email.",
+      "sub": "Un modulo adatto al tuo mestiere, con foto allegate: il cliente spiega la sua esigenza dal tuo sito e tu ricevi la richiesta completa.",
+      "hero_price": "Da 290 € · Prezzo esatto dato prima di iniziare · Pagamento unico",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare. Il prezzo cambia in base al tuo sito e a ciò che vuoi nella funzione: il prezzo di questa pagina è un punto di partenza."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Aggiungo il modulo al tuo sito con le domande utili per il tuo mestiere e lo provo con te."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Ricevi richieste complete per email e rispondi quando sei disponibile, non nel mezzo di un cantiere."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Richieste già dettagliate",
+      "points": [
+        {
+          "name": "Un preventivo più facile",
+          "text": "Le domande sono adatte al tuo mestiere: il cliente dà fin dall'inizio ciò che ti serve per quantificare."
+        },
+        {
+          "name": "Meno spostamenti inutili",
+          "text": "Il cliente allega foto: vedi il cantiere o il problema prima di spostarti."
+        },
+        {
+          "name": "Niente da annotare al telefono",
+          "text": "La richiesta completa arriva nella tua casella email: la tratti quando ti fa comodo."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. Il prezzo esatto dipende dal tuo sito e da ciò che vuoi nella funzione. Te lo do prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        }
+      ],
+      "final_title": "Parliamo dei tuoi preventivi",
+      "final_text": "Dimmi come ti chiedono oggi un preventivo i tuoi clienti. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "paneladmin": {
+      "prices": [
+        {
+          "unit": "",
+          "name": "Sito da 5 pagine e più",
+          "price": "capito",
+          "tagline": "Il pannello admin è incluso nel prezzo del sito.",
+          "items": [
+            "Modifichi tu stesso testi e foto",
+            "Accesso protetto da identificativo e password",
+            "Facoltativo: una pagina in più a 150 €"
+          ]
+        },
+        {
+          "price": "190 €",
+          "name": "Sito da 3 o 4 pagine",
+          "unit": "o 10 € / mese in 24 rate mensili",
+          "tagline": "Il pannello admin si aggiunge come opzione.",
+          "items": [
+            "Modifichi tu stesso testi e foto",
+            "Accesso protetto da identificativo e password",
+            "Pagamento unico o in 24 rate mensili"
+          ]
+        }
+      ],
+      "meta_title": "Pannello admin per modificare tu stesso il tuo sito",
+      "eyebrow": "Pannello admin",
+      "title_a": "Modifica il tuo sito",
+      "title_em": "da solo,",
+      "title_b": "quando vuoi.",
+      "sub": "Uno spazio privato, protetto da identificativo e password, per aggiornare tu stesso testi, foto e orari, senza aspettare.",
+      "hero_price": "Incluso da 5 pagine · Su 3 o 4 pagine: 190 € o 10 € al mese",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Scelta",
+          "short": "Incluso o facoltativo",
+          "text": "Da 5 pagine, il pannello admin è incluso. Su un sito da 3 o 4 pagine, puoi aggiungerlo come opzione."
+        },
+        {
+          "name": "Realizzazione",
+          "short": "Con il tuo sito",
+          "text": "Costruisco il pannello admin insieme al tuo sito, per le pagine e i contenuti che vuoi modificare."
+        },
+        {
+          "name": "Primi passi",
+          "short": "Una dimostrazione",
+          "text": "Ti mostro come modificare testi e foto."
+        },
+        {
+          "name": "Autonomia",
+          "short": "Senza chiamarmi",
+          "text": "Cambi i tuoi contenuti quando vuoi, e le tue modifiche non ti costano nulla."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Incluso o facoltativo, in base alla dimensione del sito",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Quello che puoi fare da solo",
+      "points": [
+        {
+          "name": "Cambiare i tuoi testi",
+          "text": "Orari, descrizioni, prezzi: li modifichi tu stesso, senza aspettare."
+        },
+        {
+          "name": "Cambiare le tue foto",
+          "text": "Aggiungi o sostituisci le tue foto quando ne hai di nuove."
+        },
+        {
+          "name": "Il colore, su richiesta",
+          "text": "Posso aggiungere nel tuo spazio la scelta del colore principale del tuo sito: lo decidiamo prima di iniziare."
+        },
+        {
+          "name": "Meno modifiche da pagare",
+          "text": "Le modifiche che fai da solo non ti costano nulla. Quelle che faccio io per te costano 30 € la piccola modifica, o 40 € al mese per 2."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cosa non si può fare nel pannello admin?",
+          "a": "I cambi di struttura: una nuova pagina, un nuovo layout. Una pagina in più costa 150 €."
+        },
+        {
+          "q": "Il pannello admin è incluso nel mio sito?",
+          "a": "Da 5 pagine, sì. Su un sito da 3 o 4 pagine è facoltativo: 190 € in un'unica soluzione, o 10 € al mese in 24 rate."
+        },
+        {
+          "q": "Il pacchetto blog richiede un pannello admin?",
+          "a": "Sì: il blog si pubblica dal pannello admin. È incluso da 5 pagine e facoltativo su 3 o 4 pagine."
+        }
+      ],
+      "final_title": "Parliamo della tua autonomia",
+      "final_text": "Dimmi cosa vuoi poter cambiare da solo. Ti rispondo con la formula giusta, senza impegno."
+    },
+    "packblog": {
+      "prices": [
+        {
+          "price": "190 €",
+          "name": "Pacchetto blog",
+          "unit": "una tantum",
+          "tagline": "Pagamento unico, sia in un'unica soluzione sia in 24 rate mensili.",
+          "items": [
+            "Una pagina di novità collegata al tuo sito",
+            "Un modello di articolo",
+            "Lo spazio di pubblicazione nel tuo admin: scrivere, modificare ed eliminare i tuoi articoli",
+            "Le basi della SEO: indirizzi chiari, mappa del sito aggiornata e tag essenziali per Google"
+          ]
+        }
+      ],
+      "meta_title": "Pacchetto blog per il tuo sito, 190 €",
+      "eyebrow": "Pacchetto blog",
+      "title_a": "Un blog sul tuo sito,",
+      "title_em": "pronto a pubblicare,",
+      "title_b": "con le basi della SEO.",
+      "sub": "Annuncia le tue novità e fai vivere il tuo sito da solo, con le basi tecniche perché i tuoi articoli possano essere trovati.",
+      "hero_price": "190 € · Pagamento unico · Si usa con il pannello admin",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Scelta",
+          "short": "Sul tuo sito",
+          "text": "Il pacchetto blog si aggiunge a un sito da 3 pagine o più, con un pannello admin per pubblicare."
+        },
+        {
+          "name": "Realizzazione",
+          "short": "Pagina, modello, spazio",
+          "text": "Aggiungo la pagina di novità, il modello di articolo e lo spazio di pubblicazione nel tuo admin."
+        },
+        {
+          "name": "Impostazioni",
+          "short": "Basi della SEO",
+          "text": "Imposto indirizzi puliti, l'aggiornamento della mappa del sito e i tag essenziali per ogni articolo."
+        },
+        {
+          "name": "Primi passi",
+          "short": "Il tuo primo articolo",
+          "text": "Ti mostro come pubblicare un articolo dal tuo admin."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Cosa viene aggiunto al tuo sito",
+      "points": [
+        {
+          "name": "Tieni informati i tuoi clienti",
+          "text": "Ferie, orari delle feste, novità o arrivi: li annunci sul tuo sito."
+        },
+        {
+          "name": "Nessun layout da fare",
+          "text": "Ogni articolo riprende lo stesso layout chiaro: tu scrivi, il resto è pronto."
+        },
+        {
+          "name": "Pubblichi da solo",
+          "text": "Scrivi e pubblichi i tuoi articoli dal tuo admin, senza aspettarmi."
+        },
+        {
+          "name": "Le basi per essere trovato",
+          "text": "Indirizzi chiari, mappa del sito aggiornata e tag essenziali: ogni articolo può essere trovato."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Serve un pannello admin per pubblicare?",
+          "a": "Sì: il blog si pubblica dal pannello admin. È incluso da 5 pagine e facoltativo su un sito da 3 o 4 pagine."
+        },
+        {
+          "q": "Chi scrive gli articoli?",
+          "a": "Sei tu: il pacchetto aggiunge lo strumento e il layout, non la redazione."
+        },
+        {
+          "q": "Il blog mi garantisce di essere meglio posizionato su Google?",
+          "a": "No. Il pacchetto pone le basi tecniche, ma l'indicizzazione effettiva dipende dai motori di ricerca e dalla qualità di ciò che pubblichi. Nessun posto è promesso."
+        }
+      ],
+      "final_title": "Parliamo del tuo blog",
+      "final_text": "Dimmi di cosa vuoi parlare ai tuoi clienti. Ti rispondo con la formula giusta, senza impegno."
+    },
+    "modifications": {
+      "prices": [
+        {
+          "price": "30 €",
+          "name": "Piccola modifica",
+          "cta": "Ordina",
+          "unit": "a singola modifica",
+          "tagline": "Un cambiamento occasionale, pagato quando ne hai bisogno.",
+          "items": [
+            "Un testo, un prezzo, una foto o un link (circa 30 minuti)",
+            "Foto ritagliate e alleggerite prima della pubblicazione",
+            "Testo scritto a partire dalle tue informazioni, riletto prima della messa online"
+          ]
+        },
+        {
+          "price": "40 €",
+          "name": "Pacchetto modifiche",
+          "cta": "Scegli questo pacchetto",
+          "unit": "/ mese",
+          "tagline": "Fino a 2 modifiche al mese.",
+          "items": [
+            "2 piccole modifiche al mese",
+            "Si aggiungono alla modifica compresa nella manutenzione",
+            "Le modifiche non utilizzate non si riportano al mese successivo"
+          ]
+        },
+        {
+          "unit": "",
+          "name": "Grande modifica",
+          "cta": "Richiedi un preventivo",
+          "price": "su preventivo",
+          "tagline": "Un cambiamento che richiede più di 30 minuti di lavoro.",
+          "items": [
+            "Prezzo esatto dato prima di iniziare",
+            "Una nuova pagina costa 150 €"
+          ]
+        }
+      ],
+      "meta_title": "Modifiche del tuo sito: 30 € o 40 € al mese",
+      "eyebrow": "Modifiche",
+      "title_a": "Mi scrivi,",
+      "title_em": "è modificato,",
+      "title_b": "senza aprire alcuna interfaccia.",
+      "sub": "Orari delle vacanze, nuovo prezzo, nuova foto: aggiorno io il tuo sito al posto tuo, a singola modifica o con un abbonamento mensile.",
+      "hero_price": "Piccola modifica 30 € · Pacchetto da 2 modifiche 40 € al mese · Grande modifica su preventivo",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Scrivi",
+          "short": "Quello che vuoi cambiare",
+          "text": "Mi mandi quello che vuoi modificare: un testo, un prezzo, una foto, un link."
+        },
+        {
+          "name": "Modifico",
+          "short": "Circa 30 minuti",
+          "text": "Faccio la modifica, ritaglio e alleggerisco le tue foto prima della pubblicazione."
+        },
+        {
+          "name": "Controllo",
+          "short": "Prima della messa online",
+          "text": "Rileggo i testi, verifico i link e il risultato prima della messa online."
+        },
+        {
+          "name": "È online",
+          "short": "Ricevi la conferma",
+          "text": "Vedi la modifica online, senza aver aperto alcuna interfaccia."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Tre modi per far modificare il tuo sito",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Cosa conta come modifica",
+      "points": [
+        {
+          "name": "Un testo",
+          "text": "Cambiare un paragrafo, una descrizione, un orario."
+        },
+        {
+          "name": "Un prezzo",
+          "text": "Aggiornare una tariffa o una voce del tuo menu."
+        },
+        {
+          "name": "Una foto",
+          "text": "Sostituire o aggiungere una foto, ritagliata e alleggerita prima della pubblicazione."
+        },
+        {
+          "name": "Un link",
+          "text": "Modificare un link a un social network, un documento, una pagina."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quanto dura una piccola modifica?",
+          "a": "Circa 30 minuti di lavoro, e la modifica è online entro 48 ore. Se il cambiamento è più importante, è una grande modifica, su preventivo."
+        },
+        {
+          "q": "Posso fare io stesso le modifiche?",
+          "a": "Sì, con un pannello admin, incluso da 5 pagine e facoltativo su un sito da 3 o 4 pagine. Le tue modifiche non costano nulla."
+        },
+        {
+          "q": "Le modifiche non utilizzate vengono riportate?",
+          "a": "No, non si accumulano da un mese all'altro."
+        }
+      ],
+      "final_title": "Un cambiamento da fare?",
+      "final_text": "Dimmi cosa vuoi modificare. Ti rispondo con il prezzo esatto prima di iniziare."
+    },
+    "emailspro": {
+      "prices": [
+        {
+          "price": "90 €",
+          "name": "Email professionali",
+          "unit": "configurazione",
+          "tagline": "Le caselle email sono fatturate al prezzo del fornitore, senza margine.",
+          "items": [
+            "Creazione e configurazione guidata di fino a 3 caselle email, sul tuo telefono e sul tuo computer",
+            "La firma del tuo dominio (impostazioni SPF e DKIM), perché Gmail, Outlook e gli altri riconoscano le tue email"
+          ]
+        }
+      ],
+      "meta_title": "Email professionali sul tuo nome di dominio, 90 €",
+      "eyebrow": "Email professionali",
+      "title_a": "Un indirizzo",
+      "title_em": "contatto@tuaattivita.it",
+      "title_b": "invece di una casella gratuita.",
+      "steps_title": "Dalla tua richiesta all'attivazione",
+      "sub": "Più fiducia da parte dei tuoi clienti, e email configurate per ridurre il rischio che finiscano nello spam.",
+      "hero_price": "Configurazione 90 € · Caselle email fatturate al prezzo del fornitore, senza margine",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Scelta degli indirizzi",
+          "short": "Le tue caselle email",
+          "text": "Scegliamo gli indirizzi che ti servono: contatto@, un nome@…"
+        },
+        {
+          "name": "Creazione",
+          "short": "Sul tuo nome di dominio",
+          "text": "Creo le caselle email sul tuo nome di dominio, presso il fornitore."
+        },
+        {
+          "name": "Impostazioni tecniche",
+          "short": "SPF e DKIM",
+          "text": "Imposto la firma del tuo dominio (SPF e DKIM) perché Gmail, Outlook e gli altri riconoscano le tue email."
+        },
+        {
+          "name": "Configurazione guidata",
+          "short": "Telefono e computer",
+          "text": "Ti guido a configurare le tue caselle sul telefono e sul computer."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un indirizzo che ispira fiducia",
+      "points": [
+        {
+          "name": "Il tuo nome, non quello di un servizio gratuito",
+          "text": "contatto@tuaattivita.it ispira più fiducia di un indirizzo di casella gratuita."
+        },
+        {
+          "name": "Email che arrivano",
+          "text": "Le impostazioni SPF e DKIM aiutano i tuoi messaggi ad arrivare nella casella dei tuoi clienti, non nello spam."
+        },
+        {
+          "name": "Una configurazione guidata",
+          "text": "Ti guido a installare le tue caselle sul telefono e sul computer."
+        },
+        {
+          "name": "Nessun margine sulle caselle",
+          "text": "Paghi il fornitore al prezzo che indica. A me, solo la configurazione."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quanto costano le caselle email?",
+          "a": "Il prezzo del fornitore, senza margine da parte mia. La configurazione a 90 € comprende fino a 3 caselle; oltre, ti indico il prezzo prima di iniziare."
+        },
+        {
+          "q": "Serve un nome di dominio?",
+          "a": "Sì, gli indirizzi usano il tuo nome di dominio. È registrato a tuo nome, vedi la pagina sul nome di dominio."
+        }
+      ],
+      "final_title": "Parliamo dei tuoi indirizzi",
+      "final_text": "Dimmi gli indirizzi che ti servono. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "maintenance": {
+      "prices": [
+        {
+          "price": "19 €",
+          "name": "Manutenzione",
+          "unit": "/ mese",
+          "tagline": "Il sito resta online e al sicuro. 1º mese gratis, compresa nella formula a 24 mesi.",
+          "items": [
+            "Hosting sicuro e certificato SSL",
+            "Backup automatici",
+            "Monitoraggio del sito",
+            "Aggiornamenti di sicurezza",
+            "Risposta entro 48 ore",
+            "Una piccola modifica al mese inclusa; le successive: 30 € la piccola, o 40 € al mese per 2"
+          ]
+        }
+      ],
+      "meta_title": "Manutenzione del sito internet",
+      "eyebrow": "Manutenzione",
+      "title_a": "Il tuo sito resta online,",
+      "title_em": "aggiornato e protetto",
+      "title_b": "senza che tu ci pensi.",
+      "sub": "Hosting sicuro, backup, monitoraggio e aggiornamenti: mi occupo io della parte tecnica, tu mantieni il tuo mestiere. 19 € al mese, 1º mese gratis, una piccola modifica al mese inclusa, preavviso di un mese. Compresa nella formula a 24 mesi.",
+      "hero_price": "19 € al mese · 1º mese gratis · Una piccola modifica al mese inclusa · Compresa nella formula a 24 mesi",
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Una sola offerta, chiara",
+      "aside_title": "Quello che gira per te",
+      "steps": [
+        {
+          "name": "Presa in carico",
+          "short": "Una fotografia del tuo sito",
+          "text": "Guardo il tuo sito, lo prendo in carico (o lo ospito, se l'ho creato io) e verifico che i backup funzionino."
+        },
+        {
+          "name": "Monitoraggio",
+          "short": "Avviso se il sito va giù",
+          "text": "Il tuo sito è monitorato di continuo. Se smette di rispondere, vengo avvisato e me ne occupo, anche di sabato sera."
+        },
+        {
+          "name": "Aggiornamenti",
+          "short": "Sicurezza e backup",
+          "text": "Gli aggiornamenti di sicurezza vengono fatti regolarmente e i backup sono automatici."
+        },
+        {
+          "name": "Le tue richieste",
+          "short": "Scrivi, modifico (una al mese inclusa)",
+          "text": "Un cambio di orari, di prezzo, di foto o di testo: mi scrivi, e viene messo online. Una piccola modifica al mese è inclusa; le successive costano 30 €, o 40 € al mese per 2 modifiche."
+        }
+      ],
+      "points_eyebrow": "Cosa è incluso",
+      "points_title": "Cosa comprende la manutenzione",
+      "points": [
+        {
+          "name": "Hosting sicuro e certificato SSL",
+          "text": "Il tuo sito è ospitato su un server sicuro, con una connessione protetta (HTTPS): è quella che mostra il lucchetto nel browser."
+        },
+        {
+          "name": "Nome di dominio offerto",
+          "text": "Il tuo indirizzo (tuaattivita.it) è registrato a tuo nome, e lo conservi se smetti la manutenzione."
+        },
+        {
+          "name": "Backup automatici",
+          "text": "Una copia del tuo sito e dei suoi dati viene conservata, per rimetterlo online in caso di problema."
+        },
+        {
+          "name": "Monitoraggio del sito",
+          "text": "Un avviso mi segnala se il tuo sito smette di rispondere. Non devi accorgertene tu."
+        },
+        {
+          "name": "Aggiornamenti di sicurezza",
+          "text": "Il server e i componenti del sito vengono aggiornati per evitare le vulnerabilità note."
+        },
+        {
+          "name": "Una modifica al mese",
+          "text": "Una piccola modifica al mese (un testo, un orario, un prezzo, una foto o un link) è inclusa nei 19 €, e non si riporta al mese successivo. Le successive: 30 € la piccola modifica, o 40 € al mese per 2 modifiche; su preventivo per quelle più grandi. Con un pannello admin, modifichi tu stesso."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Perché pagare una manutenzione se il mio sito è finito?",
+          "a": "Un sito non è mai «finito»: il server, il certificato di sicurezza e i componenti vanno aggiornati, i backup controllati, e qualcuno deve essere avvisato se il sito va giù un sabato sera. Senza tutto questo, un sito si degrada o viene violato. La manutenzione è questo controllo, fatto al posto tuo."
+        },
+        {
+          "q": "Cosa succede se il mio sito va giù?",
+          "a": "Vengo avvisato dall'avviso di monitoraggio e me ne occupo. In base alla causa, rimetto il sito online a partire da un backup."
+        },
+        {
+          "q": "Il mio sito è stato creato da qualcun altro: potete mantenerlo?",
+          "a": "Sì per la maggior parte, dopo un breve audit. Se il suo funzionamento non permette di mantenerlo correttamente, te lo dico prima di fatturarti qualsiasi cosa."
+        },
+        {
+          "q": "Posso smettere quando voglio?",
+          "a": "Dopo un pagamento unico, sì: la manutenzione è senza impegno, con un preavviso di un mese. Nella formula a 24 mesi, è compresa nella rata fino alla fine. In ogni caso, il tuo nome di dominio resta tuo."
+        },
+        {
+          "q": "Che cos'è una modifica?",
+          "a": "Un cambio di testo, orari, prezzo, foto o link, di circa 30 minuti. Una piccola modifica costa 30 €. Il pacchetto da 40 € al mese comprende 2 modifiche; le modifiche non utilizzate non si riportano al mese successivo. I cambiamenti più importanti si fanno su preventivo."
+        }
+      ],
+      "final_title": "Parliamo del tuo sito",
+      "final_text": "Dimmi di quale sito si tratta e di cosa hai bisogno: ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "referencement": {
+      "prices": [
+        {
+          "name": "Configurazione",
+          "price": "da 290 €",
+          "unit": "una sola volta",
+          "tagline": "Tutto ciò che serve per essere trovato e raccogliere recensioni. Le pagine per servizio sono quantificate su preventivo.",
+          "items": [
+            "Scheda Google creata o recuperata e ottimizzata",
+            "Impostazioni tecniche del sito",
+            "Dichiarazione del tuo sito a Google (Search Console)",
+            "Cartoncino con QR code da appoggiare sul bancone",
+            "Modelli di messaggi per chiedere una recensione (SMS, email, WhatsApp)"
+          ]
+        },
+        {
+          "price": "149 €",
+          "name": "SEO mensile",
+          "unit": "al mese, facoltativa",
+          "tagline": "Scrivo e pubblico gli articoli per te e seguo i tuoi risultati.",
+          "items": [
+            "4 articoli al mese, scritti e pubblicati per te",
+            "Rapporto con i numeri: visite, apparizioni su Google, chiamate",
+            "Aggiustamenti della scheda e del sito"
+          ]
+        }
+      ],
+      "meta_title": "SEO locale",
+      "eyebrow": "SEO locale",
+      "title_a": "Fatti trovare quando si cerca",
+      "title_em": "la tua attività",
+      "title_b": "vicino a sé.",
+      "sub": "Scheda Google Business, impostazioni del sito, recensioni dei tuoi clienti: metto in piedi ciò che fa comparire un'attività locale e, con il monitoraggio, ti mostro i risultati con i numeri. Non prometto un posto su Google: nessuno può garantirlo.",
+      "hero_price": "Configurazione da 290 € · SEO mensile 149 € al mese, facoltativa",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Diagnosi",
+          "short": "Dove compari oggi",
+          "text": "Guardo cosa mostra Google quando si cerca la tua attività e il tuo nome, e dove si trovano i tuoi concorrenti vicini."
+        },
+        {
+          "name": "Scheda Google",
+          "short": "Creazione o recupero",
+          "text": "Creo o recupero la tua scheda Google Business: categorie, orari, foto, descrizione, zona di intervento."
+        },
+        {
+          "name": "Il tuo sito",
+          "short": "Impostazioni e pagine utili",
+          "text": "Impostazioni tecniche del sito, dichiarazione in Search Console e una pagina per servizio quando risponde a una ricerca vera."
+        },
+        {
+          "name": "Recensioni e monitoraggio",
+          "short": "Recensioni vere, un rapporto",
+          "text": "Un kit recensioni (cartoncino con QR code e modelli di messaggi) per chiedere recensioni ai tuoi veri clienti. Con la formula mensile si aggiunge un rapporto con i numeri delle visite e delle apparizioni su Google."
+        }
+      ],
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Cosa fa comparire un'attività locale",
+      "points": [
+        {
+          "name": "Una scheda Google Business",
+          "text": "La scheda che compare con la mappa quando si cerca la tua attività. È una delle leve più efficaci per un'attività locale."
+        },
+        {
+          "name": "Un sito veloce e leggibile",
+          "text": "Impostazioni tecniche: velocità, versione mobile, titoli e descrizioni, perché Google capisca il tuo sito."
+        },
+        {
+          "name": "Pagine per servizio",
+          "text": "Una pagina per servizio quando lo si cerca davvero, con contenuti veri, prezzi indicativi e foto. Mai pagine copiate l'una sull'altra. Non sono comprese nei 290 €: il preventivo dipende dal numero di servizi."
+        },
+        {
+          "name": "Le recensioni dei tuoi clienti",
+          "text": "Un kit per chiederle al momento giusto: un cartoncino con QR code da appoggiare sul bancone e modelli di messaggi (SMS, email, WhatsApp) da inviare subito dopo la visita. Non ne pubblico mai di false."
+        },
+        {
+          "name": "La Search Console",
+          "text": "Il sito è dichiarato, le pagine sono indicizzate e vedi le ricerche che ti portano visitatori."
+        },
+        {
+          "name": "Un rapporto con i numeri",
+          "text": "Con la formula mensile: visite, apparizioni su Google, chiamate, cosa si è mosso, spiegato in modo semplice."
+        }
+      ],
+      "timeline_eyebrow": "Tempi realistici",
+      "timeline_title": "Quando vedere i risultati",
+      "timeline": [
+        {
+          "when": "Qualche giorno",
+          "text": "La scheda Google è online e il sito è dichiarato in Search Console."
+        },
+        {
+          "when": "Da 4 a 8 settimane",
+          "text": "I primi segnali: il sito compare su alcune ricerche e arrivano i primi clic."
+        },
+        {
+          "when": "Da 3 a 6 mesi",
+          "text": "Posizioni più stabili su ricerche locali poco competitive."
+        }
+      ],
+      "timeline_note": "Su una ricerca molto competitiva, come «idraulico Tolosa», i risultati possono richiedere più tempo, o non arrivare. Te lo dico prima di iniziare.",
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Quanto costa",
+      "faq": [
+        {
+          "q": "Potete garantirmi il primo posto su Google?",
+          "a": "No, e diffida di chi lo promette: i risultati dipendono da Google e dai tuoi concorrenti. Quello che garantisco è il lavoro svolto e un rapporto con i numeri."
+        },
+        {
+          "q": "Perché una scheda Google Business?",
+          "a": "Quando qualcuno cerca «panetteria vicino a me», Google mostra prima una mappa con alcune schede. Senza una scheda aggiornata (orari, foto, recensioni), non ci sei, o ci sei male."
+        },
+        {
+          "q": "Potete ottenermi delle recensioni?",
+          "a": "Ti fornisco un kit recensioni: un cartoncino con QR code per il bancone e modelli di messaggi da inviare ai tuoi clienti reali, subito dopo la visita. Non pubblico mai false recensioni: Google le rileva e le elimina, e rischi di perdere la tua scheda."
+        },
+        {
+          "q": "Mi sposto dai miei clienti, non ho un negozio.",
+          "a": "Google permette di indicare una zona di intervento al posto di un indirizzo. Configuro la scheda in questo senso."
+        },
+        {
+          "q": "Devo già avere un sito?",
+          "a": "È preferibile: la scheda rimanda al sito. Se non ne hai uno, posso prima crearne uno per te."
+        },
+        {
+          "q": "Perché le pagine per servizio e per città sono su preventivo?",
+          "a": "Perché possono essere moltissime. Una pagina per servizio (riscaldamento, intervento urgente, manutenzione…) e una pagina per città o paese dove intervieni, per essere trovato fin nei piccoli comuni intorno a te: possono essere decine di pagine, o centinaia se si incrociano le due. Non sono quindi comprese nei 290 €: le quantifico in base al numero di pagine richiesto."
+        },
+        {
+          "q": "Devo prendere la SEO mensile?",
+          "a": "No, è facoltativa. La configurazione mette tutto in moto. La formula mensile serve se vuoi che pubblichi articoli per te e che segua i tuoi risultati."
+        },
+        {
+          "q": "Che differenza c'è con il pacchetto blog?",
+          "a": "Il pacchetto blog ti dà lo strumento per scrivere e pubblicare tu stesso i tuoi articoli. Con la SEO mensile, sono io che scrivo e pubblico gli articoli al posto tuo."
+        }
+      ],
+      "final_title": "Vediamo a che punto sei su Google",
+      "final_text": "Dammi il nome della tua attività e la tua città. Guardo cosa mostra oggi Google e ti dico cosa si può migliorare, senza impegno."
+    },
+    "fidelite": {
+      "meta_title": "Fedeltà, base clienti e offerte per il tuo negozio, da 490 €",
+      "eyebrow": "Fedeltà e offerte",
+      "title_a": "Fai tornare i tuoi clienti",
+      "title_em": "e mantieni il contatto",
+      "title_b": "con loro.",
+      "sub": "Una carta fedeltà digitale, senza app da installare, l'elenco dei tuoi clienti e offerte inviate per email o WhatsApp dal tuo spazio.",
+      "hero_price": "Da 490 € · Prezzo esatto dato prima di iniziare · Pagamento unico",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "La tua esigenza",
+          "short": "Quello che fai a mano",
+          "text": "Mi dici come fai oggi e cosa vuoi che il sito faccia al posto tuo."
+        },
+        {
+          "name": "Prezzo annunciato",
+          "short": "Prima di iniziare",
+          "text": "Ti do il prezzo esatto prima di iniziare. Il prezzo cambia in base al tuo sito e a ciò che vuoi nella funzione: il prezzo di questa pagina è un punto di partenza."
+        },
+        {
+          "name": "Configurazione",
+          "short": "Aggiunta al tuo sito",
+          "text": "Aggiungo il programma fedeltà al tuo sito, lo configuro con te e ti mostro come seguire i tuoi clienti."
+        },
+        {
+          "name": "Utilizzo",
+          "short": "Sei autonomo",
+          "text": "Gestisci il tuo programma, i tuoi clienti e le tue offerte dal tuo spazio."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene l'offerta",
+      "prices": [
+        {
+          "name": "Fedeltà, base clienti e offerte",
+          "price": "da 490 €",
+          "unit": "una tantum",
+          "tagline": "Fai tornare i tuoi clienti e mantieni il contatto con loro.",
+          "items": [
+            "Spazio di gestione per guidare il tuo programma fedeltà e le tue campagne di offerte e promozioni",
+            "Carta fedeltà digitale a timbri o a punti, con i colori e il logo del tuo negozio",
+            "Configuri tu stesso il programma e i premi",
+            "Database dei tuoi clienti e monitoraggio delle loro visite",
+            "Statistiche di frequentazione, di fedeltà e di premi distribuiti",
+            "Campagne di offerte e promozioni inviate ai tuoi clienti per email o WhatsApp"
+          ]
+        }
+      ],
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un cliente che torna vale più di un cliente da trovare",
+      "points": [
+        {
+          "name": "Niente più carte perse",
+          "text": "La carta è nel telefono del tuo cliente: non resta dimenticata in un cassetto. In cassa, scansiona un QR code o avvicina il telefono a un espositore NFC, e il suo timbro si aggiunge."
+        },
+        {
+          "name": "Decidi tu il premio",
+          "text": "Timbri o punti: decidi tu da quanti un cliente viene premiato, e con cosa."
+        },
+        {
+          "name": "I tuoi clienti senza quaderno",
+          "text": "Conservi l'elenco dei tuoi clienti e il monitoraggio delle loro visite, senza annotare nulla a mano."
+        },
+        {
+          "name": "Vedi cosa funziona",
+          "text": "Frequentazione, fedeltà e premi distribuiti: vedi cosa fa tornare i clienti."
+        },
+        {
+          "name": "Offerte al momento giusto",
+          "text": "Un giorno tranquillo in vista? Invii un'offerta per email o WhatsApp a chi ha accettato di riceverle."
+        }
+      ],
+      "faq": [
+        {
+          "q": "WhatsApp e l'invio di email hanno dei costi?",
+          "a": "Alcuni servizi di terzi hanno costi propri, come WhatsApp per l'invio di campagne: te li indico prima di iniziare."
+        },
+        {
+          "q": "Un cliente può scansionare più volte?",
+          "a": "Decidi tu: un timbro al giorno, per passaggio in cassa o per servizio. Un cliente che viene a pranzo e poi la sera può così accumulare due timbri, se vuoi."
+        },
+        {
+          "q": "Posso inviare offerte a tutti i miei clienti?",
+          "a": "Solo a chi lo ha accettato: la carta propone una casella da spuntare per ricevere le offerte, che il cliente può deselezionare in qualsiasi momento. È la regola per qualsiasi messaggio commerciale, e evita di passare per spam."
+        },
+        {
+          "q": "Il prezzo è definitivo?",
+          "a": "No, è un punto di partenza. Il prezzo esatto dipende dal tuo sito e da ciò che vuoi nella funzione. Te lo do prima di iniziare, e non si fa nulla senza il tuo consenso."
+        },
+        {
+          "q": "Posso aggiungerla a un sito che non avete fatto voi?",
+          "a": "Dipende da come è costruito il tuo sito. Scrivimi l'indirizzo del tuo sito: lo guardo e ti dico se è possibile, o se conviene rifarlo."
+        },
+        {
+          "q": "C'è un abbonamento da pagare?",
+          "a": "No, la configurazione si paga una volta. La manutenzione del sito è facoltativa e si sceglie separatamente. Alcuni servizi di terzi hanno costi propri: te li indico prima."
+        }
+      ],
+      "final_title": "Parliamo dei tuoi clienti fedeli",
+      "final_text": "Dimmi come mantieni oggi il contatto con i tuoi clienti. Ti rispondo con il prezzo esatto, senza impegno."
+    },
+    "refonte": {
+      "meta_title": "Rifacimento del sito internet",
+      "eyebrow": "Rifacimento del sito",
+      "title_a": "Il tuo sito è datato?",
+      "title_em": "Ricostruiamolo",
+      "title_b": "preservando ciò che Google già conosce.",
+      "sub": "Rifaccio il tuo sito perché sia veloce, leggibile da telefono e pensato per portarti richieste di clienti, mantenendo i tuoi testi utili, le tue foto e i tuoi indirizzi già noti a Google.",
+      "hero_price": "Da 590 € · Prezzo esatto dato prima di iniziare · Senza impegno",
+      "aside_title": "Quattro fasi",
+      "steps": [
+        {
+          "name": "Audit dell'esistente",
+          "short": "Cosa funziona, cosa blocca",
+          "text": "Guardo il tuo sito attuale: le pagine che portano visitatori, ciò che è lento, ciò che manca da telefono. Ciò che funziona viene conservato."
+        },
+        {
+          "name": "Bozza",
+          "short": "La nuova home",
+          "text": "Ti mostro la nuova home prima di ricostruire il resto. La approvi, o chiedi modifiche."
+        },
+        {
+          "name": "Ricostruzione",
+          "short": "Testi, foto, reindirizzamenti",
+          "text": "Recupero i tuoi testi e le tue foto, alleggerisco le immagini e compilo l'elenco dei tuoi vecchi indirizzi per reindirizzarli verso i nuovi."
+        },
+        {
+          "name": "Messa online",
+          "short": "Senza interruzioni, poi controllo",
+          "text": "Il vecchio sito resta online fino al passaggio. Poi controllo i reindirizzamenti e informo Google del cambiamento (tramite Search Console)."
+        }
+      ],
+      "prices_eyebrow": "Prezzo",
+      "prices_title": "Cosa contiene il rifacimento",
+      "prices": [
+        {
+          "name": "Rifacimento del sito",
+          "price": "da 590 €",
+          "unit": "una tantum",
+          "tagline": "Prezzo esatto dato prima di iniziare, senza impegno.",
+          "items": [
+            "Audit del tuo sito attuale: cosa conservi, cosa cambi",
+            "Bozza della nuova home, approvata prima di ricostruire il resto",
+            "Design leggibile da telefono, immagini alleggerite",
+            "Recupero dei tuoi testi utili e delle tue foto",
+            "Reindirizzamento dei tuoi vecchi indirizzi verso i nuovi",
+            "Messa online, poi controllo dei reindirizzamenti"
+          ]
+        }
+      ],
+      "points_eyebrow": "Cosa ottieni",
+      "points_title": "Un sito rifatto, non solo ritinteggiato",
+      "points": [
+        {
+          "name": "Una fotografia della situazione",
+          "text": "Un audit del tuo sito attuale: cosa conservi, cosa cambi e perché."
+        },
+        {
+          "name": "Un design leggibile da mobile",
+          "text": "La maggior parte dei tuoi visitatori arriva da un telefono. Il nuovo sito è pensato prima di tutto per loro."
+        },
+        {
+          "name": "I tuoi vecchi indirizzi reindirizzati",
+          "text": "Ogni vecchia pagina rimanda alla sua nuova versione, perché Google capisca il cambiamento e il tuo posizionamento sia preservato il più possibile."
+        },
+        {
+          "name": "Un sito più veloce",
+          "text": "Immagini alleggerite, codice pulito: il sito si carica in fretta, cosa che conta per i tuoi visitatori come per Google."
+        },
+        {
+          "name": "I tuoi contenuti recuperati",
+          "text": "I tuoi testi utili e le tue foto vengono recuperati e ritoccati: non devi riscrivere tutto."
+        },
+        {
+          "name": "Una messa online senza interruzioni",
+          "text": "Il vecchio sito resta visibile durante i lavori. Il cambio avviene in un colpo solo, quando tutto è pronto."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quanto costa un rifacimento?",
+          "a": "Da 590 € per un sito vetrina di poche pagine (presentazione, servizi, contatti). Il prezzo esatto dipende dal numero di pagine e da ciò che c'è da recuperare: te lo do prima di iniziare. Prezzi in euro, IVA non applicabile."
+        },
+        {
+          "q": "Perderò il mio posizionamento su Google?",
+          "a": "Non se il rifacimento è preparato. Compilo l'elenco dei tuoi vecchi indirizzi e li reindirizzo verso i nuovi. È questo passaggio che limita al massimo il rischio di perdere le tue posizioni."
+        },
+        {
+          "q": "Il mio sito è su Wix, WordPress o un'altra piattaforma: è possibile?",
+          "a": "Sì. Recupero i tuoi contenuti qualunque sia la piattaforma di origine. Ti chiedo gli accessi necessari, che mi comunichi in modo sicuro, per recuperare i tuoi testi, le tue foto e l'elenco delle tue pagine."
+        },
+        {
+          "q": "Il mio sito resterà online durante i lavori?",
+          "a": "Sì. Il vecchio sito resta visibile fino al giorno della messa online del nuovo. Il cambio avviene in un colpo solo, quando tutto è verificato."
+        },
+        {
+          "q": "Quanto tempo ci vuole?",
+          "a": "Una volta recuperati i tuoi contenuti e approvata la bozza, conta da 7 giorni a 2 settimane in base alla dimensione del sito, come per un nuovo sito."
+        },
+        {
+          "q": "Perché rifare il sito invece di correggerlo?",
+          "a": "Quando il sito si basa su un modello vecchio, è lento o illeggibile da telefono, le correzioni costano spesso più di una ricostruzione pulita. Dopo l'audit, te lo dico francamente: se bastano alcune correzioni, te le propongo al loro posto."
+        },
+        {
+          "q": "Posso conservare il mio nome di dominio e i miei indirizzi email?",
+          "a": "Sì. L'indirizzo del tuo sito e i tuoi indirizzi email restano gli stessi: per i tuoi clienti non cambia nulla."
+        }
+      ],
+      "final_title": "Parliamo del tuo sito attuale",
+      "final_text": "Mandami il suo indirizzo. Lo guardo e ti dico onestamente se va rifatto o corretto, con un prezzo."
     }
+  },
+  "offres_page": {
+    "cards": [
+      {
+        "slug": "site-1-page",
+        "name": "Sito da 1 pagina + Contatti",
+        "text": "Una home in più sezioni (fino a 6) e una pagina Contatti con modulo, da 390 €."
+      },
+      {
+        "slug": "site-3-pages",
+        "name": "Sito da 3 pagine",
+        "text": "Home in più sezioni, Contatti con mappa Google Maps e una pagina a tua scelta, da 490 €."
+      },
+      {
+        "slug": "site-5-pages",
+        "name": "Sito da 5 pagine e più",
+        "text": "Cinque pagine o più, home in più sezioni, Contatti con mappa Google Maps, pannello admin incluso, da 990 €."
+      },
+      {
+        "slug": "formule-24-mois",
+        "name": "Paga in 24 mesi",
+        "text": "Il dominio è tuo fin dal primo giorno, il sito dopo la 24ª rata. Riscatto possibile in qualsiasi momento."
+      },
+      {
+        "slug": "maintenance-site-internet",
+        "name": "Manutenzione",
+        "text": "19 € al mese: hosting, backup, monitoraggio, aggiornamenti e una piccola modifica."
+      },
+      {
+        "slug": "fonctions-sur-mesure",
+        "name": "Funzioni su misura",
+        "text": "Prenotazione, ordine da ritirare, pagamento con carta, recensioni."
+      },
+      {
+        "slug": "domaine-a-votre-nom",
+        "name": "Dominio a tuo nome",
+        "text": "Il tuo indirizzo su internet, registrato a tuo nome."
+      }
+    ],
+    "meta_title": "Offerte e prezzi: calcola il prezzo del tuo sito internet",
+    "eyebrow": "Offerte e prezzi",
+    "title_a": "Scegli le tue pagine,",
+    "title_em": "vedi il prezzo",
+    "title_b": "subito.",
+    "sub": "Spunta le pagine che ti servono, scegli se pagare subito o in 24 rate mensili: il prezzo appare, senza nascondere nulla. Bozza gratuita della tua home entro 48 ore, senza impegno.",
+    "cta": "Richiedi un preventivo",
+    "cta_call": "Fai una domanda",
+    "sim_eyebrow": "Simulatore",
+    "sim_title": "Componi il tuo sito",
+    "pages_title": "Le tue pagine",
+    "pages_hint": "La home (in più sezioni) e i Contatti (con modulo e mappa Google Maps) ci sono sempre: è la formula base. Spunta una pagina in più per passare al sito da 3 pagine; ogni pagina successiva costa 150 €.",
+    "locked_accueil": "Più sezioni · sempre inclusa",
+    "locked_contact": "Mappa Google Maps · sempre inclusa",
+    "page_labels": {
+      "accueil": "Home",
+      "contact": "Contatti",
+      "services": "I miei servizi",
+      "galerie": "Galleria",
+      "apropos": "Chi sono",
+      "tarifs": "Prezzi",
+      "carte": "Carta o menu",
+      "equipe": "Il team",
+      "avis": "Recensioni dei clienti",
+      "zone": "Zona di intervento"
+    },
+    "custom_add": "Aggiungi un'altra pagina",
+    "custom_label": "Nome della pagina",
+    "custom_placeholder": "Es.: Novità, Lavori…",
+    "custom_remove": "Rimuovi la pagina {{name}}",
+    "options_title": "Opzioni",
+    "opt_admin": "Pannello admin",
+    "opt_admin_text": "Modifica tu stesso i testi e le foto.",
+    "opt_admin_included": "Incluso da 5 pagine",
+    "opt_admin_needed": "Aggiunto automaticamente: il blog si pubblica dal pannello admin.",
+    "opt_blog": "Pacchetto blog",
+    "opt_blog_text": "Pagina di novità, modello di articolo e area di pubblicazione. Pagamento unico.",
+    "opt_emails": "Email professionali",
+    "opt_emails_text": "Fino a 3 caselle email del tipo contatto@tuaattivita.it, configurate per te. Pagamento unico.",
+    "mode_title": "Come vuoi pagare?",
+    "mode_cash": "Pagamento unico",
+    "mode_24": "24 rate mensili",
+    "result_title": "Il tuo sito",
+    "pages_count_one": "{{count}} pagina",
+    "pages_count_other": "{{count}} pagine",
+    "entry_note": "Formula base: Home e Contatti. Con una pagina a tua scelta in più è il sito da 3 pagine: +{{cash}} in un'unica soluzione, +{{month}} al mese.",
+    "month_short": "mese",
+    "price_cash": "una tantum",
+    "price_24": "/ mese per 24 mesi",
+    "once_options": "Opzioni pagate una volta: {{amount}}",
+    "total_24": "Totale su 24 mesi: {{amount}}, manutenzione inclusa.",
+    "note_cash": "Il pagamento in un'unica soluzione si fa in 2 volte: metà all'ordine, metà 30 giorni dopo. Poi la manutenzione è facoltativa: 19 € al mese, 1º mese gratis, con una piccola modifica al mese. Il sito è tuo non appena è pagato per intero.",
+    "note_24": "Hosting e manutenzione inclusi. Il sito è tuo dopo la 24ª rata; il nome di dominio è tuo fin dal primo giorno.",
+    "admin_line": "Pannello admin incluso",
+    "summary_cash": "Sito di {{pages}} ({{list}}), pagamento in un'unica soluzione: {{price}}.",
+    "summary_24": "Sito di {{pages}} ({{list}}), 24 rate mensili da {{price}} al mese.",
+    "summary_options": "Opzioni: {{options}}.",
+    "quote": "Richiedi questo preventivo",
+    "copy": "Copia il riepilogo",
+    "copied": "Riepilogo copiato",
+    "details_eyebrow": "I dettagli",
+    "details_title": "Ogni offerta, spiegata",
+    "faq": [
+      {
+        "q": "Il prezzo mostrato è definitivo?",
+        "a": "È il prezzo per la configurazione scelta. Dopo il nostro confronto, ti confermo il prezzo esatto prima di qualsiasi impegno: poi non cambia."
+      },
+      {
+        "q": "Perché la rata mensile costa più del prezzo diviso per 24?",
+        "a": "Perché la rata comprende hosting e manutenzione per 24 mesi, e distribuisce il pagamento nel tempo. Pagando in un'unica soluzione, la manutenzione è facoltativa a 19 € al mese: su 24 mesi, il pagamento unico costa meno (per esempio 927 € contro 1.176 € per un sito da 3 pagine)."
+      },
+      {
+        "q": "Le note legali sono incluse?",
+        "a": "Sì, sono obbligatorie e preparate insieme al sito. Non contano nel numero di pagine."
+      },
+      {
+        "q": "E se voglio una prenotazione o un ordine online?",
+        "a": "Sono funzioni su misura, con il loro prezzo indicato, che aggiungo al tuo sito. Vedi la pagina delle funzioni su misura."
+      }
+    ],
+    "final_title": "Una domanda prima di iniziare?",
+    "final_text": "Descrivimi la tua attività in due righe. Ti rispondo con il prezzo esatto e un consiglio onesto."
+  },
+  "metiers": {
+    "toulouse": {
+      "guide": {
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Quanto costa un sito internet a Tolosa"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agenzia web o freelance a Tolosa"
+          },
+          {
+            "to": "/it/services",
+            "label": "I miei servizi"
+          },
+          {
+            "to": "/it/maintenance-site-internet",
+            "label": "La manutenzione"
+          },
+          {
+            "to": "/it/refonte-site-internet",
+            "label": "Il rifacimento del sito"
+          }
+        ],
+        "eyebrow": "La guida locale",
+        "title": "Far creare il proprio sito a Tolosa: cosa bisogna sapere",
+        "sections": [
+          {
+            "h": "Perché un sito locale conta a Tolosa",
+            "p": "A Tolosa, i tuoi clienti cercano vicino a casa: «parrucchiere Carmes», «ristorante Saint-Cyprien», «officina Tolosa». Un sito che indica chiaramente la tua attività, il tuo quartiere o comune, i tuoi orari e un modo per contattarti è più facile da trovare per Google e più rassicurante per chi esita tra tre indirizzi. Un sito lento da telefono, o senza orari, fa perdere quel cliente prima ancora della telefonata."
+          },
+          {
+            "h": "Quanto prevedere per un sito vetrina",
+            "p": "I prezzi di partenza annunciati pubblicamente da agenzie e liberi professionisti di Tolosa per un semplice sito vetrina si collocano in genere tra 1.500 e 3.500 € (rilevazione di novembre 2026, da verificare con ciascuno). I miei prezzi sono indicati prima di qualsiasi confronto: sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, sito da 5 pagine e più da 990 €, manutenzione a 19 € al mese. Realizzo i tuoi siti dalla A alla Z, con un unico referente e la reattività di una struttura leggera."
+          },
+          {
+            "h": "Come si svolge il progetto",
+            "p": "Prima parliamo al telefono della tua attività e dei tuoi clienti. Poi ti mando, gratuitamente ed entro 48 ore, la bozza della tua home. Se ti convince, mi mandi i tuoi testi e le tue foto, oppure ti aiuto a prepararli. Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Ti faccio poi un'ora di formazione in videochiamata per modificare i contenuti da solo."
+          },
+          {
+            "h": "Cosa conservi",
+            "p": "Il tuo nome di dominio è registrato a tuo nome: se un giorno cambi fornitore, conservi il tuo indirizzo. La manutenzione, che comprende hosting, backup e aggiornamenti di sicurezza, si disdice con un preavviso di un mese. E se la bozza non ti convince, non paghi nulla."
+          },
+          {
+            "h": "Per quali attività",
+            "p": "Ho costruito esempi per pizzerie, ristoranti, parrucchieri e barbieri, panetterie, artigiani edili e officine. Se la tua attività non è nell'elenco, il metodo è lo stesso: un sito chiaro, veloce da mobile, con i tuoi prezzi, i tuoi orari e un modo per contattarti."
+          }
+        ],
+        "links_title": "Da leggere anche"
+      },
+      "meta_title": "Creazione di siti internet a Tolosa",
+      "seo_title": "Creazione di siti internet a Tolosa da 390 €",
+      "eyebrow": "Creazione di siti internet a Tolosa",
+      "title_a": "Un sito internet chiavi in mano per i negozi e le aziende di",
+      "title_em": "Tolosa",
+      "title_b": "e del suo hinterland.",
+      "sub": "Mi sposto a Tolosa e nell'hinterland per capire la tua attività e preparare il tuo sito insieme a te. Bozza gratuita della tua home entro 48 ore, senza impegno, a partire da 390 €.",
+      "cta": "Ricevi la mia bozza gratuita",
+      "points_eyebrow": "Perché lavorare con me",
+      "points_title": "Un referente vicino, un sito fatto per i tuoi clienti",
+      "points": [
+        {
+          "name": "Un referente che puoi incontrare",
+          "text": "Mi sposto a Tolosa e nell'hinterland, per esempio a Blagnac, Colomiers, Tournefeuille, Balma, L'Union, Ramonville-Saint-Agne, Cugnaux, Saint-Orens-de-Gameville o Castanet-Tolosan. Vedo il tuo negozio, i tuoi prodotti e i tuoi clienti invece di indovinare tutto a distanza."
+        },
+        {
+          "name": "Prezzi dichiarati",
+          "text": "Sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, sito da 5 pagine e più da 990 €, manutenzione a 19 € al mese. I prezzi sono indicati prima di qualsiasi confronto."
+        },
+        {
+          "name": "Un sito pensato per il tuo mestiere",
+          "text": "Pizzeria, ristorante, parrucchiere e barbiere, panetteria, artigiano edile, officina: pagine ed esempi adatti alla tua attività, non un modello generico."
+        },
+        {
+          "name": "Visibile quando ti cercano",
+          "text": "Un sito veloce da mobile, costruito per essere ben posizionato quando si cerca un parrucchiere, una panetteria o un'officina nel tuo comune. Senza promessa di posizione: dipende anche dalla concorrenza e dal tempo."
+        },
+        {
+          "name": "Resti padrone del tuo sito",
+          "text": "Con un pannello admin (incluso da 5 pagine), modifichi tu stesso i contenuti da uno spazio di amministrazione. L'hosting e il nome di dominio sono inclusi nella manutenzione."
+        },
+        {
+          "name": "Prima la bozza",
+          "text": "Vedi la tua home prima di impegnarti. Se non ti convince, non paghi nulla."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un'attività di Tolosa",
+      "demo_text": "{{name}}, un parrucchiere e barbiere a Tolosa: i servizi con i loro prezzi, una galleria e la prenotazione online degli appuntamenti su orari che il titolare gestisce da solo.",
+      "demo_points": [
+        "Servizi e prezzi modificabili dall'amministrazione",
+        "Prenotazione online degli appuntamenti su orari",
+        "Galleria di foto che aggiorni tu stesso",
+        "Messaggi dei clienti e risposta dall'amministrazione"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un salone fittizio: il tuo porterà il tuo nome, le tue foto e i tuoi prezzi.",
+      "offer_plus": "Fino a 5 pagine, con la prenotazione di appuntamenti o la prenotazione online, il pagamento online e uno spazio di amministrazione per modificare tu stesso i contenuti.",
+      "faq": [
+        {
+          "q": "In quali comuni intervenite?",
+          "a": "A Tolosa e nell'hinterland: Blagnac, Colomiers, Tournefeuille, Balma, L'Union, Ramonville-Saint-Agne, Cugnaux, Saint-Orens-de-Gameville, Castanet-Tolosan, Aucamville e i comuni vicini. Mi sposto per l'incontro, poi tutto il resto si può fare a distanza se preferisci."
+        },
+        {
+          "q": "Avete una sede dove venire a trovarvi?",
+          "a": "No, non ho una sede aperta al pubblico. Vengo da te, nel tuo luogo di lavoro, oppure ci sentiamo per telefono o in videochiamata."
+        },
+        {
+          "q": "Quanto costa un sito internet a Tolosa?",
+          "a": "Il sito da 1 pagina + Contatti parte da 390 €, il sito da 3 pagine da 490 € e il sito da 5 pagine e più da 990 € (pannello admin incluso). Puoi anche pagare in 24 rate mensili (39 €, 49 € o 69 € al mese, manutenzione inclusa). La sola manutenzione, che comprende hosting, nome di dominio, aggiornamenti di sicurezza, backup e una piccola modifica al mese, costa 19 € al mese, con un preavviso di un mese."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Un sito vetrina basta per la mia attività a Tolosa?",
+          "a": "Per la maggior parte dei negozi, ristoranti, parrucchieri e artigiani, sì: presentare l'attività, i prezzi, gli orari e permettere di essere contattati o di prenotare un appuntamento. Un negozio online serve solo se vuoi vendere i tuoi prodotti a distanza. Ne parliamo nel primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Il mio sito sarà visibile su Google a Tolosa?",
+          "a": "È costruito per essere letto bene da Google fin dall'inizio: pagine veloci, titoli chiari, informazioni locali. Non prometto una posizione, perché Tolosa è una città dove la concorrenza è forte e il posizionamento richiede tempo. Aiutano anche una scheda Google Business Profile ben compilata e le recensioni dei clienti."
+        },
+        {
+          "q": "Cosa succede se la bozza non mi piace?",
+          "a": "Non paghi nulla. La bozza della tua home è gratuita e senza impegno: serve a farti vedere il risultato prima di decidere."
+        },
+        {
+          "q": "Il mio nome di dominio sarà a mio nome?",
+          "a": "Sì. Il nome di dominio è registrato a tuo nome, così puoi conservarlo se cambi fornitore."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo sito",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua attività, poi ti mando la bozza della tua home."
+    },
+    "muret": {
+      "guide": {
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Quanto costa un sito internet a Tolosa"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agenzia web o freelance"
+          },
+          {
+            "to": "/it/creation-site-internet-toulouse",
+            "label": "Creazione di siti a Tolosa"
+          },
+          {
+            "to": "/it/site-artisan-batiment",
+            "label": "Sito per artigiano edile"
+          },
+          {
+            "to": "/it/site-garage",
+            "label": "Sito per officina"
+          }
+        ],
+        "eyebrow": "La guida locale",
+        "title": "Far creare il proprio sito a Muret: cosa bisogna sapere",
+        "sections": [
+          {
+            "h": "Perché un sito locale conta a Muret",
+            "p": "Gli abitanti di Muret e del Muretain cercano prima di tutto vicino a casa: «panetteria Muret», «idraulico Muret», «parrucchiere Muret». Quando la scheda di un'attività rimanda a un sito chiaro, con orari, prezzi e un pulsante per chiamare, è quello che si sceglie. Quando non c'è niente, o un sito che si vede male da telefono, si passa al successivo."
+          },
+          {
+            "h": "Quanto prevedere per un sito vetrina",
+            "p": "I prezzi di partenza annunciati pubblicamente da agenzie e liberi professionisti della regione di Tolosa per un semplice sito vetrina si collocano in genere tra 1.500 e 3.500 € (rilevazione di novembre 2026, da verificare con ciascuno). I miei prezzi sono indicati prima di qualsiasi confronto: sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, sito da 5 pagine e più da 990 €, manutenzione a 19 € al mese. Realizzo i tuoi siti dalla A alla Z, con un unico referente, per telefono o in videochiamata, e la reattività di una struttura leggera."
+          },
+          {
+            "h": "Come si svolge il progetto",
+            "p": "Tutto si fa per telefono, WhatsApp o videochiamata: nessuno spostamento da parte tua, e vengo a Muret se preferisci incontrarci. Ti mando gratuitamente, entro 48 ore, la bozza della tua home. Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni, un sito da 5 pagine e più in 2 settimane. Un'ora di formazione in videochiamata ti rende autonomo nel modificare i contenuti."
+          },
+          {
+            "h": "Cosa conservi",
+            "p": "Il nome di dominio è registrato a tuo nome, quindi il tuo indirizzo ti appartiene. La manutenzione, che comprende hosting, backup e aggiornamenti di sicurezza, si disdice con un preavviso di un mese. Se la bozza non ti convince, non paghi nulla."
+          },
+          {
+            "h": "Per quali negozi e mestieri",
+            "p": "Negozi del centro storico, artigiani in zona artigianale, ristoranti, parrucchieri, panetterie, officine: ho costruito esempi per queste attività. Ogni sito mette in evidenza ciò che conta per il tuo mestiere: una mappa e gli orari per un negozio, i tuoi lavori e una richiesta di preventivo per un artigiano."
+          }
+        ],
+        "links_title": "Da leggere anche"
+      },
+      "meta_title": "Creazione di siti internet a Muret",
+      "seo_title": "Creazione di siti internet a Muret da 390 €",
+      "eyebrow": "Creazione di siti internet a Muret",
+      "title_a": "Il tuo sito internet a",
+      "title_em": "Muret",
+      "title_b": "e nel Muretain, pensato per negozi e artigiani.",
+      "sub": "Negozio del centro storico, artigiano in zona artigianale o professione di prossimità: costruisco il tuo sito a distanza, per telefono o in videochiamata, e mi sposto a Muret su richiesta. Bozza gratuita della tua home entro 48 ore, senza impegno, a partire da 390 €.",
+      "cta": "Ricevi la mia bozza gratuita",
+      "points_eyebrow": "Perché lavorare con me",
+      "points_title": "Un sito fatto per i clienti di Muret e del Muretain",
+      "points": [
+        {
+          "name": "Per il centro storico come per le zone artigianali",
+          "text": "Muret ha un centro storico con le sue vie commerciali e, intorno, diverse zone artigianali dove lavorano artigiani e piccole imprese. Un commerciante ha bisogno di orari, prodotti e una mappa per arrivare. Un artigiano di mostrare i suoi lavori e di essere contattato facilmente. Costruisco il sito in base al tuo caso."
+        },
+        {
+          "name": "Prima a distanza, sul posto se vuoi",
+          "text": "Lavoro soprattutto per telefono, WhatsApp e videochiamata, il che ti evita di perdere tempo tra un cliente e l'altro. Muret è a una ventina di minuti da Tolosa in auto: se preferisci incontrarci, mi sposto su richiesta."
+        },
+        {
+          "name": "Prezzi dichiarati",
+          "text": "Sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, sito da 5 pagine e più da 990 €, manutenzione a 19 € al mese. I prezzi sono indicati prima di qualsiasi confronto."
+        },
+        {
+          "name": "Trovato quando si cerca vicino a casa",
+          "text": "I clienti scrivono «panetteria Muret», «idraulico Muret» o «parrucchiere Muret». Il tuo sito è costruito per rispondere a queste ricerche: una pagina chiara, veloce da telefono, con le informazioni del tuo comune. Senza promessa di posizione: dipende anche dalla concorrenza e dal tempo."
+        },
+        {
+          "name": "Resti padrone del tuo sito",
+          "text": "Con un pannello admin (incluso da 5 pagine), modifichi tu stesso orari, prezzi e foto da uno spazio di amministrazione. L'hosting e il nome di dominio sono inclusi nella manutenzione."
+        },
+        {
+          "name": "Prima la bozza",
+          "text": "Vedi la tua home prima di impegnarti. Se non ti convince, non paghi nulla."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un'officina o un artigiano",
+      "demo_text": "{{name}}, un'officina auto: i servizi con i loro prezzi di partenza, la prenotazione online degli appuntamenti su orari che il titolare gestisce da solo, una richiesta di preventivo e una galleria di foto. La stessa logica va bene per un artigiano edile in zona artigianale.",
+      "demo_points": [
+        "Servizi e prezzi di partenza modificabili dall'amministrazione",
+        "Prenotazione online degli appuntamenti su orari, senza doppie prenotazioni",
+        "Richiesta di preventivo con marca, modello e problema",
+        "Messaggi dei clienti e risposta per email dall'amministrazione"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un'officina fittizia: il tuo porterà il tuo nome, le tue foto e i tuoi prezzi.",
+      "offer_plus": "Fino a 5 pagine, con la prenotazione online degli appuntamenti, la richiesta di preventivo, il pagamento online e uno spazio di amministrazione per modificare tu stesso i contenuti.",
+      "faq": [
+        {
+          "q": "Lavorate a Muret?",
+          "a": "Sì. Lavoro soprattutto a distanza, per telefono, WhatsApp o videochiamata. Muret è a una ventina di minuti da Tolosa in auto: mi sposto su richiesta se preferisci incontrarci."
+        },
+        {
+          "q": "Intervenite intorno a Muret?",
+          "a": "Sì, nel Muretain e nei comuni vicini, con lo stesso modo di lavorare: confronti a distanza, spostamento possibile su richiesta."
+        },
+        {
+          "q": "Avete una sede dove venire a trovarvi?",
+          "a": "No, non ho una sede aperta al pubblico. Ci sentiamo a distanza, oppure vengo da te su richiesta."
+        },
+        {
+          "q": "Quanto costa un sito internet a Muret?",
+          "a": "Il sito da 1 pagina + Contatti parte da 390 €, il sito da 3 pagine da 490 € e il sito da 5 pagine e più da 990 € (pannello admin incluso). Puoi anche pagare in 24 rate mensili (39 €, 49 € o 69 € al mese, manutenzione inclusa). La sola manutenzione, che comprende hosting, nome di dominio, aggiornamenti di sicurezza, backup e una piccola modifica al mese, costa 19 € al mese, con un preavviso di un mese."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Un sito vetrina basta per il mio negozio o la mia azienda a Muret?",
+          "a": "Per la maggior parte dei negozi, artigiani e professioni di prossimità, sì: presentare l'attività, i prezzi, gli orari e permettere di essere contattati o di chiedere un preventivo. Un negozio online serve solo se vuoi vendere a distanza. Ne parliamo nel primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Il mio sito sarà visibile su Google a Muret?",
+          "a": "È costruito per essere letto bene da Google fin dall'inizio: pagine veloci, titoli chiari, informazioni locali. Non prometto una posizione, perché il posizionamento dipende dalla concorrenza e richiede tempo. Aiutano anche una scheda Google Business Profile ben compilata e le recensioni dei clienti."
+        },
+        {
+          "q": "Cosa succede se la bozza non mi piace?",
+          "a": "Non paghi nulla. La bozza della tua home è gratuita e senza impegno: serve a farti vedere il risultato prima di decidere."
+        },
+        {
+          "q": "Il mio nome di dominio sarà a mio nome?",
+          "a": "Sì. Il nome di dominio è registrato a tuo nome, così puoi conservarlo se cambi fornitore."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo sito a Muret",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua attività, poi ti mando la bozza della tua home entro 48 ore."
+    },
+    "common": {
+      "offer_title": "Cosa ricevi",
+      "villes_title": "Lavoriamo anche con i negozi e gli artigiani di",
+      "offer": [
+        {
+          "name": "Sito da 3 pagine, da 490 €",
+          "text": "Home, Contatti e una pagina a tua scelta: la tua presentazione, i tuoi orari, il tuo indirizzo, un pulsante per chiamare e un modulo di contatto."
+        },
+        {
+          "name": "Sito da 5 pagine e più, da 990 €",
+          "text": "Cinque pagine o più, con un pannello admin per modificare tu stesso i contenuti. Prenotazione, ordine o pagamento online: funzioni su misura da aggiungere."
+        },
+        {
+          "name": "Manutenzione, 19 € al mese",
+          "text": "L'hosting e il nome di dominio sono offerti, con gli aggiornamenti di sicurezza, i backup e una piccola modifica al mese. 1º mese gratis, preavviso di un mese, compresa nella formula a 24 mesi."
+        },
+        {
+          "name": "Tempi",
+          "text": "Una volta approvata la bozza e ricevuti i tuoi contenuti, 7 giorni per un sito da 3 pagine e 2 settimane per un sito da 5 pagine e più."
+        }
+      ],
+      "demo_link": "Vedi il sito dimostrativo",
+      "demo_note": "Sito immaginato da ManDev per un ristorante fittizio: il tuo porterà il tuo nome, le tue foto e i tuoi prezzi."
+    },
+    "pizzeria": {
+      "meta_title": "Sito internet per pizzeria",
+      "eyebrow": "Siti per pizzerie",
+      "title_a": "Un sito per la tua pizzeria che",
+      "title_em": "riempie",
+      "title_b": "i tuoi tavoli e i tuoi ordini.",
+      "sub": "Il tuo menu leggibile da telefono, un pulsante per chiamare o ordinare, i tuoi orari e il tuo indirizzo: i tuoi clienti ti trovano, guardano il menu e decidono in un minuto.",
+      "cta": "Ricevi la bozza della mia pizzeria",
+      "points_eyebrow": "Per i tuoi clienti",
+      "points_title": "Quello che cercano i tuoi clienti, lo trovano in un clic",
+      "points": [
+        {
+          "name": "Il tuo menu",
+          "text": "Pizze, prezzi, ingredienti e allergeni, leggibili da telefono. Lo aggiorni quando cambiano i prezzi o le ricette."
+        },
+        {
+          "name": "Chiamare o ordinare",
+          "text": "Un pulsante per chiamare sempre visibile e, se vuoi, l'ordine online con pagamento sicuro con carta."
+        },
+        {
+          "name": "Orari e come arrivare",
+          "text": "I tuoi orari, il tuo indirizzo e il percorso in un clic. Niente più clienti davanti a una porta chiusa."
+        },
+        {
+          "name": "Foto che fanno venire fame",
+          "text": "Una galleria delle tue pizze e della tua sala, che aggiorni dal tuo spazio di amministrazione."
+        },
+        {
+          "name": "Prenotazione del tavolo",
+          "text": "I tuoi clienti prenotano online e tu ricevi la richiesta per email, per riempire la sala nelle sere tranquille."
+        },
+        {
+          "name": "Un sito veloce, pensato per Google",
+          "text": "Leggibile da mobile, veloce da caricare e costruito per essere ben posizionato quando si cerca una pizzeria vicino a sé."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un sito di pizzeria già realizzato",
+      "demo_text": "{{name}}, un ristorante di pizze e kebab: un menu che il titolare modifica da solo, l'ordine online con pagamento con carta, la prenotazione del tavolo e uno spazio di amministrazione.",
+      "demo_points": [
+        "Menu interattivo, aggiornato dall'amministrazione",
+        "Ordine online e pagamento con carta",
+        "Prenotazione del tavolo",
+        "Orari, indirizzo e pulsanti per chiamare"
+      ],
+      "faq": [
+        {
+          "q": "Posso modificare io stesso il menu e i prezzi?",
+          "a": "Sì, con un pannello admin (incluso da 5 pagine): uno spazio di amministrazione ti permette di cambiare piatti, prezzi, foto e orari senza passare da me."
+        },
+        {
+          "q": "I miei clienti possono ordinare e pagare online?",
+          "a": "Sì, con la funzione su misura «ordine online»: pagamento sicuro con carta. Vedi arrivare gli ordini nel tuo spazio di amministrazione."
+        },
+        {
+          "q": "E se non ho belle foto delle mie pizze?",
+          "a": "Mandami quelle che hai, anche scattate con il telefono: le valorizzo io. Potrai aggiungerne altre dopo."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza della tua pizzeria",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua pizzeria, poi ti mando la bozza della tua home."
+    },
+    "barbier": {
+      "meta_title": "Sito internet per parrucchiere e barbiere",
+      "eyebrow": "Siti per parrucchieri e barbieri",
+      "title_a": "Un sito per il tuo salone che prende",
+      "title_em": "i tuoi appuntamenti",
+      "title_b": "al posto tuo.",
+      "sub": "I tuoi servizi e i tuoi prezzi leggibili da telefono, i tuoi orari, i tuoi lavori in foto e la prenotazione online degli appuntamenti: i tuoi clienti scelgono l'orario senza chiamarti, anche quando il salone è chiuso.",
+      "cta": "Ricevi la bozza del mio salone",
+      "points_eyebrow": "Per i tuoi clienti",
+      "points_title": "Quello che i tuoi clienti vogliono sapere prima di entrare",
+      "points": [
+        {
+          "name": "Prenotare un appuntamento",
+          "text": "I tuoi clienti scelgono un orario libero online, a qualsiasi ora. Ricevi la richiesta per email e ritrovi i tuoi appuntamenti nel tuo spazio di amministrazione."
+        },
+        {
+          "name": "Servizi e prezzi",
+          "text": "Taglio, sfumatura, barba, rasatura, pacchetti: ogni servizio con il suo prezzo e la sua foto, leggibile da telefono. Li modifichi quando cambiano i prezzi."
+        },
+        {
+          "name": "I tuoi lavori",
+          "text": "I tuoi tagli più belli e l'atmosfera del salone in foto, che aggiungi tu stesso. Una foto di una sfumatura dice più di qualsiasi descrizione."
+        },
+        {
+          "name": "Orari e come arrivare",
+          "text": "I tuoi orari, il tuo indirizzo e il percorso in un clic, con un pulsante per chiamare sempre visibile. Niente più clienti davanti a una serranda abbassata."
+        },
+        {
+          "name": "Hai tutto sotto controllo",
+          "text": "Apri o chiudi gli orari, annulli un appuntamento e rispondi ai messaggi da un unico spazio, da telefono come da computer."
+        },
+        {
+          "name": "Un sito veloce, pensato per Google",
+          "text": "Leggibile da mobile, veloce da caricare e costruito per essere ben posizionato quando si cerca un parrucchiere o un barbiere vicino a sé."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un salone",
+      "demo_text": "{{name}}, un parrucchiere e barbiere a Tolosa: i servizi con i loro prezzi, una galleria e la prenotazione online degli appuntamenti su orari che il titolare gestisce da solo.",
+      "demo_points": [
+        "Servizi e prezzi modificabili dall'amministrazione",
+        "Prenotazione online degli appuntamenti su orari",
+        "Galleria di foto che aggiorni tu stesso",
+        "Messaggi dei clienti e risposta dall'amministrazione"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un salone fittizio: il tuo porterà il tuo nome, le tue foto e i tuoi prezzi.",
+      "offer": [
+        {
+          "name": "Sito da 3 pagine, da 490 €",
+          "text": "Home, Contatti e una pagina a tua scelta: la tua presentazione, i tuoi servizi, i tuoi orari, il tuo indirizzo, un pulsante per chiamare e un modulo di contatto."
+        },
+        {
+          "name": "Sito da 5 pagine e più, da 990 €",
+          "text": "Cinque pagine o più, con un pannello admin per modificare tu stesso servizi, foto e contenuti. La prenotazione online degli appuntamenti è una funzione su misura da aggiungere."
+        },
+        {
+          "name": "Manutenzione, 19 € al mese",
+          "text": "L'hosting e il nome di dominio sono offerti, con gli aggiornamenti di sicurezza, i backup e una piccola modifica al mese. 1º mese gratis, preavviso di un mese, compresa nella formula a 24 mesi."
+        },
+        {
+          "name": "Tempi",
+          "text": "Una volta approvata la bozza e ricevuti i tuoi contenuti, 7 giorni per un sito da 3 pagine e 2 settimane per un sito da 5 pagine e più."
+        }
+      ],
+      "faq": [
+        {
+          "q": "I miei clienti possono prenotare un appuntamento online?",
+          "a": "Sì, con la prenotazione online degli appuntamenti (funzione su misura): apri gli orari e i tuoi clienti ne scelgono uno. Ricevi la richiesta per email e la ritrovi nel tuo spazio di amministrazione, dove puoi anche annullarla."
+        },
+        {
+          "q": "Posso modificare io stesso i prezzi e le foto?",
+          "a": "Sì, con un pannello admin (incluso da 5 pagine): uno spazio di amministrazione ti permette di cambiare servizi, prezzi, foto e orari senza passare da me."
+        },
+        {
+          "q": "E se non ho belle foto dei miei tagli?",
+          "a": "Mandami quelle che hai, anche scattate con il telefono: le valorizzo io. Potrai aggiungerne altre nel corso dei mesi."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo salone",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire il tuo salone, poi ti mando la bozza della tua home."
+    },
+    "restaurant": {
+      "meta_title": "Sito internet per ristorante",
+      "eyebrow": "Siti per ristoranti",
+      "title_a": "Un sito per il tuo ristorante che fa",
+      "title_em": "venire voglia di prenotare",
+      "title_b": "fin dalla prima immagine.",
+      "sub": "Il tuo menu e il piatto del giorno aggiornati, le tue foto, i tuoi orari e un pulsante per prenotare o chiamare: i tuoi clienti decidono in pochi secondi dal telefono e tu non rispondi più sempre alle stesse domande.",
+      "cta": "Ricevi la bozza del mio ristorante",
+      "points_eyebrow": "Per i tuoi clienti",
+      "points_title": "Quello che i tuoi clienti controllano prima di scegliere dove cenare",
+      "points": [
+        {
+          "name": "Il tuo menu e il piatto del giorno",
+          "text": "Antipasti, primi, secondi, dolci e vini con i loro prezzi, leggibili da telefono. Il piatto del giorno si cambia in pochi minuti dal tuo spazio di amministrazione."
+        },
+        {
+          "name": "Prenotare un tavolo",
+          "text": "I tuoi clienti scelgono un giorno, un'ora e il numero di coperti. Ricevi la richiesta per email e la confermi o la rifiuti."
+        },
+        {
+          "name": "Foto della sala e dei piatti",
+          "text": "Una galleria che mostra l'atmosfera, la terrazza e i tuoi piatti: è quello che guardano i tuoi clienti prima di leggere il prezzo."
+        },
+        {
+          "name": "Orari, chiusure, come arrivare",
+          "text": "Servizio del pranzo, servizio della sera, giorno di chiusura e ferie: l'informazione è sempre aggiornata e il percorso si apre in un clic."
+        },
+        {
+          "name": "Gruppi ed eventi",
+          "text": "Una pagina per i pasti di gruppo, i compleanni e l'affitto privato della sala, con un modulo di richiesta di preventivo."
+        },
+        {
+          "name": "Un sito veloce, pensato per Google",
+          "text": "Leggibile da mobile, veloce da caricare e costruito per essere ben posizionato quando si cerca un ristorante vicino a sé."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un ristorante",
+      "demo_text": "{{name}}, un bistrot di mercato a Tolosa: la prenotazione del tavolo con scelta del servizio, dell'orario e del numero di coperti, la lavagna del giorno che il titolare aggiorna da solo e uno spazio dove segue le prenotazioni della giornata.",
+      "demo_points": [
+        "Prenotazione online del tavolo, con una capienza per servizio che il titolare imposta o chiude in un clic",
+        "Menu e lavagna modificabili dall'amministrazione, con «esaurito» barrato ovunque subito",
+        "Allergeni scritti per esteso sotto ogni piatto",
+        "Richieste per un'occasione: compleanno, pranzo di squadra, gruppo, affitto privato"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un ristorante fittizio: il tuo porterà il tuo nome, i tuoi piatti, le tue foto e i tuoi orari.",
+      "offer_plus": "Fino a 5 pagine, con la prenotazione del tavolo, l'ordine o il pagamento online se vuoi, e uno spazio di amministrazione per modificare tu stesso menu, foto e orari.",
+      "faq": [
+        {
+          "q": "Posso cambiare io stesso il piatto del giorno?",
+          "a": "Sì, con un pannello admin (incluso da 5 pagine): dal tuo spazio di amministrazione modifichi piatti, prezzi, foto e orari, senza passare da me."
+        },
+        {
+          "q": "I miei clienti possono prenotare online?",
+          "a": "Sì, con la prenotazione online degli appuntamenti (funzione su misura): scelgono un orario e ricevi la richiesta per email. Se preferisci restare al telefono, il sito mette in evidenza il tuo numero."
+        },
+        {
+          "q": "Ho già una pagina Facebook o Instagram, basta?",
+          "a": "Resta utile e il sito vi si collega. Ma un sito tuo compare su Google, mostra il tuo menu senza che il visitatore abbia bisogno di un account e non dipende da nessun social network."
+        },
+        {
+          "q": "Avete un esempio di sito per un ristorante?",
+          "a": "Sì: il sito dimostrativo di un bistrot è online, con la prenotazione del tavolo, la lavagna del giorno e lo spazio di gestione. La pizzeria Il Subito, presentata nella pagina «Sito internet per pizzeria», mostra anche l'ordine online. E la bozza gratuita ti mostra la home del tuo ristorante, con il tuo nome e le tue foto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo ristorante",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire il tuo ristorante, poi ti mando la bozza della tua home."
+    },
+    "boulangerie": {
+      "meta_title": "Sito internet per panetteria e pasticceria",
+      "eyebrow": "Siti per panetterie e pasticcerie",
+      "title_a": "Un sito per la tua panetteria che mette",
+      "title_em": "le tue creazioni",
+      "title_b": "in vetrina, giorno e notte.",
+      "sub": "I tuoi pani, i dolci da colazione e le paste in foto, i tuoi orari e i giorni di chiusura, e un modo semplice per ordinare una torta per una festa: i tuoi clienti vedono quello che fai prima di entrare.",
+      "cta": "Ricevi la bozza della mia panetteria",
+      "points_eyebrow": "Per i tuoi clienti",
+      "points_title": "Quello che cercano i tuoi clienti prima di passare in negozio",
+      "points": [
+        {
+          "name": "La tua vetrina in foto",
+          "text": "Pani, dolci da colazione, crostate, torte: belle foto che fanno venire voglia, che rinnovi tu stesso nel corso delle stagioni."
+        },
+        {
+          "name": "Torte e ordini speciali",
+          "text": "Compleanni, matrimoni, torte dell'Epifania, tronchetti di Natale: un modulo (data, numero di porzioni, gusto) ti evita messaggi sparsi e telefonate nel momento di punta."
+        },
+        {
+          "name": "Orari e giorni di chiusura",
+          "text": "Orari di apertura, ferie annuali, chiusura la domenica o il lunedì: l'informazione è sempre giusta e nessuno si ritrova davanti a una porta chiusa."
+        },
+        {
+          "name": "Ordinare e ritirare in negozio",
+          "text": "Con la funzione su misura «ordine da ritirare», i tuoi clienti prenotano e ritirano l'ordine in negozio, così la coda del sabato mattina si svuota più in fretta."
+        },
+        {
+          "name": "Ingredienti e allergeni",
+          "text": "Glutine, frutta a guscio, uova, latte: i tuoi prodotti indicano gli allergeni, quello che cercano per prima cosa i clienti interessati prima di venire."
+        },
+        {
+          "name": "Un sito veloce, pensato per Google",
+          "text": "Leggibile da mobile, veloce da caricare e costruito per essere ben posizionato quando si cerca una panetteria o una pasticceria vicino a sé."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per una panetteria",
+      "demo_text": "{{name}}, una panetteria-pasticceria a Tolosa: il menu con i prezzi, l'ordine da ritirare in negozio su un orario scelto dal cliente e uno spazio dove il panettiere gestisce i prodotti e prepara gli ordini.",
+      "demo_points": [
+        "Menu modificabile dall'amministrazione, con «esaurito oggi» in un clic",
+        "Ordine da ritirare su orari, senza account e senza pagamento online",
+        "Elenco «da preparare»: le quantità da infornare per ogni giorno",
+        "Conferma per email, galleria di foto, orari e aperto/chiuso in tempo reale"
+      ],
+      "demo_note": "Sito immaginato da ManDev per una panetteria fittizia: il tuo porterà il tuo nome, i tuoi prodotti, le tue foto e i tuoi prezzi.",
+      "offer_plus": "Fino a 5 pagine, con il preordine da ritirare in negozio, le richieste di torte su misura e uno spazio di amministrazione per modificare tu stesso prodotti, foto e orari.",
+      "faq": [
+        {
+          "q": "Posso modificare io stesso i prodotti e le foto?",
+          "a": "Sì, con un pannello admin (incluso da 5 pagine): dal tuo spazio di amministrazione cambi prodotti, foto e orari quando vuoi."
+        },
+        {
+          "q": "I miei clienti possono ordinare una torta online?",
+          "a": "Sì. Un modulo raccoglie la data, il numero di porzioni e le tue precisazioni, e rispondi per email o per telefono. Il pagamento online è possibile con una funzione su misura."
+        },
+        {
+          "q": "Non ho tempo di aggiornare un sito, è un problema?",
+          "a": "Il sito è pensato perché un aggiornamento richieda pochi minuti. L'essenziale (orari, ferie) cambia solo poche volte l'anno. La manutenzione a 19 € al mese copre l'hosting, gli aggiornamenti di sicurezza, i backup e una piccola modifica al mese."
+        },
+        {
+          "q": "Come funziona l'ordine da ritirare?",
+          "a": "Il cliente sceglie i prodotti, un giorno e un'ora di ritiro, poi lascia il nome e il telefono: paga in negozio, nessun pagamento online. Tu fissi il numero di ordini per fascia oraria, ricevi un'email a ogni ordine e vedi cosa preparare per la giornata. Puoi anche segnare un prodotto come esaurito in un clic."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza della tua panetteria",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire il tuo negozio, poi ti mando la bozza della tua home."
+    },
+    "artisan": {
+      "meta_title": "Sito internet per artigiano edile",
+      "eyebrow": "Siti per artigiani edili",
+      "title_a": "Un sito per artigiano che mostra",
+      "title_em": "il tuo lavoro",
+      "title_b": "e facilita la richiesta di preventivo.",
+      "sub": "I tuoi cantieri in foto, le tue specialità, la tua zona di intervento e un modulo di richiesta di preventivo: un privato indeciso tra tre artigiani sceglie quello di cui ha visto il lavoro e a cui può scrivere in un minuto.",
+      "cta": "Ricevi la bozza del mio sito da artigiano",
+      "points_eyebrow": "Per i tuoi futuri clienti",
+      "points_title": "Quello che i tuoi futuri clienti vogliono vedere prima di chiamarti",
+      "points": [
+        {
+          "name": "I tuoi cantieri in foto",
+          "text": "Bagno, tetto, tinteggiatura, ristrutturazione: una galleria dei lavori, con foto prima e dopo se le hai, che completi dopo ogni cantiere."
+        },
+        {
+          "name": "Le tue specialità",
+          "text": "Idraulica, elettricità, muratura, tinteggiatura, falegnameria: ogni mestiere con un testo chiaro, perché il visitatore capisca subito che fai quello di cui ha bisogno."
+        },
+        {
+          "name": "La tua zona di intervento",
+          "text": "I comuni in cui intervieni sono indicati chiaramente: il cliente sa prima di chiamare se vieni da lui."
+        },
+        {
+          "name": "Richiesta di preventivo online",
+          "text": "Un modulo semplice (tipo di lavori, indirizzo, foto, tempi desiderati): ricevi richieste già precise, senza che il cliente debba descrivere il cantiere al telefono."
+        },
+        {
+          "name": "Assicurazioni e qualifiche",
+          "text": "La tua garanzia decennale, le tue qualifiche e i tuoi marchi, se ne hai, ben visibili: è quello che rassicura prima di affidare un cantiere."
+        },
+        {
+          "name": "Un sito veloce, pensato per Google",
+          "text": "Leggibile da mobile, con un pulsante per chiamare sempre visibile, veloce da caricare e costruito per essere ben posizionato quando si cerca un artigiano vicino a sé."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un artigiano edile",
+      "demo_text": "{{name}}, un idraulico-termoidraulico a Tolosa: una richiesta di richiamata in 10 secondi per le urgenze, una richiesta di preventivo con foto del problema, una galleria di cantieri prima e dopo e uno spazio dove l'artigiano segue le richieste.",
+      "demo_points": [
+        "Richiesta di richiamata in un solo campo: il cliente lascia il numero, tu lo richiami",
+        "Richiesta di preventivo con fino a 3 foto, tenute private e visibili solo a te",
+        "Cantieri prima e dopo aggiunti dall'amministrazione, senza passare da me",
+        "Notifica per email a ogni richiesta, con il monitoraggio (nuova, in corso, gestita)"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un idraulico fittizio: il tuo porterà il tuo nome, le tue foto, le tue zone di intervento e i tuoi prezzi.",
+      "offer_plus": "Fino a 5 pagine, con la galleria dei cantieri, il modulo di richiesta di preventivo con foto e uno spazio di amministrazione per aggiungere tu stesso i tuoi lavori.",
+      "faq": [
+        {
+          "q": "Posso aggiungere io stesso i miei nuovi cantieri?",
+          "a": "Sì, con un pannello admin (incluso da 5 pagine): dal tuo spazio di amministrazione aggiungi foto e descrizioni dopo ogni cantiere, senza passare da me."
+        },
+        {
+          "q": "Come arrivano le richieste di preventivo?",
+          "a": "Per email, con le informazioni inserite dal cliente: tipo di lavori, indirizzo, foto e tempi desiderati. Rispondi direttamente."
+        },
+        {
+          "q": "Avete un esempio di sito per un artigiano edile?",
+          "a": "Sì: il sito dimostrativo di un idraulico-termoidraulico è online, con la richiesta di richiamata, la richiesta di preventivo con foto e i cantieri prima e dopo. La bozza gratuita ti mostra poi la home della tua azienda, con il tuo nome e le tue foto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "Cosa mettere sul sito di un artigiano edile?",
+          "a": "L'essenziale per rassicurare un privato: le tue specialità, qualche cantiere in foto, la tua zona di intervento, la tua garanzia decennale e le tue qualifiche se le hai, e un modo semplice per chiedere un preventivo. Ti aiuto a scegliere ciò che conta prima di disegnare la bozza."
+        },
+        {
+          "q": "Per quali mestieri edili fate siti?",
+          "a": "Per tutti i mestieri, per esempio idraulica, riscaldamento, elettricità, muratura, tinteggiatura, falegnameria, piastrelle o tetti. Se eserciti più mestieri, ognuno ha la sua sezione nella stessa pagina, con un testo chiaro, perché il visitatore trovi subito ciò che gli serve."
+        },
+        {
+          "q": "Ho già il passaparola: mi serve un sito?",
+          "a": "Il passaparola ti porta clienti, ma molti controllano online prima di chiamare. Un sito con i tuoi cantieri, le tue assicurazioni e un numero ben visibile conferma il consiglio e evita di perdere chi è indeciso tra due artigiani."
+        },
+        {
+          "q": "Il mio sito comparirà quando si cerca un artigiano vicino a me?",
+          "a": "È costruito per essere ben posizionato: veloce da mobile, con le tue specialità e la tua zona di intervento scritte per esteso. Non prometto una posizione, che dipende anche dalla concorrenza e dal tempo. Una scheda Google Business Profile completa molto utilmente il sito per le ricerche locali."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo sito da artigiano",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua attività, poi ti mando la bozza della tua home."
+    },
+    "garage": {
+      "meta_title": "Sito internet per officina auto",
+      "eyebrow": "Siti per officine",
+      "title_a": "Un sito per la tua officina dove si",
+      "title_em": "prenota un appuntamento",
+      "title_b": "in pochi clic.",
+      "sub": "I tuoi servizi di manutenzione e riparazione, i tuoi orari, il tuo indirizzo e la prenotazione online degli appuntamenti: l'automobilista vede cosa fai, sa dove trovarti e prenota il suo orario senza aspettare che l'officina risponda.",
+      "cta": "Ricevi la bozza della mia officina",
+      "points_eyebrow": "Per i tuoi clienti",
+      "points_title": "Quello che cercano gli automobilisti prima di scegliere un'officina",
+      "points": [
+        {
+          "name": "I tuoi servizi",
+          "text": "Tagliando e cambio olio, freni, pneumatici, climatizzazione, diagnosi: ogni servizio spiegato in modo semplice, con un prezzo di partenza se vuoi."
+        },
+        {
+          "name": "Prenotare un appuntamento",
+          "text": "Il cliente sceglie un orario, indica il veicolo e il servizio. Ricevi la richiesta per email e la ritrovi nel tuo spazio di amministrazione."
+        },
+        {
+          "name": "Richiesta di preventivo",
+          "text": "Per una riparazione più importante: un modulo con la marca, il modello e il problema riscontrato, così puoi rispondere senza richiedere tutto per telefono."
+        },
+        {
+          "name": "Orari, indirizzo, come arrivare",
+          "text": "Orari dell'officina, giorni di chiusura, indirizzo e percorso in un clic, con un pulsante per chiamare sempre visibile da mobile."
+        },
+        {
+          "name": "Marche e servizi",
+          "text": "Le marche che tratti, il veicolo sostitutivo o il ritiro se li offri: tutto ciò che fa scegliere un'officina piuttosto che un'altra."
+        },
+        {
+          "name": "Un sito veloce, pensato per Google",
+          "text": "Leggibile da mobile, veloce da caricare e costruito per essere ben posizionato quando si cerca un'officina vicino a sé."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un'officina",
+      "demo_text": "{{name}}, un'officina auto a Tolosa: i servizi con i loro prezzi di partenza, la prenotazione online degli appuntamenti su orari che il titolare gestisce da solo, una richiesta di preventivo e una galleria di foto.",
+      "demo_points": [
+        "Servizi e prezzi di partenza modificabili dall'amministrazione",
+        "Prenotazione online degli appuntamenti su orari, senza doppie prenotazioni",
+        "Richiesta di preventivo con marca, modello e problema",
+        "Messaggi dei clienti e risposta per email dall'amministrazione"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un'officina fittizia: il tuo porterà il tuo nome, le tue foto e i tuoi prezzi.",
+      "offer_plus": "Fino a 5 pagine, con la prenotazione online degli appuntamenti, il modulo di preventivo e uno spazio di amministrazione per modificare tu stesso servizi, orari e fasce.",
+      "faq": [
+        {
+          "q": "I clienti possono prenotare un appuntamento online?",
+          "a": "Sì, con la prenotazione online degli appuntamenti (funzione su misura): apri gli orari, i tuoi clienti ne scelgono uno e ricevi la richiesta per email. Puoi annullarla dal tuo spazio di amministrazione."
+        },
+        {
+          "q": "Posso modificare io stesso servizi e orari?",
+          "a": "Sì, con un pannello admin (incluso da 5 pagine): dal tuo spazio di amministrazione cambi servizi, orari, foto e fasce senza passare da me."
+        },
+        {
+          "q": "Avete un esempio di sito per un'officina?",
+          "a": "Sì: Garage du Canal, un'officina fittizia a Tolosa, è online con i servizi, la prenotazione degli appuntamenti, la richiesta di preventivo e lo spazio di amministrazione. Puoi provarlo. Per la tua officina, la bozza gratuita ti mostra la tua home con il tuo nome e le tue foto, prima di qualsiasi impegno."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza della tua officina",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua officina, poi ti mando la bozza della tua home."
+    },
+    "colomiers": {
+      "meta_title": "Creazione di siti internet a Colomiers",
+      "seo_title": "Creazione di siti internet a Colomiers da 390 €",
+      "eyebrow": "Creazione di siti internet a Colomiers",
+      "title_a": "Commercianti e artigiani di",
+      "title_em": "Colomiers",
+      "title_b": ": un sito a tua immagine, che ti distingue dalle grandi catene.",
+      "sub": "Commerciante del centro, indipendente vicino alle grandi catene o artigiano in zona artigianale: costruisco il tuo sito insieme a te, per telefono o in videochiamata, e mi sposto a Colomiers su richiesta. Bozza gratuita della tua home entro 48 ore, senza impegno, a partire da 390 €.",
+      "cta": "Ricevi la mia bozza gratuita",
+      "points_eyebrow": "Perché lavorare con me",
+      "points_title": "Un sito che ti distingue dalle grandi catene",
+      "points": [
+        {
+          "name": "Un indipendente di fronte alle grandi catene",
+          "text": "A Colomiers, la zona commerciale del Perget ospita grandi catene. Un negozio indipendente o un artigiano si distingue in un altro modo: un sito che mostra chi sei, cosa proponi e come raggiungerti, e che compare quando si cerca vicino a casa."
+        },
+        {
+          "name": "Centro, quartieri e zone artigianali",
+          "text": "Colomiers ha un centro commerciale, diversi quartieri e zone artigianali come En Jacca, dove hanno sede artigiani e piccole imprese. Ognuno ha le sue esigenze: orari e prodotti per un negozio, lavori e richiesta di preventivo per un artigiano."
+        },
+        {
+          "name": "Prima a distanza, sul posto su richiesta",
+          "text": "Ci sentiamo per telefono, WhatsApp o videochiamata, quando ti fa comodo. Colomiers fa parte dell'agglomerato di Tolosa, quindi mi sposto senza difficoltà se vuoi incontrarci."
+        },
+        {
+          "name": "Prezzi dichiarati",
+          "text": "Sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, sito da 5 pagine e più da 990 €, manutenzione a 19 € al mese, indicati prima di qualsiasi confronto."
+        },
+        {
+          "name": "Visibile nel tuo comune",
+          "text": "Si cerca «panetteria Colomiers», «parrucchiere Colomiers» o «officina Colomiers». Il tuo sito risponde a queste ricerche con una pagina veloce da telefono e le informazioni utili. Senza promessa di posizione: dipende anche dalla concorrenza e dal tempo."
+        },
+        {
+          "name": "Prima la bozza, il tuo sito in mano tua",
+          "text": "Vedi la tua home prima di impegnarti e, con un pannello admin (incluso da 5 pagine), modifichi tu stesso i contenuti da uno spazio di amministrazione."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un negozio del centro",
+      "demo_text": "{{name}}, una panetteria-pasticceria: il menu con i prezzi, l'ordine da ritirare in negozio su un orario scelto dal cliente e uno spazio dove il panettiere gestisce i prodotti e prepara gli ordini. Un negozio indipendente propone così l'essenziale senza passare da una piattaforma.",
+      "demo_points": [
+        "Menu modificabile dall'amministrazione, con «esaurito oggi» in un clic",
+        "Ordine da ritirare su orari, senza account e senza pagamento online",
+        "Elenco «da preparare»: le quantità da infornare per ogni giorno",
+        "Conferma per email, galleria di foto, orari e aperto/chiuso in tempo reale"
+      ],
+      "demo_note": "Sito immaginato da ManDev per una panetteria fittizia: il tuo porterà il tuo nome, i tuoi prodotti, le tue foto e i tuoi prezzi.",
+      "offer_plus": "Fino a 5 pagine, con l'ordine da ritirare o la prenotazione di appuntamenti, il pagamento online e uno spazio di amministrazione per modificare tu stesso i contenuti.",
+      "faq": [
+        {
+          "q": "Lavorate a Colomiers?",
+          "a": "Sì. Lavoro prima di tutto a distanza, per telefono, WhatsApp o videochiamata, e mi sposto a Colomiers su richiesta."
+        },
+        {
+          "q": "Perché un sito invece di una pagina su un social network?",
+          "a": "Un sito a tuo nome ti appartiene: scegli cosa mostrare e i tuoi clienti ti trovano su Google senza dipendere da una piattaforma. Completa la tua scheda Google e i tuoi social, non li sostituisce."
+        },
+        {
+          "q": "Avete una sede dove venire a trovarvi?",
+          "a": "No, non ho una sede aperta al pubblico. Ci sentiamo a distanza, oppure vengo da te su richiesta."
+        },
+        {
+          "q": "Quanto costa un sito internet a Colomiers?",
+          "a": "Il sito da 1 pagina + Contatti parte da 390 €, il sito da 3 pagine da 490 € e il sito da 5 pagine e più da 990 € (pannello admin incluso). Puoi anche pagare in 24 rate mensili (39 €, 49 € o 69 € al mese, manutenzione inclusa). La sola manutenzione, che comprende hosting, nome di dominio, aggiornamenti di sicurezza, backup e una piccola modifica al mese, costa 19 € al mese, con un preavviso di un mese."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo sito a Colomiers",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua attività, poi ti mando la bozza della tua home entro 48 ore."
+    },
+    "blagnac": {
+      "meta_title": "Creazione di siti internet a Blagnac",
+      "seo_title": "Creazione di siti internet a Blagnac da 390 €",
+      "eyebrow": "Creazione di siti internet a Blagnac",
+      "title_a": "A",
+      "title_em": "Blagnac",
+      "title_b": ": un sito perché i tuoi clienti ti trovino, ristorante, negozio o laboratorio.",
+      "sub": "Ristorante, parrucchiere, negozio del centro storico o artigiano: costruisco il tuo sito insieme a te, per telefono o in videochiamata, e mi sposto a Blagnac su richiesta. Bozza gratuita della tua home entro 48 ore, senza impegno, a partire da 390 €.",
+      "cta": "Ricevi la mia bozza gratuita",
+      "points_eyebrow": "Perché lavorare con me",
+      "points_title": "Un sito per i clienti di Blagnac",
+      "points": [
+        {
+          "name": "Negozi di prossimità da mettere in evidenza",
+          "text": "Il centro storico di Blagnac ha i suoi commercianti e artigiani, che si ritrovano per esempio durante un mercatino annuale. Un sito ti permette di esistere tutto l'anno, non solo nei giorni di animazione, e di far venire voglia di passare."
+        },
+        {
+          "name": "Clienti che cercano dal telefono",
+          "text": "Blagnac conta molti posti di lavoro intorno all'aeroporto e all'aeronautica, quindi molte persone che passano nel comune per lavoro. Per un ristorante, un parrucchiere o un negozio, gli orari, la prenotazione o l'ordine da ritirare devono trovarsi in un clic."
+        },
+        {
+          "name": "Prima a distanza, sul posto su richiesta",
+          "text": "Ci sentiamo per telefono, WhatsApp o videochiamata. Blagnac fa parte dell'agglomerato di Tolosa, quindi mi sposto facilmente se preferisci incontrarci."
+        },
+        {
+          "name": "Prezzi dichiarati",
+          "text": "Sito da 1 pagina + Contatti da 390 €, sito da 3 pagine da 490 €, sito da 5 pagine e più da 990 €, manutenzione a 19 € al mese, indicati prima di qualsiasi confronto."
+        },
+        {
+          "name": "Visibile quando si cerca a Blagnac",
+          "text": "Si cerca «ristorante Blagnac», «parrucchiere Blagnac» o «panetteria Blagnac». Il tuo sito risponde a queste ricerche con una pagina veloce da telefono e le informazioni utili. Senza promessa di posizione: dipende anche dalla concorrenza e dal tempo."
+        },
+        {
+          "name": "Prima la bozza, il tuo sito in mano tua",
+          "text": "Vedi la tua home prima di impegnarti e, con un pannello admin (incluso da 5 pagine), aggiorni tu stesso i contenuti da uno spazio di amministrazione."
+        }
+      ],
+      "demo_eyebrow": "Un esempio",
+      "demo_title": "Un esempio di sito per un ristorante",
+      "demo_text": "{{name}}, un bistrot di mercato: la prenotazione del tavolo con scelta del servizio, dell'orario e del numero di coperti, la lavagna del giorno che il titolare aggiorna da solo e uno spazio dove segue le prenotazioni della giornata.",
+      "demo_points": [
+        "Prenotazione online del tavolo, con una capienza per servizio che il titolare imposta o chiude in un clic",
+        "Menu e lavagna modificabili dall'amministrazione, con «esaurito» barrato ovunque subito",
+        "Allergeni scritti per esteso sotto ogni piatto",
+        "Richieste per un'occasione: compleanno, pranzo di squadra, gruppo, affitto privato"
+      ],
+      "demo_note": "Sito immaginato da ManDev per un ristorante fittizio: il tuo porterà il tuo nome, i tuoi piatti, le tue foto e i tuoi orari.",
+      "offer_plus": "Fino a 5 pagine, con la prenotazione del tavolo o degli appuntamenti online, il pagamento online e uno spazio di amministrazione per modificare tu stesso i contenuti.",
+      "faq": [
+        {
+          "q": "Lavorate a Blagnac?",
+          "a": "Sì. Lavoro prima di tutto a distanza, per telefono, WhatsApp o videochiamata, e mi sposto a Blagnac su richiesta."
+        },
+        {
+          "q": "Il mio negozio è nel centro storico: cosa mettere sul sito?",
+          "a": "L'essenziale per i tuoi clienti: cosa proponi, i tuoi orari, il tuo indirizzo con la mappa per arrivare e un modo per contattarti o prenotare. Ti aiuto a scegliere ciò che conta prima di disegnare la bozza."
+        },
+        {
+          "q": "Avete una sede dove venire a trovarvi?",
+          "a": "No, non ho una sede aperta al pubblico. Ci sentiamo a distanza, oppure vengo da te su richiesta."
+        },
+        {
+          "q": "Quanto costa un sito internet a Blagnac?",
+          "a": "Il sito da 1 pagina + Contatti parte da 390 €, il sito da 3 pagine da 490 € e il sito da 5 pagine e più da 990 € (pannello admin incluso). Puoi anche pagare in 24 rate mensili (39 €, 49 € o 69 € al mese, manutenzione inclusa). La sola manutenzione, che comprende hosting, nome di dominio, aggiornamenti di sicurezza, backup e una piccola modifica al mese, costa 19 € al mese, con un preavviso di un mese."
+        },
+        {
+          "q": "In quanto tempo il mio sito va online?",
+          "a": "Una volta approvata la bozza e ricevuti i tuoi contenuti, un sito da 3 pagine va online in 7 giorni e un sito da 5 pagine e più in 2 settimane. Il tempo esatto viene confermato fin dal nostro primo confronto, prima di qualsiasi impegno."
+        }
+      ],
+      "final_title": "Ricevi la bozza del tuo sito a Blagnac",
+      "final_text": "Gratuita e senza impegno. Ti richiamo per capire la tua attività, poi ti mando la bozza della tua home entro 48 ore."
+    }
+  },
+  "services_page": {
+    "meta_title": "Servizi intorno al tuo sito internet",
+    "eyebrow": "Dopo la messa online",
+    "title_a": "Un sito online è solo l'inizio.",
+    "title_em": "Mi occupo io del resto",
+    "title_b": "perché tu possa restare sul tuo mestiere.",
+    "sub": "Manutenzione, rifacimento, aggiornamenti, email professionali, SEO locale: ogni servizio si prende da solo o con un sito creato da me, con un prezzo indicato.",
+    "cta": "Richiedi un preventivo",
+    "cta_call": "Fai una domanda",
+    "index_title": "Cinque servizi, prezzi chiari",
+    "index_aria": "Vai a un servizio",
+    "more": "Scopri di più su questo servizio",
+    "items": [
+      {
+        "name": "Manutenzione e hosting",
+        "price": "19 € / mese",
+        "desc": "Il tuo sito resta online, veloce e aggiornato, senza che tu ci debba pensare. Una sola offerta, compresa nella formula a 24 mesi.",
+        "points": [
+          "Hosting sicuro e certificato SSL",
+          "Nome di dominio offerto",
+          "Backup automatici",
+          "Monitoraggio del sito: vengo avvisato se va giù",
+          "Aggiornamenti di sicurezza",
+          "Una piccola modifica al mese inclusa",
+          "Preavviso di un mese"
+        ]
+      },
+      {
+        "name": "Rifacimento del sito",
+        "price": "da 590 €",
+        "desc": "Il tuo sito attuale è lento, datato o illeggibile da telefono? Lo ricostruisco preservando ciò che Google già conosce di lui.",
+        "points": [
+          "Audit dell'esistente: ciò che funziona viene conservato",
+          "Nuovo design, leggibile da mobile",
+          "Reindirizzamenti dei vecchi indirizzi, per preservare il più possibile il tuo posizionamento",
+          "Immagini alleggerite: un sito più veloce da caricare",
+          "Recupero dei tuoi testi e delle tue foto"
+        ]
+      },
+      {
+        "name": "Aggiornamento dei contenuti",
+        "price": "30 € la piccola modifica · 40 € al mese per 2",
+        "desc": "Orari delle vacanze, nuovo menu, prezzi, foto, novità: me li mandi, vanno online, senza che tu debba aprire alcuna interfaccia.",
+        "points": [
+          "Una modifica = un testo, un prezzo, una foto o un link (circa 30 minuti)",
+          "Testo scritto a partire dalle tue informazioni, riletto prima della messa online",
+          "Foto ritagliate e alleggerite prima della pubblicazione",
+          "Le modifiche più importanti si fanno su preventivo"
+        ]
+      },
+      {
+        "name": "Email professionali",
+        "price": "configurazione: 90 €",
+        "desc": "Un indirizzo del tipo contatto@tuaattivita.it invece di una casella gratuita: più fiducia, e email configurate per ridurre il rischio che finiscano nello spam.",
+        "points": [
+          "Creazione e configurazione guidata di fino a 3 caselle email, sul tuo telefono e sul tuo computer",
+          "La firma del tuo dominio (impostazioni SPF e DKIM), perché Gmail, Outlook e gli altri riconoscano le tue email",
+          "Le caselle email sono fatturate al prezzo del fornitore, senza margine"
+        ]
+      },
+      {
+        "name": "SEO locale",
+        "price": "configurazione: da 290 €",
+        "desc": "Comparire quando si cerca la tua attività vicino a casa. Mi impegno sul lavoro svolto e su un rapporto con i numeri, non su un posto nei risultati: nessuno può garantirlo.",
+        "points": [
+          "Creazione e ottimizzazione della scheda Google Business",
+          "Impostazioni tecniche del sito e dichiarazione a Google (Search Console)",
+          "Pagine per servizio su preventivo, con contenuti veri",
+          "Un kit recensioni: cartoncino con QR code e modelli di messaggi per raccogliere recensioni vere"
+        ]
+      }
+    ],
+    "beyond_eyebrow": "Andare oltre",
+    "beyond_title": "Funzioni su misura per il tuo sito",
+    "beyond_text": "Prenotazione online, ordine da ritirare, pagamento con carta, email automatiche, recensioni: posso aggiungere al tuo sito le funzioni di cui la tua attività ha bisogno.",
+    "beyond_cta": "Vedi le funzioni e i prezzi",
+    "faq": [
+      {
+        "q": "Perché pagare una manutenzione se il mio sito è finito?",
+        "a": "Un sito non è mai «finito»: il server, il certificato di sicurezza e i componenti vanno aggiornati, i backup controllati, e qualcuno deve essere avvisato se il sito va giù un sabato sera. Senza tutto questo, un sito si degrada o viene violato. La manutenzione è questo controllo, fatto al posto tuo."
+      },
+      {
+        "q": "Potete garantirmi il primo posto su Google?",
+        "a": "No, e diffida di chi lo promette: i risultati dipendono da Google e dai tuoi concorrenti. Quello che garantisco è il lavoro svolto e un rapporto con i numeri. I primi segnali compaiono in genere dopo 4-8 settimane, e posizioni stabili su ricerche locali poco competitive richiedono piuttosto 3-6 mesi."
+      },
+      {
+        "q": "Un rifacimento mi farà perdere il posizionamento?",
+        "a": "Non se è preparato: compilo l'elenco dei tuoi vecchi indirizzi e li reindirizzo verso i nuovi perché Google capisca il cambiamento. È il passaggio che evita le brutte sorprese."
+      },
+      {
+        "q": "Il nome di dominio sarà a mio nome?",
+        "a": "Sì. Il dominio è registrato a tuo nome, ne resti proprietario. È offerto con la manutenzione; senza manutenzione, lo acquisto a tuo nome, al prezzo di costo. Se un giorno lasci la manutenzione, conservi il tuo indirizzo."
+      },
+      {
+        "q": "Quanto costano le modifiche?",
+        "a": "Una piccola modifica (testo, orari, prezzo, foto o link, circa 30 minuti) costa 30 €, tranne una al mese che è compresa nella manutenzione. Il pacchetto da 40 € al mese comprende 2 modifiche; quelle non utilizzate non si riportano al mese successivo. Le modifiche più importanti si fanno su preventivo."
+      },
+      {
+        "q": "Posso prendere questi servizi senza che abbiate creato voi il mio sito?",
+        "a": "Sì per la maggior parte, dopo un breve audit del tuo sito attuale. Se il suo funzionamento non permette di mantenerlo correttamente, te lo dico prima di fatturarti qualsiasi cosa."
+      }
+    ],
+    "final_title": "Dimmi di cosa ha bisogno il tuo sito",
+    "final_text": "Descrivimi la tua situazione in due righe. Ti rispondo con il servizio adatto e un prezzo preciso, senza impegno."
   }
 }

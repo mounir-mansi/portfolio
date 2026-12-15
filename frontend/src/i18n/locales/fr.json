@@ -118,7 +118,7 @@
           "Hébergement sécurisé et nom de domaine offerts",
           "Sauvegardes et surveillance",
           "Mises à jour de sécurité",
-          "Réponse sous 72 h",
+          "Réponse sous 48 h",
           "Une petite modification par mois comprise",
           "1er mois offert, comprise dans la formule 24 mois"
         ]
@@ -2059,15 +2059,15 @@
         },
         {
           "name": "Le site est à vous après 24 mensualités",
-          "text": "Jusque-là, il reste ma propriété et il est hébergé chez moi. À la dernière mensualité, vous en devenez propriétaire."
+          "text": "Jusque-là, vous l'utilisez grâce à une licence d'usage et il est hébergé chez moi. À la dernière mensualité, je vous cède tous les droits : vous en devenez propriétaire."
         },
         {
-          "name": "Racheter le site à tout moment",
-          "text": "À tout moment pendant les 24 mois. Prix du rachat : les mensualités restantes × 60 %. Exemple : à la 6ᵉ mensualité d'un site à 49 €, il reste 18 mensualités, soit 18 × 49 € × 60 % = 529,20 €, environ 529 €."
+          "name": "Racheter le site avant la fin",
+          "text": "À tout moment pendant les 24 mois, tant qu'aucune mensualité n'est impayée. Prix de rachat : 60 % des mensualités restantes. Exemple : à la 6ᵉ mensualité d'un site à 49 €, il reste 18 mensualités, soit 18 × 49 € × 60 % = 529,20 €, environ 529 €."
         },
         {
           "name": "Si vous arrêtez avant la fin",
-          "text": "En cas d'impayé, après relance puis mise en demeure, le site est mis hors ligne. Vous gardez votre nom de domaine, vos textes et vos photos. Votre site reste sauvegardé 90 jours : vous pouvez le remettre en ligne en réglant le solde dû, plus 40 € de frais de remise en ligne."
+          "text": "Les 6 premières mensualités sont dues quoi qu'il arrive. Ensuite, vous pouvez arrêter avec un préavis de 30 jours : le site est mis hors ligne et vous gardez votre nom de domaine, vos textes et vos photos. En cas d'impayé, après relance puis mise en demeure, le site est suspendu et reste sauvegardé 30 jours après un dernier avertissement : vous pouvez le remettre en ligne en réglant le solde dû, plus 40 € de frais de remise en ligne."
         },
         {
           "name": "Un prix total affiché",
@@ -2081,11 +2081,11 @@
         },
         {
           "q": "Puis-je arrêter quand je veux ?",
-          "a": "Vous pouvez arrêter, mais le site n'est pas à vous avant la 24ᵉ mensualité : il est alors mis hors ligne, et vous gardez votre domaine, vos textes et vos photos. Vous pouvez aussi le racheter à tout moment."
+          "a": "Après les 6 premières mensualités, oui, avec un préavis de 30 jours. Le site est alors mis hors ligne et les droits ne vous sont pas cédés, mais vous gardez votre domaine, vos textes et vos photos. Vous pouvez aussi le racheter tant qu'il est sauvegardé."
         },
         {
           "q": "Que se passe-t-il si un prélèvement est refusé ?",
-          "a": "Vous recevez un message tout de suite, une nouvelle tentative est faite quelques jours plus tard, puis une relance. Si rien n'est réglé, une mise en demeure vous laisse 15 jours avant toute suspension. Les frais et les conditions sont écrits dans le contrat."
+          "a": "Vous recevez un message tout de suite, une nouvelle tentative est faite quelques jours plus tard, puis une relance. Si rien n'est réglé, une mise en demeure par lettre recommandée vous laisse 15 jours avant toute suspension. Les frais et les conditions sont écrits dans le contrat."
         },
         {
           "q": "À qui appartient le nom de domaine ?",
