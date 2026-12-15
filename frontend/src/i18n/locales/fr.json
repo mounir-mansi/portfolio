@@ -468,7 +468,7 @@
       {
         "slug": "formule-24-mois",
         "name": "Payer en 24 mois",
-        "text": "Les règles du paiement en mensualités : propriété, rachat, arrêt."
+        "text": "Le domaine est à vous dès le premier jour, le site après la 24ᵉ mensualité. Rachat possible à tout moment."
       },
       {
         "slug": "maintenance-site-internet",
@@ -489,7 +489,7 @@
     "faq": [
       {
         "q": "Le prix affiché est-il définitif ?",
-        "a": "C'est le prix de départ pour la configuration choisie. Je confirme le prix exact après notre échange et avant tout engagement : il ne change pas ensuite."
+        "a": "C'est le prix pour la configuration choisie. Après notre échange, je vous confirme le prix exact avant tout engagement : il ne change pas ensuite."
       },
       {
         "q": "Pourquoi la mensualité est-elle plus chère que le prix divisé par 24 ?",
