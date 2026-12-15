@@ -14,7 +14,7 @@ const sha256 = (value) => crypto.createHash("sha256").update(value).digest("hex"
 
 // Valeurs autorisées pour le brief (le reste est refusé)
 const BRIEF_OPTIONS = {
-  pack: ["vitrine", "vitrine-plus", "indecis"],
+  pack: ["vitrine-1", "vitrine", "vitrine-plus", "indecis"],
   pages: ["accueil", "services", "realisations", "apropos", "tarifs", "avis", "contact", "menu", "commande", "autre"],
   theme: ["clair", "sombre", "indifferent"],
   echeance: ["asap", "1mois", "2-3mois", "pas-presse"],
@@ -22,7 +22,7 @@ const BRIEF_OPTIONS = {
 };
 
 // Pages au maximum selon le type de site choisi dans le brief (voir PATCH /contact/brief)
-const PAGES_MAX = { vitrine: 3, "vitrine-plus": 10 };
+const PAGES_MAX = { "vitrine-1": 2, vitrine: 3, "vitrine-plus": 10 };
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_SEPARATORS = /[\s.\-()]/g;
@@ -203,7 +203,7 @@ async function updateBrief(req, res) {
       return res.status(400).json({ error: "Texte invalide ou trop long." });
     data[key] = body[key].trim() || null;
   }
-  // Nombre de pages : cases cochées + pages ajoutées à la main. « vitrine » est le Site 3 pages (3 pages au maximum), « vitrine-plus »
+  // Nombre de pages : cases cochées + pages ajoutées à la main. « vitrine-1 » est le Site 1 page + Contact (Accueil et Contact, 2 pages au maximum), « vitrine » est le Site 3 pages (3 pages au maximum), « vitrine-plus »
   // le Site 5 pages et plus (10 pages au maximum dans le formulaire : au-delà, on en parle ensemble). Les identifiants gardent leur ancien nom.
   const packFinal = data.pack || row.pack;
   const limitePages = PAGES_MAX[packFinal];

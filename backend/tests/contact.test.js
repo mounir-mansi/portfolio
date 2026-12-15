@@ -288,6 +288,15 @@ describe("Type de site (pack) dans le brief", () => {
     expect((await patch({ token, pages: neuf.slice(0, 6) })).status).toBe(200);
   });
 
+  test("Site 1 page + Contact (vitrine-1) : accepté, 2 pages au maximum (Accueil et Contact)", async () => {
+    const token = await nouvelle("une");
+    expect((await patch({ token, pack: "vitrine-1" })).status).toBe(200);
+    expect((await patch({ token, pages: ["accueil", "contact"] })).status).toBe(200);
+    expect((await patch({ token, pages: ["accueil", "contact", "services"] })).status).toBe(400);
+    const row = await prisma.contactMessage.findFirst({ where: { name: `${AUTO} Pack une` } });
+    expect(row.pack).toBe("vitrine-1");
+  });
+
   test("Site 3 pages (vitrine) : 3 pages au maximum, y compris si le pack change après le choix des pages", async () => {
     const token = await nouvelle("sections");
     await patch({ token, pack: "vitrine" });

@@ -44,11 +44,11 @@ function parseColors(text) {
 }
 const TOTAL_STEPS = 5;
 // Pages au maximum selon le type de site (le backend applique les mêmes plafonds) ; Accueil et Contact sont toujours incluses
-const PAGES_MAX = { vitrine: 3, "vitrine-plus": 10 };
+const PAGES_MAX = { "vitrine-1": 2, vitrine: 3, "vitrine-plus": 10 };
 const PAGES_FIXES = ["accueil", "contact"];
 const MAX_OTHER_PAGES = 5;
 const MAX_MENU_FILES = 3;
-const TYPES = ["vitrine", "vitrine-plus", "indecis"];
+const TYPES = ["vitrine-1", "vitrine", "vitrine-plus", "indecis"];
 
 // Pages cochées quand on choisit un type de site : Accueil et Contact d'abord, puis les autres, dans la limite du type
 function pagesPour(pack, pages) {
@@ -368,7 +368,7 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
             <div className="quote-step">
               {heading(limitePages ? "quote.step2_title" : "quote.contents_title")}
               <p className="quote-hint">
-                {brief.pack === "vitrine" ? t("quote.pages3_hint") : brief.pack === "vitrine-plus" ? t("quote.pages_hint") : t("quote.step2_hint")}
+                {brief.pack === "vitrine-1" ? t("quote.pages1_hint") : brief.pack === "vitrine" ? t("quote.pages3_hint") : brief.pack === "vitrine-plus" ? t("quote.pages_hint") : t("quote.step2_hint")}
               </p>
               <div className="quote-checks">
                 {PAGES.map((p) => (

@@ -62,6 +62,7 @@ const PAGE_LABELS = {
   avis: "Avis", contact: "Contact", menu: "Menu ou carte", commande: "Commande en ligne", autre: "Autre",
 };
 const PACK_LABELS = {
+  "vitrine-1": "Site 1 page + Contact (Accueil et Contact)",
   vitrine: "Site 3 pages (Accueil, Contact et une page au choix)",
   "vitrine-plus": "Site 5 pages et plus (panel admin compris)",
   indecis: "Ne sait pas encore, souhaite un conseil",
