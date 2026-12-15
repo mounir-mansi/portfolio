@@ -3012,7 +3012,8 @@
       "title_a": "Une adresse",
       "title_em": "contact@votre-commerce.fr",
       "title_b": "plutôt qu'une boîte gratuite.",
-      "sub": "Plus de confiance auprès de vos clients, et des messages qui arrivent dans leur boîte, pas dans leurs indésirables.",
+      "steps_title": "De votre demande à la mise en service",
+      "sub": "Plus de confiance auprès de vos clients, et des emails configurés pour limiter les risques qu'ils finissent dans les indésirables.",
       "hero_price": "Mise en place 90 € · Boîtes mail facturées au prix du fournisseur, sans marge",
       "aside_title": "Quatre étapes",
       "steps": [
@@ -3029,7 +3030,7 @@
         {
           "name": "Réglages techniques",
           "short": "SPF et DKIM",
-          "text": "Je règle SPF et DKIM pour que les emails que vous envoyez arrivent bien chez vos clients."
+          "text": "Je règle la signature de votre domaine (SPF et DKIM) pour que Gmail, Outlook et les autres reconnaissent vos envois."
         },
         {
           "name": "Configuration guidée",
@@ -3047,9 +3048,8 @@
           "tagline": "Les boîtes mail sont facturées au prix du fournisseur, sans marge.",
           "items": [
             "Création des boîtes mail et configuration guidée sur votre téléphone et votre ordinateur",
-            "Réglages techniques (SPF, DKIM) pour que les emails que vous envoyez arrivent bien chez vos clients",
-            "Reprise de votre ancienne adresse si vous en aviez une",
-            "Les boîtes mail sont facturées au prix du fournisseur, sans marge"
+            "La signature de votre domaine (réglages SPF et DKIM), pour que Gmail, Outlook et les autres reconnaissent vos envois",
+            "Reprise de votre ancienne adresse si vous en aviez une"
           ]
         }
       ],

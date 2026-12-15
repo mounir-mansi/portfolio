@@ -171,7 +171,7 @@ export default function FonctionBody({ service, lang, p, c, t, prices, points, s
       <section className="block fn-block" aria-labelledby="fn-steps-title">
         <div className="container">
           <header className="block-head reveal">
-            <h2 id="fn-steps-title" className="block-title">{c("fn_steps_title")}</h2>
+            <h2 id="fn-steps-title" className="block-title">{p("steps_title", { defaultValue: c("fn_steps_title") })}</h2>
           </header>
           <ol className="fn-steps">
             {steps.map((step, i) => (
