@@ -63,7 +63,24 @@
     "services": [
       {
         "tag": "Offre 01",
+        "name": "Site 1 page + Contact",
+        "tab": "1 page",
+        "price_prefix": "À partir de",
+        "price": "390 €",
+        "desc": "Un accueil complet et une page Contact avec formulaire, pour être trouvé et appelé. Ou 39 € par mois pendant 24 mois.",
+        "items": [
+          "Un accueil jusqu'à 6 sections",
+          "Une page Contact avec formulaire",
+          "Design sur mesure",
+          "Mentions légales",
+          "Visible sur Google dans votre ville",
+          "Lisible sur téléphone, tablette et ordinateur"
+        ]
+      },
+      {
+        "tag": "Offre 02",
         "name": "Site 3 pages",
+        "tab": "3 pages",
         "price_prefix": "À partir de",
         "price": "490 €",
         "desc": "Un site clair et rapide qui présente votre activité et donne envie de vous contacter. Ou 49 € par mois pendant 24 mois.",
@@ -77,8 +94,9 @@
         ]
       },
       {
-        "tag": "Offre 02",
+        "tag": "Offre 03",
         "name": "Site 5 pages et plus",
+        "tab": "5 pages et +",
         "price_prefix": "À partir de",
         "price": "990 €",
         "desc": "Un site de plusieurs pages que vous modifiez vous-même. Ou 69 € par mois pendant 24 mois.",
@@ -90,8 +108,9 @@
         ]
       },
       {
-        "tag": "Offre 03",
+        "tag": "Offre 04",
         "name": "Maintenance",
+        "tab": "Maintenance",
         "price_prefix": "",
         "price": "19 € / mois",
         "desc": "Une option pour plus de sérénité et de sécurité : j'héberge votre site, je le protège et je le mets à jour. Vous gardez l'esprit libre.",

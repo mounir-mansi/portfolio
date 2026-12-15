@@ -994,7 +994,8 @@
 @media (max-width: 760px) {
   .services-tabs {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     gap: 0.5rem;
     margin-top: 1.1rem;
   }
@@ -1017,6 +1018,8 @@
   }
 
   .services-tab-name {
+    overflow-wrap: anywhere;
+    text-align: center;
     font-size: 0.8rem;
     font-weight: 500;
     line-height: 1.2;
@@ -1132,4 +1135,59 @@
   margin-top: 0.4rem;
   color: var(--accent-text);
   border-bottom: 1px solid currentColor;
+}
+
+/* ===== SERVICES : trois sites côte à côte, la maintenance en dessous sur toute la largeur (décidé le 15/12/2026) ===== */
+/* Tablette : une colonne (les trois sites puis la maintenance, cartes pleine largeur) */
+@media (min-width: 761px) and (max-width: 899px) {
+  #services .services {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Écran large : trois colonnes, puis la maintenance en bandeau (nom et prix à gauche, les points en deux colonnes, bouton à droite) */
+@media (min-width: 900px) {
+  #services .services {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: 1fr auto;
+  }
+
+  #services .service--wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(15rem, 1fr) minmax(0, 1.7fr) auto;
+    grid-template-areas:
+      "head list link"
+      "price list link"
+      "desc list link";
+    column-gap: clamp(1.5rem, 3vw, 3rem);
+    row-gap: 0.6rem;
+    align-items: center;
+    align-content: center;
+  }
+
+  #services .service--wide .service-head { grid-area: head; }
+  #services .service--wide .service-price { grid-area: price; }
+  #services .service--wide .service-desc { grid-area: desc; }
+
+  #services .service--wide .service-list {
+    grid-area: list;
+    margin-top: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem clamp(1.25rem, 2.5vw, 2.5rem);
+  }
+
+  #services .service--wide .service-link {
+    grid-area: link;
+    margin-top: 0;
+    align-self: center;
+    justify-self: end;
+    white-space: nowrap;
+  }
+}
+
+/* La carte large n'a pas de badge « Recommandé » : son nom n'a pas besoin de descendre */
+#services .service--wide .service-name {
+  margin-top: 0;
 }

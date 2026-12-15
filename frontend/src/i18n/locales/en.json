@@ -47,7 +47,24 @@
     "services": [
       {
         "tag": "Pack 01",
+        "name": "1-page + Contact site",
+        "tab": "1 page",
+        "price_prefix": "From",
+        "price": "€390",
+        "desc": "A complete home page and a Contact page with a form, to be found and called. Or €39 a month for 24 months.",
+        "items": [
+          "A home page with up to 6 sections",
+          "A Contact page with a form",
+          "Custom design",
+          "Legal notice page",
+          "Visible on Google in your city",
+          "Easy to read on phone, tablet and computer"
+        ]
+      },
+      {
+        "tag": "Pack 02",
         "name": "3-page site",
+        "tab": "3 pages",
         "price_prefix": "From",
         "price": "€490",
         "desc": "A clear, fast website that presents your business and makes people want to get in touch. Or €49 a month for 24 months.",
@@ -61,8 +78,9 @@
         ]
       },
       {
-        "tag": "Pack 02",
+        "tag": "Pack 03",
         "name": "5+ page site",
+        "tab": "5+ pages",
         "price_prefix": "From",
         "price": "€990",
         "desc": "A multi-page website that you edit yourself. Or €69 a month for 24 months.",
@@ -74,8 +92,9 @@
         ]
       },
       {
-        "tag": "Pack 03",
+        "tag": "Pack 04",
         "name": "Maintenance",
+        "tab": "Maintenance",
         "price_prefix": "",
         "price": "€19 / month",
         "desc": "An option for extra peace of mind and security: I host your site, protect it and keep it up to date, so you can focus on your business.",

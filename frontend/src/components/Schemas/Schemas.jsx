@@ -21,6 +21,7 @@ function Frame({ x = 8, y = 8, w = 224, h = 104 }) {
 }
 
 // kind 0 : Vitrine (une page, plusieurs sections) · 1 : Vitrine + (réservation, paiement, administration) · 2 : Maintenance (serveur, protection, alerte)
+// kind 3 : Site 3 pages (trois pages côte à côte : Contact, Accueil au centre, une page au choix)
 export function OfferSchema({ kind }) {
   return (
     <svg className="schema schema--offer" viewBox="0 0 240 120" aria-hidden="true" focusable="false">
@@ -59,6 +60,28 @@ export function OfferSchema({ kind }) {
           {/* administration : réglages */}
           <C cx="206" cy="92" r="10" />
           <C cx="206" cy="92" r="3.5" className="sd sa" />
+        </>
+      )}
+      {kind === 3 && (
+        <>
+          {/* page de gauche : Contact */}
+          <R x="10" y="30" width="64" height="80" rx="6" />
+          <P d="M18 42H52" />
+          <R x="18" y="52" width="48" height="10" rx="3" />
+          <R x="18" y="68" width="48" height="10" rx="3" />
+          <R x="18" y="84" width="22" height="10" rx="5" className="sd sa" />
+          {/* page du centre : Accueil */}
+          <R x="88" y="14" width="64" height="96" rx="6" />
+          <P d="M96 28H138" />
+          <R x="96" y="38" width="48" height="26" rx="3" />
+          <R x="96" y="72" width="22" height="26" rx="3" />
+          <R x="122" y="72" width="22" height="26" rx="3" />
+          {/* page de droite : une page au choix */}
+          <R x="166" y="30" width="64" height="80" rx="6" />
+          <P d="M174 42H208" />
+          <P d="M174 54H220" />
+          <P d="M174 64H212" />
+          <R x="174" y="76" width="48" height="24" rx="3" className="sd sa" />
         </>
       )}
       {kind === 2 && (

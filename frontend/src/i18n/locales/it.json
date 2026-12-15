@@ -47,7 +47,24 @@
     "services": [
       {
         "tag": "Pack 01",
+        "name": "Sito da 1 pagina + Contatti",
+        "tab": "1 pagina",
+        "price_prefix": "Da",
+        "price": "390 €",
+        "desc": "Una home completa e una pagina Contatti con modulo, per essere trovato e chiamato. Oppure 39 € al mese per 24 mesi.",
+        "items": [
+          "Una home fino a 6 sezioni",
+          "Una pagina Contatti con modulo",
+          "Design su misura",
+          "Pagina delle note legali",
+          "Visibile su Google nella tua città",
+          "Leggibile su telefono, tablet e computer"
+        ]
+      },
+      {
+        "tag": "Pack 02",
         "name": "Sito da 3 pagine",
+        "tab": "3 pagine",
         "price_prefix": "Da",
         "price": "490 €",
         "desc": "Un sito chiaro e veloce che presenta la tua attività e invoglia a contattarti. Oppure 49 € al mese per 24 mesi.",
@@ -61,8 +78,9 @@
         ]
       },
       {
-        "tag": "Pack 02",
+        "tag": "Pack 03",
         "name": "Sito da 5 pagine e più",
+        "tab": "5 pagine e +",
         "price_prefix": "Da",
         "price": "990 €",
         "desc": "Un sito di più pagine che modifichi tu stesso. Oppure 69 € al mese per 24 mesi.",
@@ -74,8 +92,9 @@
         ]
       },
       {
-        "tag": "Pack 03",
+        "tag": "Pack 04",
         "name": "Manutenzione",
+        "tab": "Manutenzione",
         "price_prefix": "",
         "price": "19 € / mese",
         "desc": "Un'opzione per più serenità e sicurezza: ospito il tuo sito, lo proteggo e lo tengo aggiornato. Tu pensi al tuo lavoro.",

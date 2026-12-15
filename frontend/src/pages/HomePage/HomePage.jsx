@@ -21,6 +21,12 @@ const pad = (n) => String(n + 1).padStart(2, "0");
 // Réalisations mises en avant sur l'accueil, dans cet ordre : trois des sites de démonstration (données de data/metiers.js)
 const REALISATIONS = metiersParCle(["restaurant", "artisan", "barbier"]);
 
+// Offres de l'accueil, dans l'ordre de home.services : Site 1 page + Contact, Site 3 pages, Site 5 pages et plus, Maintenance.
+// Les trois sites sont côte à côte ; la maintenance (dernière carte) occupe toute la largeur en dessous sur grand écran.
+const OFFER_KINDS = [0, 3, 1, 2]; // dessin de chaque carte (voir OfferSchema)
+const FEATURED_OFFER = 2; // « Recommandé » : le site 5 pages et plus
+const WIDE_OFFER = 3; // la maintenance ; son bouton mène à la page Contact, ceux des sites à la demande de maquette
+
 export default function HomePage() {
   const { t } = useTranslation();
   const { lang = "fr" } = useParams();
@@ -153,7 +159,7 @@ export default function HomePage() {
                   aria-pressed={i === activeService}
                   onClick={() => goToService(i)}
                 >
-                  <span className="services-tab-name">{s.name}</span>
+                  <span className="services-tab-name">{s.tab || s.name}</span>
                   <span className="services-tab-price">{s.price}</span>
                 </button>
               ))}
@@ -162,10 +168,10 @@ export default function HomePage() {
 
           <div className="services" ref={servicesRef} onScroll={onServicesScroll}>
             {Array.isArray(services) && services.map((s, i) => (
-              <article key={s.name} className={`service reveal ${i === 1 ? "service--featured" : ""}`} style={{ "--delay": `${i * 90}ms` }}>
-                {i === 1 && <span className="service-badge">{t("home.popular")}</span>}
+              <article key={s.name} className={`service reveal${i === FEATURED_OFFER ? " service--featured" : ""}${i === WIDE_OFFER ? " service--wide" : ""}`} style={{ "--delay": `${i * 90}ms` }}>
+                {i === FEATURED_OFFER && <span className="service-badge">{t("home.popular")}</span>}
                 <div className="service-head">
-                  {i < 3 && <OfferSchema kind={i} />}
+                  {OFFER_KINDS[i] !== undefined && <OfferSchema kind={OFFER_KINDS[i]} />}
                   <h3 className="service-name">{s.name}</h3>
                 </div>
                 <p className="service-price">
@@ -177,8 +183,8 @@ export default function HomePage() {
                   {s.items.map((it) => <li key={it}>{it}</li>)}
                 </ul>
                 {s.note && <p className="service-note">{s.note}</p>}
-                {i < 2 ? (
-                  <Link to={{ pathname: lp(""), hash: "#devis" }} className={`service-link ${i === 1 ? "btn-primary" : "btn-outline"}`}>
+                {i < WIDE_OFFER ? (
+                  <Link to={{ pathname: lp(""), hash: "#devis" }} className={`service-link ${i === FEATURED_OFFER ? "btn-primary" : "btn-outline"}`}>
                     {t("home.services_cta")} <span aria-hidden="true">→</span>
                   </Link>
                 ) : (

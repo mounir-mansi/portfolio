@@ -47,7 +47,24 @@
     "services": [
       {
         "tag": "Pack 01",
+        "name": "Sitio de 1 página + Contacto",
+        "tab": "1 página",
+        "price_prefix": "Desde",
+        "price": "390 €",
+        "desc": "Un inicio completo y una página de contacto con formulario, para que te encuentren y te llamen. O 39 € al mes durante 24 meses.",
+        "items": [
+          "Un inicio de hasta 6 secciones",
+          "Una página de contacto con formulario",
+          "Diseño a medida",
+          "Página de aviso legal",
+          "Visible en Google en tu ciudad",
+          "Legible en móvil, tableta y ordenador"
+        ]
+      },
+      {
+        "tag": "Pack 02",
         "name": "Sitio de 3 páginas",
+        "tab": "3 páginas",
         "price_prefix": "Desde",
         "price": "490 €",
         "desc": "Un sitio claro y rápido que presenta tu actividad y da ganas de contactarte. O 49 € al mes durante 24 meses.",
@@ -61,8 +78,9 @@
         ]
       },
       {
-        "tag": "Pack 02",
+        "tag": "Pack 03",
         "name": "Sitio de 5 páginas o más",
+        "tab": "5 págs. y más",
         "price_prefix": "Desde",
         "price": "990 €",
         "desc": "Un sitio de varias páginas que modificas tú mismo. O 69 € al mes durante 24 meses.",
@@ -74,8 +92,9 @@
         ]
       },
       {
-        "tag": "Pack 03",
+        "tag": "Pack 04",
         "name": "Mantenimiento",
+        "tab": "Mantenimiento",
         "price_prefix": "",
         "price": "19 € / mes",
         "desc": "Una opción para más tranquilidad y seguridad: alojo tu sitio, lo protejo y lo mantengo actualizado. Tú te centras en tu negocio.",
