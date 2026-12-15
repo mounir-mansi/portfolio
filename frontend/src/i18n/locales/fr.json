@@ -3035,7 +3035,7 @@
         {
           "name": "Configuration guidée",
           "short": "Téléphone et ordinateur",
-          "text": "Je vous guide pour configurer vos boîtes sur votre téléphone et votre ordinateur, et je reprends votre ancienne adresse si vous en aviez une."
+          "text": "Je vous guide pour configurer vos boîtes sur votre téléphone et votre ordinateur."
         }
       ],
       "prices_eyebrow": "Prix",
@@ -3048,8 +3048,7 @@
           "tagline": "Les boîtes mail sont facturées au prix du fournisseur, sans marge.",
           "items": [
             "Création des boîtes mail et configuration guidée sur votre téléphone et votre ordinateur",
-            "La signature de votre domaine (réglages SPF et DKIM), pour que Gmail, Outlook et les autres reconnaissent vos envois",
-            "Reprise de votre ancienne adresse si vous en aviez une"
+            "La signature de votre domaine (réglages SPF et DKIM), pour que Gmail, Outlook et les autres reconnaissent vos envois"
           ]
         }
       ],
@@ -3077,10 +3076,6 @@
         {
           "q": "Combien coûtent les boîtes mail ?",
           "a": "Le prix du fournisseur, sans marge de ma part. Je vous l'indique avant de commencer."
-        },
-        {
-          "q": "Puis-je garder mon ancienne adresse ?",
-          "a": "Oui : je reprends votre ancienne adresse si vous en aviez une."
         },
         {
           "q": "Faut-il un nom de domaine ?",
