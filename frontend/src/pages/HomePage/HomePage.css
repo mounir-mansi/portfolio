@@ -1155,34 +1155,47 @@
   #services .service--wide {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: minmax(15rem, 1fr) minmax(0, 1.7fr) auto;
+    grid-template-columns: minmax(16rem, 1fr) minmax(0, 1.8fr);
     grid-template-areas:
-      "head list link"
-      "price list link"
-      "desc list link";
+      "head head"
+      "price list"
+      "desc list"
+      "link list";
     column-gap: clamp(1.5rem, 3vw, 3rem);
     row-gap: 0.6rem;
-    align-items: center;
-    align-content: center;
+    align-items: start;
   }
 
-  #services .service--wide .service-head { grid-area: head; }
+  /* Titre en haut : « Maintenance » puis son dessin, à gauche, sur toute la largeur */
+  #services .service--wide .service-head {
+    grid-area: head;
+    flex-direction: row-reverse;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 0.4rem;
+  }
+
+  /* Le prix et la description (à gauche) et les points (à droite) démarrent à la même hauteur */
   #services .service--wide .service-price { grid-area: price; }
   #services .service--wide .service-desc { grid-area: desc; }
 
   #services .service--wide .service-list {
     grid-area: list;
+    align-self: start;
     margin-top: 0;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.6rem clamp(1.25rem, 2.5vw, 2.5rem);
   }
 
+  /* Le bouton est en bas à gauche, sous la description */
   #services .service--wide .service-link {
     grid-area: link;
-    margin-top: 0;
-    align-self: center;
-    justify-self: end;
+    margin-top: 0.4rem;
+    align-self: end;
+    justify-self: start;
     white-space: nowrap;
   }
 }
