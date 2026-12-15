@@ -31,7 +31,7 @@ export default function Navbar() {
   const location = useLocation();
   const navigate = useNavigate();
   const { lang = "fr" } = useParams();
-  const fr = lang === "fr";
+  const fr = lang === "fr"; // le blog n'existe qu'en français
 
   // Le sous-menu se referme tout seul quand la page change (bouton retour du navigateur compris)
   const menuOuvert = menu && menu.path === location.pathname ? menu.id : null;
@@ -116,14 +116,6 @@ export default function Navbar() {
   const slugsOffres = [OFFRES_SLUG, SERVICES_SLUG, ...SERVICE_PAGES.map((p) => p.slug)];
   const slugsMetiers = ACTIVITES.map((m) => m.slug);
 
-  // Autres langues : les pages d'offres n'existent qu'en français, on garde les liens d'origine
-  const NAV_LINKS = [
-    { to: { pathname: lp(""), hash: "#services" }, label: t("nav.offers"), key: "services" },
-    { to: lp("/fonctions-sur-mesure"), label: t("nav.custom"), key: "fonctions", active: isActive("fonctions-sur-mesure") },
-    { to: lp("/projets"), label: t("nav.projects"), key: "projets", active: isActive("projets") },
-    { to: lp("/a-propos"), label: t("nav.about"), key: "a-propos", active: isActive("a-propos") },
-  ];
-
   const lien = (to, label, actif, cle) => (
     <li key={cle}>
       <Link to={to} className={actif ? "active" : ""} aria-current={actif ? "page" : undefined} onClick={close}>
@@ -172,52 +164,46 @@ export default function Navbar() {
         </button>
 
         <ul className={`nav-links ${open ? "open" : ""}`}>
-          {fr ? (
-            <>
-              {/* OFFRES : trois colonnes (créer, fonctions sur mesure, après la mise en ligne) */}
-              <li className={`nav-item${menuOuvert === "offres" ? " is-open" : ""}`} {...survol("offres")}>
-                {declencheur("offres", t("nav.menu_offers"), estActif(slugsOffres))}
-                <div className="nav-panel" id="menu-offres">
-                  <div className="nav-panel-inner">
-                    <div className="nav-cols">
-                      {COLONNES_OFFRES.map((col) => (
-                        <div className="nav-col" key={col.id}>
-                          <p className="nav-col-title">{t(col.titre)}</p>
-                          <ul>
-                            {pagesDuGroupe(col.groupe).map((p) => lien(lp(`/${p.slug}`), t(`footer.short.${p.key}`), isActive(p.slug), p.key))}
-                            {col.hub && lien(lp(`/${FONCTIONS_PAGE}`), t("nav.all_functions"), isActive(FONCTIONS_PAGE), "fonctions")}
-                            {col.tous && lien(lp(`/${SERVICES_SLUG}`), t("nav.all_services"), isActive(SERVICES_SLUG), "services")}
-                          </ul>
-                        </div>
-                      ))}
+          {/* OFFRES : trois colonnes (créer, fonctions sur mesure, après la mise en ligne) */}
+          <li className={`nav-item${menuOuvert === "offres" ? " is-open" : ""}`} {...survol("offres")}>
+            {declencheur("offres", t("nav.menu_offers"), estActif(slugsOffres))}
+            <div className="nav-panel" id="menu-offres">
+              <div className="nav-panel-inner">
+                <div className="nav-cols">
+                  {COLONNES_OFFRES.map((col) => (
+                    <div className="nav-col" key={col.id}>
+                      <p className="nav-col-title">{t(col.titre)}</p>
+                      <ul>
+                        {pagesDuGroupe(col.groupe).map((p) => lien(lp(`/${p.slug}`), t(`footer.short.${p.key}`), isActive(p.slug), p.key))}
+                        {col.hub && lien(lp(`/${FONCTIONS_PAGE}`), t("nav.all_functions"), isActive(FONCTIONS_PAGE), "fonctions")}
+                        {col.tous && lien(lp(`/${SERVICES_SLUG}`), t("nav.all_services"), isActive(SERVICES_SLUG), "services")}
+                      </ul>
                     </div>
-                    <Link to={lp(`/${OFFRES_SLUG}`)} className="nav-panel-all" onClick={close}>
-                      {t("nav.all_offers")} <span aria-hidden="true">→</span>
-                    </Link>
-                  </div>
+                  ))}
                 </div>
-              </li>
+                <Link to={lp(`/${OFFRES_SLUG}`)} className="nav-panel-all" onClick={close}>
+                  {t("nav.all_offers")} <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </div>
+          </li>
 
-              {/* MON MÉTIER */}
-              <li className={`nav-item${menuOuvert === "metiers" ? " is-open" : ""}`} {...survol("metiers")}>
-                {declencheur("metiers", t("nav.menu_trades"), estActif(slugsMetiers))}
-                <div className="nav-panel" id="menu-metiers">
-                  <div className="nav-panel-inner">
-                    <p className="nav-col-title">{t("nav.all_trades")}</p>
-                    <ul className="nav-trades">
-                      {ACTIVITES.map((m) => lien(lp(`/${m.slug}`), t(`footer.short.${m.key}`), isActive(m.slug), m.key))}
-                    </ul>
-                  </div>
-                </div>
-              </li>
+          {/* MON MÉTIER */}
+          <li className={`nav-item${menuOuvert === "metiers" ? " is-open" : ""}`} {...survol("metiers")}>
+            {declencheur("metiers", t("nav.menu_trades"), estActif(slugsMetiers))}
+            <div className="nav-panel" id="menu-metiers">
+              <div className="nav-panel-inner">
+                <p className="nav-col-title">{t("nav.all_trades")}</p>
+                <ul className="nav-trades">
+                  {ACTIVITES.map((m) => lien(lp(`/${m.slug}`), t(`footer.short.${m.key}`), isActive(m.slug), m.key))}
+                </ul>
+              </div>
+            </div>
+          </li>
 
-              {lien(lp("/projets"), t("nav.work"), isActive("projets"), "projets")}
-              {BLOG_PUBLIC && lien(lp(`/${BLOG_SLUG}`), t("nav.blog"), isActive(BLOG_SLUG), "blog")}
-              {lien(lp("/a-propos"), t("nav.about"), isActive("a-propos"), "a-propos")}
-            </>
-          ) : (
-            NAV_LINKS.map((l) => lien(l.to, l.label, l.active, l.key))
-          )}
+          {lien(lp("/projets"), t("nav.work"), isActive("projets"), "projets")}
+          {fr && BLOG_PUBLIC && lien(lp(`/${BLOG_SLUG}`), t("nav.blog"), isActive(BLOG_SLUG), "blog")}
+          {lien(lp("/a-propos"), t("nav.about"), isActive("a-propos"), "a-propos")}
           {user && (
             <>
               <li>

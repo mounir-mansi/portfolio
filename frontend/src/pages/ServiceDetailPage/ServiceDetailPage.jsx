@@ -1,4 +1,4 @@
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import ExempleSite from "./ExempleSite";
@@ -26,7 +26,6 @@ const DEMOS_HERO = {
 
 export default function ServiceDetailPage({ service }) {
   const { lang = "fr" } = useParams();
-  if (lang !== "fr" && !service.multilang) return <Navigate to={`/fr/${service.slug}`} replace />;
   return <ServiceDetailContent service={service} lang={lang} />;
 }
 
@@ -64,8 +63,8 @@ function ServiceDetailContent({ service, lang }) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "ManDev Web", item: `https://mandev.fr/${lang}` },
-        ...(lang === "fr" ? [{ "@type": "ListItem", position: 2, name: t("services_page.meta_title"), item: "https://mandev.fr/fr/services" }] : []),
-        { "@type": "ListItem", position: lang === "fr" ? 3 : 2, name: p("meta_title"), item: url },
+        { "@type": "ListItem", position: 2, name: t("services_page.meta_title"), item: `https://mandev.fr/${lang}/services` },
+        { "@type": "ListItem", position: 3, name: p("meta_title"), item: url },
       ],
     });
   }
@@ -297,8 +296,7 @@ function ServiceDetailContent({ service, lang }) {
             <Link to={`/${lang}/contact`} className="btn-primary">
               {t("nav.contact")} <span aria-hidden="true">↗</span>
             </Link>
-            {/* Les pages Services n'existent qu'en français : les autres langues reviennent aux offres de l'accueil */}
-            <Link to={lang === "fr" ? "/fr/services" : { pathname: `/${lang}`, hash: "#services" }} className="btn-outline">{c("all_services")}</Link>
+            <Link to={`/${lang}/services`} className="btn-outline">{c("all_services")}</Link>
           </div>
         </div>
       </section>

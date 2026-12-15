@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Link, Navigate, useLocation, useParams } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
 import useReveal from "../../utils/useReveal";
@@ -12,10 +12,7 @@ import "../MetierPage/MetierPage.css";
 import "./ServicesPage.css";
 
 // Page « Services » : ce qui entoure le site (maintenance, refonte, mises à jour, domaine et emails, traduction, référencement local).
-// Les textes existent seulement en français : les autres langues renvoient vers la version française.
 export default function ServicesPage() {
-  const { lang = "fr" } = useParams();
-  if (lang !== "fr") return <Navigate to={`/fr/${SERVICES_SLUG}`} replace />;
   return <ServicesContent />;
 }
 

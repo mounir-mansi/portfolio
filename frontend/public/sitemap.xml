@@ -226,66 +226,675 @@
   </url>
   <url>
     <loc>https://mandev.fr/fr/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/services"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/services"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/services"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/services"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/offres</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/offres"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/offres"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/offres"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/offres"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/offres"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/offres</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/offres"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/offres"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/offres"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/offres"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/offres"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/offres</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/offres"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/offres"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/offres"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/offres"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/offres"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/offres</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/offres"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/offres"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/offres"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/offres"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/offres"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-1-page</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-1-page"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-1-page</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-1-page"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-1-page</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-1-page"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-1-page</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-1-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-1-page"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-3-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-3-pages"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-3-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-3-pages"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-3-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-3-pages"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-3-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-3-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-3-pages"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-5-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-5-pages"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-5-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-5-pages"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-5-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-5-pages"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-5-pages</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-5-pages"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-5-pages"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/formule-24-mois</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/formule-24-mois"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/formule-24-mois</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/formule-24-mois"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/formule-24-mois</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/formule-24-mois"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/formule-24-mois</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/formule-24-mois"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/formule-24-mois"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/domaine-a-votre-nom</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/domaine-a-votre-nom</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/domaine-a-votre-nom</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/domaine-a-votre-nom</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/domaine-a-votre-nom"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/domaine-a-votre-nom"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/reservation-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/reservation-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/reservation-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/reservation-en-ligne"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/prise-de-rendez-vous-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/prise-de-rendez-vous-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/prise-de-rendez-vous-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/prise-de-rendez-vous-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/prise-de-rendez-vous-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/commande-a-retirer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-a-retirer"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/commande-a-retirer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-a-retirer"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/commande-a-retirer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-a-retirer"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/commande-a-retirer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-a-retirer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-a-retirer"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/commande-avec-paiement-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/commande-avec-paiement-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/commande-avec-paiement-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/commande-avec-paiement-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/commande-avec-paiement-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/commande-avec-paiement-en-ligne"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/avis-clients-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/avis-clients-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/avis-clients-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/avis-clients-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/avis-clients-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/avis-clients-site-internet"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/demande-de-devis-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/demande-de-devis-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/demande-de-devis-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/demande-de-devis-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/demande-de-devis-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/demande-de-devis-en-ligne"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/fidelite-clients</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/fidelite-clients"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/fidelite-clients</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/fidelite-clients"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/fidelite-clients</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/fidelite-clients"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/fidelite-clients</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/fidelite-clients"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/fidelite-clients"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/panel-admin</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/panel-admin"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/panel-admin</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/panel-admin"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/panel-admin</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/panel-admin"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/panel-admin</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/panel-admin"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/panel-admin"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/pack-blog</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/pack-blog"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/pack-blog</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/pack-blog"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/pack-blog</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/pack-blog"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/pack-blog</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/pack-blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/pack-blog"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/modifications-de-site</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/modifications-de-site"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/modifications-de-site</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/modifications-de-site"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/modifications-de-site</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/modifications-de-site"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/modifications-de-site</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/modifications-de-site"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/modifications-de-site"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/emails-professionnels</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/emails-professionnels"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/emails-professionnels</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/emails-professionnels"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/emails-professionnels</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/emails-professionnels"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/emails-professionnels</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/emails-professionnels"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/emails-professionnels"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/maintenance-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/maintenance-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/maintenance-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/maintenance-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/maintenance-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/maintenance-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/maintenance-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/maintenance-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/maintenance-site-internet"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/refonte-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/refonte-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/refonte-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/refonte-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/refonte-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/refonte-site-internet"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/refonte-site-internet</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/refonte-site-internet"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/refonte-site-internet"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/referencement-local</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/referencement-local"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/referencement-local</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/referencement-local"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/referencement-local</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/referencement-local"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/referencement-local</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/referencement-local"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/referencement-local"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/fonctions-sur-mesure</loc>
@@ -321,33 +930,323 @@
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-pizzeria</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-pizzeria"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-pizzeria</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-pizzeria"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-pizzeria</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-pizzeria"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-pizzeria</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-pizzeria"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-pizzeria"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-coiffeur-barbier</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-coiffeur-barbier</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-coiffeur-barbier</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-coiffeur-barbier</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-coiffeur-barbier"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-coiffeur-barbier"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-restaurant</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-restaurant"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-restaurant</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-restaurant"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-restaurant</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-restaurant"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-restaurant</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-restaurant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-restaurant"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-boulangerie-patisserie</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-boulangerie-patisserie</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-boulangerie-patisserie</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-boulangerie-patisserie</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-boulangerie-patisserie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-boulangerie-patisserie"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-artisan-batiment</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-artisan-batiment"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-artisan-batiment</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-artisan-batiment"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-artisan-batiment</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-artisan-batiment"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-artisan-batiment</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-artisan-batiment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-artisan-batiment"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/site-garage</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-garage"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/site-garage</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-garage"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/site-garage</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-garage"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/site-garage</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/site-garage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/site-garage"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/creation-site-internet-toulouse</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/creation-site-internet-toulouse</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/creation-site-internet-toulouse</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/creation-site-internet-toulouse</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-toulouse"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-toulouse"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/creation-site-internet-muret</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/creation-site-internet-muret</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/creation-site-internet-muret</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/creation-site-internet-muret</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-muret"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-muret"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/creation-site-internet-colomiers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/creation-site-internet-colomiers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/creation-site-internet-colomiers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/creation-site-internet-colomiers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-colomiers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-colomiers"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/creation-site-internet-blagnac</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/creation-site-internet-blagnac</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/creation-site-internet-blagnac</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/creation-site-internet-blagnac</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/creation-site-internet-blagnac"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/creation-site-internet-blagnac"/>
   </url>
   <url>
     <loc>https://mandev.fr/fr/blog</loc>

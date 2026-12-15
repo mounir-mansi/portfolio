@@ -15,17 +15,16 @@ test("languesDisponibles : pages traduites = 4 langues", () => {
   }
 });
 
-test("languesDisponibles : services, métiers, blog et services non traduits = français seulement", () => {
-  const frSeul = [
-    SERVICES_SLUG,
-    OFFRES_SLUG,
-    ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug),
-    ...METIERS.map((m) => m.slug),
-    BLOG_SLUG,
-    ...BLOG_ARTICLES.map((a) => `${BLOG_SLUG}/${a.slug}`),
-  ];
-  assert.ok(frSeul.length > 20, "la liste couvre bien les 25 pages concernées");
+test("languesDisponibles : seul le blog reste en français", () => {
+  const frSeul = [BLOG_SLUG, ...BLOG_ARTICLES.map((a) => `${BLOG_SLUG}/${a.slug}`)];
+  assert.ok(frSeul.length >= 2, "le blog et au moins un article");
   for (const route of frSeul) assert.deepEqual(languesDisponibles(route), ["fr"], route);
+});
+
+test("languesDisponibles : offres, services, services détaillés, métiers et zones = 4 langues", () => {
+  const traduites = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.map((m) => m.slug)];
+  assert.ok(traduites.length > 30, "la liste couvre bien les pages de l'offre");
+  for (const route of traduites) assert.deepEqual(languesDisponibles(route), QUATRE, route);
 });
 
 test("alternatesPour : 4 langues + x-default pour une page traduite, aucune balise pour une page française seule", () => {
@@ -33,9 +32,10 @@ test("alternatesPour : 4 langues + x-default pour une page traduite, aucune bali
     ["fr", `${SITE}/fr/contact`], ["en", `${SITE}/en/contact`], ["it", `${SITE}/it/contact`], ["es", `${SITE}/es/contact`], ["x-default", `${SITE}/fr/contact`],
   ]);
   assert.equal(alternatesPour(SITE, "").length, 5);
-  assert.deepEqual(alternatesPour(SITE, "services"), []);
+  assert.equal(alternatesPour(SITE, "services").length, 5);
+  assert.equal(alternatesPour(SITE, METIERS[0].slug).length, 5);
+  assert.deepEqual(alternatesPour(SITE, "blog"), []);
   assert.deepEqual(alternatesPour(SITE, "blog/cout-site-internet-toulouse"), []);
-  assert.deepEqual(alternatesPour(SITE, METIERS[0].slug), []);
 });
 
 test("cohérence avec le prérendu : toute page prérendue hors français est une page traduite", () => {
@@ -51,10 +51,11 @@ const MOTS = Array.from({ length: 80 }, (_, i) => `mot${i}`).join(" ");
 const rendu = (canonical, alternates) => ({ html: `<h1>T</h1><p>${MOTS}</p>`, head: { title: "T", description: "D", canonical, alternates, jsonld: [] } });
 
 test("controler : une page française seule n'a AUCUN hreflang, une page traduite en a 5", () => {
-  const sans = composer(MODELE, "/fr/services", rendu(`${SITE}/fr/services`, []));
-  controler("/fr/services", sans);
-  const avec = composer(MODELE, "/fr/services", rendu(`${SITE}/fr/services`, alternatesPour(SITE, "contact")));
-  assert.throws(() => controler("/fr/services", avec), /hreflang/);
+  const blog = "/fr/blog/cout-site-internet-toulouse";
+  const sans = composer(MODELE, blog, rendu(`${SITE}${blog}`, []));
+  controler(blog, sans);
+  const avec = composer(MODELE, blog, rendu(`${SITE}${blog}`, alternatesPour(SITE, "contact")));
+  assert.throws(() => controler(blog, avec), /hreflang/);
   const traduite = composer(MODELE, "/en/contact", rendu(`${SITE}/en/contact`, alternatesPour(SITE, "contact")));
   controler("/en/contact", traduite);
   assert.throws(() => controler("/en/contact", composer(MODELE, "/en/contact", rendu(`${SITE}/en/contact`, []))), /hreflang/);

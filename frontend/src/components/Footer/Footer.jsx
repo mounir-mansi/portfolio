@@ -28,9 +28,9 @@ export default function Footer({ hideCta = false }) {
     </li>
   );
 
-  // Français : « Offres et services » (sites, options, après la mise en ligne) et « Fonctions sur mesure » en deux colonnes ; autres langues : seulement les pages traduites
-  const services = SERVICE_PAGES.filter((service) => (lang === "fr" ? ["site", "option", "apres"].includes(service.groupe) : service.multilang));
-  const fonctions = lang === "fr" ? SERVICE_PAGES.filter((service) => service.groupe === "fonction" || service.groupe === "hub") : [];
+  // « Offres et services » (sites, options, après la mise en ligne) et « Fonctions sur mesure » en deux colonnes, dans les quatre langues
+  const services = SERVICE_PAGES.filter((service) => ["site", "option", "apres"].includes(service.groupe));
+  const fonctions = SERVICE_PAGES.filter((service) => service.groupe === "fonction" || service.groupe === "hub");
 
   return (
     <footer className={`footer ${hideCta ? "footer--compact" : ""}`}>
@@ -49,12 +49,8 @@ export default function Footer({ hideCta = false }) {
             <nav className="footer-col" aria-labelledby="footer-h-services">
               <h2 className="footer-title" id="footer-h-services">{t("footer.col_services")}</h2>
               <ul>
-                {lang === "fr" && (
-                  <li><Link to="/fr/offres">{t("footer.all_offers")}</Link></li>
-                )}
-                {lang === "fr" && (
-                  <li><Link to="/fr/services">{t("footer.all_services")}</Link></li>
-                )}
+                <li><Link to={`/${lang}/offres`}>{t("footer.all_offers")}</Link></li>
+                <li><Link to={`/${lang}/services`}>{t("footer.all_services")}</Link></li>
                 {services.map((service) =>
                   lienPage(service.key, `service_pages.${service.key}.meta_title`, service.slug)
                 )}
@@ -73,27 +69,23 @@ export default function Footer({ hideCta = false }) {
             </nav>
           )}
 
-          {lang === "fr" && (
-            <nav className="footer-col" aria-labelledby="footer-h-metiers">
-              <h2 className="footer-title" id="footer-h-metiers">{t("footer.col_metiers")}</h2>
-              <ul>
-                {ACTIVITES.map((metier) =>
-                  lienPage(metier.key, `metiers.${metier.key}.meta_title`, metier.slug)
-                )}
-              </ul>
-            </nav>
-          )}
+          <nav className="footer-col" aria-labelledby="footer-h-metiers">
+            <h2 className="footer-title" id="footer-h-metiers">{t("footer.col_metiers")}</h2>
+            <ul>
+              {ACTIVITES.map((metier) =>
+                lienPage(metier.key, `metiers.${metier.key}.meta_title`, metier.slug)
+              )}
+            </ul>
+          </nav>
 
-          {lang === "fr" && (
-            <nav className="footer-col" aria-labelledby="footer-h-zones">
-              <h2 className="footer-title" id="footer-h-zones">{t("footer.col_zones")}</h2>
-              <ul>
-                {VILLES.map((ville) =>
-                  lienPage(ville.key, `metiers.${ville.key}.meta_title`, ville.slug)
-                )}
-              </ul>
-            </nav>
-          )}
+          <nav className="footer-col" aria-labelledby="footer-h-zones">
+            <h2 className="footer-title" id="footer-h-zones">{t("footer.col_zones")}</h2>
+            <ul>
+              {VILLES.map((ville) =>
+                lienPage(ville.key, `metiers.${ville.key}.meta_title`, ville.slug)
+              )}
+            </ul>
+          </nav>
 
           <div className="footer-col" role="group" aria-labelledby="footer-h-contact">
             <h2 className="footer-title" id="footer-h-contact">{t("footer.col_contact")}</h2>

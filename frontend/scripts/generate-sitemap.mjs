@@ -17,18 +17,9 @@ const entry = (lang, page) => {
   return `  <url>\n    <loc>${SITE}/${lang}${page}</loc>\n${alternates}\n  </url>`;
 };
 
-// Pages par métier : en français seulement (les autres langues renvoient vers la version française)
-const metierUrls = METIERS.map((m) => `  <url>
-    <loc>${SITE}/fr/${m.slug}</loc>
-  </url>`);
-
-// Page Services et pages dédiées à un service : en français seulement, comme les pages par métier
-const servicesUrls = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.filter((s) => !s.multilang).map((s) => s.slug)].map((slug) => `  <url>
-    <loc>${SITE}/fr/${slug}</loc>
-  </url>`);
-
-// Pages de service traduites : 4 langues, avec hreflang
-const servicesTraduites = SERVICE_PAGES.filter((s) => s.multilang).flatMap((s) => LANGS.map((lang) => entry(lang, `/${s.slug}`)));
+// Offres, Services, pages dédiées à un service, pages par métier et par zone : 4 langues, avec hreflang
+const pagesOffre = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.map((m) => m.slug)];
+const offreUrls = pagesOffre.flatMap((slug) => LANGS.map((lang) => entry(lang, `/${slug}`)));
 
 // Blog : en français seulement, et seulement une fois publié (BLOG_PUBLIC dans src/data/blog.js) : caché tant qu'il est en relecture
 const blogUrls = BLOG_PUBLIC
@@ -37,7 +28,7 @@ const blogUrls = BLOG_PUBLIC
   </url>`)
   : [];
 
-const urls = [...PAGES.flatMap((page) => LANGS.map((lang) => entry(lang, page))), ...servicesUrls, ...servicesTraduites, ...metierUrls, ...blogUrls];
+const urls = [...PAGES.flatMap((page) => LANGS.map((lang) => entry(lang, page))), ...offreUrls, ...blogUrls];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Link, Navigate, useLocation, useParams } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
 import HeroQuote from "../../components/HeroQuote/HeroQuote";
@@ -12,10 +12,7 @@ import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF, CONTACT_WHATSAPP_HREF } from
 import "./MetierPage.css";
 
 // Page « Site internet pour [métier] » : même hero et même formulaire que l'accueil, avec des textes propres au métier.
-// Les textes existent seulement en français : les autres langues renvoient vers la version française.
 export default function MetierPage({ metier }) {
-  const { lang = "fr" } = useParams();
-  if (lang !== "fr") return <Navigate to={`/fr/${metier.slug}`} replace />;
   return <MetierContent metier={metier} />;
 }
 
