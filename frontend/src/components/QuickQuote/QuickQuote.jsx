@@ -12,6 +12,7 @@ import FileUploader from "./FileUploader";
 import { EMPTY, FIELDS, validate, sendQuoteRequest } from "./quoteForm";
 import Honeypot from "../Honeypot/Honeypot";
 import { readHoneypot } from "../Honeypot/honeypotField";
+import useReveal from "../../utils/useReveal";
 import "./QuickQuote.css";
 
 
@@ -72,6 +73,9 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
   const headingRef = useRef(null);
   const { t } = useTranslation();
   const { lang = "fr" } = useParams();
+  // Cette section peut se monter après le chargement de la page (réhydratation, grand écran) : l'observateur de la page ne l'a alors
+  // jamais vue, et ses blocs .reveal restaient invisibles (page vide après « Préciser mon projet »). Elle observe donc ses propres blocs.
+  useReveal([]);
 
   // Quand la demande part du hero (HeroQuote), ce formulaire reprend à l'étape 2 sans déplacer la page
   const startedFromHero = useRef(false);
