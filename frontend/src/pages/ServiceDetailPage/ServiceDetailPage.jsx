@@ -91,12 +91,35 @@ function ServiceDetailContent({ service, lang }) {
   const ordreSite = service.groupe === "site";
   const puces = i18n.exists(`service_pages.${service.key}.hero_chips`) ? p("hero_chips", { returnObjects: true }) : null;
   const demoHero = DEMOS_HERO[service.key];
+  // La maintenance n'a qu'une offre : même carte large que les pages de fonctions
+  const uneCarteLarge = service.key === "maintenance" && Array.isArray(prices) && prices.length === 1;
   const blocPrix = Array.isArray(prices) ? (
     <section className={`block block--raised metier-offer${ordreSite ? " svc-prix" : ""}`} aria-labelledby="service-prices-title">
             <div className="container">
               <header className="block-head reveal">
                 <h2 id="service-prices-title" className="block-title">{p("prices_title")}</h2>
               </header>
+              {uneCarteLarge ? (
+                <div className="fn-offers fn-offers--one">
+                  {prices.map((row) => (
+                    <article key={row.name} className="fn-offer reveal">
+                      <div className="fn-offer-head">
+                        <h3 className="fn-offer-name">{row.name}</h3>
+                        <p className="fn-offer-price"><strong>{row.price}</strong> <span>{row.unit}</span></p>
+                        <p className="fn-offer-tagline">{row.tagline}</p>
+                        <Link to={`/${lang}/contact`} className="btn-primary fn-offer-cta">
+                          {c("fn_offer_cta")} <span aria-hidden="true">↗</span>
+                        </Link>
+                      </div>
+                      <div className="fn-offer-body">
+                        <ul className="metier-checks fn-offer-items">
+                          {row.items.map((item) => <li key={item}>{item}</li>)}
+                        </ul>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              ) : (
               <div className={`svc-plans svc-plans--two${prices.length > 2 ? " svc-plans--many" : ""}`}>
                 {prices.map((row, i) => (
                   <article key={row.name} className={`svc-plan reveal${row.badge ? " svc-plan--featured" : ""}`} style={{ "--delay": `${i * 90}ms` }}>
@@ -121,6 +144,7 @@ function ServiceDetailContent({ service, lang }) {
                   </article>
                 ))}
               </div>
+              )}
               <p className="metier-note svc-plans-note">{t("home.price_note", { article: vatArticle() })}</p>
             </div>
           </section>
