@@ -3324,7 +3324,7 @@
         {
           "name": "Avis et suivi",
           "short": "De vrais avis, un rapport",
-          "text": "Les avis de vos vrais clients se demandent avec le kit de la page avis. Avec la formule mensuelle, un rapport chiffré des visites et des apparitions dans Google s'y ajoute."
+          "text": "Un kit avis (carte QR code et modèles de messages) pour demander des avis à vos vrais clients. Avec la formule mensuelle, un rapport chiffré des visites et des apparitions dans Google s'y ajoute."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -3344,7 +3344,7 @@
         },
         {
           "name": "Les avis de vos clients",
-          "text": "Les avis comptent pour Google. Le kit de collecte et le suivi des avis sont présentés sur la page avis. Je n'en publie jamais de faux."
+          "text": "Un kit pour les demander au bon moment : une carte QR code à poser sur le comptoir, et des modèles de messages (SMS, email, WhatsApp) à envoyer juste après la visite. Je n'en publie jamais de faux."
         },
         {
           "name": "La Search Console",
@@ -3379,11 +3379,13 @@
           "name": "Mise en place",
           "price": "290 €",
           "unit": "une seule fois",
-          "tagline": "Tout ce qu'il faut pour être trouvé sur Google dans votre ville.",
+          "tagline": "Tout ce qu'il faut pour être trouvé et recueillir des avis.",
           "items": [
             "Fiche Google créée ou reprise et optimisée",
             "Réglages techniques du site",
-            "Déclaration de votre site à Google (Search Console)"
+            "Déclaration de votre site à Google (Search Console)",
+            "Carte QR code à poser sur le comptoir",
+            "Modèles de messages pour demander un avis (SMS, email, WhatsApp)"
           ]
         },
         {
@@ -3409,7 +3411,7 @@
         },
         {
           "q": "Pouvez-vous m'obtenir des avis ?",
-          "a": "Avec le kit de collecte d'avis, présenté sur la page avis : une carte et des modèles de messages à envoyer à vos clients réels, juste après leur visite. Je ne publie jamais de faux avis : Google les détecte et les supprime, et vous risquez de perdre votre fiche."
+          "a": "Je vous fournis un kit avis : une carte QR code pour le comptoir et des modèles de messages à envoyer à vos clients réels, juste après leur visite. Je ne publie jamais de faux avis : Google les détecte et les supprime, et vous risquez de perdre votre fiche."
         },
         {
           "q": "Je me déplace chez mes clients, je n'ai pas de boutique.",
