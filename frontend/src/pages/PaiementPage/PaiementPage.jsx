@@ -52,6 +52,8 @@ export default function PaiementPage({ annule = false }) {
   const type = params.get("type");
   const c = annule ? CONTENUS.annule : Object.hasOwn(CONTENUS, type) ? CONTENUS[type] : CONTENUS.defaut;
   const reessayer = annule ? lienReessayer(params.get("f"), params.get("m")) : null;
+  // Adresse sans formule (ancien lien) : si le client arrive depuis la page Stripe, « Réessayer » le ramène sur cette page de paiement
+  const retourStripe = annule && !reessayer && typeof document !== "undefined" && document.referrer.includes("stripe.com");
   usePageTitle(annule ? "Paiement non abouti" : "Paiement enregistré");
   useNoindex();
 
@@ -73,6 +75,8 @@ export default function PaiementPage({ annule = false }) {
           {annule ? (
             <>
               {reessayer && <a href={reessayer} className="btn-primary">Réessayer le paiement</a>}
+              {retourStripe && <button type="button" className="btn-primary" onClick={() => window.history.back()}>Réessayer le paiement</button>}
+              {!reessayer && !retourStripe && <p className="paiement-contact">Pour réessayer, rouvrez le lien de paiement reçu par e-mail.</p>}
             </>
           ) : (
             <Link to={`/${lang}`} className="btn-primary">Retour à l'accueil</Link>
