@@ -288,7 +288,7 @@
       },
       {
         "q": "Combien coûte un site internet ?",
-        "a": "Le site 1 page + Contact (un accueil en plusieurs sections et une page Contact avec formulaire) démarre à 390 €, le site 3 pages (Accueil, Contact et une page de votre choix) à 490 €, le site 5 pages et plus à 990 €, panel admin compris. Vous pouvez aussi payer en 24 mensualités : 39 € par mois pour le site 1 page + Contact, 49 € pour 3 pages, 69 € pour 5 pages, maintenance comprise. Le comptant se règle en 2 fois : la moitié à la commande, la moitié 30 jours après. La maintenance seule coûte 19 € par mois, 1er mois offert. Je vous donne le prix exact avant de commencer."
+        "a": "Le site 1 page + Contact (un accueil en plusieurs sections et une page Contact avec formulaire) démarre à 390 €, le site 3 pages (Accueil, Contact et une page de votre choix) à 490 €, le site 5 pages et plus à 990 €, panel admin compris. Vous pouvez aussi payer en 24 mensualités : 39 € par mois pour le site 1 page + Contact, 49 € pour 3 pages, 69 € pour 5 pages, maintenance comprise. Le comptant se règle en 2 fois : la moitié à la commande, la moitié à la livraison. La maintenance seule coûte 19 € par mois, 1er mois offert. Je vous donne le prix exact avant de commencer."
       },
       {
         "q": "En combien de temps mon site est-il en ligne ?",
@@ -466,7 +466,7 @@
     "price_24": "/ mois pendant 24 mois",
     "once_options": "Options payées une fois : {{amount}}",
     "total_24": "Total sur 24 mois : {{amount}}, maintenance comprise.",
-    "note_cash": "Le comptant se règle en 2 fois : la moitié à la commande, la moitié 30 jours après. Ensuite, la maintenance est en option : 19 € par mois, 1er mois offert, avec une petite modification par mois. Le site est à vous dès le paiement complet.",
+    "note_cash": "Le comptant se règle en 2 fois : la moitié à la commande, la moitié à la livraison. Ensuite, la maintenance est en option : 19 € par mois, 1er mois offert, avec une petite modification par mois. Le site est à vous dès le paiement complet.",
     "note_24": "Hébergement et maintenance compris. Le site est à vous après la 24ᵉ mensualité ; votre nom de domaine l'est dès le premier jour.",
     "admin_line": "Panel admin compris",
     "summary_cash": "Site de {{pages}} ({{list}}), paiement comptant : {{price}}.",
@@ -1636,7 +1636,7 @@
             "Une page Contact avec formulaire et carte Google Maps",
             "Design sur mesure, lisible sur téléphone, tablette et ordinateur",
             "Bouton d'appel",
-            "Paiement en 2 fois : la moitié à la commande, la moitié 30 jours après",
+            "Paiement en 2 fois : la moitié à la commande, la moitié à la livraison",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les deux pages",
             "Maintenance en option : 19 € par mois, 1er mois offert, avec une petite modification par mois"
           ],
@@ -1711,7 +1711,7 @@
         },
         {
           "q": "Quelle différence entre payer comptant et en 24 mois ?",
-          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié 30 jours après), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 827 €, contre 936 € en mensualités : la mensualité vous évite de sortir 390 € d'un coup."
+          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 827 €, contre 936 € en mensualités : la mensualité vous évite de sortir 390 € d'un coup."
         },
         {
           "q": "Que se passe-t-il si je n'ai pas encore mes textes ou mes photos ?",
@@ -1771,7 +1771,7 @@
             "Accueil en plusieurs sections, Contact avec carte Google Maps et une page de votre choix",
             "Design sur mesure, lisible sur téléphone, tablette et ordinateur",
             "Bouton d'appel et formulaire de contact",
-            "Paiement en 2 fois : la moitié à la commande, la moitié 30 jours après",
+            "Paiement en 2 fois : la moitié à la commande, la moitié à la livraison",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
             "Maintenance en option : 19 € par mois, 1er mois offert, avec une petite modification par mois"
           ],
@@ -1841,7 +1841,7 @@
         },
         {
           "q": "Quelle différence entre payer comptant et en 24 mois ?",
-          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié 30 jours après), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 927 €, contre 1 176 € en mensualités : la mensualité vous évite de sortir 490 € d'un coup."
+          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 927 €, contre 1 176 € en mensualités : la mensualité vous évite de sortir 490 € d'un coup."
         },
         {
           "q": "Que se passe-t-il si je n'ai pas encore mes textes ou mes photos ?",
@@ -1901,7 +1901,7 @@
             "Cinq pages au choix, dont Accueil et Contact",
             "Panel admin compris : vous modifiez vos textes et vos photos",
             "Page en plus : 150 €",
-            "Paiement en 2 fois : la moitié à la commande, la moitié 30 jours après",
+            "Paiement en 2 fois : la moitié à la commande, la moitié à la livraison",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les pages",
             "Maintenance en option : 19 € par mois, 1er mois offert, avec une petite modification par mois"
           ],
@@ -1967,7 +1967,7 @@
         },
         {
           "q": "Quelle différence entre payer comptant et en 24 mois ?",
-          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié 30 jours après), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 1 427 €, contre 1 656 € en mensualités."
+          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 1 427 €, contre 1 656 € en mensualités."
         },
         {
           "q": "Que se passe-t-il si je n'ai pas encore mes textes ou mes photos ?",

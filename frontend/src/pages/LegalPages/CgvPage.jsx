@@ -38,7 +38,7 @@ export default function CgvPage() {
 
       <h2>5. Paiement</h2>
       <ul>
-        <li>Paiement comptant en <strong>2 fois</strong> : <strong>50 %</strong> à la commande, c'est-à-dire après la maquette gratuite, une fois le devis accepté, et <strong>50 %</strong> 30 jours après. Le client peut aussi régler la totalité à la commande.</li>
+        <li>Paiement comptant en <strong>2 fois</strong> : <strong>50 %</strong> à la commande, c'est-à-dire après la maquette gratuite, une fois le devis accepté, et <strong>50 %</strong> à la livraison du site, sur facture. Le client peut aussi régler la totalité à la commande.</li>
         <li>Règlement par prélèvement, carte bancaire, virement bancaire ou tout autre moyen convenu par écrit.</li>
         <li>Le site est mis en ligne à la livraison. Jusqu'au paiement du second versement, le client utilise le site dans le cadre de la licence d'usage prévue à l'article 9 ; les droits sont cédés au client à ce moment-là.</li>
       </ul>
