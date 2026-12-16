@@ -12,12 +12,12 @@ import "./PaiementPage.css";
 const CONTENUS = {
   comptant: {
     titre: "Paiement reçu, merci !",
-    intro: "Votre première moitié est payée par carte et votre commande est confirmée. Stripe vous envoie le reçu par e-mail.",
+    intro: "Votre commande est confirmée. Stripe vous envoie le reçu par e-mail.",
     etapes: ["Je vous écris sous 24 h pour la suite : contenus, photos, logo."],
   },
   mensualites: {
     titre: "Compte bancaire enregistré, merci !",
-    intro: "Votre mandat de prélèvement SEPA est enregistré. Le premier prélèvement arrive dans quelques jours (le délai bancaire est normal), puis chaque mois pendant 24 mois. Stripe vous envoie la confirmation par e-mail.",
+    intro: "Votre mandat de prélèvement SEPA est enregistré. Le premier prélèvement arrive dans quelques jours, puis chaque mois à la même date. Stripe vous envoie la confirmation par e-mail.",
     etapes: [
       "Je vous écris sous 24 h pour la suite : contenus, photos, logo.",
       "Hébergement et maintenance sont compris dans votre mensualité.",
@@ -34,12 +34,7 @@ const CONTENUS = {
   annule: {
     titre: "Le paiement n'a pas abouti",
     intro: "Rien n'a été débité. Vous pouvez recommencer tout de suite avec le bouton ci-dessous.",
-    etapes: [
-      "Carte refusée, plafond atteint ou fonds insuffisants : essayez une autre carte, ou contactez votre banque.",
-      "Validation de votre banque non terminée (code reçu par SMS ou application) : relancez le paiement et validez jusqu'au bout.",
-      "Vous avez fermé la page ou fait retour sans payer : le bouton rouvre le paiement.",
-      "Lien expiré ou introuvable : le bouton fonctionne toujours.",
-    ],
+    etapes: [],
   },
   defaut: {
     titre: "Merci, c'est enregistré !",
@@ -72,9 +67,11 @@ export default function PaiementPage({ annule = false }) {
       </header>
 
       <div className="page-body container paiement-body">
-        <ul className="paiement-etapes">
-          {c.etapes.map((e) => <li key={e}>{e}</li>)}
-        </ul>
+        {c.etapes.length > 0 && (
+          <ul className="paiement-etapes">
+            {c.etapes.map((e) => <li key={e}>{e}</li>)}
+          </ul>
+        )}
         <div className="paiement-actions">
           {annule ? (
             <>
