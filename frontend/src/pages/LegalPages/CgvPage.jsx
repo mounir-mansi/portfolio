@@ -6,7 +6,7 @@ export default function CgvPage() {
   const { lang = "fr" } = useParams();
 
   return (
-    <LegalPage titleKey="legal.terms" updated="15 décembre 2026">
+    <LegalPage titleKey="legal.terms" updated="16 décembre 2026">
       <h2>1. Objet</h2>
       <p>
         Les présentes conditions générales de vente s'appliquent aux prestations de création, de refonte et de
@@ -77,6 +77,12 @@ export default function CgvPage() {
         les besoins de son activité. Les composants tiers et logiciels libres (thèmes, extensions, polices, banques
         d'images) ne sont pas cédés : ils restent soumis à leurs licences. Le client garde ses droits sur les textes,
         images et marques qu'il fournit. Sauf refus écrit du client, {LEGAL.brand} peut citer le projet comme référence.
+      </p>
+      <p>
+        <strong>Mention du prestataire.</strong> Le pied de page du site porte la mention « Site réalisé par ManDev
+        Web », avec un lien vers <a href="https://mandev.fr">https://mandev.fr</a>. Cette mention, discrète et intégrée
+        au design du site, est conservée tant que le site est utilisé, y compris après la cession des droits. Son
+        retrait nécessite l'accord écrit de {LEGAL.brand}.
       </p>
 
       <h2>10. Nom de domaine</h2>
