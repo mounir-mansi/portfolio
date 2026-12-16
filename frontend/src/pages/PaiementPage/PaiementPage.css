@@ -31,3 +31,5 @@
     to { transform: scale(1); opacity: 1; }
   }
 }
+
+.paiement-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin: 0 0 1.5rem; }
