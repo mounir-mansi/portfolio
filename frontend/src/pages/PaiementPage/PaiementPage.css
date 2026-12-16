@@ -1,0 +1,33 @@
+/* Page /fr/paiement-reussi : retour après un paiement Stripe. Classes propres à cette page (préfixe paiement-). */
+.paiement-coche {
+  display: inline-grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: 0 0 1rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.paiement-etapes {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 40rem;
+}
+
+.paiement-contact { margin: 0 0 1.5rem; color: var(--fg-muted); }
+.paiement-contact a { color: var(--accent-text); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .paiement-coche { animation: paiement-pop 0.5s var(--ease) both; }
+  @keyframes paiement-pop {
+    from { transform: scale(0.6); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+}
