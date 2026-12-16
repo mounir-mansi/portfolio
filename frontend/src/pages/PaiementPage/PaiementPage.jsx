@@ -26,10 +26,7 @@ const CONTENUS = {
   maintenance: {
     titre: "Maintenance activée, merci !",
     intro: "Votre mandat de prélèvement SEPA est enregistré. Le premier mois est offert : le premier prélèvement n'a lieu qu'après 30 jours. Stripe vous envoie la confirmation par e-mail.",
-    etapes: [
-      "Une petite modification par mois est comprise.",
-      "Écrivez-moi quand vous voulez la faire.",
-    ],
+    etapes: [],
   },
   annule: {
     titre: "Le paiement n'a pas abouti",
@@ -75,12 +72,7 @@ export default function PaiementPage({ annule = false }) {
         <div className="paiement-actions">
           {annule ? (
             <>
-              {reessayer ? (
-                <a href={reessayer} className="btn-primary">Réessayer le paiement</a>
-              ) : (
-                <Link to={`/${lang}/contact`} className="btn-primary">Me demander un nouveau lien</Link>
-              )}
-              <a href={`mailto:${CONTACT_EMAIL}`} className="btn-outline">Me écrire</a>
+              {reessayer && <a href={reessayer} className="btn-primary">Réessayer le paiement</a>}
             </>
           ) : (
             <Link to={`/${lang}`} className="btn-primary">Retour à l'accueil</Link>
