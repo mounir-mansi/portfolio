@@ -70,6 +70,7 @@ function LangRouter() {
       <Route path="contact" element={<ContactPage />} />
       <Route path="proposition" element={<PropositionPage />} />
       <Route path="paiement-reussi" element={<PaiementPage />} />
+      <Route path="paiement-annule" element={<PaiementPage annule />} />
       <Route path="avis" element={<AvisPage />} />
       <Route path="mentions-legales" element={<MentionsLegalesPage />} />
       <Route path="confidentialite" element={<ConfidentialitePage />} />
