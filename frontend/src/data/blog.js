@@ -112,6 +112,14 @@ export const BLOG_ARTICLES = [
     "description": "Vos clients sont contents mais ne notent pas ? Quand demander, quels supports utiliser, quoi dire et ce que Google interdit, métier par métier.",
     "keyword": "obtenir des avis Google",
     "date": "2026-12-14"
+  },
+  {
+    "slug": "strategie-coiffeur-institut-remplir-agenda",
+    "title": "Coiffeur ou institut : la stratégie complète pour remplir votre agenda",
+    "metaTitle": "Coiffeur et institut : remplir l'agenda",
+    "description": "Site, fiche Google, avis, rappels de rendez-vous, fidélité, Instagram : la méthode pour qu'un salon de coiffure ou un institut remplisse son agenda.",
+    "keyword": "site internet coiffeur institut",
+    "date": "2026-12-20"
   }
 ];
 
