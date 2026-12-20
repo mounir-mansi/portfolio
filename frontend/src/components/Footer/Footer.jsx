@@ -10,7 +10,7 @@ import {
   LINKEDIN_URL,
   FACEBOOK_URL,
 } from "../../utils/contactInfo";
-import { ACTIVITES, VILLES } from "../../data/metiers";
+import { ACTIVITES, VILLES, visiblePour } from "../../data/metiers";
 import { SERVICE_PAGES } from "../../data/services";
 import { BLOG_PUBLIC, BLOG_SLUG } from "../../data/blog";
 import "./Footer.css";
@@ -72,7 +72,7 @@ export default function Footer({ hideCta = false }) {
           <nav className="footer-col" aria-labelledby="footer-h-metiers">
             <h2 className="footer-title" id="footer-h-metiers">{t("footer.col_metiers")}</h2>
             <ul>
-              {ACTIVITES.map((metier) =>
+              {ACTIVITES.filter((metier) => visiblePour(metier, lang)).map((metier) =>
                 lienPage(metier.key, `metiers.${metier.key}.meta_title`, metier.slug)
               )}
             </ul>

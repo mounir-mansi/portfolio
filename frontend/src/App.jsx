@@ -20,7 +20,7 @@ import ServiceDetailPage from "./pages/ServiceDetailPage/ServiceDetailPage";
 import BlogPage from "./pages/BlogPage/BlogPage";
 import BlogArticlePage from "./pages/BlogArticlePage/BlogArticlePage";
 import { BLOG_SLUG } from "./data/blog";
-import { METIERS } from "./data/metiers";
+import { METIERS, SLUGS_FR_SEUL } from "./data/metiers";
 import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "./data/services";
 import useSeoTags from "./utils/useSeoTags";
 
@@ -58,6 +58,10 @@ function LangRouter() {
 
   if (!LANGS.includes(lang)) {
     return <Navigate to="/fr" replace />;
+  }
+  // Pages métier v2 : français seulement, les autres langues renvoient vers la page française (pas de doublon)
+  if (lang !== "fr" && SLUGS_FR_SEUL.has(route.replace(/\/+$/, ""))) {
+    return <Navigate to={`/fr/${route.replace(/\/+$/, "")}${hash}`} replace />;
   }
 
   return (

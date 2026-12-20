@@ -5,7 +5,7 @@ import { useAuth } from "../../utils/useAuth";
 import LangMenu from "../LangMenu/LangMenu";
 import ThemeMenu from "../ThemeMenu/ThemeMenu";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from "../../utils/contactInfo";
-import { ACTIVITES } from "../../data/metiers";
+import { ACTIVITES, visiblePour } from "../../data/metiers";
 import { OFFRES_SLUG, SERVICES_SLUG, SERVICE_PAGES, FONCTIONS_PAGE, pagesDuGroupe } from "../../data/services";
 import { BLOG_PUBLIC, BLOG_SLUG } from "../../data/blog";
 import "./Navbar.css";
@@ -195,7 +195,7 @@ export default function Navbar() {
               <div className="nav-panel-inner">
                 <p className="nav-col-title">{t("nav.all_trades")}</p>
                 <ul className="nav-trades">
-                  {ACTIVITES.map((m) => lien(lp(`/${m.slug}`), t(`footer.short.${m.key}`), isActive(m.slug), m.key))}
+                  {ACTIVITES.filter((m) => visiblePour(m, lang)).map((m) => lien(lp(`/${m.slug}`), t(`footer.short.${m.key}`), isActive(m.slug), m.key))}
                 </ul>
               </div>
             </div>

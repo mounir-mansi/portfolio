@@ -26,11 +26,12 @@ const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 // projets : liste des numéros de projets visibles si l'API a répondu, null sinon (pages projets non prérendues)
 export function routes({ projets = null } = {}) {
   const base = LANGS.flatMap((lang) => PAGES.map((p) => `/${lang}${p}`));
-  const pagesOffre = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.map((m) => m.slug)]; // offres, services, métiers et zones : 4 langues
+  const pagesOffre = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.filter((m) => !m.frSeul).map((m) => m.slug)]; // offres, services, métiers et zones : 4 langues
   const pagesProjets = projets === null ? [] : LANGS.flatMap((lang) => [`/${lang}/projets`, ...projets.map((id) => `/${lang}/projets/${id}`)]);
   const offre = LANGS.flatMap((lang) => pagesOffre.map((slug) => `/${lang}/${slug}`));
+  const metiersFr = METIERS.filter((m) => m.frSeul).map((m) => `/fr/${m.slug}`); // pages métier v2 : français seulement
   const blog = [`/fr/${BLOG_SLUG}`, ...BLOG_ARTICLES.map((a) => `/fr/${BLOG_SLUG}/${a.slug}`)]; // blog : français seulement (caché tant que BLOG_PUBLIC est false)
-  return [...base, ...offre, ...blog, ...pagesProjets];
+  return [...base, ...offre, ...metiersFr, ...blog, ...pagesProjets];
 }
 
 // Lecture de l'API du portfolio ; renvoie null (avec un avertissement) si elle est injoignable ou répond de travers

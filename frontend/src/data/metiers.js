@@ -38,6 +38,24 @@ export const METIERS = [
     key: "garage",
     demo: { name: "Garage du Canal", url: "https://garage.mandev.fr", image: "/main-garage.webp" },
   },
+  // Pages métier « v2 » : français seulement (frSeul), démo montrée juste après le hero (demoApresHero), textes riches (sections, faq étendue).
+  // Elles sont mises en ligne deux par semaine : une page absente de cette liste n'existe pas encore, et les liens vers elle sont masqués (voir lienPublie).
+  {
+    slug: "site-coach-sportif",
+    key: "coach",
+    v2: true,
+    frSeul: true,
+    demoApresHero: true,
+    demo: { name: "Studio Cadence", url: "https://coach.mandev.fr", image: "/main-coach.webp" },
+  },
+  {
+    slug: "site-auto-ecole",
+    key: "autoecole",
+    v2: true,
+    frSeul: true,
+    demoApresHero: true,
+    demo: { name: "Auto-école Boussole", url: "https://auto-ecole.mandev.fr", image: "/main-autoecole.webp" },
+  },
   // Pages par ville (champ `ville`) : listées à part dans le pied de page, avec un lien vers les autres villes.
   // Elles reprennent la démo d'un métier déjà présent plus haut : DemoStrip écarte les doublons.
   {
@@ -69,3 +87,19 @@ export const METIERS = [
 // Pages par ville et pages par activité, séparées (pied de page, liens entre villes)
 export const VILLES = METIERS.filter((m) => m.ville);
 export const ACTIVITES = METIERS.filter((m) => !m.ville);
+
+// Pages disponibles en français seulement (pas de traduction en, it, es) : leur adresse sans segment de langue
+export const SLUGS_FR_SEUL = new Set(METIERS.filter((m) => m.frSeul).map((m) => m.slug));
+
+// Cette page métier est-elle visible dans cette langue ? (les pages françaises seules disparaissent des menus des autres langues)
+export const visiblePour = (m, lang) => !m.frSeul || lang === "fr";
+
+// Les 8 pages métier « v2 » ; celles qui ne sont pas (encore) dans METIERS ne sont pas publiées
+const PAGES_V2 = ["site-coach-sportif", "site-auto-ecole", "site-institut-de-beaute", "site-massage-spa", "site-yoga-pilates", "site-onglerie-cils", "site-tatoueur", "site-photographe"];
+
+// Un lien vers une page métier v2 n'est affiché que si la page est publiée (présente dans METIERS) : pas de lien mort.
+// Les autres adresses (offres, villes, blog…) ne sont pas concernées.
+export const lienPublie = (chemin) => {
+  const slug = String(chemin).split("#")[0].replace(/^\/fr\//, "");
+  return !PAGES_V2.includes(slug) || METIERS.some((m) => m.slug === slug);
+};
