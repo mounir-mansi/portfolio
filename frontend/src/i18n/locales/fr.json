@@ -576,6 +576,8 @@
       "muret": "Muret",
       "colomiers": "Colomiers",
       "blagnac": "Blagnac",
+      "tournefeuille": "Tournefeuille",
+      "balma": "Balma",
       "reservation": "Réservation en ligne",
       "rendezvous": "Prise de rendez-vous",
       "commande": "Commande à retirer",
@@ -1456,6 +1458,282 @@
         }
       ],
       "final_title": "Recevez la maquette de votre site à Blagnac",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+    },
+    "tournefeuille": {
+      "meta_title": "Création de site internet à Tournefeuille",
+      "seo_title": "Création de site internet à Tournefeuille dès 390 €",
+      "eyebrow": "Création de site internet à Tournefeuille",
+      "title_a": "Votre site internet à",
+      "title_em": "Tournefeuille",
+      "title_b": ": pour que vos clients vous trouvent facilement.",
+      "sub": "Commerçant du centre-ville, professionnel de santé ou de bien-être, artisan installé dans la commune : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Tournefeuille sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site pensé pour les habitants de Tournefeuille",
+      "points": [
+        {
+          "name": "Une commune résidentielle aux recherches très locales",
+          "text": "Avec près de 30 000 habitants, Tournefeuille compte beaucoup de familles qui privilégient les services de proximité. Avant de se déplacer ou de prendre rendez-vous, elles cherchent vos horaires, vos prestations et vos coordonnées sur leur téléphone."
+        },
+        {
+          "name": "Se distinguer des grandes surfaces voisines",
+          "text": "Un commerce ou un indépendant de Tournefeuille ne joue pas sur les prix des grandes enseignes : il joue sur ce qu'il propose et sur la confiance. Un site clair, avec vos produits, vos tarifs et votre histoire, le montre mieux qu'une simple fiche."
+        },
+        {
+          "name": "À distance d'abord, sur place sur demande",
+          "text": "Nous échangeons par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange. Tournefeuille fait partie de l'agglomération toulousaine : si vous préférez me rencontrer, je me déplace."
+        },
+        {
+          "name": "Des prix annoncés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
+        },
+        {
+          "name": "Visible quand on cherche près de chez soi",
+          "text": "On tape « boulangerie Tournefeuille », « coiffeur Tournefeuille » ou « ostéopathe Tournefeuille ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
+        },
+        {
+          "name": "La maquette d'abord, votre site en main",
+          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vous-même vos contenus depuis un espace d'administration."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Tournefeuille : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site local compte à Tournefeuille",
+            "p": "Les habitants de Tournefeuille cherchent d'abord près de chez eux : « boulangerie Tournefeuille », « coiffeur Tournefeuille », « kiné Tournefeuille ». Quand la fiche d'un commerce renvoie vers un site clair, avec les horaires, les prix et un bouton pour appeler, c'est celui-là qu'on choisit. Quand il n'y a rien, ou un site qui s'affiche mal sur téléphone, on passe au suivant."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine",
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+          },
+          {
+            "h": "Comment se passe le projet",
+            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Tournefeuille si vous préférez me rencontrer. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
+          },
+          {
+            "h": "Ce que vous gardez",
+            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
+          },
+          {
+            "h": "Pour quels commerces et métiers",
+            "p": "Boulangeries, coiffeurs, restaurants, professions de santé et de bien-être, artisans : j'ai construit des exemples pour plusieurs de ces activités. Chaque site met en avant ce qui compte pour votre métier : les horaires, la carte ou les produits et un moyen de réserver pour un commerce, vos prestations et la prise de rendez-vous pour une profession de service."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Combien coûte un site internet à Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agence web ou freelance"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie et pâtisserie"
+          },
+          {
+            "to": "/fr/site-coiffeur-barbier",
+            "label": "Site pour coiffeur et barbier"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un commerce de proximité",
+      "demo_text": "{{name}}, une boulangerie-pâtisserie : la carte avec ses prix, la commande à retirer en boutique sur un créneau choisi par le client, et un espace où le boulanger gère ses produits et prépare ses commandes. La même logique convient à tout commerce qui veut proposer l'essentiel sans passer par une plateforme.",
+      "demo_points": [
+        "Carte modifiable depuis l'administration, avec « épuisé aujourd'hui » en un clic",
+        "Commande à retirer sur créneaux, sans compte et sans paiement en ligne",
+        "Liste « à préparer » : les quantités à cuire pour chaque jour",
+        "Confirmation par email, galerie photos, horaires et ouvert/fermé en direct"
+      ],
+      "demo_note": "Site imaginé par ManDev pour une boulangerie fictive : le vôtre portera votre nom, vos produits, vos photos et vos prix.",
+      "offer_plus": "Jusqu'à 5 pages, avec la commande à retirer ou la prise de rendez-vous, le paiement en ligne et un espace d'administration pour modifier vos contenus vous-même.",
+      "faq": [
+        {
+          "q": "Travaillez-vous à Tournefeuille ?",
+          "a": "Oui. Je travaille d'abord à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace à Tournefeuille sur demande."
+        },
+        {
+          "q": "Pourquoi un site plutôt qu'une page sur un réseau social ?",
+          "a": "Un site à votre nom vous appartient : vous choisissez ce que vous montrez, et vos clients vous trouvent sur Google sans dépendre d'une plateforme. Il complète votre fiche Google et vos réseaux, il ne les remplace pas."
+        },
+        {
+          "q": "Combien coûte un site internet à Tournefeuille ?",
+          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (39 €, 49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité, les sauvegardes et une petite modification par mois, coûte 19 € par mois, avec un préavis d'un mois."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Avez-vous un local où venir vous voir ?",
+          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google à Tournefeuille ?",
+          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
+        },
+        {
+          "q": "Mon nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
+        },
+        {
+          "q": "Un site vitrine suffit-il pour mon commerce ou mon cabinet à Tournefeuille ?",
+          "a": "Pour la plupart des commerces, artisans et professions de proximité, oui : présenter l'activité, les prix, les horaires et permettre d'être contacté ou de prendre rendez-vous. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site à Tournefeuille",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+    },
+    "balma": {
+      "meta_title": "Création de site internet à Balma",
+      "seo_title": "Création de site internet à Balma dès 390 €",
+      "eyebrow": "Création de site internet à Balma",
+      "title_a": "Artisans et entreprises de",
+      "title_em": "Balma",
+      "title_b": ": un site qui vous fait trouver, et contacter en un clic.",
+      "sub": "Artisan, commerçant du centre, profession de service ou petite entreprise des zones d'activités : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Balma sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site pensé pour les clients de Balma",
+      "points": [
+        {
+          "name": "Artisans : faciliter la demande de devis",
+          "text": "Avant d'appeler un plombier, un électricien ou un chauffagiste, beaucoup de clients regardent d'abord son site. Une page claire avec vos réalisations en photos, votre zone d'intervention et un formulaire de devis accessible en un clic inspire confiance dès la première visite."
+        },
+        {
+          "name": "Du centre-ville aux zones d'activités",
+          "text": "Balma réunit un centre-ville et des zones d'activités où travaillent entreprises et indépendants. Chacun a ses besoins : horaires et produits pour une boutique, réalisations et demande de devis pour un artisan, prise de contact pour une profession de service."
+        },
+        {
+          "name": "À distance d'abord, sur place sur demande",
+          "text": "Je travaille surtout par téléphone, WhatsApp et visioconférence, ce qui vous évite de perdre du temps entre deux chantiers ou deux clients. Balma fait partie de l'agglomération toulousaine : si vous préférez me rencontrer, je me déplace."
+        },
+        {
+          "name": "Des prix annoncés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
+        },
+        {
+          "name": "Visible quand on cherche près de chez soi",
+          "text": "On tape « plombier Balma », « électricien Balma » ou « coiffeur Balma ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
+        },
+        {
+          "name": "La maquette d'abord, votre site en main",
+          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vous-même vos contenus depuis un espace d'administration."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Balma : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site compte pour un artisan à Balma",
+            "p": "Quand un habitant de Balma cherche un artisan, il tape « plombier Balma » ou « électricien Balma », compare quelques fiches, puis ouvre les sites. Celui qui montre ses réalisations, sa zone d'intervention et un moyen de demander un devis rassure tout de suite. Celui qui n'a rien, ou un site qui s'affiche mal sur téléphone, laisse la place au suivant."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine",
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+          },
+          {
+            "h": "Comment se passe le projet",
+            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange entre deux interventions : pas de déplacement à prévoir de votre côté, et je viens à Balma si vous préférez me rencontrer. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour ajouter vos réalisations."
+          },
+          {
+            "h": "Ce que vous gardez",
+            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
+          },
+          {
+            "h": "Pour quels métiers",
+            "p": "Plombiers, électriciens, chauffagistes, garagistes, mais aussi commerçants et professions de service : j'ai construit des exemples pour plusieurs de ces activités. Un artisan a besoin de galerie de chantiers et de demande de devis ; un commerce, d'horaires, de produits et d'un plan d'accès."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Combien coûte un site internet à Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agence web ou freelance"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          },
+          {
+            "to": "/fr/site-garage",
+            "label": "Site pour garage"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un artisan du bâtiment",
+      "demo_text": "{{name}}, un plombier-chauffagiste : une demande de rappel en 10 secondes pour les urgences, une demande de devis avec photos du problème, une galerie de chantiers avant et après et un espace où l'artisan suit ses demandes.",
+      "demo_points": [
+        "Demande de rappel en un champ : le client laisse son numéro, vous le rappelez",
+        "Demande de devis avec jusqu'à 3 photos, gardées privées et visibles de vous seul",
+        "Chantiers avant et après ajoutés depuis l'administration, sans passer par moi",
+        "Notification par email à chaque demande, avec le suivi (nouvelle, en cours, traitée)"
+      ],
+      "demo_note": "Site imaginé par ManDev pour un plombier fictif : le vôtre portera votre nom, vos photos, vos zones d'intervention et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec la galerie de chantiers, le formulaire de demande de devis avec photos et un espace d'administration pour ajouter vos réalisations vous-même.",
+      "faq": [
+        {
+          "q": "Travaillez-vous à Balma ?",
+          "a": "Oui. Je travaille d'abord à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace à Balma sur demande."
+        },
+        {
+          "q": "Je suis artisan : que mettre sur mon site pour obtenir des devis ?",
+          "a": "L'essentiel : vos prestations, vos réalisations en photos, votre zone d'intervention, vos coordonnées et un formulaire de demande de devis. Je vous aide à choisir ce qui compte avant de dessiner la maquette."
+        },
+        {
+          "q": "Combien coûte un site internet à Balma ?",
+          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (39 €, 49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité, les sauvegardes et une petite modification par mois, coûte 19 € par mois, avec un préavis d'un mois."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Avez-vous un local où venir vous voir ?",
+          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google à Balma ?",
+          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
+        },
+        {
+          "q": "Mon nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
+        },
+        {
+          "q": "Un site vitrine suffit-il pour mon entreprise à Balma ?",
+          "a": "Pour la plupart des artisans, commerces et professions de service, oui : présenter l'activité, les prix, les réalisations et permettre d'être contacté ou de demander un devis. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site à Balma",
       "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
     },
     "coach": {
@@ -4329,6 +4607,8 @@
     "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
     "creation-site-internet-colomiers": "Création de site internet à Colomiers pour commerçants et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "creation-site-internet-blagnac": "Création de site internet à Blagnac pour restaurants, commerces et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
+    "creation-site-internet-tournefeuille": "Création de site internet à Tournefeuille pour commerçants, professions de santé et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
+    "creation-site-internet-balma": "Création de site internet à Balma pour artisans, commerçants et entreprises : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "site-coach-sportif": "Site pour coach sportif à Toulouse : formules, planning, tarifs et séance d'essai réservée en ligne. Maquette gratuite sous 48 h, dès 390 €.",
     "site-auto-ecole": "Site pour auto-école à Toulouse : formules, tarifs, étapes du permis et inscription en ligne. Maquette gratuite sous 48 h, dès 390 €."
   }

@@ -81,7 +81,7 @@ export default function Footer({ hideCta = false }) {
           <nav className="footer-col" aria-labelledby="footer-h-zones">
             <h2 className="footer-title" id="footer-h-zones">{t("footer.col_zones")}</h2>
             <ul>
-              {VILLES.map((ville) =>
+              {VILLES.filter((ville) => visiblePour(ville, lang)).map((ville) =>
                 lienPage(ville.key, `metiers.${ville.key}.meta_title`, ville.slug)
               )}
             </ul>

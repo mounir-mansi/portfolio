@@ -82,6 +82,21 @@ export const METIERS = [
     ville: "Blagnac",
     demo: { name: "Maison Camille", url: "https://restaurant.mandev.fr", image: "/main-restaurant.webp" },
   },
+  // Villes ajoutées en décembre 2026 : français seulement (frSeul), comme les pages métier v2.
+  {
+    slug: "creation-site-internet-tournefeuille",
+    key: "tournefeuille",
+    ville: "Tournefeuille",
+    frSeul: true,
+    demo: { name: "Maison Lévain", url: "https://boulangerie.mandev.fr", image: "/main-boulangerie.webp" },
+  },
+  {
+    slug: "creation-site-internet-balma",
+    key: "balma",
+    ville: "Balma",
+    frSeul: true,
+    demo: { name: "Garonne Plomberie Chauffage", url: "https://plombier.mandev.fr", image: "/main-plombier.webp" },
+  },
 ];
 
 // Pages par ville et pages par activité, séparées (pied de page, liens entre villes)
