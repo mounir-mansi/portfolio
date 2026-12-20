@@ -513,6 +513,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/prise-de-rendez-vous-en-ligne"/>
   </url>
   <url>
+    <loc>https://mandev.fr/fr/paiement-reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/en/paiement-reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/it/paiement-reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+  </url>
+  <url>
+    <loc>https://mandev.fr/es/paiement-reservation-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mandev.fr/es/paiement-reservation-en-ligne"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mandev.fr/fr/paiement-reservation-en-ligne"/>
+  </url>
+  <url>
     <loc>https://mandev.fr/fr/commande-a-retirer</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/commande-a-retirer"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/commande-a-retirer"/>

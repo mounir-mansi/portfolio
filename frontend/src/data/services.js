@@ -26,6 +26,7 @@ export const SERVICE_PAGES = [
   { slug: "domaine-a-votre-nom", key: "domaine", groupe: "site" },
   { slug: "reservation-en-ligne", key: "reservation", groupe: "fonction" },
   { slug: "prise-de-rendez-vous-en-ligne", key: "rendezvous", groupe: "fonction" },
+  { slug: "paiement-reservation-en-ligne", key: "paiementrdv", groupe: "fonction" },
   { slug: "commande-a-retirer", key: "commande", groupe: "fonction" },
   { slug: "commande-avec-paiement-en-ligne", key: "paiement", groupe: "fonction" },
   { slug: "avis-clients-site-internet", key: "avis", groupe: "fonction" },

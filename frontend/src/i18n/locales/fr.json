@@ -582,6 +582,7 @@
       "rendezvous": "Prise de rendez-vous",
       "commande": "Commande à retirer",
       "paiement": "Paiement par carte",
+      "paiementrdv": "Paiement des réservations",
       "avis": "Avis clients",
       "devis": "Demande de devis",
       "fidelite": "Fidélité et offres",
@@ -3352,6 +3353,106 @@
       "final_title": "Parlons de vos paiements",
       "final_text": "Dites-moi ce que vous vendez et comment vos clients paient aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
     },
+    "paiementrdv": {
+      "meta_title": "Paiement en ligne pour réservations et rendez-vous, dès 390 €",
+      "eyebrow": "Paiement des réservations",
+      "title_a": "Vos clients réservent",
+      "title_em": "et règlent l'acompte",
+      "title_b": "dès la réservation.",
+      "sub": "Un acompte par carte au moment de la réservation, pour les prestations longues ou les créneaux que vous ne pouvez pas revendre. Les rendez-vous oubliés coûtent moins cher.",
+      "hero_price": "Dès 390 € · Prix exact donné avant de commencer · Frais de Stripe facturés par Stripe",
+      "aside_title": "Quatre étapes",
+      "steps": [
+        {
+          "name": "Votre besoin",
+          "short": "Ce que vous faites à la main",
+          "text": "Vous me dites quelles prestations ou quelles réservations demandent un acompte, et comment vous gérez les annulations aujourd'hui."
+        },
+        {
+          "name": "Prix annoncé",
+          "short": "Avant de commencer",
+          "text": "Je vous donne le prix exact avant de commencer. Il dépend de votre site et de ce que vous voulez dans la fonction : le prix de cette page est un point de départ."
+        },
+        {
+          "name": "Mise en place",
+          "short": "Ajoutée à votre site",
+          "text": "J'ajoute le paiement de l'acompte à votre réservation, je configure Stripe avec vous et je teste un paiement de test avant la mise en ligne."
+        },
+        {
+          "name": "Utilisation",
+          "short": "Vous êtes autonome",
+          "text": "Vous voyez arriver les réservations avec l'acompte déjà encaissé. Si quelque chose bloque, vous m'appelez."
+        }
+      ],
+      "prices_eyebrow": "Prix",
+      "prices_title": "Ce que contient l'offre",
+      "prices": [
+        {
+          "name": "Paiement en ligne des réservations et rendez-vous",
+          "price": "dès 390 €",
+          "unit": "une fois",
+          "tagline": "Un acompte par carte à la réservation, pour les coiffeurs, instituts, restaurants, garages ou coachs.",
+          "items": [
+            "Paiement par carte bancaire sécurisé via Stripe au moment de la réservation",
+            "Un acompte pour les prestations que vous choisissez : montant fixe ou part du prix, prestation par prestation",
+            "Règle d'annulation affichée à la réservation, remboursement de l'acompte selon votre règle",
+            "Espace de gestion pour suivre les réservations et les acomptes encaissés",
+            "Confirmation et reçu envoyés au client, alerte de réservation pour vous",
+            "Les frais de Stripe sont facturés par Stripe"
+          ],
+          "link_url": "/fr/prise-de-rendez-vous-en-ligne",
+          "link_label": "Pas encore de prise de rendez-vous en ligne ? Voir la prise de rendez-vous"
+        }
+      ],
+      "points_eyebrow": "Ce que vous obtenez",
+      "points_title": "Un créneau réservé est un créneau payé",
+      "points": [
+        {
+          "name": "Moins de rendez-vous non honorés",
+          "text": "Une cliente qui a versé un acompte se déplace, ou prévient à temps. Aucun pourcentage n'est promis : c'est la logique de l'acompte."
+        },
+        {
+          "name": "Seulement où il le faut",
+          "text": "Une coupe courte peut rester sans acompte. Une couleur, un balayage ou une coiffure de mariage en demandent un."
+        },
+        {
+          "name": "Une règle claire",
+          "text": "Le délai d'annulation et le remboursement de l'acompte sont écrits dès la réservation : la cliente sait à quoi s'en tenir."
+        },
+        {
+          "name": "Des paiements sécurisés par Stripe",
+          "text": "La cliente paie sur une interface de paiement sécurisée. Je n'ai pas accès aux numéros de carte."
+        },
+        {
+          "name": "Des frais clairs",
+          "text": "Les frais de paiement sont facturés par Stripe, pas par moi : je vous les indique avant de commencer."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pour qui est-ce utile ?",
+          "a": "Pour tous ceux qui bloquent du temps pour un client : salons de coiffure et instituts pour les prestations longues, restaurants pour les grandes tables, garages pour les gros travaux, coachs pour les séances."
+        },
+        {
+          "q": "Qui prélève les frais de paiement ?",
+          "a": "Stripe, qui traite les paiements, facture ses propres frais. Je vous les indique avant de commencer, et je n'y ajoute aucune marge."
+        },
+        {
+          "q": "Faut-il déjà avoir la prise de rendez-vous en ligne ?",
+          "a": "Le paiement s'ajoute à une réservation en ligne. Si vous n'en avez pas encore, je mets les deux en place ensemble : voir la page prise de rendez-vous."
+        },
+        {
+          "q": "Le prix est-il définitif ?",
+          "a": "Non, c'est un point de départ. Le prix exact dépend de votre site et de ce que vous voulez dans la fonction. Je vous le donne avant de commencer, et rien n'est fait sans votre accord."
+        },
+        {
+          "q": "Y a-t-il un abonnement à payer ?",
+          "a": "Non, la mise en place se paie une fois. La maintenance du site est facultative et se choisit séparément. Stripe a ses propres frais par paiement : je vous les indique avant."
+        }
+      ],
+      "final_title": "Parlons de vos réservations",
+      "final_text": "Dites-moi quelles prestations bloquent votre agenda et comment vos clients réservent aujourd'hui. Je vous réponds avec le prix exact, sans engagement."
+    },
     "avis": {
       "meta_title": "Avis clients sur votre site : affichage, collecte et suivi",
       "eyebrow": "Avis clients",
@@ -4460,6 +4561,19 @@
           ]
         },
         {
+          "name": "Paiement des réservations et rendez-vous",
+          "page": "paiement-reservation-en-ligne",
+          "price": "dès 390 €",
+          "unit": "",
+          "tagline": "Un acompte par carte à la réservation, pour limiter les rendez-vous non honorés.",
+          "items": [
+            "Paiement par carte sécurisé par Stripe au moment de la réservation",
+            "Un acompte pour les prestations que vous choisissez",
+            "Règle d'annulation affichée à la réservation",
+            "Les frais de Stripe sont facturés par Stripe"
+          ]
+        },
+        {
           "name": "Réservation en ligne",
           "page": "reservation-en-ligne",
           "price": "dès 290 €",
@@ -4579,6 +4693,7 @@
     "prise-de-rendez-vous-en-ligne": "Prise de rendez-vous en ligne pour votre site : disponibilités en direct, pas de double réservation, confirmation par email. Dès 290 €.",
     "commande-a-retirer": "Commande à retirer pour votre site : vos clients commandent en ligne, choisissent leur créneau et paient au retrait. 190 €.",
     "commande-avec-paiement-en-ligne": "Commande à retirer avec paiement par carte sécurisé par Stripe : vos clients paient dès la commande. 490 €, frais de Stripe en plus.",
+    "paiement-reservation-en-ligne": "Paiement en ligne pour réservations et rendez-vous : un acompte par carte sécurisé par Stripe pour limiter les rendez-vous non honorés. Dès 390 €, frais de Stripe en plus.",
     "avis-clients-site-internet": "Avis clients sur votre site : affichage dès 290 €, kit de collecte 119 €, suivi mensuel 29 € par mois. Seulement de vrais avis.",
     "demande-de-devis-en-ligne": "Demande de devis en ligne pour votre site : formulaire adapté à votre métier, photos jointes, demande reçue par email. Dès 290 €.",
     "fidelite-clients": "Fidélité, base clients et offres : carte de fidélité numérique, suivi des visites, campagnes par email ou WhatsApp. Dès 490 €.",

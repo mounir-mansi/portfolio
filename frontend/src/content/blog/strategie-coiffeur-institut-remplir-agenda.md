@@ -72,7 +72,7 @@ Un oubli laisse un créneau vide que vous ne pourrez pas revendre au dernier mom
 
 Pour éviter les rendez-vous non honorés, affichez aussi une règle d'annulation claire dès la réservation, par exemple « à annuler 24 h à l'avance ».
 
-> **Pour les prestations longues.** Une couleur, un balayage ou une coiffure de mariage bloquent plusieurs heures : un oubli coûte cher. Pour celles-là, demandez un acompte au moment de la réservation, et écrivez la règle noir sur blanc (acompte rendu si la cliente prévient à temps). Le [paiement par carte en ligne](/fr/commande-avec-paiement-en-ligne) existe parmi mes fonctions sur mesure ; son adaptation à une réservation se voit au cas par cas.
+> **Pour les prestations longues.** Une couleur, un balayage ou une coiffure de mariage bloquent plusieurs heures : un oubli coûte cher. Pour celles-là, demandez un acompte au moment de la réservation, et écrivez la règle noir sur blanc (acompte rendu si la cliente prévient à temps). C'est le rôle du [paiement en ligne des réservations](/fr/paiement-reservation-en-ligne), dès 390 €.
 
 ### 6. Fidéliser : donner une raison de revenir
 
