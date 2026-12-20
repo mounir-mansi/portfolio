@@ -3395,7 +3395,7 @@
           "items": [
             "Paiement par carte bancaire sécurisé via Stripe au moment de la réservation",
             "Un acompte pour les prestations que vous choisissez : montant fixe ou part du prix, prestation par prestation",
-            "Règle d'annulation affichée à la réservation, remboursement de l'acompte selon votre règle",
+            "Règle d'annulation affichée à la réservation, remboursement de l'acompte selon la règle d'annulation que vous fixez pour votre salon",
             "Espace de gestion pour suivre les réservations et les acomptes encaissés",
             "Confirmation et reçu envoyés au client, alerte de réservation pour vous",
             "Les frais de Stripe sont facturés par Stripe"
