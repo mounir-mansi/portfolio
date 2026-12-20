@@ -29,6 +29,15 @@ Le site d'un salon n'a pas besoin de vingt pages. Il doit répondre à quatre qu
 
 La [prise de rendez-vous en ligne](/fr/prise-de-rendez-vous-en-ligne) laisse la cliente choisir un créneau libre à n'importe quelle heure, même quand le salon est fermé, et un créneau pris est bloqué : pas de double réservation. Je la propose dès 290 €. Pour voir à quoi ressemble un site de salon, la page [site internet pour coiffeur et barbier](/fr/site-coiffeur-barbier) montre un exemple en ligne.
 
+**Et si vous êtes déjà sur une plateforme de réservation ?** Elles sont pratiques, mais regardez ce qu'elles vous prennent, selon la formule choisie :
+
+- **Un abonnement ou une commission**, parfois sur chaque cliente venue par leur annuaire.
+- **Vos clientes** : elles sont d'abord celles de la plateforme, qui peut aussi leur proposer le salon d'à côté.
+- **Votre image** : votre salon apparaît dans la même liste que vos concurrents, avec la présentation de la plateforme.
+- **Vos données** : l'historique et les coordonnées restent chez elle.
+
+Un site à vous avec sa réservation en ligne est à votre nom et à votre adresse. Vos clientes arrivent chez vous, sans concurrent à côté, et vous gardez leurs coordonnées (avec leur accord) pour les rappels et la fidélité. Vous n'avez pas à tout changer du jour au lendemain : le bouton « Réserver » du site peut d'abord renvoyer vers votre agenda actuel, et vous basculez quand vous le souhaitez.
+
 ### 3. Une fiche Google qui donne envie de réserver
 
 Quand quelqu'un cherche « coiffeur près de moi » ou « institut de beauté », il voit d'abord les fiches Google. C'est là que se joue le premier choix.
@@ -62,6 +71,8 @@ Un oubli laisse un créneau vide que vous ne pourrez pas revendre au dernier mom
 > **Attention.** Le rappel est un message envoyé à la cliente : demandez son accord au moment de la réservation, avec une case non cochée d'avance, et gardez toujours un moyen simple de se désinscrire.
 
 Pour éviter les rendez-vous non honorés, affichez aussi une règle d'annulation claire dès la réservation, par exemple « à annuler 24 h à l'avance ».
+
+> **Pour les prestations longues.** Une couleur, un balayage ou une coiffure de mariage bloquent plusieurs heures : un oubli coûte cher. Pour celles-là, demandez un acompte au moment de la réservation, et écrivez la règle noir sur blanc (acompte rendu si la cliente prévient à temps). Le [paiement par carte en ligne](/fr/commande-avec-paiement-en-ligne) existe parmi mes fonctions sur mesure ; son adaptation à une réservation se voit au cas par cas.
 
 ### 6. Fidéliser : donner une raison de revenir
 
@@ -99,7 +110,7 @@ Ensuite, gardez le rythme : une demande d'avis à chaque cliente, un rappel pour
 
 **Réservation en ligne ou par téléphone ?** Les deux. Certaines clientes préfèrent appeler, d'autres réservent le soir ou le week-end. Offrir les deux, c'est ne perdre personne.
 
-**Comment limiter les rendez-vous non honorés ?** Avec un rappel la veille et une règle d'annulation claire affichée dès la réservation.
+**Comment limiter les rendez-vous non honorés ?** Avec un rappel la veille, une règle d'annulation claire affichée dès la réservation, et un acompte pour les prestations longues.
 
 **Puis-je publier les photos de mes clientes ?** Seulement avec leur accord, surtout si on reconnaît leur visage. Demandez-le avant de publier, et gardez une trace écrite.
 
