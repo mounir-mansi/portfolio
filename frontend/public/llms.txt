@@ -52,6 +52,8 @@ Responsable : Mounir Mansi, développeur web indépendant. Contact : contact@man
 - [Site internet pour boulangerie et pâtisserie](https://mandev.fr/fr/site-boulangerie-patisserie)
 - [Site internet pour artisan du bâtiment](https://mandev.fr/fr/site-artisan-batiment)
 - [Site internet pour garage automobile](https://mandev.fr/fr/site-garage)
+- [Site internet pour coach sportif](https://mandev.fr/fr/site-coach-sportif)
+- [Site internet pour auto-école](https://mandev.fr/fr/site-auto-ecole)
 - [Création de site internet à Toulouse](https://mandev.fr/fr/creation-site-internet-toulouse)
 - [Création de site internet à Muret](https://mandev.fr/fr/creation-site-internet-muret)
 - [Création de site internet à Colomiers](https://mandev.fr/fr/creation-site-internet-colomiers)

@@ -253,3 +253,17 @@
     margin-top: clamp(0.8rem, 2.4vh, 1.8rem);
   }
 }
+
+/* Pages métier v2 : note sous l'offre (lien vers la formule 24 mois) */
+.metier-offer-note {
+  max-width: 46rem;
+  margin: clamp(1.25rem, 2.4vw, 1.75rem) 0 0;
+  color: var(--fg-muted);
+  line-height: 1.6;
+}
+
+.metier-offer-note a {
+  color: var(--accent-text);
+  font-weight: 500;
+  text-underline-offset: 0.2em;
+}

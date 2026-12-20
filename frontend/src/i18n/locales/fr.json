@@ -570,6 +570,8 @@
       "boulangerie": "Boulangerie / pâtisserie",
       "artisan": "Artisan du bâtiment",
       "garage": "Garage automobile",
+      "coach": "Coach sportif",
+      "autoecole": "Auto-école",
       "toulouse": "Toulouse",
       "muret": "Muret",
       "colomiers": "Colomiers",
@@ -1455,6 +1457,498 @@
       ],
       "final_title": "Recevez la maquette de votre site à Blagnac",
       "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+    },
+    "coach": {
+      "meta_title": "Site internet pour coach sportif",
+      "seo_title": "Site internet pour coach sportif à Toulouse",
+      "eyebrow": "Sites pour coachs sportifs",
+      "title_a": "Un site de coach qui donne",
+      "title_em": "envie de s'y mettre",
+      "title_b": "dès la première visite.",
+      "sub": "Vos formules, vos tarifs, votre planning et un bouton pour réserver une séance d'essai : vos futurs clients se lancent tout de suite, et vous passez moins de temps à répondre aux messages.",
+      "cta": "Recevoir la maquette de mon site",
+      "points_title": "Ce que vos clients vérifient avant de choisir un coach",
+      "points": [
+        {
+          "name": "Vos formules et vos tarifs",
+          "text": "Séance individuelle, petit groupe, suivi à distance : chaque formule a son prix et dit à qui elle s'adresse."
+        },
+        {
+          "name": "Réserver une séance d'essai",
+          "text": "Le client choisit un jour et une heure. Vous recevez la demande et vous la confirmez ou la refusez."
+        },
+        {
+          "name": "Le planning des cours",
+          "text": "Les cours de la semaine avec les places restantes. Un cours plein s'affiche complet, sans échange de messages."
+        },
+        {
+          "name": "Votre parcours et vos diplômes",
+          "text": "Votre méthode, vos spécialités et votre carte professionnelle : de quoi rassurer avant la première séance."
+        },
+        {
+          "name": "Où et quand vous entraînez",
+          "text": "En salle, à domicile, en extérieur ou en visio : vos zones et vos horaires, avec l'itinéraire en un clic."
+        },
+        {
+          "name": "Un site rapide, pensé pour Google",
+          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un coach sportif près de chez soi."
+        }
+      ],
+      "sections_avant": [
+        {
+          "title": "Ce que tapent vos futurs clients quand ils cherchent un coach",
+          "paragraphs": [
+            "Quelqu'un qui veut se remettre au sport tape rarement « coach sportif » tout court. Il cherche « coach sportif Toulouse », « coach perte de poids Colomiers » ou « préparation physique à domicile Blagnac ». Il compare trois ou quatre résultats en quelques minutes et garde celui qui répond à sa vraie question : qu'est-ce que je fais avec vous, à quel rythme, et pour quel prix ?",
+            "Votre site doit répondre à cette question dès l'écran d'accueil, avec les mots que votre client utilise : sa ville ou son quartier, votre type de coaching (remise en forme, préparation physique, perte de poids, sport santé) et le lieu où vous entraînez. Ces mots, placés dans les titres et les textes, sont aussi ceux que Google lit pour savoir à qui montrer votre page."
+          ]
+        },
+        {
+          "title": "Quatre erreurs fréquentes sur le site d'un coach sportif",
+          "items": [
+            {
+              "h": "Cacher les tarifs",
+              "p": "Un visiteur qui ne trouve pas de prix suppose que c'est cher et passe au suivant. Affichez vos formules avec ce qu'elles comprennent : nombre de séances, durée, lieu, suivi entre les séances."
+            },
+            {
+              "h": "Rester flou sur ce que vous proposez",
+              "p": "« Coaching personnalisé » ne dit rien. Dites pour qui (débutants, reprise après une pause, préparation à une course) et ce que la personne peut attendre au bout de trois mois."
+            },
+            {
+              "h": "Oublier votre diplôme",
+              "p": "Votre diplôme et votre carte professionnelle rassurent, surtout pour un premier contact avec un inconnu. Mettez-les en évidence, avec votre parcours en quelques lignes."
+            },
+            {
+              "h": "Laisser le client chercher comment commencer",
+              "p": "Si l'étape suivante n'est pas évidente, il repart. Une séance d'essai réservable en deux clics, ou un bouton d'appel visible sur mobile, vaut mieux qu'un formulaire caché en bas de page."
+            }
+          ]
+        }
+      ],
+      "offer": [
+        {
+          "name": "Site 1 page + Contact, dès 390 €",
+          "text": "Une page d'accueil et une page Contact, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact. Pour être trouvé et joint simplement."
+        },
+        {
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix pour vos formules, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+        },
+        {
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Jusqu'à 5 pages, avec un espace d'administration pour modifier votre planning, vos tarifs et vos photos vous-même."
+        },
+        {
+          "name": "Maintenance, 19 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+        },
+        {
+          "name": "Délai",
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
+        }
+      ],
+      "offer_note": {
+        "text": "Vous préférez étaler le paiement ? Les trois formules existent aussi en 24 mensualités, à 39, 49 ou 69 € par mois selon le nombre de pages.",
+        "label": "Voir les offres en paiement sur 24 mois",
+        "to": "/fr/formule-24-mois"
+      },
+      "sections_apres": [
+        {
+          "title": "Les pages d'un site de coach sportif",
+          "paragraphs": [
+            "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser le visiteur : rassurer, présenter vos formules, faire réserver une séance d'essai. L'accueil donne votre promesse (type de coaching, public, zone), un bouton pour l'essai, un aperçu de vos formules et quelques avis si vous en avez. La page Formules et tarifs détaille chaque formule (durée, rythme, objectif, prix) avec une courte FAQ. La page Contact réunit le lieu d'entraînement, les horaires, le téléphone et la prise de contact.",
+            "Avec 5 pages, je garde ces trois pages et j'en ajoute deux : une page À propos, pour votre parcours, vos diplômes et votre méthode, et une page Planning, si vous animez des séances collectives."
+          ],
+          "links_title": "Le détail des formules",
+          "links": [
+            {
+              "to": "/fr/site-1-page",
+              "label": "Site 1 page + Contact"
+            },
+            {
+              "to": "/fr/site-3-pages",
+              "label": "Site 3 pages"
+            },
+            {
+              "to": "/fr/site-5-pages",
+              "label": "Site 5 pages et plus"
+            },
+            {
+              "to": "/fr/formule-24-mois",
+              "label": "Formule 24 mois"
+            }
+          ]
+        },
+        {
+          "title": "De la recherche Google à la séance d'essai",
+          "paragraphs": [
+            "Une personne cherche « coach sportif Colomiers » sur son téléphone un soir. Elle arrive sur votre page des formules, voit un prix et un rythme qui lui conviennent, lit votre parcours, puis réserve une séance d'essai sans vous appeler. Vous recevez sa demande avec son prénom, son objectif et son numéro. Le lendemain, vous lui répondez en sachant déjà ce qu'elle cherche."
+          ]
+        },
+        {
+          "title": "Un site pensé pour Toulouse et sa périphérie",
+          "paragraphs": [
+            "Je travaille depuis la région toulousaine, à distance, avec déplacement possible sur demande. Votre site cite les communes où vous entraînez (Toulouse, Colomiers, Blagnac…) à l'endroit où c'est naturel pour le lecteur, pas dans une liste de mots répétés. Vos horaires et votre lieu sont écrits de la même façon sur le site et sur votre fiche Google."
+          ],
+          "links_title": "Mes pages par ville et pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/creation-site-internet-toulouse",
+              "label": "Toulouse"
+            },
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret"
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers"
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac"
+            },
+            {
+              "to": "/fr/referencement-local",
+              "label": "Le référencement local"
+            },
+            {
+              "to": "/fr/blog/visibilite-locale-systeme-complet",
+              "label": "Visibilité locale : le système complet"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mes clients peuvent-ils réserver une séance en ligne ?",
+          "a": "Oui. Ils choisissent un jour et une heure parmi ceux que vous ouvrez, et vous confirmez ou refusez la demande."
+        },
+        {
+          "q": "Puis-je changer mon planning moi-même ?",
+          "a": "Oui. Avec la réservation en ligne, vous ouvrez ou fermez des séances, suivez les réservations et gérez les annulations vous-même."
+        },
+        {
+          "q": "J'ai déjà un compte Instagram, est-ce suffisant ?",
+          "a": "Instagram montre votre travail, mais vos tarifs et vos horaires s'y perdent vite. Le site les garde au même endroit et se trouve sur Google."
+        },
+        {
+          "q": "Je donne des cours en visio, est-ce que ça marche aussi ?",
+          "a": "Oui. La visio devient une formule comme les autres, avec son prix, ses créneaux et les explications pour se connecter."
+        },
+        {
+          "q": "Mon site sera-t-il premier sur Google ?",
+          "a": "Personne ne peut le garantir, et il vaut mieux se méfier de celui qui le promet. Ce que je fais : un site rapide, des titres et des textes qui reprennent les recherches de vos clients, les balises utiles à Google et des conseils pour votre fiche Google Business Profile. Ensuite, les résultats viennent avec le temps et votre régularité : alimenter le site (nouvelles formules, photos de séances), garder votre fiche Google à jour, demander un avis à vos clients après une séance et répondre à chaque avis."
+        },
+        {
+          "q": "Dois-je aussi créer ma fiche Google ?",
+          "a": "Oui, c'est gratuit et c'est ce qui vous place sur la carte quand on cherche « coach sportif près de moi ». Je vous explique comment la remplir et la relier à votre site."
+        },
+        {
+          "q": "Puis-je mettre des vidéos de mes séances ?",
+          "a": "Oui. Je les intègre de façon à ne pas ralentir la page, par exemple depuis YouTube."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "7 jours pour 3 pages, 2 semaines pour 5 pages et plus, une fois la maquette validée et vos contenus reçus."
+        }
+      ],
+      "links_title": "Pour aller plus loin",
+      "links": [
+        {
+          "to": "/fr/reservation-en-ligne",
+          "label": "Réservation en ligne de séances et de cours"
+        },
+        {
+          "to": "/fr/commande-avec-paiement-en-ligne",
+          "label": "Paiement en ligne pour vos formules"
+        },
+        {
+          "to": "/fr/referencement-local",
+          "label": "Référencement local : être trouvé près de chez soi"
+        },
+        {
+          "to": "/fr/blog/avis-google-comment-en-obtenir",
+          "label": "Avis Google : comment en obtenir"
+        },
+        {
+          "to": "/fr/site-yoga-pilates",
+          "label": "Site pour studio de yoga ou de pilates"
+        },
+        {
+          "to": "/fr/site-massage-spa",
+          "label": "Site pour massage et spa"
+        },
+        {
+          "to": "/fr/services",
+          "label": "Tous mes services : site, maintenance, référencement local"
+        },
+        {
+          "to": "/fr/formule-24-mois",
+          "label": "La formule 24 mois : site, hébergement et maintenance en une mensualité"
+        },
+        {
+          "to": "/fr/creation-site-internet-toulouse",
+          "label": "Création de site internet à Toulouse et autour"
+        }
+      ],
+      "demo_eyebrow": "Démonstration",
+      "demo_title": "Voyez un site de coach en action",
+      "demo_text": "{{name}}, un studio de coaching fictif à Toulouse : réservation d'une séance d'essai, planning des cours avec les places restantes, formules et tarifs, formulaire de contact et carte. Cliquez, réservez un créneau : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Réservation d'une séance d'essai : formule, jour, créneau",
+        "Planning des cours avec les places restantes",
+        "Formules, tarifs et questions fréquentes",
+        "Formulaire de contact, carte et horaires"
+      ],
+      "demo_note": "Studio imaginé par ManDev Web : le vôtre portera votre nom, vos photos et vos tarifs.",
+      "final_title": "Recevez la maquette de votre site de coach",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil."
+    },
+    "autoecole": {
+      "meta_title": "Site internet pour auto-école",
+      "seo_title": "Site internet pour auto-école à Toulouse",
+      "eyebrow": "Sites pour auto-écoles",
+      "title_a": "Un site d'auto-école où l'on comprend",
+      "title_em": "le prix et les étapes",
+      "title_b": "avant de s'inscrire.",
+      "sub": "Vos formules, vos tarifs, les étapes du permis et un formulaire d'inscription : les élèves et leurs parents ont leurs réponses avant de pousser la porte.",
+      "cta": "Recevoir la maquette de mon auto-école",
+      "points_title": "Ce que les élèves et leurs parents comparent",
+      "points": [
+        {
+          "name": "Vos formules et vos tarifs",
+          "text": "Permis B, boîte automatique, conduite accompagnée, deux-roues : ce qui est compris et le prix de l'heure en plus."
+        },
+        {
+          "name": "L'inscription en ligne",
+          "text": "L'élève choisit sa formule et laisse ses coordonnées. Vous le rappelez avec les bonnes informations."
+        },
+        {
+          "name": "Les documents à fournir",
+          "text": "La liste complète, à cocher, pour ne plus refaire un dossier au comptoir."
+        },
+        {
+          "name": "Les étapes du permis",
+          "text": "Code, heures de conduite, examen : le parcours expliqué simplement, avec ce qui se passe en cas d'échec."
+        },
+        {
+          "name": "Bureau et séances de code",
+          "text": "Les horaires du bureau, ceux des séances de code et l'itinéraire, toujours à jour."
+        },
+        {
+          "name": "Un site rapide, pensé pour Google",
+          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche une auto-école près de chez soi."
+        }
+      ],
+      "sections_avant": [
+        {
+          "title": "Quatre erreurs fréquentes sur le site d'une auto-école",
+          "items": [
+            {
+              "h": "Des tarifs introuvables ou flous",
+              "p": "Un prix « à partir de » sans le détail inquiète. Indiquez ce qui est compris, ce qui ne l'est pas, et le coût d'une heure supplémentaire."
+            },
+            {
+              "h": "Une inscription qui oblige à venir",
+              "p": "Les élèves veulent s'inscrire avant de se déplacer. Un formulaire en ligne avec les documents à fournir vous fait gagner du temps et évite les allers-retours."
+            },
+            {
+              "h": "Ne pas expliquer les étapes",
+              "p": "Code, conduite, examen : un parcours en quelques étapes lisibles, avec les délais courants, rassure les élèves et leurs parents. C'est aussi un contenu utile que Google peut lire."
+            },
+            {
+              "h": "Oublier les parents",
+              "p": "Pour un mineur, ce sont souvent les parents qui contactent l'auto-école. Une section dédiée, avec les règles de la conduite accompagnée et vos conditions, répond à leurs questions avant l'appel."
+            }
+          ]
+        },
+        {
+          "title": "Ce que les élèves et leurs parents cherchent",
+          "paragraphs": [
+            "Les futurs élèves tapent « auto-école Toulouse », « permis pas cher Colomiers », « permis accéléré », « permis boîte automatique » ou « conduite accompagnée ». Ils comparent des prix, des formules et des avis avant de se déplacer. Beaucoup ont 17 ou 18 ans, cherchent sur téléphone et ne veulent pas appeler pour connaître un prix.",
+            "Votre site doit afficher vos formules avec leur contenu (heures de conduite, forfait code, frais d'inscription), les étapes du permis expliquées simplement et les documents à fournir. C'est ce que les parents et les élèves cherchent, et ce qui vous place sur des recherches précises comme « conduite accompagnée »."
+          ]
+        }
+      ],
+      "offer": [
+        {
+          "name": "Site 1 page + Contact, dès 390 €",
+          "text": "Une page d'accueil et une page Contact, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact. Pour être trouvé et joint simplement."
+        },
+        {
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix pour vos formules, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+        },
+        {
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos formules, vos prix et vos horaires vous-même."
+        },
+        {
+          "name": "Maintenance, 19 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+        },
+        {
+          "name": "Délai",
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
+        }
+      ],
+      "offer_note": {
+        "text": "Vous préférez étaler le paiement ? Les trois formules existent aussi en 24 mensualités, à 39, 49 ou 69 € par mois selon le nombre de pages.",
+        "label": "Voir les offres en paiement sur 24 mois",
+        "to": "/fr/formule-24-mois"
+      },
+      "sections_apres": [
+        {
+          "title": "Quelles pages pour le site d'une auto-école",
+          "paragraphs": [
+            "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser le visiteur : rassurer, présenter les formules, faire inscrire. L'accueil donne vos points forts, vos formules en un coup d'œil et un bouton d'inscription. La page Formules et tarifs détaille chaque formule et les étapes du permis. La page Contact réunit l'agence, l'accès, les horaires et le téléphone.",
+            "Avec 5 pages, je garde ces trois pages et j'en ajoute deux : une page Les étapes du permis (code, conduite, examen) et une page Inscription, avec la liste des documents à fournir."
+          ],
+          "links_title": "Le détail des formules",
+          "links": [
+            {
+              "to": "/fr/site-1-page",
+              "label": "Site 1 page + Contact"
+            },
+            {
+              "to": "/fr/site-3-pages",
+              "label": "Site 3 pages"
+            },
+            {
+              "to": "/fr/site-5-pages",
+              "label": "Site 5 pages et plus"
+            },
+            {
+              "to": "/fr/formule-24-mois",
+              "label": "Formule 24 mois"
+            }
+          ]
+        },
+        {
+          "title": "De « permis conduite accompagnée » à l'inscription",
+          "paragraphs": [
+            "Un lycéen cherche « permis conduite accompagnée Blagnac ». Il arrive sur votre page des formules, compare deux offres, lit les étapes, puis s'inscrit en ligne avec ses documents. Vous recevez un dossier presque complet et vous le rappelez pour fixer l'évaluation de départ, qui précède le contrat."
+          ]
+        },
+        {
+          "title": "Plusieurs agences, plusieurs communes",
+          "paragraphs": [
+            "Si vous avez plusieurs agences, chaque agence est présentée avec son adresse, ses horaires et ses séances de code. Les communes que vous desservez (Toulouse, Colomiers, Blagnac, Muret…) sont écrites dans le texte, comme un élève les chercherait. Je travaille depuis la région toulousaine, à distance, avec déplacement possible sur demande."
+          ],
+          "links_title": "Mes pages par ville et pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/creation-site-internet-toulouse",
+              "label": "Toulouse"
+            },
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret"
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers"
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac"
+            },
+            {
+              "to": "/fr/referencement-local",
+              "label": "Le référencement local"
+            },
+            {
+              "to": "/fr/blog/visibilite-locale-systeme-complet",
+              "label": "Visibilité locale : le système complet"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Les élèves peuvent-ils s'inscrire en ligne ?",
+          "a": "Oui. Ils remplissent une demande avec leur formule et leurs coordonnées, et vous finissez le dossier avec eux."
+        },
+        {
+          "q": "J'ai déjà un logiciel pour le planning des leçons, puis-je le garder ?",
+          "a": "Oui. Si vous gérez déjà vos leçons avec un logiciel d'auto-école, vous le gardez tel quel. Le site ajoute simplement un bouton « Espace élève » qui renvoie vers ce logiciel, et vos élèves continuent d'y réserver leurs leçons. Je ne le remplace pas."
+        },
+        {
+          "q": "Puis-je changer mes tarifs moi-même ?",
+          "a": "Oui, avec l'espace d'administration. Le nouveau prix s'affiche partout sur le site."
+        },
+        {
+          "q": "J'ai deux agences, un seul site suffit-il ?",
+          "a": "Oui. Chaque agence a son adresse, son téléphone et ses horaires, et l'élève choisit la plus proche."
+        },
+        {
+          "q": "Serai-je en première page pour « auto-école Toulouse » ?",
+          "a": "Je ne peux pas le garantir : la concurrence est forte et le classement change. Je prépare ce qui est entre mes mains : un site rapide sur mobile, des pages claires par formule, les balises utiles et une fiche Google à jour. Les avis des élèves comptent beaucoup : il faut donc continuer à en demander à vos élèves, répondre à chacun, garder la fiche Google à jour et alimenter le site (formules, horaires du code, actualités)."
+        },
+        {
+          "q": "Puis-je afficher mes taux de réussite ?",
+          "a": "Oui, si vous les communiquez. Je prévois un emplacement clair pour les chiffres que vous choisissez de publier, avec leur période de référence. Vous restez responsable de leur exactitude."
+        },
+        {
+          "q": "Puis-je afficher les horaires des séances de code ?",
+          "a": "Oui, dans un tableau en texte, mis à jour depuis l'espace d'administration."
+        },
+        {
+          "q": "Puis-je mettre en avant mon agrément et mes labels ?",
+          "a": "Oui. Si vous les détenez, j'affiche votre numéro d'agrément préfectoral et vos labels ou certifications (par exemple Qualiopi ou le permis à 1 € par jour) dans un bloc de réassurance."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "7 jours pour 3 pages, 2 semaines pour 5 pages et plus, une fois la maquette validée et vos contenus reçus."
+        }
+      ],
+      "links_title": "Pour aller plus loin",
+      "links": [
+        {
+          "to": "/fr/demande-de-devis-en-ligne",
+          "label": "Demande de renseignements ou de devis en ligne"
+        },
+        {
+          "to": "/fr/commande-avec-paiement-en-ligne",
+          "label": "Paiement en ligne"
+        },
+        {
+          "to": "/fr/referencement-local",
+          "label": "Référencement local : être trouvé près de chez soi"
+        },
+        {
+          "to": "/fr/blog/avis-google-comment-en-obtenir",
+          "label": "Avis Google : comment en obtenir"
+        },
+        {
+          "to": "/fr/site-garage",
+          "label": "Site pour garage (autre métier de l'automobile)"
+        },
+        {
+          "to": "/fr/services",
+          "label": "Tous mes services : site, maintenance, référencement local"
+        },
+        {
+          "to": "/fr/formule-24-mois",
+          "label": "La formule 24 mois : site, hébergement et maintenance en une mensualité"
+        },
+        {
+          "to": "/fr/creation-site-internet-toulouse",
+          "label": "Création de site internet à Toulouse et autour"
+        }
+      ],
+      "demo_eyebrow": "Démonstration",
+      "demo_title": "Voyez un site d'auto-école en action",
+      "demo_text": "{{name}}, une auto-école fictive à Toulouse : réservation d'une évaluation, d'une leçon ou d'une séance de code, planning des séances de code, formules, moniteurs, formulaire de contact et carte. Cliquez, réservez un créneau : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Réservation d'une évaluation, d'une leçon ou d'une séance de code",
+        "Formules, financement et questions fréquentes",
+        "Planning des séances de code avec les places restantes",
+        "Présentation des moniteurs, formulaire de contact et carte"
+      ],
+      "demo_note": "Auto-école imaginée par ManDev Web : agrément, moniteurs et tarifs sont fictifs, la vôtre portera ses informations.",
+      "final_title": "Recevez la maquette de votre site d'auto-école",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre établissement, puis je vous envoie la maquette de votre page d'accueil."
     }
   },
   "services_page": {
@@ -3834,6 +4328,8 @@
     "creation-site-internet-toulouse": "Création de site internet à Toulouse et dans l'agglomération : maquette gratuite sous 48 h, dès 390 €. Je me déplace pour vous rencontrer.",
     "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
     "creation-site-internet-colomiers": "Création de site internet à Colomiers pour commerçants et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "creation-site-internet-blagnac": "Création de site internet à Blagnac pour restaurants, commerces et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande."
+    "creation-site-internet-blagnac": "Création de site internet à Blagnac pour restaurants, commerces et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
+    "site-coach-sportif": "Site pour coach sportif à Toulouse : formules, planning, tarifs et séance d'essai réservée en ligne. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-auto-ecole": "Site pour auto-école à Toulouse : formules, tarifs, étapes du permis et inscription en ligne. Maquette gratuite sous 48 h, dès 390 €."
   }
 }

@@ -3,10 +3,11 @@
 // pour une page française seule, /en/… répond 200 mais renvoie l'accueil français (canonical /fr), pas une vraie traduction.
 // Imports avec extension .js : ce fichier est aussi chargé directement par Node (prérendu et tests).
 import { BLOG_SLUG } from "../data/blog.js";
+import { SLUGS_FR_SEUL } from "../data/metiers.js";
 
 export const LANGS = ["fr", "en", "it", "es"];
 
-// Premier segment des pages qui n'existent qu'en français : le blog.
+// Premier segment des pages qui n'existent qu'en français : le blog. S'y ajoutent les pages métier « v2 » (SLUGS_FR_SEUL).
 // Tout le reste (accueil, projets, contact, pages légales, offres, services, métiers et zones…) est traduit : liste « français seulement »
 // plutôt que liste « traduit », pour qu'une page inconnue garde le comportement habituel (4 langues).
 const FRANCAIS_SEULEMENT = new Set([BLOG_SLUG]);
@@ -14,7 +15,8 @@ const FRANCAIS_SEULEMENT = new Set([BLOG_SLUG]);
 // route : chemin sans le segment de langue ("", "contact", "projets/7", "blog/mon-article")
 export function languesDisponibles(route) {
   const premier = String(route || "").replace(/^\/+/, "").split("/")[0];
-  return FRANCAIS_SEULEMENT.has(premier) ? ["fr"] : LANGS;
+  const complet = String(route || "").replace(/^\/+|\/+$/g, "");
+  return FRANCAIS_SEULEMENT.has(premier) || SLUGS_FR_SEUL.has(complet) ? ["fr"] : LANGS;
 }
 
 // Balises hreflang d'une page : [langue, adresse]. Aucune pour une page française seule (rien à relier).

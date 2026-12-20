@@ -22,9 +22,18 @@ test("languesDisponibles : seul le blog reste en français", () => {
 });
 
 test("languesDisponibles : offres, services, services détaillés, métiers et zones = 4 langues", () => {
-  const traduites = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.map((m) => m.slug)];
+  const traduites = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.filter((m) => !m.frSeul).map((m) => m.slug)];
   assert.ok(traduites.length > 30, "la liste couvre bien les pages de l'offre");
   for (const route of traduites) assert.deepEqual(languesDisponibles(route), QUATRE, route);
+});
+
+test("languesDisponibles : pages métier v2 = français seulement", () => {
+  const frSeul = METIERS.filter((m) => m.frSeul);
+  assert.ok(frSeul.length >= 2, "coach et auto-école au moins");
+  for (const m of frSeul) {
+    assert.deepEqual(languesDisponibles(m.slug), ["fr"], m.slug);
+    assert.deepEqual(alternatesPour(SITE, m.slug), [], m.slug);
+  }
 });
 
 test("alternatesPour : 4 langues + x-default pour une page traduite, aucune balise pour une page française seule", () => {

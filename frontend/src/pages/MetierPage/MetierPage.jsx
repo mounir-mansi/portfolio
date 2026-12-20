@@ -6,7 +6,7 @@ import HeroQuote from "../../components/HeroQuote/HeroQuote";
 import QuoteSection from "../../components/QuickQuote/QuoteSection";
 import useReveal from "../../utils/useReveal";
 import usePageTitle from "../../utils/usePageTitle";
-import { VILLES } from "../../data/metiers";
+import { VILLES, lienPublie } from "../../data/metiers";
 import { collecterJsonLd, faqJsonLd } from "../../utils/ssrHead";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF, CONTACT_WHATSAPP_HREF } from "../../utils/contactInfo";
 import "./MetierPage.css";
@@ -54,6 +54,42 @@ function MetierContent({ metier }) {
   // Une activité sans site de démonstration (metier.demo = null) n'affiche pas cette section : on ne montre pas un exemple qui n'existe pas
   const demoPoints = metier.demo ? m("demo_points", { returnObjects: true }) : null;
 
+  // Pages métier « v2 » : blocs de texte supplémentaires (avant / après l'offre), note sous l'offre, liens « Pour aller plus loin ».
+  // Les liens vers une page v2 non encore publiée sont masqués (lienPublie).
+  const lire = (cle) => (i18n.exists(`metiers.${metier.key}.${cle}`) ? m(cle, { returnObjects: true }) : null);
+  const sectionsAvant = lire("sections_avant");
+  const sectionsApres = lire("sections_apres");
+  const offerNote = lire("offer_note");
+  const liensLoin = Array.isArray(lire("links")) ? lire("links").filter((l) => lienPublie(l.to)) : [];
+  const renderSection = (sec, id) => {
+    const liens = Array.isArray(sec.links) ? sec.links.filter((l) => lienPublie(l.to)) : [];
+    return (
+      <section key={id} className="block metier-guide" aria-labelledby={id}>
+        <div className="container">
+          <header className="block-head reveal">
+            <h2 id={id} className="block-title">{sec.title}</h2>
+          </header>
+          <div className="metier-guide-body reveal" style={{ "--delay": "80ms" }}>
+            {(sec.paragraphs || []).map((p) => (
+              <div key={p} className="metier-guide-part"><p>{p}</p></div>
+            ))}
+            {(sec.items || []).map((it) => (
+              <div key={it.h} className="metier-guide-part"><h3>{it.h}</h3><p>{it.p}</p></div>
+            ))}
+            {liens.length > 0 && (
+              <div className="metier-guide-part">
+                {sec.links_title && <h3>{sec.links_title}</h3>}
+                <ul className="metier-villes-list">
+                  {liens.map((l) => <li key={l.to}><Link to={l.to}>{l.label}</Link></li>)}
+                </ul>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+    );
+  };
+
   // Prérendu : données structurées FAQ déposées dans le collecteur (les effets ne tournent pas côté serveur)
   if (import.meta.env.SSR && Array.isArray(faq) && faq.length > 0) collecterJsonLd("metier-faq-jsonld", faqJsonLd(faq));
 
@@ -91,6 +127,29 @@ function MetierContent({ metier }) {
     return () => script.remove();
   }, [faq]);
 
+  const demoBloc = metier.demo ? (
+        <section className="block block--raised metier-demo" aria-labelledby="metier-demo-title">
+          <div className="container metier-demo-grid">
+            <div className="metier-demo-text reveal">
+              <h2 id="metier-demo-title" className="block-title">{m("demo_title")}</h2>
+              <p>{m("demo_text", { name: metier.demo.name })}</p>
+              {Array.isArray(demoPoints) && (
+                <ul className="metier-checks">
+                  {demoPoints.map((p) => <li key={p}>{p}</li>)}
+                </ul>
+              )}
+              <a className="btn-outline" href={metier.demo.url} target="_blank" rel="noopener noreferrer">
+                {c("demo_link")} <span aria-hidden="true">↗</span>
+              </a>
+              <p className="metier-note">{pick("demo_note")}</p>
+            </div>
+            <a className="metier-demo-shot reveal" style={{ "--delay": "120ms" }} href={metier.demo.url} target="_blank" rel="noopener noreferrer" aria-label={`${metier.demo.name} — ${c("demo_link")}`}>
+              <img src={metier.demo.image} alt="" loading="lazy" width="1600" height="790" />
+            </a>
+          </div>
+        </section>
+  ) : null;
+
   return (
     <Layout hideFooterCta alterne>
       {/* HERO : mêmes composants que l'accueil */}
@@ -120,6 +179,8 @@ function MetierContent({ metier }) {
         </div>
       </section>
 
+      {metier.demoApresHero && demoBloc}
+
       {/* CE QUE LES CLIENTS CHERCHENT */}
       {Array.isArray(points) && (
         <section className="block metier-points" aria-labelledby="metier-points-title">
@@ -138,6 +199,8 @@ function MetierContent({ metier }) {
           </div>
         </section>
       )}
+
+      {Array.isArray(sectionsAvant) && sectionsAvant.map((sec, i) => renderSection(sec, `metier-av-${i}`))}
 
       {/* GUIDE LOCAL : texte de fond de la page (pages par ville), avec liens vers les pages et articles liés */}
       {guide && Array.isArray(guide.sections) && (
@@ -168,29 +231,8 @@ function MetierContent({ metier }) {
         </section>
       )}
 
-      {/* SITE DE DÉMONSTRATION */}
-      {metier.demo && (
-      <section className="block block--raised metier-demo" aria-labelledby="metier-demo-title">
-        <div className="container metier-demo-grid">
-          <div className="metier-demo-text reveal">
-            <h2 id="metier-demo-title" className="block-title">{m("demo_title")}</h2>
-            <p>{m("demo_text", { name: metier.demo.name })}</p>
-            {Array.isArray(demoPoints) && (
-              <ul className="metier-checks">
-                {demoPoints.map((p) => <li key={p}>{p}</li>)}
-              </ul>
-            )}
-            <a className="btn-outline" href={metier.demo.url} target="_blank" rel="noopener noreferrer">
-              {c("demo_link")} <span aria-hidden="true">↗</span>
-            </a>
-            <p className="metier-note">{pick("demo_note")}</p>
-          </div>
-          <a className="metier-demo-shot reveal" style={{ "--delay": "120ms" }} href={metier.demo.url} target="_blank" rel="noopener noreferrer" aria-label={`${metier.demo.name} — ${c("demo_link")}`}>
-            <img src={metier.demo.image} alt="" loading="lazy" width="1600" height="790" />
-          </a>
-        </div>
-      </section>
-      )}
+      {/* SITE DE DÉMONSTRATION : à sa place habituelle, sauf pages v2 (juste après le hero) */}
+      {!metier.demoApresHero && demoBloc}
 
       {/* CE QUE VOUS RECEVEZ */}
       {Array.isArray(offer) && (
@@ -207,9 +249,16 @@ function MetierContent({ metier }) {
                 </div>
               ))}
             </dl>
+            {offerNote && (
+              <p className="metier-offer-note reveal">
+                {offerNote.text} <Link to={offerNote.to}>{offerNote.label} <span aria-hidden="true">↗</span></Link>
+              </p>
+            )}
           </div>
         </section>
       )}
+
+      {Array.isArray(sectionsApres) && sectionsApres.map((sec, i) => renderSection(sec, `metier-ap-${i}`))}
 
       {/* FAQ DU MÉTIER */}
       {Array.isArray(faq) && (
@@ -227,6 +276,8 @@ function MetierContent({ metier }) {
           </div>
         </section>
       )}
+
+      {liensLoin.length > 0 && renderSection({ title: m("links_title"), links: liensLoin }, "metier-loin")}
 
       {/* AUTRES VILLES : liens entre les pages par ville (seulement sur une page par ville) */}
       {metier.ville && (

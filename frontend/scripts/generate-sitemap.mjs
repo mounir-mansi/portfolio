@@ -1,7 +1,7 @@
 // Génère public/sitemap.xml (4 langues, avec hreflang). À relancer quand on ajoute une page : npm run sitemap
 // Les pages de détail de projet (/projets/:id) viennent de la base : elles ne sont pas listées ici.
 import { readFileSync, writeFileSync } from "node:fs";
-import { METIERS } from "../src/data/metiers.js";
+import { METIERS, SLUGS_FR_SEUL } from "../src/data/metiers.js";
 import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { BLOG_PUBLIC, BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
 
@@ -18,8 +18,13 @@ const entry = (lang, page) => {
 };
 
 // Offres, Services, pages dédiées à un service, pages par métier et par zone : 4 langues, avec hreflang
-const pagesOffre = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.map((m) => m.slug)];
+const pagesOffre = [SERVICES_SLUG, OFFRES_SLUG, ...SERVICE_PAGES.map((s) => s.slug), ...METIERS.filter((m) => !m.frSeul).map((m) => m.slug)];
 const offreUrls = pagesOffre.flatMap((slug) => LANGS.map((lang) => entry(lang, `/${slug}`)));
+
+// Pages métier v2 : en français seulement, sans hreflang (la page n'existe pas dans les autres langues)
+const metiersFrUrls = [...SLUGS_FR_SEUL].map((slug) => `  <url>
+    <loc>${SITE}/fr/${slug}</loc>
+  </url>`);
 
 // Blog : en français seulement, et seulement une fois publié (BLOG_PUBLIC dans src/data/blog.js) : caché tant qu'il est en relecture
 const blogUrls = BLOG_PUBLIC
@@ -28,7 +33,7 @@ const blogUrls = BLOG_PUBLIC
   </url>`)
   : [];
 
-const urls = [...PAGES.flatMap((page) => LANGS.map((lang) => entry(lang, page))), ...offreUrls, ...blogUrls];
+const urls = [...PAGES.flatMap((page) => LANGS.map((lang) => entry(lang, page))), ...offreUrls, ...metiersFrUrls, ...blogUrls];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
