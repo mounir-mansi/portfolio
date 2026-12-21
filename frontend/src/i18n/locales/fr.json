@@ -572,6 +572,8 @@
       "garage": "Garage automobile",
       "coach": "Coach sportif",
       "autoecole": "Auto-école",
+      "institut": "Institut de beauté",
+      "massage": "Massage et spa",
       "toulouse": "Toulouse",
       "muret": "Muret",
       "colomiers": "Colomiers",
@@ -2228,6 +2230,498 @@
       "demo_note": "Auto-école imaginée par ManDev Web : agrément, moniteurs et tarifs sont fictifs, la vôtre portera ses informations.",
       "final_title": "Recevez la maquette de votre site d'auto-école",
       "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre établissement, puis je vous envoie la maquette de votre page d'accueil."
+    },
+    "institut": {
+      "meta_title": "Site internet pour institut de beauté",
+      "seo_title": "Site internet institut de beauté Toulouse",
+      "eyebrow": "Sites pour instituts de beauté",
+      "title_a": "Un site pour votre institut où l'on",
+      "title_em": "choisit son soin",
+      "title_b": "et son horaire en deux minutes.",
+      "sub": "Votre carte des soins avec les prix et les durées, vos photos, vos horaires et un bouton pour prendre rendez-vous : vos clientes réservent même quand vous êtes en cabine.",
+      "cta": "Recevoir la maquette de mon institut",
+      "points_title": "Ce que vos clientes regardent avant de prendre rendez-vous",
+      "points": [
+        {
+          "name": "Votre carte des soins",
+          "text": "Visage, corps, épilation, maquillage : chaque soin avec sa durée et son prix, facile à lire sur téléphone."
+        },
+        {
+          "name": "Prendre rendez-vous",
+          "text": "La cliente choisit son soin, un jour et une heure. Vous n'avez plus à décrocher au milieu d'une épilation."
+        },
+        {
+          "name": "Les cartes cadeaux",
+          "text": "Une page pour offrir un soin à une fête ou un anniversaire, avec paiement en ligne si vous le souhaitez."
+        },
+        {
+          "name": "Votre cabine en photos",
+          "text": "L'accueil, la cabine et vos marques : on sait où l'on met les pieds avant de venir."
+        },
+        {
+          "name": "Horaires et accès",
+          "text": "Vos jours d'ouverture, vos congés et l'itinéraire, toujours à jour."
+        },
+        {
+          "name": "Un site rapide, pensé pour Google",
+          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un institut de beauté près de chez soi."
+        }
+      ],
+      "sections_avant": [
+        {
+          "title": "Ce qui fait fuir une cliente sur le site d'un institut",
+          "items": [
+            {
+              "h": "Une carte en PDF ou en photo",
+              "p": "Un PDF ou une image ne se lit pas bien sur téléphone et Google n'en tire presque rien. Mieux vaut une vraie page, avec un titre par soin, que vous modifiez quand les prix changent."
+            },
+            {
+              "h": "Des soins sans explication",
+              "p": "« Soin éclat 60 min » ne dit pas à qui il s'adresse. Précisez le type de peau ou le besoin, la durée, et ce que la cliente doit savoir avant de venir."
+            },
+            {
+              "h": "Obliger à téléphoner",
+              "p": "Vous êtes souvent en cabine quand le téléphone sonne. Une prise de rendez-vous en ligne, ou un formulaire qui demande le soin et un créneau souhaité, vous évite les appels manqués."
+            },
+            {
+              "h": "Oublier les cartes cadeaux",
+              "p": "Les fêtes et les anniversaires amènent des clientes nouvelles. Une carte cadeau achetable en ligne, avec un montant ou un soin au choix, travaille pour vous toute l'année."
+            }
+          ]
+        },
+        {
+          "title": "Comment on cherche un institut de beauté à Toulouse",
+          "paragraphs": [
+            "On cherche rarement « institut de beauté » seul. On tape « soin du visage Toulouse », « épilation à la cire Colomiers », « institut près de moi » ou le nom d'un soin précis. La personne veut savoir si vous faites ce soin, combien il coûte et si elle peut avoir une place cette semaine. Si elle doit vous écrire pour l'apprendre, elle prendra rendez-vous ailleurs.",
+            "Votre carte des soins est donc la page la plus importante de votre site. Chaque soin mérite son nom clair, sa durée, son prix et deux phrases sur ce qu'il apporte. C'est aussi ce qui permet à Google de vous proposer pour des recherches précises, au lieu d'une seule ligne « soins du visage et du corps »."
+          ]
+        }
+      ],
+      "offer": [
+        {
+          "name": "Site 1 page + Contact, dès 390 €",
+          "text": "Une page d'accueil et une page Contact, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact. Pour être trouvé et joint simplement."
+        },
+        {
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix pour votre carte des soins, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+        },
+        {
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos soins, vos prix et vos photos vous-même."
+        },
+        {
+          "name": "Maintenance, 19 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+        },
+        {
+          "name": "Délai",
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
+        }
+      ],
+      "offer_note": {
+        "text": "Vous préférez étaler le paiement ? Les trois formules existent aussi en 24 mensualités, à 39, 49 ou 69 € par mois selon le nombre de pages.",
+        "label": "Voir les offres en paiement sur 24 mois",
+        "to": "/fr/formule-24-mois"
+      },
+      "sections_apres": [
+        {
+          "title": "Quelles pages pour le site d'un institut de beauté",
+          "paragraphs": [
+            "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser la visiteuse : rassurer, présenter les soins, faire prendre rendez-vous. L'accueil montre votre institut, votre positionnement, deux ou trois soins phares et un bouton de rendez-vous. La Carte des soins détaille chaque prestation (durée, déroulé, prix), avec une courte FAQ sur l'annulation et la préparation. La page Contact réunit l'adresse, l'accès, les horaires, le téléphone et la prise de rendez-vous.",
+            "Avec 5 pages, je garde ces trois pages et j'en ajoute deux : une page À propos, pour votre parcours, votre cabine et vos produits, et une page Cartes cadeaux et offres du moment, si vous en proposez."
+          ],
+          "links_title": "Le détail des formules",
+          "links": [
+            {
+              "to": "/fr/site-1-page",
+              "label": "Site 1 page + Contact"
+            },
+            {
+              "to": "/fr/site-3-pages",
+              "label": "Site 3 pages"
+            },
+            {
+              "to": "/fr/site-5-pages",
+              "label": "Site 5 pages et plus"
+            },
+            {
+              "to": "/fr/formule-24-mois",
+              "label": "Formule 24 mois"
+            }
+          ]
+        },
+        {
+          "title": "D'une recherche « soin du visage » à la prise de rendez-vous",
+          "paragraphs": [
+            "Une cliente cherche « soin du visage Blagnac » avant un événement. Elle arrive sur votre carte, trouve le soin, son prix et sa durée, regarde les photos de la cabine, puis demande un créneau. Vous recevez la demande avec le soin choisi et ses disponibilités, vous confirmez, et elle arrive en sachant déjà ce qu'elle va vivre."
+          ]
+        },
+        {
+          "title": "Votre adresse, vos horaires, votre quartier : ce que Google doit lire",
+          "paragraphs": [
+            "Votre institut a une adresse : elle apparaît sur le site, sur votre fiche Google et dans les données que lit Google, avec exactement les mêmes informations partout. Cette cohérence aide à vous montrer aux personnes qui cherchent un institut près de chez elles, à Toulouse comme dans les communes voisines. Je travaille depuis la région toulousaine, à distance, avec déplacement possible sur demande."
+          ],
+          "links_title": "Mes pages par ville et pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/creation-site-internet-toulouse",
+              "label": "Toulouse"
+            },
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret"
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers"
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac"
+            },
+            {
+              "to": "/fr/referencement-local",
+              "label": "Le référencement local"
+            },
+            {
+              "to": "/fr/blog/visibilite-locale-systeme-complet",
+              "label": "Visibilité locale : le système complet"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mes clientes peuvent-elles prendre rendez-vous en ligne ?",
+          "a": "Oui. Elles choisissent le soin et un créneau parmi ceux que vous ouvrez, et vous recevez la demande par mail."
+        },
+        {
+          "q": "J'utilise déjà un logiciel de rendez-vous, puis-je le garder ?",
+          "a": "Oui. Si votre logiciel fournit un lien de réservation, les boutons du site y mènent directement."
+        },
+        {
+          "q": "Puis-je changer mes prix moi-même ?",
+          "a": "Oui, avec l'espace d'administration. Le nouveau prix s'affiche partout sur le site."
+        },
+        {
+          "q": "Puis-je mettre une offre du moment en avant ?",
+          "a": "Oui. Une offre pour la fête des mères ou l'été peut s'afficher sur l'accueil, puis se retirer quand elle est finie."
+        },
+        {
+          "q": "Serai-je premier sur « institut de beauté Toulouse » ?",
+          "a": "Je ne peux pas le promettre : la concurrence est forte et personne ne maîtrise le classement. Je construis un site rapide, une carte des soins lisible, les balises utiles à Google, et je vous guide pour votre fiche Google et vos avis. C'est la base d'un bon classement, pas une garantie. Le reste se joue ensuite au quotidien : alimenter le site (nouveaux soins, offres du moment, photos), tenir votre fiche Google à jour, demander un avis à chaque cliente satisfaite et répondre à tous les avis, y compris aux critiques."
+        },
+        {
+          "q": "Puis-je afficher les avis de mes clientes ?",
+          "a": "Je peux prévoir un emplacement pour quelques avis, avec l'accord des clientes. Affichez des avis réels, datés, sans ne garder que les meilleurs. Le plus utile reste de les collecter sur votre fiche Google, vers laquelle le site renvoie."
+        },
+        {
+          "q": "Mes photos de cabine suffisent-elles ?",
+          "a": "Quelques bonnes photos de la cabine, de l'entrée et de vous suffisent. Elles rassurent et sont compressées pour que le site reste rapide. Je vous donne la liste des photos utiles avant la mise en ligne."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "7 jours pour 3 pages, 2 semaines pour 5 pages et plus, une fois la maquette validée et vos contenus reçus."
+        }
+      ],
+      "links_title": "Pour aller plus loin",
+      "links": [
+        {
+          "to": "/fr/prise-de-rendez-vous-en-ligne",
+          "label": "Prise de rendez-vous en ligne"
+        },
+        {
+          "to": "/fr/commande-avec-paiement-en-ligne",
+          "label": "Vente de cartes cadeaux avec paiement en ligne"
+        },
+        {
+          "to": "/fr/fidelite-clients",
+          "label": "Fidéliser vos clientes"
+        },
+        {
+          "to": "/fr/avis-clients-site-internet",
+          "label": "Afficher les avis clients sur votre site"
+        },
+        {
+          "to": "/fr/site-massage-spa",
+          "label": "Site pour massage et spa"
+        },
+        {
+          "to": "/fr/site-onglerie-cils",
+          "label": "Site pour onglerie et cils"
+        },
+        {
+          "to": "/fr/services",
+          "label": "Tous mes services : site, maintenance, référencement local"
+        },
+        {
+          "to": "/fr/formule-24-mois",
+          "label": "La formule 24 mois : site, hébergement et maintenance en une mensualité"
+        },
+        {
+          "to": "/fr/creation-site-internet-toulouse",
+          "label": "Création de site internet à Toulouse et autour"
+        }
+      ],
+      "demo_eyebrow": "Démonstration",
+      "demo_title": "Voyez un site d'institut de beauté en action",
+      "demo_text": "{{name}}, un institut de beauté fictif à Toulouse : carte des soins avec filtres et tarifs, prise de rendez-vous, cartes cadeaux, présentation de l'équipe, formulaire de contact et carte. Cliquez, réservez un soin : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Prise de rendez-vous : soin, jour, créneau",
+        "Carte des soins avec filtres et tarifs",
+        "Cartes cadeaux à offrir par email",
+        "Présentation de l'équipe, formulaire de contact et carte"
+      ],
+      "demo_note": "Institut imaginé par ManDev Web : équipe, tarifs et avis sont fictifs, le vôtre portera vos informations.",
+      "final_title": "Recevez la maquette de votre institut",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre institut, puis je vous envoie la maquette de votre page d'accueil."
+    },
+    "massage": {
+      "meta_title": "Site internet pour massage et spa",
+      "seo_title": "Site internet massage et spa à Toulouse",
+      "eyebrow": "Sites pour massages et spas",
+      "title_a": "Un site de massage qui",
+      "title_em": "détend déjà",
+      "title_b": "avant la réservation.",
+      "sub": "Vos massages expliqués simplement, leur durée, leur prix, l'ambiance du lieu et un bouton pour réserver : vos clients savent ce qui les attend et choisissent sans hésiter.",
+      "cta": "Recevoir la maquette de mon site",
+      "points_title": "Ce que vos clients veulent savoir avant de réserver",
+      "points": [
+        {
+          "name": "Vos massages, expliqués",
+          "text": "Le déroulé, la pression, la durée et le prix : chacun trouve le massage qui lui convient sans vous appeler."
+        },
+        {
+          "name": "Réserver un créneau",
+          "text": "Seul ou en duo, le client choisit un jour et une heure. Vous confirmez ou vous proposez autre chose."
+        },
+        {
+          "name": "Les bons cadeaux",
+          "text": "Un massage s'offre souvent : une page claire pour choisir un montant ou un soin, avec paiement en ligne si vous le souhaitez."
+        },
+        {
+          "name": "L'ambiance du lieu",
+          "text": "La salle, la lumière, le bassin ou le hammam : quelques belles photos en disent plus qu'un long texte."
+        },
+        {
+          "name": "Avant de venir",
+          "text": "Quoi apporter, quand arriver, dans quels cas demander un avis médical : les réponses sont déjà sur le site."
+        },
+        {
+          "name": "Un site rapide, pensé pour Google",
+          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un massage près de chez soi."
+        }
+      ],
+      "sections_avant": [
+        {
+          "title": "Massage californien, duo, femme enceinte : les recherches de vos futurs clients",
+          "paragraphs": [
+            "Les recherches sont précises : « massage relaxant Toulouse », « massage californien », « massage femme enceinte », « massage en duo ». La personne sait ce qu'elle veut, ou cherche à comprendre la différence entre deux massages avant de choisir. Un site qui explique chaque massage, sa durée et son déroulé répond aux deux cas.",
+            "Soignez aussi le vocabulaire. Parlez de bien-être et de détente plutôt que de promesses médicales : c'est plus honnête, et cela vous évite des formulations que les clients et les plateformes de publicité peuvent mal recevoir. Quand vous proposez beaucoup de massages, une page par type donne à Google une réponse précise pour chacune de ces recherches."
+          ]
+        },
+        {
+          "title": "Quatre erreurs fréquentes sur le site d'un massage ou d'un spa",
+          "items": [
+            {
+              "h": "Une liste de massages sans description",
+              "p": "Entre « californien », « suédois » et « lomi-lomi », un visiteur ne choisit pas au hasard. Deux ou trois phrases par massage (pour qui, comment, combien de temps) font la différence."
+            },
+            {
+              "h": "Promettre des effets sur la santé",
+              "p": "Évitez de dire que vous soignez ou guérissez. Décrivez l'expérience, la durée et la technique. Une mention claire comme « massage de bien-être, non thérapeutique » évite toute ambiguïté. Votre site doit rester dans le bien-être."
+            },
+            {
+              "h": "Ne rien dire du lieu",
+              "p": "Avant de réserver, on veut savoir où l'on va : l'entrée, le stationnement, l'ambiance de la pièce, ce qu'il faut apporter. Quelques photos et un paragraphe « Avant de venir » rassurent beaucoup."
+            },
+            {
+              "h": "Ne prendre les demandes qu'aux heures de bureau",
+              "p": "Les gens réservent le soir et le week-end. Une réservation en ligne, ou un formulaire de créneau souhaité, capte ces demandes pendant que vous ne répondez pas."
+            }
+          ]
+        }
+      ],
+      "offer": [
+        {
+          "name": "Site 1 page + Contact, dès 390 €",
+          "text": "Une page d'accueil et une page Contact, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact. Pour être trouvé et joint simplement."
+        },
+        {
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix pour vos massages, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+        },
+        {
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos massages, vos prix et vos photos vous-même."
+        },
+        {
+          "name": "Maintenance, 19 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+        },
+        {
+          "name": "Délai",
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
+        }
+      ],
+      "offer_note": {
+        "text": "Vous préférez étaler le paiement ? Les trois formules existent aussi en 24 mensualités, à 39, 49 ou 69 € par mois selon le nombre de pages.",
+        "label": "Voir les offres en paiement sur 24 mois",
+        "to": "/fr/formule-24-mois"
+      },
+      "sections_apres": [
+        {
+          "title": "Les pages d'un site de massage",
+          "paragraphs": [
+            "Pour un site 3 pages, l'objectif est de couvrir l'essentiel (rassurer, présenter l'offre, faire réserver) sans disperser le visiteur. L'accueil donne une promesse claire (type de massage, ambiance, zone), un bouton pour réserver, un aperçu de vos deux ou trois soins phares, une courte présentation du lieu et les horaires. La page Massages et tarifs détaille chaque soin (durée, intensité, bienfaits, contre-indications éventuelles), la grille tarifaire et une courte FAQ (quoi prévoir, annulation, préparation). La page Contact réunit la réservation ou le formulaire, les horaires, le téléphone et le plan d'accès.",
+            "Avec 5 pages, je garde ces trois pages et j'en ajoute deux : une page À propos, pour votre parcours, votre approche et le lieu, et une page Bons cadeaux, si vous en proposez."
+          ],
+          "links_title": "Le détail des formules",
+          "links": [
+            {
+              "to": "/fr/site-1-page",
+              "label": "Site 1 page + Contact"
+            },
+            {
+              "to": "/fr/site-3-pages",
+              "label": "Site 3 pages"
+            },
+            {
+              "to": "/fr/site-5-pages",
+              "label": "Site 5 pages et plus"
+            },
+            {
+              "to": "/fr/formule-24-mois",
+              "label": "Formule 24 mois"
+            }
+          ]
+        },
+        {
+          "title": "Du massage cherché un dimanche soir à la réservation du mardi",
+          "paragraphs": [
+            "Quelqu'un cherche « massage relaxant Muret » un dimanche soir. Il compare deux massages sur votre page, choisit celui qui lui correspond, regarde les photos du lieu et réserve un créneau pour le mardi. Un bon cadeau acheté la veille d'un anniversaire suit le même chemin."
+          ]
+        },
+        {
+          "title": "À domicile ou en cabinet : dire clairement où vous êtes",
+          "paragraphs": [
+            "Si vous vous déplacez à domicile, le site indique clairement la zone que vous couvrez (par exemple Toulouse et sa périphérie) et vos conditions. Sinon, l'adresse du lieu et l'accès sont mis en avant. Dans les deux cas, ces informations sont écrites de la même façon sur le site et sur votre fiche Google. Je travaille depuis la région toulousaine, à distance, avec déplacement possible sur demande."
+          ],
+          "links_title": "Mes pages par ville et pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/creation-site-internet-toulouse",
+              "label": "Toulouse"
+            },
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret"
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers"
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac"
+            },
+            {
+              "to": "/fr/referencement-local",
+              "label": "Le référencement local"
+            },
+            {
+              "to": "/fr/blog/visibilite-locale-systeme-complet",
+              "label": "Visibilité locale : le système complet"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Peut-on réserver un massage en duo ?",
+          "a": "Oui. Le formulaire peut demander le nombre de personnes, et vous n'ouvrez que les créneaux où c'est possible."
+        },
+        {
+          "q": "Puis-je vendre des bons cadeaux sur le site ?",
+          "a": "Oui, avec le paiement en ligne, une option que vous pouvez ajouter à votre formule. Sans paiement, le client peut aussi vous envoyer une demande."
+        },
+        {
+          "q": "Je me déplace à domicile, le site convient-il ?",
+          "a": "Oui. On affiche vos zones de déplacement et vos frais éventuels, et le client indique son adresse dans la demande."
+        },
+        {
+          "q": "Puis-je fermer un jour ou une heure ?",
+          "a": "Oui. Avec la réservation en ligne, vous fermez un créneau, un jour ou une heure, et il n'est plus proposé."
+        },
+        {
+          "q": "Puis-je espérer être en première page sur « massage Toulouse » ?",
+          "a": "Cela dépend de la concurrence et du temps. Je ne promets pas de place, je mets en place ce qui compte : un site rapide, une page claire par massage, les balises utiles et une fiche Google bien remplie. Ensuite, il faut continuer : ajouter de nouveaux contenus au site (un nouveau soin, une offre de saison), garder la fiche Google vivante, demander un avis après chaque massage et répondre à chaque avis."
+        },
+        {
+          "q": "Faut-il une page par massage ?",
+          "a": "Si vous en proposez plus de trois ou quatre, c'est utile : chaque page répond à une recherche précise. On en discute lors d'un entretien avant le devis, selon ce que vous proposez vraiment."
+        },
+        {
+          "q": "Puis-je afficher plusieurs durées et un tarif duo ?",
+          "a": "Oui. Chaque massage peut avoir plusieurs durées et plusieurs prix (30, 60, 90 minutes, en duo)."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "7 jours pour 3 pages, 2 semaines pour 5 pages et plus, une fois la maquette validée et vos contenus reçus."
+        }
+      ],
+      "links_title": "Pour aller plus loin",
+      "links": [
+        {
+          "to": "/fr/reservation-en-ligne",
+          "label": "Réservation en ligne de créneaux"
+        },
+        {
+          "to": "/fr/commande-avec-paiement-en-ligne",
+          "label": "Vente de bons cadeaux avec paiement en ligne"
+        },
+        {
+          "to": "/fr/referencement-local",
+          "label": "Référencement local : être trouvé près de chez soi"
+        },
+        {
+          "to": "/fr/blog/avis-google-comment-en-obtenir",
+          "label": "Avis Google : comment en obtenir"
+        },
+        {
+          "to": "/fr/site-institut-de-beaute",
+          "label": "Site pour institut de beauté"
+        },
+        {
+          "to": "/fr/site-yoga-pilates",
+          "label": "Site pour studio de yoga ou de pilates"
+        },
+        {
+          "to": "/fr/services",
+          "label": "Tous mes services : site, maintenance, référencement local"
+        },
+        {
+          "to": "/fr/formule-24-mois",
+          "label": "La formule 24 mois : site, hébergement et maintenance en une mensualité"
+        },
+        {
+          "to": "/fr/creation-site-internet-toulouse",
+          "label": "Création de site internet à Toulouse et autour"
+        }
+      ],
+      "demo_eyebrow": "Démonstration",
+      "demo_title": "Voyez un site de massage en action",
+      "demo_text": "{{name}}, un spa fictif à Toulouse : carte des massages avec filtres et tarifs, réservation de créneaux, bons cadeaux, présentation du lieu, formulaire de contact et carte. Cliquez, réservez un massage : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Réservation d'un massage : massage, jour, créneau",
+        "Carte des massages avec filtres et tarifs",
+        "Bons cadeaux à offrir par email",
+        "Présentation du lieu, formulaire de contact et carte"
+      ],
+      "demo_note": "Spa imaginé par ManDev Web : tarifs et avis sont fictifs, le vôtre portera vos informations.",
+      "final_title": "Recevez la maquette de votre site de massage",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil."
     }
   },
   "services_page": {
@@ -4725,6 +5219,8 @@
     "creation-site-internet-tournefeuille": "Création de site internet à Tournefeuille pour commerçants, professions de santé et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "creation-site-internet-balma": "Création de site internet à Balma pour artisans, commerçants et entreprises : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "site-coach-sportif": "Site pour coach sportif à Toulouse : formules, planning, tarifs et séance d'essai réservée en ligne. Maquette gratuite sous 48 h, dès 390 €.",
-    "site-auto-ecole": "Site pour auto-école à Toulouse : formules, tarifs, étapes du permis et inscription en ligne. Maquette gratuite sous 48 h, dès 390 €."
+    "site-auto-ecole": "Site pour auto-école à Toulouse : formules, tarifs, étapes du permis et inscription en ligne. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-institut-de-beaute": "Site pour institut de beauté à Toulouse : carte des soins, prix, rendez-vous en ligne et cartes cadeaux. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-massage-spa": "Site pour massage bien-être et spa à Toulouse : soins, prix, réservation en ligne et bons cadeaux. Maquette gratuite sous 48 h, dès 390 €."
   }
 }
