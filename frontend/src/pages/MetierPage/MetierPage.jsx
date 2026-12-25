@@ -61,6 +61,7 @@ function MetierContent({ metier }) {
   const sectionsAvant = lire("sections_avant");
   const sectionsApres = lire("sections_apres");
   const offerNote = lire("offer_note");
+  const grilles = lire("grilles");
   const liensLoin = Array.isArray(lire("links")) ? lire("links").filter((l) => lienPublie(l.to)) : [];
   const renderSection = (sec, id) => {
     const liens = Array.isArray(sec.links) ? sec.links.filter((l) => lienPublie(l.to)) : [];
@@ -232,6 +233,25 @@ function MetierContent({ metier }) {
         </section>
       )}
 
+      {/* GRILLES DE PAGES (page pilier : communes et activités, un angle court chacune) */}
+      {Array.isArray(grilles) && grilles.map((g, gi) => (
+        <section key={g.title} className="block metier-grille" aria-labelledby={`metier-grille-${gi}`}>
+          <div className="container">
+            <header className="block-head reveal">
+              <h2 id={`metier-grille-${gi}`} className="block-title">{g.title}</h2>
+              {g.intro && <p>{g.intro}</p>}
+            </header>
+            <ul className="metier-grille-liste">
+              {g.items.filter((it) => lienPublie(it.to)).map((it, i) => (
+                <li key={it.to} className="reveal" style={{ "--delay": `${i * 50}ms` }}>
+                  <Link to={it.to}><b>{it.label}</b><span>{it.angle}</span></Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ))}
+
       {/* SITE DE DÉMONSTRATION : à sa place habituelle, sauf pages v2 (juste après le hero) */}
       {!metier.demoApresHero && demoBloc}
 
@@ -282,7 +302,7 @@ function MetierContent({ metier }) {
       {liensLoin.length > 0 && renderSection({ title: m("links_title"), links: liensLoin }, "metier-loin")}
 
       {/* AUTRES VILLES : liens entre les pages par ville (seulement sur une page par ville) */}
-      {metier.ville && (
+      {metier.ville && !Array.isArray(grilles) && (
         <section className="block metier-villes" aria-labelledby="metier-villes-title">
           <div className="container reveal">
             <h2 id="metier-villes-title" className="metier-villes-title">{c("villes_title")}</h2>
