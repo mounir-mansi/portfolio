@@ -107,7 +107,7 @@ export default function CgvPage() {
 
       <h2>12. Maintenance</h2>
       <p>
-        La maintenance, à 19 € par mois (premier mois offert en cas de paiement comptant), comprend les sauvegardes et la
+        La maintenance, à 19 € par mois (trois premiers mois offerts en cas d'achat unique), comprend les sauvegardes et la
         surveillance, les mises à jour de sécurité, une petite modification de contenu par mois (environ 30 minutes),
         non reportable d'un mois sur l'autre, et un support avec réponse sous 48 heures. L'hébergement sécurisé et
         le nom de domaine (voir l'article 10) sont offerts avec tout contrat de maintenance. Hors formule en 24
@@ -118,6 +118,15 @@ export default function CgvPage() {
         sont pas comprises : une petite modification (environ 30 minutes) coûte 30 €, ou 40 € par mois pour 2
         modifications non reportables d'un mois sur l'autre ; les modifications plus importantes, les nouvelles
         fonctionnalités et les refontes font l'objet d'un devis distinct.
+      </p>
+      <p>
+        Après un achat unique, le client qui met fin à la maintenance peut souscrire l'<strong>hébergement seul</strong>,
+        à 5 € par mois, sans engagement de durée et avec le même préavis d'un mois. Il comprend l'hébergement sécurisé
+        et les sauvegardes automatiques ; il ne comprend ni modification de contenu, ni mise à jour du contenu, ni
+        remise en ligne du site en cas d'incident, qui sont faites sur devis ou avec la maintenance. Avec l'hébergement
+        seul, le renouvellement du nom de domaine est pris en charge par le client, au prix coûtant (article 10).
+        Le client peut aussi remettre son site en ligne ailleurs, à ses frais, avec les fichiers remis selon
+        l'article 11.
       </p>
 
       <h2>13. Formule en 24 mensualités</h2>
