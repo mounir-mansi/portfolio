@@ -751,37 +751,37 @@
     "barbier": {
       "meta_title": "Site internet pour coiffeur et barbier",
       "eyebrow": "Sites pour coiffeurs et barbiers",
-      "title_a": "Un site pour votre salon qui prend",
-      "title_em": "vos rendez‑vous",
-      "title_b": "à votre place.",
-      "sub": "Vos prestations et vos tarifs lisibles sur téléphone, vos horaires, vos réalisations en photos et la prise de rendez-vous en ligne : vos clients choisissent leur créneau sans vous appeler, même quand le salon est fermé.",
+      "title_a": "Coiffeur et barbier :",
+      "title_em": "remplissez votre agenda",
+      "title_b": "même quand le salon est fermé.",
+      "sub": "Interrompre une coupe pour répondre au téléphone casse votre concentration. Un client qui pense à sa prochaine visite à 21 h 30 veut voir vos prestations, un créneau libre et réserver en quelques gestes. À distance, déplacement sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir la maquette de mon salon",
       "points_eyebrow": "Pour vos clients",
       "points_title": "Ce que vos clients veulent savoir avant de pousser la porte",
       "points": [
         {
-          "name": "Prendre rendez-vous",
-          "text": "Vos clients choisissent un créneau libre en ligne, à toute heure. Vous recevez la demande par mail et vous retrouvez vos rendez-vous dans votre espace d'administration."
+          "name": "Une carte des prestations par durée et tarif",
+          "text": "Coupe femme, coupe homme, taille de barbe, rituel serviette chaude, balayage, ombré, soins : tout est présenté sans zone d'ombre, avec la durée et le prix."
         },
         {
-          "name": "Prestations et tarifs",
-          "text": "Coupe, dégradé, taille de barbe, rasage, forfaits : chaque prestation avec son prix et sa photo, lisible sur téléphone. Vous les modifiez quand vos tarifs changent."
+          "name": "Une galerie de looks réels",
+          "text": "Des photos de coupes, de couleurs et de finitions issues de votre salon, plutôt que des visuels de banque d'images."
         },
         {
-          "name": "Vos réalisations",
-          "text": "Vos plus belles coupes et l'ambiance du salon en photos, que vous ajoutez vous-même. Une photo de dégradé en dit plus que n'importe quelle description."
+          "name": "Moins d'absences de dernière minute",
+          "text": "Une confirmation envoyée au client et, pour les prestations longues, un acompte par carte à la réservation (dès 390 €, frais de Stripe en plus) sécurisent le chiffre d'affaires de la journée."
         },
         {
-          "name": "Horaires et accès",
-          "text": "Vos horaires, votre adresse et l'itinéraire en un clic, avec un bouton d'appel toujours visible. Plus de client devant un rideau baissé."
+          "name": "L'équipe et ses spécialités",
+          "text": "Prénoms, spécialités, sensibilités (boucles, cheveux fins, rasage traditionnel) : le client choisit le bon fauteuil."
+        },
+        {
+          "name": "Des clients qui reviennent",
+          "text": "La fidélité et la base clients (dès 490 €) permettent des rappels d'entretien par email ou WhatsApp, par exemple toutes les 3 semaines pour une barbe, sans dépendre uniquement des réseaux sociaux."
         },
         {
           "name": "Vous gardez la main",
-          "text": "Vous ouvrez ou fermez des créneaux, annulez un rendez-vous et répondez aux messages depuis un seul espace, sur téléphone comme sur ordinateur."
-        },
-        {
-          "name": "Un site rapide, pensé pour Google",
-          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un coiffeur ou un barbier près de chez vous."
+          "text": "Avec le panel admin (compris dès 5 pages), vous mettez à jour vos tarifs saisonniers, vos horaires et vos congés vous-même."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -814,24 +814,90 @@
       ],
       "faq": [
         {
-          "q": "Mes clients peuvent-ils prendre rendez-vous en ligne ?",
-          "a": "Oui, avec la prise de rendez-vous en ligne (fonction sur mesure) : vous ouvrez des créneaux et vos clients en choisissent un. Vous recevez la demande par mail et vous la retrouvez dans votre espace d'administration, où vous pouvez aussi l'annuler."
+          "q": "Puis-je demander un acompte sur les prestations longues ?",
+          "a": "Oui. L'acompte par carte à la réservation (dès 390 €, frais de Stripe en plus) s'active si vous le souhaitez, pour limiter les absences de dernière minute."
+        },
+        {
+          "q": "Faut-il changer mon outil de réservation ou de caisse ?",
+          "a": "Non. Le site peut renvoyer vers votre outil actuel, ou proposer sa propre prise de rendez-vous, selon ce qui convient à votre salon."
+        },
+        {
+          "q": "Comment mettre en avant l'aspect barbier sans perdre la clientèle mixte ?",
+          "a": "En structurant des sections dédiées tout en gardant une identité unique et lisible."
+        },
+        {
+          "q": "Le site est-il rapide sur smartphone ?",
+          "a": "Oui. La navigation et les boutons d'action sont pensés pour une utilisation à une main, et les pages sont allégées pour s'afficher vite."
+        },
+        {
+          "q": "Puis-je proposer des bons cadeaux ou des cartes de soins ?",
+          "a": "Oui, avec un lien vers votre solution de bons cadeaux, ou un module ajouté au site sur demande."
+        },
+        {
+          "q": "Comment gérer les congés du salon ?",
+          "a": "Vous mettez à jour vos horaires et l'annonce de fermeture depuis le panel admin, ou vous me les confiez."
         },
         {
           "q": "Puis-je modifier mes tarifs et mes photos moi-même ?",
           "a": "Oui, avec un panel admin (compris dès 5 pages) : un espace d'administration vous permet de changer vos prestations, vos prix, vos photos et vos créneaux sans passer par moi."
         },
         {
-          "q": "Et si je n'ai pas de belles photos de mes coupes ?",
-          "a": "Envoyez-moi celles que vous avez, même prises avec un téléphone : je les mets en valeur. Vous pourrez en ajouter d'autres au fil des mois."
-        },
-        {
           "q": "En combien de temps mon site est-il en ligne ?",
           "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre salon",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre salon, puis je vous envoie la maquette de votre page d'accueil."
+      "final_title": "Faites tourner votre fauteuil sans couper votre service",
+      "final_text": "Décrivez-moi votre salon : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+      "seo_title": "Site coiffeur et barbier dès 390 € : RDV",
+      "guide": {
+        "eyebrow": "Le guide",
+        "title": "Un site de salon de coiffure et de barbier : l'essentiel",
+        "sections": [
+          {
+            "h": "Les indispensables d'un salon qui convertit",
+            "p": "Sur les recherches de proximité, un prospect compare rapidement la lisibilité de votre offre et la cohérence de votre univers : une carte des prestations par durée et tarif, une galerie de looks réels, la présentation de l'équipe, et un bouton de rendez-vous visible. Le client doit pouvoir réserver à une main depuis son téléphone."
+          },
+          {
+            "h": "Cas concret : sécuriser les créneaux longs et la fidélisation",
+            "p": "Dans un salon mixte ou un barbershop, les absences de dernière minute sur des techniques de deux heures coûtent cher. En associant votre vitrine à la prise de rendez-vous en ligne et à des consignes claires d'acompte ou de report, les créneaux longs sont mieux honorés. Côté rétention, la fidélité et la base clients permettent de proposer des rappels d'entretien (par exemple toutes les 3 semaines pour la barbe, 6 à 8 semaines pour une couleur)."
+          },
+          {
+            "h": "Structurer les forfaits, l'acompte et la preuve sociale",
+            "p": "Toutes les prestations n'ont pas le même impact sur votre planning. Séparer visuellement les forfaits d'entretien, les prestations événementielles (mariage, cortège) et les soins techniques évite les malentendus tarifaires. Pour ancrer votre visibilité sur l'agglomération, cette page dialogue avec vos pages locales comme Cugnaux ou Toulouse, et avec l'affichage d'avis clients réels sur votre site."
+          },
+          {
+            "h": "Ce qui est inclus dès 390 € et le suivi",
+            "p": "Chaque projet démarre sans engagement par une maquette gratuite sous 48 h, pour valider l'identité visuelle et la place du bouton de réservation. Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €. Les échanges se font à distance par défaut, le nom de domaine est enregistré à votre nom, et la maintenance reste facultative à 19 € par mois (préavis d'un mois)."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/paiement-reservation-en-ligne",
+            "label": "Acompte à la réservation"
+          },
+          {
+            "to": "/fr/fidelite-clients",
+            "label": "Fidélité et base clients"
+          },
+          {
+            "to": "/fr/avis-clients-site-internet",
+            "label": "Avis clients sur votre site"
+          },
+          {
+            "to": "/fr/blog/strategie-coiffeur-institut-remplir-agenda",
+            "label": "Remplir son agenda quand on est coiffeur ou en institut"
+          },
+          {
+            "to": "/fr/creation-site-internet-cugnaux",
+            "label": "Création de site à Cugnaux"
+          }
+        ]
+      }
     },
     "restaurant": {
       "meta_title": "Site internet pour restaurant",
@@ -1114,37 +1180,37 @@
     "garage": {
       "meta_title": "Site internet pour garage automobile",
       "eyebrow": "Sites pour garages",
-      "title_a": "Un site pour votre garage où l'on",
-      "title_em": "prend rendez-vous",
-      "title_b": "en quelques clics.",
-      "sub": "Vos prestations d'entretien et de réparation, vos horaires, votre adresse et la prise de rendez-vous en ligne : l'automobiliste voit ce que vous faites, sait où vous trouver et réserve son créneau sans attendre que l'atelier décroche.",
+      "title_a": "Garage automobile :",
+      "title_em": "qualifiez vos entrées atelier",
+      "title_b": "et vos devis mécanique.",
+      "sub": "Pneus, révision, freinage, climatisation, voyant moteur : sans cadrage, chaque appel répète les mêmes questions avant même de savoir si un créneau est libre. Un site qui prépare des dossiers d'atelier exploitables et réduit les appels inutiles. À distance, déplacement sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir la maquette de mon garage",
       "points_eyebrow": "Pour vos clients",
       "points_title": "Ce que les automobilistes cherchent avant de choisir un garage",
       "points": [
         {
-          "name": "Vos prestations",
-          "text": "Entretien et vidange, freins, pneus, climatisation, diagnostic : chaque prestation expliquée simplement, avec un prix de départ si vous le souhaitez."
+          "name": "Des demandes de devis exploitables dès le premier clic",
+          "text": "Type d'intervention, marque, modèle, motorisation, année et kilométrage : votre chef d'atelier reçoit un dossier complet, et chiffre sans rappeler pour les informations de base. La demande de devis en ligne s'ajoute dès 290 €."
         },
         {
-          "name": "Prendre rendez-vous",
-          "text": "Le client choisit un créneau, indique son véhicule et la prestation. Vous recevez la demande par mail et vous la retrouvez dans votre espace d'administration."
+          "name": "Des prestations récurrentes lisibles",
+          "text": "Montage de pneus, géométrie, recharge de climatisation, pré-contrôle technique, amortisseurs, freinage : l'automobiliste retrouve en un coup d'œil ce que vous faites."
         },
         {
-          "name": "Demande de devis",
-          "text": "Pour une réparation plus lourde : un formulaire avec la marque, le modèle et le problème constaté, pour que vous puissiez répondre sans tout redemander par téléphone."
+          "name": "Réception, dépôt et dépannage clairs",
+          "text": "Horaires atelier, dépôt de clés, retrait de véhicule, fermeture et numéro d'urgence : une distinction nette évite les appels pour des questions d'horaires."
         },
         {
-          "name": "Horaires, adresse, accès",
-          "text": "Horaires d'atelier, jours de fermeture, adresse et itinéraire en un clic, avec un bouton d'appel toujours visible sur mobile."
+          "name": "Des garanties et des repères qui rassurent",
+          "text": "Pièces d'origine ou équivalentes, véhicule de courtoisie éventuel, devis préalable, modalités de restitution : ce qu'on veut savoir avant de confier sa voiture."
         },
         {
-          "name": "Marques et services",
-          "text": "Les marques que vous traitez, le prêt de véhicule ou la prise en charge si vous les proposez : tout ce qui fait choisir un garage plutôt qu'un autre."
+          "name": "Se démarquer des centres auto impersonnels",
+          "text": "Vos marques maîtrisées, votre équipement de diagnostic, l'entretien des utilitaires légers et des avis de conducteurs locaux : un automobiliste veut savoir à qui il confie son véhicule."
         },
         {
-          "name": "Un site rapide, pensé pour Google",
-          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un garage près de chez soi."
+          "name": "Un site qui grandit avec l'atelier",
+          "text": "Démarrez avec 1, 3 ou 5 pages, puis ajoutez les véhicules d'occasion, une page utilitaires pour les pros ou la prise de rendez-vous en ligne, sans repartir de zéro."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -1160,24 +1226,86 @@
       "offer_plus": "Jusqu'à 5 pages, avec la prise de rendez-vous en ligne, le formulaire de devis et un espace d'administration pour modifier vos prestations, vos horaires et vos créneaux vous-même.",
       "faq": [
         {
-          "q": "Les clients peuvent-ils prendre rendez-vous en ligne ?",
-          "a": "Oui, avec la prise de rendez-vous en ligne (fonction sur mesure) : vous ouvrez des créneaux, vos clients en choisissent un et vous recevez la demande par mail. Vous pouvez l'annuler depuis votre espace d'administration."
+          "q": "Les clients peuvent-ils réserver un créneau de dépose de véhicule ?",
+          "a": "Oui, avec la prise de rendez-vous en ligne (dès 290 €) : un parcours orienté vers le motif d'intervention et vos disponibilités."
+        },
+        {
+          "q": "Puis-je afficher des véhicules d'occasion ou des offres pneus ?",
+          "a": "Oui. Le site peut évoluer avec des sections dédiées, sans repartir de zéro."
+        },
+        {
+          "q": "Comment éviter les devis incomplets ?",
+          "a": "En choisissant les champs obligatoires du formulaire selon vos habitudes de chiffrage."
+        },
+        {
+          "q": "Le site convient-il aux petits garages indépendants ?",
+          "a": "Oui, dès la formule d'entrée, avec une mise en avant claire de votre savoir-faire mécanique."
+        },
+        {
+          "q": "Puis-je mettre en avant l'entretien des véhicules de société ?",
+          "a": "Oui, avec un bloc dédié aux professionnels : facturation, suivi de flotte, priorité de créneau."
+        },
+        {
+          "q": "Les données saisies dans le formulaire sont-elles protégées ?",
+          "a": "Le formulaire ne demande que ce qui sert au devis, et la demande vous arrive par email. La page de confidentialité du site explique comment les données sont utilisées."
         },
         {
           "q": "Puis-je modifier mes prestations et mes horaires moi-même ?",
           "a": "Oui, avec un panel admin (compris dès 5 pages) : depuis votre espace d'administration, vous changez vos prestations, vos horaires, vos photos et vos créneaux sans passer par moi."
         },
         {
-          "q": "Avez-vous un exemple de site pour un garage ?",
-          "a": "Oui : Garage du Canal, un garage fictif à Toulouse, est en ligne avec les prestations, la prise de rendez-vous, la demande de devis et l'espace d'administration. Vous pouvez le tester. Pour votre propre garage, la maquette gratuite vous montre votre page d'accueil avec votre nom et vos photos, avant tout engagement."
-        },
-        {
           "q": "En combien de temps mon site est-il en ligne ?",
           "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre garage",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre atelier, puis je vous envoie la maquette de votre page d'accueil."
+      "final_title": "Cadrez mieux vos entrées atelier",
+      "final_text": "Décrivez-moi votre garage et les demandes qui reviennent le plus : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+      "seo_title": "Site garage automobile dès 390 € : devis",
+      "guide": {
+        "eyebrow": "Le guide",
+        "title": "Un site de garage : l'essentiel",
+        "sections": [
+          {
+            "h": "Des demandes de devis exploitables dès le premier clic",
+            "p": "Pour qu'un chiffrage soit sérieux et rapide à traiter, le formulaire collecte d'entrée le type d'intervention (vidange, distribution, embrayage, diagnostic électronique), la marque, le modèle, la motorisation, l'année et le kilométrage. Il s'accompagne de prestations récurrentes lisibles (pneus, géométrie, climatisation, pré-contrôle technique, freinage), d'horaires distincts pour l'atelier, la réception et le dépannage, et d'une transparence sur les garanties."
+          },
+          {
+            "h": "Cas concret : filtrer les demandes de révision et de pneus",
+            "p": "Prenons l'exemple d'un atelier indépendant qui reçoit de nombreux appels pour des vidanges et des trains de pneus. Avec une demande de devis en ligne structurée, le conducteur renseigne sa dimension de pneus ou son plan d'entretien, précise s'il veut un contrôle des plaquettes et propose deux créneaux de dépose. Le chef d'atelier vérifie les références avant de rappeler : moins d'allers-retours, plus de demandes transformées en ordres de réparation."
+          },
+          {
+            "h": "Se démarquer des centres auto impersonnels",
+            "p": "Mettre en avant vos agréments, les marques que vous maîtrisez, votre équipement de diagnostic, l'entretien des utilitaires légers et des avis de conducteurs locaux crée un avantage face aux chaînes standardisées. Cette page s'articule avec le site pour artisan du bâtiment, pour les flottes d'artisans, et avec vos communes clés comme Muret ou Toulouse."
+          },
+          {
+            "h": "Ce qui est inclus dès 390 € et le suivi",
+            "p": "Vous démarrez sans engagement par une maquette gratuite sous 48 h, pour valider la hiérarchie entre devis, prise de dépôt et coordonnées. Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €. Les échanges se font à distance par défaut, le nom de domaine est enregistré à votre nom, et la maintenance reste facultative à 19 € par mois (préavis d'un mois)."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
+          },
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          },
+          {
+            "to": "/fr/creation-site-internet-muret",
+            "label": "Création de site à Muret"
+          },
+          {
+            "to": "/fr/offres",
+            "label": "Offres et prix"
+          }
+        ]
+      }
     },
     "toulouse": {
       "meta_title": "Création de site internet à Toulouse",
@@ -5178,11 +5306,11 @@
     "referencement-local": "Référencement local : fiche Google Business, réglages du site, avis clients et rapport chiffré. Mise en place 290 €. Aucune place sur Google n'est promise.",
     "services": "Maintenance et hébergement à 19 € par mois, refonte dès 590 €, mises à jour, emails professionnels, référencement local. Prix affichés.",
     "site-pizzeria": "Site internet pour pizzeria à emporter : carte des pizzas, suppléments, commande sans commission et créneaux de retrait dès 390 €.",
-    "site-coiffeur-barbier": "Site internet pour coiffeur et barbier : prestations, tarifs, galerie et prise de rendez-vous en ligne. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-coiffeur-barbier": "Site internet pour salon de coiffure et barbier : agenda en ligne, forfaits clairs, fidélité client, cas concret et avis dès 390 €. Maquette 48 h.",
     "site-restaurant": "Créez un site pour restaurant : réservation de table, menu du jour, photos de salle et privatisation de groupe dès 390 €. Maquette 48 h.",
     "site-boulangerie-patisserie": "Site internet pour boulangerie et pâtisserie : vitrine en photos, gâteaux sur commande, précommande et horaires. Maquette gratuite sous 48 h, dès 390 €.",
     "site-artisan-batiment": "Site internet pour artisan du bâtiment : galerie de chantiers, zone d'intervention et demande de devis en ligne. Maquette gratuite sous 48 h, dès 390 €.",
-    "site-garage": "Site internet pour garage : prestations, prise de rendez-vous en ligne, demande de devis et horaires. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-garage": "Site pour garage et atelier auto : prise de RDV révision/pneus, demande de devis rapide, cas concret et horaires dès 390 €. Maquette 48 h.",
     "creation-site-internet-toulouse": "Création de site internet à Toulouse et dans l'agglomération : maquette gratuite sous 48 h, dès 390 €. Je me déplace pour vous rencontrer.",
     "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
     "creation-site-internet-colomiers": "Démarquez-vous des grandes enseignes à Colomiers : site vitrine, catalogue local et fidélité client dès 390 € avec ManDev Web.",
