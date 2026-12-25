@@ -631,37 +631,37 @@
     "pizzeria": {
       "meta_title": "Site internet pour pizzeria",
       "eyebrow": "Sites pour pizzerias",
-      "title_a": "Un site pour votre pizzeria qui",
-      "title_em": "remplit",
-      "title_b": "vos tables et vos commandes.",
-      "sub": "Votre carte lisible sur téléphone, un bouton pour appeler ou commander, vos horaires et votre adresse : vos clients vous trouvent, regardent la carte et décident en une minute.",
+      "title_a": "Pizzeria :",
+      "title_em": "encaissez vos commandes à emporter",
+      "title_b": "sans commission.",
+      "sub": "Au coup de feu du vendredi soir, une ligne saturée envoie vos clients vers les plateformes. Un site de vente directe garde votre téléphone libre, votre marge et vos habitués. À distance, déplacement sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir la maquette de ma pizzeria",
       "points_eyebrow": "Pour vos clients",
       "points_title": "Ce que vos clients cherchent, ils le trouvent en un clic",
       "points": [
         {
-          "name": "Votre carte",
-          "text": "Pizzas, prix, ingrédients et allergènes, lisibles sur téléphone. Vous la mettez à jour quand vos prix ou vos recettes changent."
+          "name": "Une carte taillée pour la commande express",
+          "text": "Sur smartphone, on veut décider vite : bases et formats lisibles, tailles et prix clairs, un retrait qu'on choisit en quelques gestes."
         },
         {
-          "name": "Appeler ou commander",
-          "text": "Un bouton d'appel toujours visible et, si vous le souhaitez, la commande en ligne avec paiement par carte sécurisé."
+          "name": "Suppléments et options sans surprise",
+          "text": "Fromage, légumes, œuf, cuisson : les options sont chiffrées de façon claire, jusqu'au récapitulatif."
         },
         {
-          "name": "Horaires et accès",
-          "text": "Vos horaires, votre adresse et l'itinéraire en un clic. Plus de client devant une porte fermée."
+          "name": "Formules duo, menus et boissons",
+          "text": "Des suggestions ciblées pour augmenter le panier moyen sans ralentir la lecture de la carte."
         },
         {
-          "name": "Des photos qui donnent faim",
-          "text": "Une galerie de vos pizzas et de votre salle, que vous alimentez depuis votre espace d'administration."
+          "name": "Maîtriser le coup de feu",
+          "text": "Des créneaux de retrait calés sur la capacité de votre four lissent la production et réduisent les erreurs de tickets, au lieu d'accepter quarante commandes dans le même quart d'heure."
         },
         {
-          "name": "Réservation de table",
-          "text": "Vos clients réservent en ligne et vous recevez la demande par mail, pour remplir la salle les soirs calmes."
+          "name": "Sans commission d'intermédiaire",
+          "text": "Les plateformes prélèvent une commission sur chaque commande et gardent la relation avec votre client. Avec votre site, vos ventes directes gardent leur marge."
         },
         {
-          "name": "Un site rapide, pensé pour Google",
-          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche une pizzeria près de chez vous."
+          "name": "Des habitués qui reviennent chez vous",
+          "text": "Votre promotion du mardi, vos pizzas éphémères, votre relation avec le quartier : tout reste dans votre propre circuit."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -679,20 +679,74 @@
           "a": "Oui, avec un panel admin (compris dès 5 pages) : un espace d'administration vous permet de changer vos plats, vos prix, vos photos et vos horaires sans passer par moi."
         },
         {
-          "q": "Mes clients peuvent-ils commander et payer en ligne ?",
-          "a": "Oui, avec la fonction sur mesure « commande en ligne » : paiement par carte sécurisé. Vous voyez arriver les commandes dans votre espace d'administration."
+          "q": "Puis-je réduire ou bloquer les créneaux quand le four est plein ?",
+          "a": "Oui : vous adaptez vos plages horaires et vos fermetures exceptionnelles selon votre charge."
         },
         {
-          "q": "Et si je n'ai pas de belles photos de mes pizzas ?",
-          "a": "Envoyez-moi celles que vous avez, même prises avec un téléphone : je les mets en valeur. Vous pourrez en ajouter d'autres ensuite."
+          "q": "Le paiement par carte en ligne est-il obligatoire ?",
+          "a": "Non. Le retrait avec règlement au comptoir reste possible, et vous pouvez activer le paiement en ligne plus tard."
+        },
+        {
+          "q": "Quelle différence avec la page pour restaurant ?",
+          "a": "Cette page vise la vente à emporter rapide et la marge directe ; la page restaurant met l'accent sur la salle, les menus et les groupes."
+        },
+        {
+          "q": "Puis-je indiquer les allergènes et la composition de chaque pizza ?",
+          "a": "Oui : chaque fiche peut préciser la base, la garniture et les mentions utiles."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
           "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre pizzeria",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre pizzeria, puis je vous envoie la maquette de votre page d'accueil."
+      "final_title": "Gardez vos marges sur chaque fournée",
+      "final_text": "Décrivez-moi votre pizzeria et votre rythme de service : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+      "seo_title": "Site pizzeria dès 390 € : commande rapide",
+      "guide": {
+        "eyebrow": "Le guide",
+        "title": "Un site de pizzeria : l'essentiel",
+        "sections": [
+          {
+            "h": "Une carte taillée pour la commande express sur mobile",
+            "p": "Sur smartphone, un amateur de pizzas veut composer sa commande sans friction : bases (tomate, crème, blanche) et tailles lisibles, suppléments et cuissons explicites, formules duo, menus et boissons, et un créneau de retrait qu'il voit avant de confirmer. L'enjeu n'est pas de raconter l'histoire d'un restaurant assis, mais de faire passer le client de la carte à la validation en un minimum d'étapes."
+          },
+          {
+            "h": "Maîtriser le coup de feu et la capacité du four",
+            "p": "Un bon outil de commande respecte les limites de votre laboratoire. Organiser des créneaux permet de lisser la production et d'améliorer l'expérience au retrait. Pour encaisser à distance ou structurer le retrait, la page s'articule avec la commande à retirer et la commande avec paiement en ligne, et avec vos pages locales comme Blagnac ou Toulouse."
+          },
+          {
+            "h": "Indépendance et fidélisation des habitués",
+            "p": "Chaque commande passée sur une plateforme renforce la base client de l'intermédiaire. Avec votre propre site, vous gardez la maîtrise de vos promotions, de vos pizzas du moment et de votre relation directe avec le quartier."
+          },
+          {
+            "h": "Ce qui est inclus dès 390 € et le suivi",
+            "p": "Vous démarrez sans engagement par une maquette gratuite sous 48 h, pour valider la lisibilité de la carte et des boutons d'action. Les échanges se font à distance par défaut, avec déplacement sur demande, et le nom de domaine est enregistré à votre nom. La commande à retirer et le paiement par carte (dès 490 €) sont des options ; la maintenance reste facultative à 19 € par mois (préavis d'un mois)."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/commande-a-retirer",
+            "label": "Commande à retirer"
+          },
+          {
+            "to": "/fr/commande-avec-paiement-en-ligne",
+            "label": "Commande à retirer avec paiement par carte"
+          },
+          {
+            "to": "/fr/site-restaurant",
+            "label": "Site pour restaurant"
+          },
+          {
+            "to": "/fr/creation-site-internet-blagnac",
+            "label": "Création de site à Blagnac"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          }
+        ]
+      }
     },
     "barbier": {
       "meta_title": "Site internet pour coiffeur et barbier",
@@ -782,37 +836,37 @@
     "restaurant": {
       "meta_title": "Site internet pour restaurant",
       "eyebrow": "Sites pour restaurants",
-      "title_a": "Un site pour votre restaurant qui donne",
-      "title_em": "envie de réserver",
-      "title_b": "dès la première image.",
-      "sub": "Votre carte et votre menu du jour à jour, vos photos, vos horaires et un bouton pour réserver ou appeler : vos clients se décident en quelques secondes depuis leur téléphone, et vous ne répondez plus aux mêmes questions.",
+      "title_a": "Restaurant :",
+      "title_em": "remplissez votre salle",
+      "title_b": "et mettez votre cuisine en lumière.",
+      "sub": "Un restaurant vend d'abord une ambiance et un moment à table. Votre carte, votre menu du jour, vos photos de salle, la réservation et vos formules de groupe, sur un site qui donne envie avant même de goûter. À distance, avec déplacement sur l'agglomération toulousaine sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir la maquette de mon restaurant",
       "points_eyebrow": "Pour vos clients",
       "points_title": "Ce que vos clients vérifient avant de choisir où dîner",
       "points": [
         {
-          "name": "Votre carte et le menu du jour",
-          "text": "Entrées, plats, desserts et vins avec leurs prix, lisibles sur téléphone. Le menu du jour se change en quelques minutes depuis votre espace d'administration."
+          "name": "Votre carte, votre menu du jour et vos suggestions",
+          "text": "Des intitulés clairs, mis à jour facilement pour suivre le marché et les saisons. Avec le panel admin (compris dès 5 pages), vous changez le menu du jour depuis votre téléphone ou votre ordinateur."
         },
         {
-          "name": "Réserver une table",
-          "text": "Vos clients choisissent un jour, une heure et le nombre de couverts. Vous recevez la demande par mail et vous la confirmez ou la refusez."
+          "name": "Une réservation de table simple",
+          "text": "Le client choisit le service (midi ou soir), le nombre de couverts et ses préférences utiles (terrasse, salle calme, allergies). Vous ne répondez plus aux mêmes questions au téléphone pendant le service."
         },
         {
-          "name": "Photos de la salle et des plats",
-          "text": "Une galerie qui montre l'ambiance, la terrasse et vos assiettes : c'est ce que regardent vos clients avant de lire le prix."
+          "name": "Des photos de salle et d'assiette fidèles",
+          "text": "L'éclairage, l'espacement des tables et le dressage réel valent mieux que des visuels génériques : un convive juge votre exigence avant de goûter votre cuisine."
         },
         {
-          "name": "Horaires, fermetures, accès",
-          "text": "Service du midi, service du soir, jour de fermeture et congés : l'information est toujours à jour, et l'itinéraire s'ouvre en un clic."
+          "name": "Des repères pratiques immédiats",
+          "text": "Accès, parking, dress code éventuel, horaires réels et fermetures exceptionnelles : tout ce qu'on vérifie avant de cliquer sur « Réserver »."
         },
         {
-          "name": "Groupes et événements",
-          "text": "Une page pour les repas de groupe, les anniversaires et la privatisation de la salle, avec un formulaire de demande de devis."
+          "name": "Groupes, privatisations et événements",
+          "text": "Repas de fin d'année, anniversaires, séminaires : un bloc dédié présente vos formules de groupe, vos capacités d'accueil et un formulaire court (date, nombre de couverts, type d'événement)."
         },
         {
-          "name": "Un site rapide, pensé pour Google",
-          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un restaurant près de chez vous."
+          "name": "Votre site, pas un annuaire",
+          "text": "Sur une fiche d'annuaire, vos concurrents apparaissent juste en dessous. Votre site reste votre actif central : votre histoire, vos offres spéciales, vos soirées thématiques."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -828,16 +882,20 @@
       "offer_plus": "Jusqu'à 5 pages, avec la réservation de table, la commande ou le paiement en ligne si vous le souhaitez, et un espace d'administration pour modifier votre carte, vos photos et vos horaires vous-même.",
       "faq": [
         {
-          "q": "Puis-je changer mon menu du jour moi-même ?",
-          "a": "Oui, avec un panel admin (compris dès 5 pages) : depuis votre espace d'administration, vous modifiez vos plats, vos prix, vos photos et vos horaires, sans passer par moi."
+          "q": "Puis-je changer le menu du jour ou les suggestions en quelques minutes ?",
+          "a": "Oui, avec le panel admin (compris dès 5 pages), depuis votre téléphone ou votre ordinateur. Vous pouvez aussi me confier les mises à jour."
         },
         {
-          "q": "Mes clients peuvent-ils réserver en ligne ?",
-          "a": "Oui, avec la prise de rendez-vous en ligne (fonction sur mesure) : ils choisissent un créneau et vous recevez la demande par mail. Si vous préférez rester au téléphone, le site met votre numéro d'appel en évidence."
+          "q": "Peut-on proposer des demandes de privatisation ou des bons cadeaux ?",
+          "a": "Oui : un formulaire de demande de groupe peut être ajouté, et le site peut renvoyer vers votre solution de bons cadeaux si vous en utilisez une."
         },
         {
-          "q": "J'ai déjà une page Facebook ou Instagram, est-ce suffisant ?",
-          "a": "Elle reste utile, et le site s'y relie. Mais un site à vous apparaît dans Google, affiche votre carte sans que le visiteur ait besoin d'un compte, et ne dépend d'aucun réseau social."
+          "q": "Comment différencier la salle de la vente à emporter ?",
+          "a": "En séparant clairement les boutons d'action : réserver une table d'un côté, commander à retirer de l'autre. Si votre activité est surtout à emporter, la page pour pizzeria est plus adaptée."
+        },
+        {
+          "q": "Puis-je garder mon outil de réservation actuel ?",
+          "a": "Oui : le site peut renvoyer vers votre outil, ou proposer sa propre réservation de table, selon ce qui convient à votre organisation."
         },
         {
           "q": "Avez-vous un exemple de site pour un restaurant ?",
@@ -848,8 +906,54 @@
           "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre restaurant",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre restaurant, puis je vous envoie la maquette de votre page d'accueil."
+      "final_title": "Donnez plus d'éclat à votre table",
+      "final_text": "Décrivez-moi votre restaurant : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+      "seo_title": "Site restaurant dès 390 € : table et menu",
+      "guide": {
+        "eyebrow": "Le guide",
+        "title": "Un site de restaurant : l'essentiel",
+        "sections": [
+          {
+            "h": "Valoriser l'expérience sur place avant la réservation",
+            "p": "Un visiteur qui prépare un dîner en couple, un repas de famille ou un déjeuner d'affaires vérifie des repères précis avant de réserver : le menu du jour, la carte des vins et les suggestions ; la réservation (service, couverts, préférences) ; des photos de la salle et des assiettes ; et les repères pratiques (accès, parking, dress code, politique d'attente). Si la carte est introuvable ou les horaires incertains, vous perdez des couverts."
+          },
+          {
+            "h": "Espace groupes, privatisations et événements",
+            "p": "Les repas de fin d'année, anniversaires, séminaires ou pots d'entreprise représentent souvent un panier moyen élevé, mais ils demandent un cadrage particulier. Un bloc ou une page dédiée présente vos formules de groupe, vos capacités d'accueil et un formulaire court, plutôt que de noyer ces demandes dans un message générique."
+          },
+          {
+            "h": "Une visibilité directe, sans dépendre des annuaires",
+            "p": "Beaucoup de restaurateurs s'appuient uniquement sur des fiches tierces. Votre site reste votre actif central : vous y maîtrisez votre storytelling, vos offres spéciales (menus dégustation, accords, soirées thématiques) et vos liens vers vos pages locales, comme la création de site à Toulouse ou à Blagnac."
+          },
+          {
+            "h": "Ce qui est inclus dès 390 € et le suivi",
+            "p": "Chaque projet démarre sans engagement par une maquette gratuite sous 48 h, pour valider l'atmosphère visuelle et la hiérarchie de l'accueil. Les échanges se font à distance par défaut, avec déplacement sur l'agglomération toulousaine sur demande, et le nom de domaine est enregistré à votre nom. Pour faire évoluer votre carte, vous choisissez le panel admin ou la maintenance facultative à 19 € par mois (préavis d'un mois)."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/reservation-en-ligne",
+            "label": "Réservation en ligne pour votre site"
+          },
+          {
+            "to": "/fr/commande-a-retirer",
+            "label": "Commande à retirer"
+          },
+          {
+            "to": "/fr/site-pizzeria",
+            "label": "Site pour pizzeria et vente à emporter"
+          },
+          {
+            "to": "/fr/creation-site-internet-blagnac",
+            "label": "Création de site à Blagnac"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          }
+        ]
+      }
     },
     "boulangerie": {
       "meta_title": "Site internet pour boulangerie et pâtisserie",
@@ -5073,9 +5177,9 @@
     "maintenance-site-internet": "Maintenance de site internet à 19 € par mois : hébergement, sauvegardes, mises à jour de sécurité et une petite modification par mois.",
     "referencement-local": "Référencement local : fiche Google Business, réglages du site, avis clients et rapport chiffré. Mise en place 290 €. Aucune place sur Google n'est promise.",
     "services": "Maintenance et hébergement à 19 € par mois, refonte dès 590 €, mises à jour, emails professionnels, référencement local. Prix affichés.",
-    "site-pizzeria": "Site internet pour pizzeria : votre carte en ligne, un bouton d'appel et de commande, vos horaires et votre adresse. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-pizzeria": "Site internet pour pizzeria à emporter : carte des pizzas, suppléments, commande sans commission et créneaux de retrait dès 390 €.",
     "site-coiffeur-barbier": "Site internet pour coiffeur et barbier : prestations, tarifs, galerie et prise de rendez-vous en ligne. Maquette gratuite sous 48 h, dès 390 €.",
-    "site-restaurant": "Site internet pour restaurant : carte et menu du jour, photos, réservation de table et horaires. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-restaurant": "Créez un site pour restaurant : réservation de table, menu du jour, photos de salle et privatisation de groupe dès 390 €. Maquette 48 h.",
     "site-boulangerie-patisserie": "Site internet pour boulangerie et pâtisserie : vitrine en photos, gâteaux sur commande, précommande et horaires. Maquette gratuite sous 48 h, dès 390 €.",
     "site-artisan-batiment": "Site internet pour artisan du bâtiment : galerie de chantiers, zone d'intervention et demande de devis en ligne. Maquette gratuite sous 48 h, dès 390 €.",
     "site-garage": "Site internet pour garage : prestations, prise de rendez-vous en ligne, demande de devis et horaires. Maquette gratuite sous 48 h, dès 390 €.",
