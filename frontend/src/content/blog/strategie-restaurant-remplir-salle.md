@@ -40,6 +40,7 @@ Quand quelqu'un cherche « restaurant près de moi », il voit d'abord les fiche
 - **Des photos récentes** : les plats, la salle, la terrasse.
 - **Les horaires à jour**, jours fériés et congés compris.
 - **Le lien de réservation**, pour qu'un client décidé n'ait qu'un clic à faire.
+- **Les attributs de l'établissement** : terrasse, accès pour les personnes à mobilité réduite, options végétariennes, plats à emporter. Ils filtrent les recherches et rassurent.
 
 Le détail de tout ce qu'il faut vérifier est dans l'article sur [le système complet pour être choisi](/fr/blog/visibilite-locale-systeme-complet).
 
@@ -53,17 +54,23 @@ Un chevalet avec un QR code sur la table ou au comptoir fait le reste. Répondez
 
 > **Réponse à un avis positif :** « Merci Julie, ravis que le dîner vous ait plu. Au plaisir de vous revoir à notre table. »
 
+> **Réponse à un avis négatif :** « Bonjour Paul, merci de votre retour et désolés pour l'attente de samedi soir. Ce n'est pas le service que nous voulons offrir. Écrivez-nous en message privé pour que nous en parlions : nous aimerions vous accueillir de nouveau dans de meilleures conditions. »
+
+Un avis négatif sans réponse pèse plus lourd qu'un avis négatif auquel vous répondez calmement : les futurs clients lisent aussi votre réponse. Restez poli, ne détaillez pas la réservation du client en public, et proposez d'en parler en privé.
+
 Tout ce qu'il faut savoir sur la demande, les supports et ce que Google interdit, y compris offrir un café contre un avis, est dans l'article [Avis Google : comment en obtenir plus sans les acheter](/fr/blog/avis-google-comment-en-obtenir). Si vous préférez être accompagné, la page [avis clients sur votre site](/fr/avis-clients-site-internet) détaille le kit de collecte à 119 € et le suivi mensuel.
 
 ### 5. Les tables qui ne viennent pas : rappel et acompte
 
-Une table de six qui ne vient pas un samedi soir pèse lourd. Deux gestes limitent ces absences.
+Une table de six qui ne vient pas un samedi soir pèse lourd. Prenons un exemple : deux tables de six qui ne viennent pas, avec 30 € par personne, c'est 12 × 30 €, soit 360 € perdus en une soirée. Calculez avec votre propre ticket moyen. Deux gestes limitent ces absences.
 
 **Un rappel avant le service.** Un message le jour même ou la veille laisse au client le temps de prévenir, et à vous de libérer la table.
 
 > **Un SMS de rappel :** « Bonjour Marc, nous vous attendons ce soir à 20 h pour 6 personnes. Un empêchement ? Répondez à ce message, nous libérons la table. STOP pour ne plus recevoir nos messages. »
 
-> **Attention.** Le rappel est un message envoyé au client : demandez son accord au moment de la réservation, avec une case non cochée d'avance, et gardez toujours un moyen simple de se désinscrire.
+> **Attention.** Le rappel est un message envoyé au client : demandez son accord au moment de la réservation, avec une case non cochée d'avance, et gardez toujours un moyen simple de se désinscrire. Ce rappel concerne une réservation déjà prise. Un message promotionnel (une offre, un menu de saison) est différent : il demande l'accord préalable et explicite du client.
+
+**Une liste d'attente.** Quand un client annule à 18 h 30, la table n'est pas perdue si vous avez une liste de clients prêts à venir. Gardez les coordonnées de ceux qui n'ont pas trouvé de place, avec leur accord, et prévenez-les.
 
 **Un acompte pour les grandes tables.** Pour un groupe, un soir de fête ou un menu à l'avance, demandez un acompte à la réservation et écrivez la règle noir sur blanc : par exemple, acompte rendu si le client prévient 48 h avant. C'est le rôle du [paiement en ligne des réservations](/fr/paiement-reservation-en-ligne), dès 390 €. Les tables de deux, elles, restent le plus souvent sans acompte : réservez-le aux cas où une absence coûte cher.
 
@@ -74,6 +81,9 @@ Un client content revient, mais pas forcément chez vous si personne ne le lui r
 - **Une carte de fidélité** : le dixième repas, ou un dessert offert.
 - **Un message au bon moment** : le menu de saison, une soirée à thème.
 - **Un geste pour les habitués** : la table qu'ils aiment, leur plat préféré qu'on retient.
+- **Une offre pour les créneaux creux** : un menu du mardi soir ou du mercredi midi, plutôt qu'une remise toute la semaine.
+
+Instagram et Google ne vous appartiennent pas : un algorithme peut cacher vos publications du jour au lendemain. Un fichier de clients qui ont accepté de recevoir vos messages (par e-mail ou par SMS) est le seul canal qui reste à vous.
 
 Une carte de fidélité numérique, avec la base de vos clients et la gestion de vos offres, est possible sur votre site : la page [fidélité, base clients et offres](/fr/fidelite-clients) donne le détail, dès 490 €.
 
@@ -107,4 +117,4 @@ Ensuite, gardez le rythme : une demande d'avis à chaque table, un rappel pour c
 
 **Puis-je publier les photos de mes clients ?** Seulement avec leur accord, surtout si on reconnaît leur visage. Demandez-le avant de publier, et gardez une trace écrite.
 
-Vous tenez un restaurant et voulez savoir par où commencer ? [Contactez-moi](/fr/contact) : je vous dirai ce qui manque en priorité.
+Vous tenez un restaurant et voulez savoir par où commencer ? [Demandez-moi un audit express](/fr/contact), gratuit, de votre fiche Google et de votre parcours de réservation : je vous dirai ce qui manque en priorité.
