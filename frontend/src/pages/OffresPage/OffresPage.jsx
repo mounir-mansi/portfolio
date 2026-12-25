@@ -184,6 +184,21 @@ function OffresContent() {
 
           <div className="off-sim">
             <div className="off-panel">
+              {/* Le mode de paiement */}
+              <fieldset className="off-group">
+                <legend className="off-legend">{o("mode_title")}</legend>
+                <div className="off-seg">
+                  <label className={mensuel ? "" : "is-on"}>
+                    <input type="radio" name="mode" value="comptant" checked={!mensuel} onChange={() => setMode("comptant")} />
+                    <span>{o("mode_cash")}</span>
+                  </label>
+                  <label className={mensuel ? "is-on" : ""}>
+                    <input type="radio" name="mode" value="mensuel" checked={mensuel} onChange={() => setMode("mensuel")} />
+                    <span>{o("mode_24")}</span>
+                  </label>
+                </div>
+              </fieldset>
+
               {/* Les pages */}
               <fieldset className="off-group">
                 <legend className="off-legend">{o("pages_title")}</legend>
@@ -270,21 +285,6 @@ function OffresContent() {
                   </span>
                   <span className="off-option-price">+{euro(TARIFS.emailsPro)}</span>
                 </label>
-              </fieldset>
-
-              {/* Le mode de paiement */}
-              <fieldset className="off-group">
-                <legend className="off-legend">{o("mode_title")}</legend>
-                <div className="off-seg">
-                  <label className={mensuel ? "" : "is-on"}>
-                    <input type="radio" name="mode" value="comptant" checked={!mensuel} onChange={() => setMode("comptant")} />
-                    <span>{o("mode_cash")}</span>
-                  </label>
-                  <label className={mensuel ? "is-on" : ""}>
-                    <input type="radio" name="mode" value="mensuel" checked={mensuel} onChange={() => setMode("mensuel")} />
-                    <span>{o("mode_24")}</span>
-                  </label>
-                </div>
               </fieldset>
             </div>
 
