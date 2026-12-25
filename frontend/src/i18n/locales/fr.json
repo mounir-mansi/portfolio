@@ -1498,27 +1498,123 @@
             "p": "Les prix de départ annoncés publiquement par des agences et des indépendants toulousains pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique et la réactivité d'une structure légère."
           },
           {
-            "h": "Comment se passe le projet",
-            "p": "Nous échangeons d'abord par téléphone pour parler de votre activité et de vos clients. Je vous envoie ensuite, gratuitement et sous 48 h, la maquette de votre page d'accueil. Si elle vous convient, vous me transmettez vos textes et vos photos, ou je vous aide à les préparer. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Je vous forme ensuite une heure en visioconférence pour modifier vos contenus vous-même."
-          },
-          {
-            "h": "Ce que vous gardez",
-            "p": "Votre nom de domaine est enregistré à votre nom : si un jour vous changez de prestataire, vous gardez votre adresse. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Et si la maquette ne vous convient pas, vous ne payez rien."
-          },
-          {
             "h": "Pour quelles activités",
-            "p": "J'ai construit des exemples pour les pizzerias, les restaurants, les coiffeurs et barbiers, les boulangeries, les artisans du bâtiment et les garages. Si votre activité n'est pas dans la liste, la méthode est la même : un site clair, rapide sur mobile, avec vos prix, vos horaires et un moyen de vous contacter."
+            "p": "J'ai construit des exemples pour les pizzerias, les restaurants, les coiffeurs et barbiers, les boulangeries, les artisans du bâtiment, les garages, les coachs sportifs et les auto-écoles. Si votre activité n'est pas dans la liste, la méthode est la même : un site clair, rapide sur mobile, avec vos horaires, vos prix et un moyen de vous joindre ou de réserver."
           }
         ],
         "links_title": "À lire aussi",
         "links": [
-          { "to": "/fr/blog/cout-site-internet-toulouse", "label": "Combien coûte un site internet à Toulouse" },
-          { "to": "/fr/blog/agence-web-ou-freelance-toulouse", "label": "Agence web ou freelance à Toulouse" },
-          { "to": "/fr/services", "label": "Mes services" },
-          { "to": "/fr/maintenance-site-internet", "label": "La maintenance" },
-          { "to": "/fr/refonte-site-internet", "label": "La refonte de site" }
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Combien coûte un site internet à Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agence web ou freelance à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Mes services"
+          },
+          {
+            "to": "/fr/maintenance-site-internet",
+            "label": "La maintenance"
+          },
+          {
+            "to": "/fr/refonte-site-internet",
+            "label": "La refonte de site"
+          }
         ]
       },
+      "grilles": [
+        {
+          "title": "Votre commune dans l'agglomération toulousaine",
+          "intro": "Une page par commune, avec l'angle qui compte pour les commerçants et les artisans du secteur.",
+          "items": [
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret",
+              "angle": "Artisans, garages et commerces du centre ancien : devis et zone d'intervention."
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac",
+              "angle": "Restaurants et commerces : carte, réservation et commande à retirer."
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers",
+              "angle": "Commerces indépendants face aux grandes enseignes : fidélité et avis."
+            },
+            {
+              "to": "/fr/creation-site-internet-tournefeuille",
+              "label": "Tournefeuille",
+              "angle": "Cabinets, bien-être et commerces de proximité : rendez-vous rassurants."
+            },
+            {
+              "to": "/fr/creation-site-internet-balma",
+              "label": "Balma",
+              "angle": "Artisans et entreprises : crédibilité et demandes de devis qualifiées."
+            },
+            {
+              "to": "/fr/creation-site-internet-cugnaux",
+              "label": "Cugnaux",
+              "angle": "Salons, barbiers et ateliers : réservation depuis le téléphone."
+            },
+            {
+              "to": "/fr/creation-site-internet-ramonville",
+              "label": "Ramonville-Saint-Agne",
+              "angle": "Coachs et studios : séance d'essai et offres récurrentes."
+            }
+          ]
+        },
+        {
+          "title": "Votre activité",
+          "intro": "Une page par métier, avec les fonctions utiles à votre clientèle.",
+          "items": [
+            {
+              "to": "/fr/site-restaurant",
+              "label": "Restaurant",
+              "angle": "Carte, menu du jour, réservation de table et formules de groupe."
+            },
+            {
+              "to": "/fr/site-pizzeria",
+              "label": "Pizzeria",
+              "angle": "Vente à emporter rapide, créneaux de retrait et commande sans commission."
+            },
+            {
+              "to": "/fr/site-coiffeur-barbier",
+              "label": "Coiffeur et barbier",
+              "angle": "Agenda en ligne, forfaits clairs et fidélité des clients."
+            },
+            {
+              "to": "/fr/site-garage",
+              "label": "Garage automobile",
+              "angle": "Demandes de devis exploitables et rendez-vous atelier."
+            },
+            {
+              "to": "/fr/site-artisan-batiment",
+              "label": "Artisan du bâtiment",
+              "angle": "Chantiers avant / après, zone d'intervention et devis qualifiés."
+            },
+            {
+              "to": "/fr/site-boulangerie-patisserie",
+              "label": "Boulangerie-pâtisserie",
+              "angle": "Commandes de gâteaux et de fêtes, retrait en boutique, allergènes."
+            },
+            {
+              "to": "/fr/site-coach-sportif",
+              "label": "Coach sportif",
+              "angle": "Séance d'essai, formules et suivi récurrent des élèves."
+            },
+            {
+              "to": "/fr/site-auto-ecole",
+              "label": "Auto-école",
+              "angle": "Formules comparées, pièces du dossier et inscription en ligne."
+            }
+          ]
+        }
+      ],
       "demo_title": "Un exemple de site pour un commerce toulousain",
       "demo_text": "{{name}}, un coiffeur et barbier à Toulouse : les prestations avec leurs prix, une galerie, et la prise de rendez-vous en ligne sur des créneaux que le patron gère lui-même.",
       "demo_points": [
