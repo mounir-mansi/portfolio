@@ -5,6 +5,7 @@ import { BLOG_ARTICLES, BLOG_INDEX, BLOG_SLUG, BLOG_PUBLIC, blogArticle, blogDes
 import { parseMarkdown, parseInline, extraireFaq, enTexteBrut, compterMots, typoFr } from "../src/utils/markdown.js";
 import { METIERS } from "../src/data/metiers.js";
 import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
+import { BLOG_LIENS } from "../src/data/blogLiens.js";
 import { routes } from "./prerender.mjs";
 
 const DOSSIER = new URL("../src/content/blog/", import.meta.url);
@@ -172,4 +173,22 @@ test("markdown : illustrations et modèles de message", () => {
   assert.equal(blocs[3].variante, "exemple");
   assert.deepEqual(blocs[4], { type: "illustration", nom: "carte-fidelite" });
   assert.ok(!blocs.some((b) => b.type === "paragraphe" && /fiche-google|carte-fidelite/.test(b.texte)), "les marqueurs n'apparaissent pas dans le texte");
+});
+
+test("maillage : chaque article du blog renvoie vers 2 à 4 pages du site qui existent, sans doublon", () => {
+  const valides = new Set([
+    "/fr/contact", `/fr/${SERVICES_SLUG}`, `/fr/${OFFRES_SLUG}`,
+    ...SERVICE_PAGES.map((s) => `/fr/${s.slug}`),
+    ...METIERS.map((m) => `/fr/${m.slug}`),
+  ]);
+  for (const a of BLOG_ARTICLES) {
+    const liens = BLOG_LIENS[a.slug];
+    assert.ok(Array.isArray(liens) && liens.length >= 2 && liens.length <= 4, `${a.slug} : 2 à 4 liens attendus`);
+    assert.equal(new Set(liens.map((l) => l.to)).size, liens.length, `${a.slug} : lien en double`);
+    for (const l of liens) {
+      assert.ok(valides.has(l.to), `${a.slug} : page inconnue ${l.to}`);
+      assert.ok(l.label && l.label.length > 5, `${a.slug} : texte du lien vide pour ${l.to}`);
+    }
+  }
+  for (const slug of Object.keys(BLOG_LIENS)) assert.ok(slug && typeof slug === "string");
 });
