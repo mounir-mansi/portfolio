@@ -474,7 +474,10 @@ export default function QuickQuote({ variant = "section", onClose } = {}) {
 
   // Dans la modale : seulement le formulaire, avec un titre court à la première étape
   if (variant === "modal") {
-    const terms = t("quote.terms", { returnObjects: true });
+    // Dans la modale on garde "Gratuite · Sous 48 h" : le 3e terme ("Sans engagement") est retiré
+    // ici seulement (décision 25/12), le bandeau des pages garde les 3 termes.
+    const allTerms = t("quote.terms", { returnObjects: true });
+    const terms = Array.isArray(allTerms) ? allTerms.slice(0, 2) : allTerms;
     return (
       <div className="quote quote--modal">
         {step === 1 && (
