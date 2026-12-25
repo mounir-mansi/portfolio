@@ -117,8 +117,8 @@
           "Copias de seguridad y supervisión",
           "Actualizaciones de seguridad",
           "Respuesta en 48 horas",
-          "Primer mes gratis, incluido en la fórmula de 24 meses",
-          "1.er mes gratis, incluido en la fórmula de 24 meses"
+          "3 meses gratis con la compra única, incluido en la fórmula de 24 meses",
+          "3 meses gratis con la compra única, incluido en la fórmula de 24 meses"
         ]
       }
     ],
@@ -495,7 +495,7 @@
     "formule-24-mois": "Paga tu sitio web en 24 cuotas mensuales: precio total indicado, sitio tuyo después de la última cuota, compra anticipada posible, nombre de dominio a tu nombre desde el primer día.",
     "domaine-a-votre-nom": "Nombre de dominio a tu nombre: compro, pago y renuevo tu dirección, sigues siendo el propietario y conservas el acceso con una simple petición.",
     "refonte-site-internet": "Rediseño de sitio web desde 590 €: auditoría, nuevo diseño legible en el móvil, redirecciones para conservar tu posicionamiento en Google. Tu sitio antiguo sigue en línea durante las obras.",
-    "maintenance-site-internet": "Mantenimiento de sitio web a 19 € al mes: alojamiento seguro, copias de seguridad, vigilancia, actualizaciones de seguridad y una pequeña modificación al mes. 1.er mes gratis, incluido en la fórmula de 24 meses.",
+    "maintenance-site-internet": "Mantenimiento de sitio web a 19 € al mes: alojamiento seguro, copias de seguridad, vigilancia, actualizaciones de seguridad y una pequeña modificación al mes. 3 meses gratis con la compra única, incluido en la fórmula de 24 meses.",
     "referencement-local": "SEO local: ficha de Google Business, ajustes del sitio, reseñas de clientes e informe con cifras. Puesta en marcha 290 €. No se promete ningún puesto en Google.",
     "services": "Servicios en torno a tu sitio: mantenimiento y alojamiento a 19 € al mes, rediseño desde 590 €, actualizaciones, emails profesionales, SEO local. Precios indicados.",
     "site-pizzeria": "Sitio web para pizzería: tu carta en línea, un botón de llamada y pedido, tu horario y tu dirección. Maqueta gratuita en 48 horas, desde 390 €.",
@@ -745,9 +745,9 @@
             "Botón de llamada",
             "Pago en 2 veces: la mitad al hacer el pedido, la mitad en la entrega",
             "Aviso legal, privacidad y condiciones de venta además, no contadas en las dos páginas",
-            "Mantenimiento opcional: 19 € al mes, 1.er mes gratis, con una pequeña modificación al mes"
+            "Mantenimiento gratis 3 meses, y después opcional: 19 € al mes, o solo alojamiento a 5 € al mes"
           ],
-          "note": "Para comparar: el sitio solo cuesta 390 €. Con el mantenimiento durante 24 meses (19 € al mes, 1.er mes gratis: 23 meses facturados de 24), el total es de 827 €."
+          "note": "Compra única: el sitio es tuyo en cuanto está pagado por completo. Mantenimiento gratis 3 meses, y después a tu elección: mantenimiento a 19 € al mes o solo alojamiento a 5 € al mes."
         },
         {
           "mode": "mensuel",
@@ -764,7 +764,7 @@
             "Compra anticipada posible en cualquier momento",
             "Domiciliación automática cada mes"
           ],
-          "note": "Para comparar: 39 € al mes durante 24 meses suman 936 € en total, mantenimiento y alojamiento incluidos, sin desembolsar 390 € de golpe."
+          "note": "Un solo precio al mes, todo incluido: el sitio, el alojamiento y el mantenimiento. El sitio es tuyo después de la 24.ª cuota."
         }
       ],
       "meta_title": "Sitio web de 1 página + Contacto desde 390 €",
@@ -855,8 +855,12 @@
           "a": "Una vez aprobada la maqueta y recibidos tus contenidos (textos, fotos, logo), el plazo exacto se confirma desde nuestra primera conversación, antes de cualquier compromiso."
         },
         {
-          "q": "¿Qué diferencia hay entre pagar al contado y en 24 meses?",
-          "a": "Al contado, pagas el sitio una vez (en 2 veces si quieres: la mitad al hacer el pedido, la mitad en la entrega), y luego el mantenimiento a 19 € al mes si lo deseas (1.er mes gratis). En 24 meses, todo está en la cuota, mantenimiento incluido, y el sitio es tuyo después de la última. En 24 meses, el pago al contado con mantenimiento sale a 827 €, frente a 936 € en cuotas: la cuota te evita desembolsar 390 € de golpe."
+          "q": "¿Qué diferencia hay entre la compra única y la fórmula todo incluido?",
+          "a": "Son dos fórmulas distintas. Compra única: pagas el sitio una vez (en 2 veces si quieres: la mitad al hacer el pedido, la mitad en la entrega) y es tuyo. El mantenimiento es gratis 3 meses, y después decides si lo mantienes (19 € al mes). Fórmula todo incluido: una cuota mensual durante 24 meses que incluye el sitio, el alojamiento y el mantenimiento; el sitio es tuyo después de la última."
+        },
+        {
+          "q": "¿Y si dejo el mantenimiento?",
+          "a": "El sitio sigue en línea solo con el alojamiento, a 5 € al mes (sin modificaciones). También puedes volver a ponerlo en línea en otro sitio, por tu cuenta: el sitio es tuyo, y tu nombre de dominio también."
         },
         {
           "q": "¿Qué pasa si aún no tengo mis textos o mis fotos?",
@@ -880,9 +884,9 @@
             "Botón de llamada y formulario de contacto",
             "Pago en 2 veces: la mitad al hacer el pedido, la mitad en la entrega",
             "Aviso legal, privacidad y condiciones de venta además, no contados en las tres páginas",
-            "Mantenimiento opcional: 19 € al mes, 1.er mes gratis, con una pequeña modificación al mes"
+            "Mantenimiento gratis 3 meses, y después opcional: 19 € al mes, o solo alojamiento a 5 € al mes"
           ],
-          "note": "Para comparar: el sitio solo cuesta 490 €. Con el mantenimiento durante 24 meses (19 € al mes, 1.er mes gratis: 23 meses facturados de 24), el total es de 927 €."
+          "note": "Compra única: el sitio es tuyo en cuanto está pagado por completo. Mantenimiento gratis 3 meses, y después a tu elección: mantenimiento a 19 € al mes o solo alojamiento a 5 € al mes."
         },
         {
           "mode": "mensuel",
@@ -898,7 +902,7 @@
             "Compra anticipada posible en cualquier momento",
             "Domiciliación automática cada mes"
           ],
-          "note": "Para comparar: 49 € al mes durante 24 meses suman 1.176 € en total, mantenimiento y alojamiento incluidos, sin desembolsar 490 € de golpe."
+          "note": "Un solo precio al mes, todo incluido: el sitio, el alojamiento y el mantenimiento. El sitio es tuyo después de la 24.ª cuota."
         }
       ],
       "meta_title": "Sitio web de 3 páginas desde 490 €",
@@ -985,8 +989,12 @@
           "a": "Una vez aprobada la maqueta y recibidos tus contenidos (textos, fotos, logo), el plazo exacto se confirma desde nuestra primera conversación, antes de cualquier compromiso."
         },
         {
-          "q": "¿Qué diferencia hay entre pagar al contado y en 24 meses?",
-          "a": "Al contado, pagas el sitio una vez (en 2 veces si quieres: la mitad al hacer el pedido, la mitad en la entrega), y luego el mantenimiento a 19 € al mes si lo deseas (1.er mes gratis). En 24 meses, todo está en la cuota, mantenimiento incluido, y el sitio es tuyo después de la última. En 24 meses, el pago al contado con mantenimiento sale a 927 €, frente a 1.176 € en cuotas: la cuota te evita desembolsar 490 € de golpe."
+          "q": "¿Qué diferencia hay entre la compra única y la fórmula todo incluido?",
+          "a": "Son dos fórmulas distintas. Compra única: pagas el sitio una vez (en 2 veces si quieres: la mitad al hacer el pedido, la mitad en la entrega) y es tuyo. El mantenimiento es gratis 3 meses, y después decides si lo mantienes (19 € al mes). Fórmula todo incluido: una cuota mensual durante 24 meses que incluye el sitio, el alojamiento y el mantenimiento; el sitio es tuyo después de la última."
+        },
+        {
+          "q": "¿Y si dejo el mantenimiento?",
+          "a": "El sitio sigue en línea solo con el alojamiento, a 5 € al mes (sin modificaciones). También puedes volver a ponerlo en línea en otro sitio, por tu cuenta: el sitio es tuyo, y tu nombre de dominio también."
         },
         {
           "q": "¿Qué pasa si aún no tengo mis textos o mis fotos?",
@@ -1010,9 +1018,9 @@
             "Página adicional: 150 €",
             "Pago en 2 veces: la mitad al hacer el pedido, la mitad en la entrega",
             "Aviso legal, privacidad y condiciones de venta además, no contados en las páginas",
-            "Mantenimiento opcional: 19 € al mes, 1.er mes gratis, con una pequeña modificación al mes"
+            "Mantenimiento gratis 3 meses, y después opcional: 19 € al mes, o solo alojamiento a 5 € al mes"
           ],
-          "note": "Para comparar: el sitio solo cuesta 990 €. Con el mantenimiento durante 24 meses (19 € al mes, 1.er mes gratis: 23 meses facturados de 24), el total es de 1.427 €."
+          "note": "Compra única: el sitio es tuyo en cuanto está pagado por completo. Mantenimiento gratis 3 meses, y después a tu elección: mantenimiento a 19 € al mes o solo alojamiento a 5 € al mes."
         },
         {
           "mode": "mensuel",
@@ -1028,7 +1036,7 @@
             "Compra anticipada posible en cualquier momento",
             "Domiciliación automática cada mes"
           ],
-          "note": "Para comparar: 69 € al mes durante 24 meses suman 1.656 € en total, mantenimiento y alojamiento incluidos, sin desembolsar 990 € de golpe."
+          "note": "Un solo precio al mes, todo incluido: el sitio, el alojamiento y el mantenimiento. El sitio es tuyo después de la 24.ª cuota."
         }
       ],
       "meta_title": "Sitio web de 5 páginas o más desde 990 €",
@@ -1111,8 +1119,12 @@
           "a": "Son funciones a medida, con su precio indicado, que añado a tu sitio. Mira la página de funciones a medida."
         },
         {
-          "q": "¿Qué diferencia hay entre pagar al contado y en 24 meses?",
-          "a": "Al contado, pagas el sitio una vez (en 2 veces si quieres: la mitad al hacer el pedido, la mitad en la entrega), y luego el mantenimiento a 19 € al mes si lo deseas (1.er mes gratis). En 24 meses, todo está en la cuota, mantenimiento incluido, y el sitio es tuyo después de la última. En 24 meses, el pago al contado con mantenimiento sale a 1.427 €, frente a 1.656 € en cuotas."
+          "q": "¿Qué diferencia hay entre la compra única y la fórmula todo incluido?",
+          "a": "Son dos fórmulas distintas. Compra única: pagas el sitio una vez (en 2 veces si quieres: la mitad al hacer el pedido, la mitad en la entrega) y es tuyo. El mantenimiento es gratis 3 meses, y después decides si lo mantienes (19 € al mes). Fórmula todo incluido: una cuota mensual durante 24 meses que incluye el sitio, el alojamiento y el mantenimiento; el sitio es tuyo después de la última."
+        },
+        {
+          "q": "¿Y si dejo el mantenimiento?",
+          "a": "El sitio sigue en línea solo con el alojamiento, a 5 € al mes (sin modificaciones). También puedes volver a ponerlo en línea en otro sitio, por tu cuenta: el sitio es tuyo, y tu nombre de dominio también."
         },
         {
           "q": "¿Qué pasa si aún no tengo mis textos o mis fotos?",
@@ -1221,8 +1233,8 @@
       ],
       "faq": [
         {
-          "q": "¿Por qué pagar más que al contado?",
-          "a": "Porque la cuota incluye el alojamiento y el mantenimiento durante 24 meses, y reparte el pago en el tiempo. Al contado, pagas 490 € y luego el mantenimiento a 19 € al mes (1.er mes gratis): el total en 24 meses es de 927 €, frente a 1.176 € en cuotas."
+          "q": "¿Qué incluye la fórmula todo incluido?",
+          "a": "El sitio, el alojamiento, el mantenimiento y una pequeña modificación al mes, durante 24 meses, en una sola cuota mensual. El sitio es tuyo después de la última."
         },
         {
           "q": "¿Puedo dejarlo cuando quiera?",
@@ -2301,7 +2313,7 @@
           "price": "19 €",
           "name": "Mantenimiento",
           "unit": "/ mes",
-          "tagline": "El sitio sigue en línea y seguro. 1.er mes gratis, incluido en la fórmula de 24 meses.",
+          "tagline": "El sitio sigue en línea y seguro. 3 meses gratis con la compra única, incluido en la fórmula de 24 meses.",
           "items": [
             "Alojamiento seguro y certificado SSL",
             "Copias de seguridad automáticas",
@@ -2317,8 +2329,8 @@
       "title_a": "Tu sitio sigue en línea,",
       "title_em": "al día y protegido",
       "title_b": "sin que tengas que pensarlo.",
-      "sub": "Alojamiento seguro, copias de seguridad, vigilancia y actualizaciones: me ocupo de la parte técnica, tú conservas tu oficio. 19 € al mes, 1.er mes gratis, una pequeña modificación al mes incluida, preaviso de un mes. Incluido en la fórmula de 24 meses.",
-      "hero_price": "19 € al mes · 1.er mes gratis · Una pequeña modificación al mes incluida · Incluido en la fórmula de 24 meses",
+      "sub": "Alojamiento seguro, copias de seguridad, vigilancia y actualizaciones: me ocupo de la parte técnica, tú conservas tu oficio. 19 € al mes, 3 meses gratis con la compra única, una pequeña modificación al mes incluida, preaviso de un mes. Incluido en la fórmula de 24 meses.",
+      "hero_price": "19 € al mes · 3 meses gratis con la compra única · Una pequeña modificación al mes incluida · Incluido en la fórmula de 24 meses",
       "prices_eyebrow": "Precio",
       "prices_title": "Una sola oferta, clara",
       "aside_title": "Lo que funciona por ti",
@@ -2840,7 +2852,7 @@
     "price_24": "/ mes durante 24 meses",
     "once_options": "Opciones pagadas una vez: {{amount}}",
     "total_24": "Total en 24 meses: {{amount}}, mantenimiento incluido.",
-    "note_cash": "El pago al contado se hace en 2 veces: la mitad al hacer el pedido, la mitad en la entrega. Después, el mantenimiento es opcional: 19 € al mes, 1.er mes gratis, con una pequeña modificación al mes. El sitio es tuyo en cuanto está pagado por completo.",
+    "note_cash": "Compra única: el sitio es tuyo en cuanto está pagado por completo. Mantenimiento gratis 3 meses, y después a tu elección: mantenimiento a 19 € al mes o solo alojamiento a 5 € al mes.",
     "note_24": "Alojamiento y mantenimiento incluidos. El sitio es tuyo después de la cuota 24; tu nombre de dominio lo es desde el primer día.",
     "admin_line": "Panel de administración incluido",
     "summary_cash": "Sitio de {{pages}} ({{list}}), pago al contado: {{price}}.",
@@ -2857,8 +2869,8 @@
         "a": "Es el precio de la configuración elegida. Después de hablar, te confirmo el precio exacto antes de cualquier compromiso: luego no cambia."
       },
       {
-        "q": "¿Por qué la cuota mensual es más cara que el precio dividido entre 24?",
-        "a": "Porque la cuota incluye el alojamiento y el mantenimiento durante 24 meses, y reparte el pago en el tiempo. Al contado, el mantenimiento es opcional a 19 € al mes: en 24 meses, el pago al contado sale más barato (por ejemplo 927 € frente a 1.176 € para un sitio de 3 páginas)."
+        "q": "¿Qué incluye la fórmula todo incluido?",
+        "a": "El sitio, el alojamiento, el mantenimiento y una pequeña modificación al mes, durante 24 meses, en una sola cuota mensual. El sitio es tuyo después de la última."
       },
       {
         "q": "¿Está incluido el aviso legal?",
@@ -3159,7 +3171,7 @@
         },
         {
           "name": "Mantenimiento, 19 € al mes",
-          "text": "El alojamiento y el nombre de dominio están incluidos, con las actualizaciones de seguridad, las copias de seguridad y una pequeña modificación al mes. 1.er mes gratis, preaviso de un mes, incluido en la fórmula de 24 meses."
+          "text": "El alojamiento y el nombre de dominio están incluidos, con las actualizaciones de seguridad, las copias de seguridad y una pequeña modificación al mes. 3 meses gratis con la compra única, preaviso de un mes, incluido en la fórmula de 24 meses."
         },
         {
           "name": "Plazo",
@@ -3292,7 +3304,7 @@
         },
         {
           "name": "Mantenimiento, 19 € al mes",
-          "text": "El alojamiento y el nombre de dominio están incluidos, con las actualizaciones de seguridad, las copias de seguridad y una pequeña modificación al mes. 1.er mes gratis, preaviso de un mes, incluido en la fórmula de 24 meses."
+          "text": "El alojamiento y el nombre de dominio están incluidos, con las actualizaciones de seguridad, las copias de seguridad y una pequeña modificación al mes. 3 meses gratis con la compra única, preaviso de un mes, incluido en la fórmula de 24 meses."
         },
         {
           "name": "Plazo",

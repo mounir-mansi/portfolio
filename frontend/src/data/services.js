@@ -58,7 +58,7 @@ export const TARIFS = {
   adminComptant: 190, // panel admin sur 3 ou 4 pages
   blog: 190, // pack blog, paiement unique
   emailsPro: 90, // mise en place des emails pro, paiement unique
-  maintenance: 19, // par mois, en comptant (1er mois offert) ; comprise dans la mensualité en 24 mois. Une petite modification par mois incluse.
+  maintenance: 19, // par mois, en comptant (3 mois offerts) ; comprise dans la mensualité en 24 mois. Une petite modification par mois incluse.
   mensuel2: 39, // 24 mois, formule d'entrée (Accueil + Contact), maintenance comprise
   mensuel3: 49, // 24 mois, 3 pages, maintenance comprise
   mensuel4: 55, // 24 mois, 4 pages

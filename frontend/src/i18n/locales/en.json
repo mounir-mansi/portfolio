@@ -117,8 +117,8 @@
           "Backups and monitoring",
           "Security updates",
           "Reply within 48 hours",
-          "First month free, included in the 24-month plan",
-          "1st month free, included in the 24-month plan"
+          "3 months free with a one-off purchase, included in the 24-month plan",
+          "3 months free with a one-off purchase, included in the 24-month plan"
         ]
       }
     ],
@@ -495,7 +495,7 @@
     "formule-24-mois": "Pay for your website in 24 monthly payments: total price shown, site yours after the last payment, buy-out possible, domain name in your name from day one.",
     "domaine-a-votre-nom": "Domain name in your name: I buy, pay for and renew your address, you remain the owner and keep access on simple request.",
     "refonte-site-internet": "Website redesign from €590: audit, new design readable on mobile, redirects to keep your Google ranking. Your old site stays online during the work.",
-    "maintenance-site-internet": "Website maintenance at €19 a month: secure hosting, backups, monitoring, security updates and one small edit a month. 1st month free, included in the 24-month plan.",
+    "maintenance-site-internet": "Website maintenance at €19 a month: secure hosting, backups, monitoring, security updates and one small edit a month. 3 months free with a one-off purchase, included in the 24-month plan.",
     "referencement-local": "Local SEO: Google Business listing, site settings, customer reviews and a report with figures. Set-up €290. No place on Google is promised.",
     "services": "Services around your website: maintenance and hosting at €19 a month, redesign from €590, updates, professional emails, local SEO. Prices shown.",
     "site-pizzeria": "Website for a pizzeria: your menu online, a call and order button, your opening hours and your address. Free mockup within 48 hours, from €390.",
@@ -745,9 +745,9 @@
             "Call button",
             "Payment in 2 instalments: half when you order, half 30 days later",
             "Legal notices, privacy policy and terms of sale in addition, not counted in the two pages",
-            "Optional maintenance: €19 a month, 1st month free, with one small edit a month"
+            "Maintenance free for 3 months, then optional: €19 a month, or hosting only at €5 a month"
           ],
-          "note": "For comparison: the site alone costs €390. With maintenance for 24 months (€19 a month, 1st month free: 23 months billed out of 24), the total is €827."
+          "note": "One-off purchase: the site is yours as soon as it is fully paid. Maintenance free for 3 months, then your choice: maintenance at €19 a month or hosting only at €5 a month."
         },
         {
           "mode": "mensuel",
@@ -764,7 +764,7 @@
             "Buy-out possible at any time",
             "Automatic direct debit every month"
           ],
-          "note": "For comparison: €39 a month for 24 months comes to €936 in total, maintenance and hosting included, without paying €390 all at once."
+          "note": "One price a month, all included: the site, hosting and maintenance. The site is yours after the 24th payment."
         }
       ],
       "meta_title": "1 page + Contact website from €390",
@@ -855,8 +855,12 @@
           "a": "Once the mockup is approved and I have your content (texts, photos, logo), the exact timeline is confirmed at our first conversation, before any commitment."
         },
         {
-          "q": "What is the difference between paying up front and over 24 months?",
-          "a": "Paying up front, you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later), then maintenance at €19 a month if you want it (1st month free). Over 24 months, everything is in the monthly payment, maintenance included, and the site is yours after the last one. Over 24 months, paying up front with maintenance comes to €827, versus €936 in monthly payments: the monthly payment saves you from paying €390 all at once."
+          "q": "What is the difference between the one-off purchase and the all-inclusive plan?",
+          "a": "They are two separate plans. One-off purchase: you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later) and it is yours. Maintenance is free for 3 months, then you choose whether to keep it (€19 a month). All-inclusive plan: one monthly payment for 24 months that covers the site, hosting and maintenance; the site is yours after the last one."
+        },
+        {
+          "q": "What if I stop the maintenance?",
+          "a": "The site stays online with hosting only, at €5 a month (no edits). You can also put it back online elsewhere, at your own cost: the site is yours, and so is your domain name."
         },
         {
           "q": "What if I do not have my texts or photos yet?",
@@ -880,9 +884,9 @@
             "Call button and contact form",
             "Payment in 2 instalments: half when you order, half 30 days later",
             "Legal notices, privacy policy and terms of sale in addition, not counted in the three pages",
-            "Optional maintenance: €19 a month, 1st month free, with one small edit a month"
+            "Maintenance free for 3 months, then optional: €19 a month, or hosting only at €5 a month"
           ],
-          "note": "For comparison: the site alone costs €490. With maintenance for 24 months (€19 a month, 1st month free: 23 months billed out of 24), the total is €927."
+          "note": "One-off purchase: the site is yours as soon as it is fully paid. Maintenance free for 3 months, then your choice: maintenance at €19 a month or hosting only at €5 a month."
         },
         {
           "mode": "mensuel",
@@ -898,7 +902,7 @@
             "Buy-out possible at any time",
             "Automatic direct debit every month"
           ],
-          "note": "For comparison: €49 a month for 24 months comes to €1,176 in total, maintenance and hosting included, without paying €490 all at once."
+          "note": "One price a month, all included: the site, hosting and maintenance. The site is yours after the 24th payment."
         }
       ],
       "meta_title": "3-page website from €490",
@@ -985,8 +989,12 @@
           "a": "Once the mockup is approved and I have your content (texts, photos, logo), the exact timeline is confirmed at our first conversation, before any commitment."
         },
         {
-          "q": "What is the difference between paying up front and over 24 months?",
-          "a": "Paying up front, you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later), then maintenance at €19 a month if you want it (1st month free). Over 24 months, everything is in the monthly payment, maintenance included, and the site is yours after the last one. Over 24 months, paying up front with maintenance comes to €927, versus €1,176 in monthly payments: the monthly payment saves you from paying €490 all at once."
+          "q": "What is the difference between the one-off purchase and the all-inclusive plan?",
+          "a": "They are two separate plans. One-off purchase: you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later) and it is yours. Maintenance is free for 3 months, then you choose whether to keep it (€19 a month). All-inclusive plan: one monthly payment for 24 months that covers the site, hosting and maintenance; the site is yours after the last one."
+        },
+        {
+          "q": "What if I stop the maintenance?",
+          "a": "The site stays online with hosting only, at €5 a month (no edits). You can also put it back online elsewhere, at your own cost: the site is yours, and so is your domain name."
         },
         {
           "q": "What if I do not have my texts or photos yet?",
@@ -1010,9 +1018,9 @@
             "Extra page: €150",
             "Payment in 2 instalments: half when you order, half 30 days later",
             "Legal notices, privacy policy and terms of sale in addition, not counted in the pages",
-            "Optional maintenance: €19 a month, 1st month free, with one small edit a month"
+            "Maintenance free for 3 months, then optional: €19 a month, or hosting only at €5 a month"
           ],
-          "note": "For comparison: the site alone costs €990. With maintenance for 24 months (€19 a month, 1st month free: 23 months billed out of 24), the total is €1,427."
+          "note": "One-off purchase: the site is yours as soon as it is fully paid. Maintenance free for 3 months, then your choice: maintenance at €19 a month or hosting only at €5 a month."
         },
         {
           "mode": "mensuel",
@@ -1028,7 +1036,7 @@
             "Buy-out possible at any time",
             "Automatic direct debit every month"
           ],
-          "note": "For comparison: €69 a month for 24 months comes to €1,656 in total, maintenance and hosting included, without paying €990 all at once."
+          "note": "One price a month, all included: the site, hosting and maintenance. The site is yours after the 24th payment."
         }
       ],
       "meta_title": "Website with 5 pages or more from €990",
@@ -1111,8 +1119,12 @@
           "a": "These are custom features, with their price shown, that I add to your site. See the custom features page."
         },
         {
-          "q": "What is the difference between paying up front and over 24 months?",
-          "a": "Paying up front, you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later), then maintenance at €19 a month if you want it (1st month free). Over 24 months, everything is in the monthly payment, maintenance included, and the site is yours after the last one. Over 24 months, paying up front with maintenance comes to €1,427, versus €1,656 in monthly payments."
+          "q": "What is the difference between the one-off purchase and the all-inclusive plan?",
+          "a": "They are two separate plans. One-off purchase: you pay for the site once (in 2 instalments if you wish: half when you order, half 30 days later) and it is yours. Maintenance is free for 3 months, then you choose whether to keep it (€19 a month). All-inclusive plan: one monthly payment for 24 months that covers the site, hosting and maintenance; the site is yours after the last one."
+        },
+        {
+          "q": "What if I stop the maintenance?",
+          "a": "The site stays online with hosting only, at €5 a month (no edits). You can also put it back online elsewhere, at your own cost: the site is yours, and so is your domain name."
         },
         {
           "q": "What if I do not have my texts or photos yet?",
@@ -1221,8 +1233,8 @@
       ],
       "faq": [
         {
-          "q": "Why pay more than paying up front?",
-          "a": "Because the monthly payment includes hosting and maintenance for 24 months, and it spreads the payment out. Paying up front, you pay €490 then maintenance at €19 a month (1st month free): the total over 24 months is €927, versus €1,176 in monthly payments."
+          "q": "What does the all-inclusive plan include?",
+          "a": "The site, hosting, maintenance and one small edit a month, for 24 months, in a single monthly payment. The site is yours after the last one."
         },
         {
           "q": "Can I stop whenever I want?",
@@ -2301,7 +2313,7 @@
           "price": "19 €",
           "name": "Maintenance",
           "unit": "/ month",
-          "tagline": "The site stays online and secure. 1st month free, included in the 24-month plan.",
+          "tagline": "The site stays online and secure. 3 months free with a one-off purchase, included in the 24-month plan.",
           "items": [
             "Secure hosting and SSL certificate",
             "Automatic backups",
@@ -2317,8 +2329,8 @@
       "title_a": "Your site stays online,",
       "title_em": "up to date and protected",
       "title_b": "without you thinking about it.",
-      "sub": "Secure hosting, backups, monitoring and updates: I take care of the technical side, you keep your trade. €19 a month, 1st month free, one small edit a month included, one month's notice. Included in the 24-month plan.",
-      "hero_price": "€19 a month · 1st month free · One small edit a month included · Included in the 24-month plan",
+      "sub": "Secure hosting, backups, monitoring and updates: I take care of the technical side, you keep your trade. €19 a month, 3 months free with a one-off purchase, one small edit a month included, one month's notice. Included in the 24-month plan.",
+      "hero_price": "€19 a month · 3 months free with a one-off purchase · One small edit a month included · Included in the 24-month plan",
       "prices_eyebrow": "Price",
       "prices_title": "A single, clear offer",
       "aside_title": "What runs for you",
@@ -2840,7 +2852,7 @@
     "price_24": "/ month for 24 months",
     "once_options": "Options paid once: {{amount}}",
     "total_24": "Total over 24 months: {{amount}}, maintenance included.",
-    "note_cash": "Paying up front is done in 2 instalments: half when you order, half 30 days later. After that, maintenance is optional: €19 a month, 1st month free, with one small edit a month. The site is yours as soon as it is fully paid.",
+    "note_cash": "One-off purchase: the site is yours as soon as it is fully paid. Maintenance free for 3 months, then your choice: maintenance at €19 a month or hosting only at €5 a month.",
     "note_24": "Hosting and maintenance included. The site is yours after the 24th payment; your domain name is yours from day one.",
     "admin_line": "Admin panel included",
     "summary_cash": "Site of {{pages}} ({{list}}), paid up front: {{price}}.",
@@ -2857,8 +2869,8 @@
         "a": "It is the price for the setup you chose. After we talk, I confirm the exact price before any commitment: it does not change afterwards."
       },
       {
-        "q": "Why is the monthly payment higher than the price divided by 24?",
-        "a": "Because the monthly payment includes hosting and maintenance for 24 months, and it spreads the payment out. When paying up front, maintenance is optional at €19 a month: over 24 months, paying up front costs less (for example €927 versus €1,176 for a 3-page site)."
+        "q": "What does the all-inclusive plan include?",
+        "a": "The site, hosting, maintenance and one small edit a month, for 24 months, in a single monthly payment. The site is yours after the last one."
       },
       {
         "q": "Are the legal notices included?",
@@ -3159,7 +3171,7 @@
         },
         {
           "name": "Maintenance, €19 a month",
-          "text": "Hosting and domain name are free, along with security updates, backups and one small edit a month. 1st month free, one month's notice, included in the 24-month plan."
+          "text": "Hosting and domain name are free, along with security updates, backups and one small edit a month. 3 months free with a one-off purchase, one month's notice, included in the 24-month plan."
         },
         {
           "name": "Timeline",
@@ -3292,7 +3304,7 @@
         },
         {
           "name": "Maintenance, €19 a month",
-          "text": "Hosting and domain name are free, along with security updates, backups and one small edit a month. 1st month free, one month's notice, included in the 24-month plan."
+          "text": "Hosting and domain name are free, along with security updates, backups and one small edit a month. 3 months free with a one-off purchase, one month's notice, included in the 24-month plan."
         },
         {
           "name": "Timeline",
