@@ -120,7 +120,7 @@
           "Mises à jour de sécurité",
           "Réponse sous 48 h",
           "Une petite modification par mois comprise",
-          "1er mois offert, comprise dans la formule 24 mois"
+          "3 mois offerts au comptant, comprise dans la formule 24 mois"
         ]
       }
     ],
@@ -288,7 +288,7 @@
       },
       {
         "q": "Combien coûte un site internet ?",
-        "a": "Le site 1 page + Contact (un accueil en plusieurs sections et une page Contact avec formulaire) démarre à 390 €, le site 3 pages (Accueil, Contact et une page de votre choix) à 490 €, le site 5 pages et plus à 990 €, panel admin compris. Vous pouvez aussi payer en 24 mensualités : 39 € par mois pour le site 1 page + Contact, 49 € pour 3 pages, 69 € pour 5 pages, maintenance comprise. Le comptant se règle en 2 fois : la moitié à la commande, la moitié à la livraison. La maintenance seule coûte 19 € par mois, 1er mois offert. Je vous donne le prix exact avant de commencer."
+        "a": "Le site 1 page + Contact (un accueil en plusieurs sections et une page Contact avec formulaire) démarre à 390 €, le site 3 pages (Accueil, Contact et une page de votre choix) à 490 €, le site 5 pages et plus à 990 €, panel admin compris. Vous pouvez aussi payer en 24 mensualités : 39 € par mois pour le site 1 page + Contact, 49 € pour 3 pages, 69 € pour 5 pages, maintenance comprise. Le comptant se règle en 2 fois : la moitié à la commande, la moitié à la livraison. La maintenance seule coûte 19 € par mois, avec 3 mois offerts après un achat unique. Je vous donne le prix exact avant de commencer."
       },
       {
         "q": "En combien de temps mon site est-il en ligne ?",
@@ -300,7 +300,7 @@
       },
       {
         "q": "Que comprend la maintenance ?",
-        "a": "Avec l'essor des IA, les attaques automatisées repèrent les failles de sécurité bien plus vite : un site qui n'est plus mis à jour devient vite une cible. La maintenance est une option pour garder l'esprit tranquille. Elle comprend les mises à jour de sécurité, les sauvegardes régulières, la surveillance du site et un support réactif en cas de problème. L'hébergement et le nom de domaine sont offerts avec tout contrat de maintenance. Elle coûte 19 € par mois, 1er mois offert, avec une petite modification par mois comprise et un préavis d'un mois ; elle est comprise dans la formule 24 mois."
+        "a": "Avec l'essor des IA, les attaques automatisées repèrent les failles de sécurité bien plus vite : un site qui n'est plus mis à jour devient vite une cible. La maintenance est une option pour garder l'esprit tranquille. Elle comprend les mises à jour de sécurité, les sauvegardes régulières, la surveillance du site et un support réactif en cas de problème. L'hébergement et le nom de domaine sont offerts avec tout contrat de maintenance. Elle coûte 19 € par mois, avec 3 mois offerts après un achat unique,  avec une petite modification par mois comprise et un préavis d'un mois ; elle est comprise dans la formule 24 mois."
       },
       {
         "q": "Le site m'appartient-il vraiment ?",
@@ -455,8 +455,8 @@
     "opt_emails": "Emails professionnels",
     "opt_emails_text": "Jusqu'à 3 boîtes mail du type contact@votre-commerce.fr, mise en place. Paiement unique.",
     "mode_title": "Comment payer ?",
-    "mode_cash": "Comptant",
-    "mode_24": "24 mensualités",
+    "mode_cash": "Achat unique",
+    "mode_24": "Tout compris 24 mois",
     "result_title": "Votre site",
     "pages_count_one": "{{count}} page",
     "pages_count_other": "{{count}} pages",
@@ -466,7 +466,7 @@
     "price_24": "/ mois pendant 24 mois",
     "once_options": "Options payées une fois : {{amount}}",
     "total_24": "Total sur 24 mois : {{amount}}, maintenance comprise.",
-    "note_cash": "Le comptant se règle en 2 fois : la moitié à la commande, la moitié à la livraison. Ensuite, la maintenance est en option : 19 € par mois, 1er mois offert, avec une petite modification par mois. Le site est à vous dès le paiement complet.",
+    "note_cash": "Achat unique, réglé en 2 fois : la moitié à la commande, la moitié à la livraison. Le site est à vous dès le paiement complet. Maintenance offerte 3 mois, puis au choix : maintenance à 19 € par mois (avec une petite modification par mois) ou hébergement seul à 5 € par mois.",
     "note_24": "Hébergement et maintenance compris. Le site est à vous après la 24ᵉ mensualité ; votre nom de domaine l'est dès le premier jour.",
     "admin_line": "Panel admin compris",
     "summary_cash": "Site de {{pages}} ({{list}}), paiement comptant : {{price}}.",
@@ -495,7 +495,7 @@
       },
       {
         "slug": "formule-24-mois",
-        "name": "Payer en 24 mois",
+        "name": "Formule tout compris (24 mois)",
         "text": "Le domaine est à vous dès le premier jour, le site après la 24ᵉ mensualité. Rachat possible à tout moment."
       },
       {
@@ -520,8 +520,8 @@
         "a": "C'est le prix pour la configuration choisie. Après notre échange, je vous confirme le prix exact avant tout engagement : il ne change pas ensuite."
       },
       {
-        "q": "Pourquoi la mensualité est-elle plus chère que le prix divisé par 24 ?",
-        "a": "Parce que la mensualité comprend l'hébergement et la maintenance pendant 24 mois, et qu'elle étale le paiement. Au comptant, la maintenance est en option à 19 € par mois : sur 24 mois, le comptant revient moins cher (par exemple 927 € contre 1 176 € pour un site 3 pages)."
+        "q": "Que comprend la formule tout compris ?",
+        "a": "Le site, l'hébergement, la maintenance et une petite modification par mois, pendant 24 mois, dans une seule mensualité. Le site est à vous après la dernière. C'est une formule à part entière, pas un paiement en plusieurs fois de l'achat unique."
       },
       {
         "q": "Les mentions légales sont-elles comprises ?",
@@ -595,7 +595,7 @@
       "site1": "Site 1 page + Contact",
       "site3": "Site 3 pages",
       "site5": "Site 5 pages et plus",
-      "formule24": "Payer en 24 mois",
+      "formule24": "Formule tout compris (24 mois)",
       "domaine": "Domaine à votre nom",
       "maintenance": "Maintenance",
       "refonte": "Refonte de site",
@@ -618,7 +618,7 @@
         },
         {
           "name": "Maintenance, 19 € par mois",
-          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 3 mois offerts au comptant, préavis d'un mois, comprise dans la formule 24 mois."
         },
         {
           "name": "Délai",
@@ -751,7 +751,7 @@
         },
         {
           "name": "Maintenance, 19 € par mois",
-          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 3 mois offerts au comptant, préavis d'un mois, comprise dans la formule 24 mois."
         },
         {
           "name": "Délai",
@@ -2096,7 +2096,7 @@
         },
         {
           "name": "Maintenance, 19 € par mois",
-          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 3 mois offerts au comptant, préavis d'un mois, comprise dans la formule 24 mois."
         },
         {
           "name": "Délai",
@@ -2342,7 +2342,7 @@
         },
         {
           "name": "Maintenance, 19 € par mois",
-          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 3 mois offerts au comptant, préavis d'un mois, comprise dans la formule 24 mois."
         },
         {
           "name": "Délai",
@@ -2674,10 +2674,10 @@
         }
       ],
       "prices_eyebrow": "Prix",
-      "prices_title": "Comptant ou en 24 mensualités",
+      "prices_title": "Deux formules, au choix",
       "prices": [
         {
-          "name": "Paiement comptant",
+          "name": "Achat unique",
           "mode": "comptant",
           "price": "390 €",
           "unit": "une fois",
@@ -2689,26 +2689,26 @@
             "Bouton d'appel",
             "Paiement en 2 fois : la moitié à la commande, la moitié à la livraison",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les deux pages",
-            "Maintenance en option : 19 € par mois, 1er mois offert, avec une petite modification par mois"
+            "Maintenance offerte 3 mois, puis en option : 19 € par mois, ou hébergement seul à 5 € par mois"
           ],
-          "note": "Pour comparer : le site seul coûte 390 €. Avec la maintenance pendant 24 mois (19 € par mois, 1er mois offert : 23 mois facturés sur 24), le total est de 827 €."
+          "note": "Achat unique : le site est à vous dès le paiement complet, sans abonnement obligatoire."
         },
         {
-          "name": "24 mensualités",
+          "name": "Tout compris, 24 mois",
           "mode": "mensuel",
           "badge": "Zéro gestion technique",
           "price": "39 €",
           "unit": "/ mois pendant 24 mois",
           "tagline": "Hébergement et maintenance compris : rien à gérer côté technique. Le site est à vous après la 24ᵉ mensualité.",
           "items": [
-            "Tout ce qui est compris dans le paiement comptant",
+            "Tout ce qui est compris dans l'achat unique",
             "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
             "Une petite modification par mois comprise",
             "Nom de domaine à votre nom dès le premier jour",
             "Rachat possible à tout moment",
             "Prélèvement automatique chaque mois"
           ],
-          "note": "Pour comparer : 39 € par mois pendant 24 mois font 936 € au total, maintenance et hébergement compris, sans sortir 390 € d'un coup."
+          "note": "Un seul prix par mois, tout compris : le site, l'hébergement et la maintenance. Le site est à vous après la 24ᵉ mensualité."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -2761,8 +2761,12 @@
           "a": "Une fois la maquette validée et vos contenus reçus (textes, photos, logo), le délai exact est confirmé dès notre premier échange, avant tout engagement."
         },
         {
-          "q": "Quelle différence entre payer comptant et en 24 mois ?",
-          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 827 €, contre 936 € en mensualités : la mensualité vous évite de sortir 390 € d'un coup."
+          "q": "Quelle différence entre l'achat unique et la formule tout compris ?",
+          "a": "Ce sont deux formules distinctes. L'achat unique : vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison) et il est à vous. La maintenance est offerte 3 mois, puis vous choisissez de la garder (19 € par mois) ou non. La formule tout compris : une mensualité pendant 24 mois, qui comprend le site, l'hébergement et la maintenance ; le site est à vous après la dernière."
+        },
+        {
+          "q": "Et si j'arrête la maintenance ?",
+          "a": "Le site reste en ligne avec l'hébergement seul, à 5 € par mois (sans modification). Vous pouvez aussi le remettre en ligne ailleurs, à vos frais : le site est à vous, et votre nom de domaine aussi."
         },
         {
           "q": "Que se passe-t-il si je n'ai pas encore mes textes ou mes photos ?",
@@ -2810,10 +2814,10 @@
         }
       ],
       "prices_eyebrow": "Prix",
-      "prices_title": "Comptant ou en 24 mensualités",
+      "prices_title": "Deux formules, au choix",
       "prices": [
         {
-          "name": "Paiement comptant",
+          "name": "Achat unique",
           "mode": "comptant",
           "price": "490 €",
           "unit": "une fois",
@@ -2824,25 +2828,25 @@
             "Bouton d'appel et formulaire de contact",
             "Paiement en 2 fois : la moitié à la commande, la moitié à la livraison",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les trois pages",
-            "Maintenance en option : 19 € par mois, 1er mois offert, avec une petite modification par mois"
+            "Maintenance offerte 3 mois, puis en option : 19 € par mois, ou hébergement seul à 5 € par mois"
           ],
-          "note": "Pour comparer : le site seul coûte 490 €. Avec la maintenance pendant 24 mois (19 € par mois, 1er mois offert : 23 mois facturés sur 24), le total est de 927 €."
+          "note": "Achat unique : le site est à vous dès le paiement complet, sans abonnement obligatoire."
         },
         {
-          "name": "24 mensualités",
+          "name": "Tout compris, 24 mois",
           "mode": "mensuel",
           "badge": "Zéro gestion technique",
           "price": "49 €",
           "unit": "/ mois pendant 24 mois",
           "tagline": "Hébergement et maintenance compris : rien à gérer côté technique. Le site est à vous après la 24ᵉ mensualité.",
           "items": [
-            "Tout ce qui est compris dans le paiement comptant",
+            "Tout ce qui est compris dans l'achat unique",
             "Hébergement, sauvegardes, surveillance et mises à jour de sécurité compris",
             "Nom de domaine à votre nom dès le premier jour",
             "Rachat possible à tout moment",
             "Prélèvement automatique chaque mois"
           ],
-          "note": "Pour comparer : 49 € par mois pendant 24 mois font 1 176 € au total, maintenance et hébergement compris, sans sortir 490 € d'un coup."
+          "note": "Un seul prix par mois, tout compris : le site, l'hébergement et la maintenance. Le site est à vous après la 24ᵉ mensualité."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -2891,8 +2895,12 @@
           "a": "Une fois la maquette validée et vos contenus reçus (textes, photos, logo), le délai exact est confirmé dès notre premier échange, avant tout engagement."
         },
         {
-          "q": "Quelle différence entre payer comptant et en 24 mois ?",
-          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 927 €, contre 1 176 € en mensualités : la mensualité vous évite de sortir 490 € d'un coup."
+          "q": "Quelle différence entre l'achat unique et la formule tout compris ?",
+          "a": "Ce sont deux formules distinctes. L'achat unique : vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison) et il est à vous. La maintenance est offerte 3 mois, puis vous choisissez de la garder (19 € par mois) ou non. La formule tout compris : une mensualité pendant 24 mois, qui comprend le site, l'hébergement et la maintenance ; le site est à vous après la dernière."
+        },
+        {
+          "q": "Et si j'arrête la maintenance ?",
+          "a": "Le site reste en ligne avec l'hébergement seul, à 5 € par mois (sans modification). Vous pouvez aussi le remettre en ligne ailleurs, à vos frais : le site est à vous, et votre nom de domaine aussi."
         },
         {
           "q": "Que se passe-t-il si je n'ai pas encore mes textes ou mes photos ?",
@@ -2940,10 +2948,10 @@
         }
       ],
       "prices_eyebrow": "Prix",
-      "prices_title": "Comptant ou en 24 mensualités",
+      "prices_title": "Deux formules, au choix",
       "prices": [
         {
-          "name": "Paiement comptant",
+          "name": "Achat unique",
           "mode": "comptant",
           "price": "990 €",
           "unit": "une fois, pour 5 pages",
@@ -2954,12 +2962,12 @@
             "Page en plus : 150 €",
             "Paiement en 2 fois : la moitié à la commande, la moitié à la livraison",
             "Mentions légales, confidentialité et CGV en plus, non comptées dans les pages",
-            "Maintenance en option : 19 € par mois, 1er mois offert, avec une petite modification par mois"
+            "Maintenance offerte 3 mois, puis en option : 19 € par mois, ou hébergement seul à 5 € par mois"
           ],
-          "note": "Pour comparer : le site seul coûte 990 €. Avec la maintenance pendant 24 mois (19 € par mois, 1er mois offert : 23 mois facturés sur 24), le total est de 1 427 €."
+          "note": "Achat unique : le site est à vous dès le paiement complet, sans abonnement obligatoire."
         },
         {
-          "name": "24 mensualités",
+          "name": "Tout compris, 24 mois",
           "mode": "mensuel",
           "badge": "Zéro gestion technique",
           "price": "69 €",
@@ -2972,7 +2980,7 @@
             "Rachat possible à tout moment",
             "Prélèvement automatique chaque mois"
           ],
-          "note": "Pour comparer : 69 € par mois pendant 24 mois font 1 656 € au total, maintenance et hébergement compris, sans sortir 990 € d'un coup."
+          "note": "Un seul prix par mois, tout compris : le site, l'hébergement et la maintenance. Le site est à vous après la 24ᵉ mensualité."
         }
       ],
       "points_eyebrow": "Ce que vous obtenez",
@@ -3017,8 +3025,12 @@
           "a": "Ce sont des fonctions sur mesure, avec leur prix affiché, que j'ajoute à votre site. Voir la page des fonctions sur mesure."
         },
         {
-          "q": "Quelle différence entre payer comptant et en 24 mois ?",
-          "a": "Au comptant, vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison), puis la maintenance à 19 € par mois si vous la souhaitez (1er mois offert). En 24 mois, tout est dans la mensualité, maintenance comprise, et le site est à vous après la dernière. Sur 24 mois, le comptant avec maintenance revient à 1 427 €, contre 1 656 € en mensualités."
+          "q": "Quelle différence entre l'achat unique et la formule tout compris ?",
+          "a": "Ce sont deux formules distinctes. L'achat unique : vous payez le site une fois (en 2 fois si vous le souhaitez : la moitié à la commande, la moitié à la livraison) et il est à vous. La maintenance est offerte 3 mois, puis vous choisissez de la garder (19 € par mois) ou non. La formule tout compris : une mensualité pendant 24 mois, qui comprend le site, l'hébergement et la maintenance ; le site est à vous après la dernière."
+        },
+        {
+          "q": "Et si j'arrête la maintenance ?",
+          "a": "Le site reste en ligne avec l'hébergement seul, à 5 € par mois (sans modification). Vous pouvez aussi le remettre en ligne ailleurs, à vos frais : le site est à vous, et votre nom de domaine aussi."
         },
         {
           "q": "Que se passe-t-il si je n'ai pas encore mes textes ou mes photos ?",
@@ -3140,8 +3152,8 @@
       ],
       "faq": [
         {
-          "q": "Pourquoi payer plus qu'au comptant ?",
-          "a": "Parce que la mensualité comprend l'hébergement et la maintenance pendant 24 mois, et qu'elle étale le paiement. En comptant, vous payez 490 € puis la maintenance à 19 € par mois (1er mois offert) : le total sur 24 mois est de 927 €, contre 1 176 € en mensualités."
+          "q": "Que comprend la mensualité ?",
+          "a": "Le site, l'hébergement, la maintenance et une petite modification par mois, pendant 24 mois. C'est une formule tout compris : vous n'avez rien d'autre à payer ni à gérer côté technique. Le site est à vous après la dernière mensualité."
         },
         {
           "q": "Puis-je arrêter quand je veux ?",
@@ -4532,16 +4544,16 @@
       "title_a": "Votre site reste en ligne,",
       "title_em": "à jour et protégé",
       "title_b": "sans que vous y pensiez.",
-      "sub": "Hébergement sécurisé, sauvegardes, surveillance et mises à jour : je m'occupe de la partie technique, vous gardez votre métier. 19 € par mois, 1er mois offert, une petite modification par mois comprise, préavis d'un mois. Comprise dans la formule 24 mois.",
-      "hero_price": "19 € par mois · 1er mois offert · Une petite modification par mois comprise · Comprise dans la formule 24 mois",
+      "sub": "Hébergement sécurisé, sauvegardes, surveillance et mises à jour : je m'occupe de la partie technique, vous gardez votre métier. 19 € par mois, 3 mois offerts au comptant, une petite modification par mois comprise, préavis d'un mois. Comprise dans la formule 24 mois. Hébergement seul possible à 5 € par mois.",
+      "hero_price": "19 € par mois · 3 mois offerts au comptant · Une petite modification par mois comprise · Comprise dans la formule 24 mois",
       "prices_eyebrow": "Prix",
-      "prices_title": "Une seule offre, claire",
+      "prices_title": "Deux niveaux, au choix",
       "prices": [
         {
           "name": "Maintenance",
           "price": "19 €",
           "unit": "/ mois",
-          "tagline": "Le site reste en ligne et en sécurité. 1er mois offert, comprise dans la formule 24 mois.",
+          "tagline": "Le site reste en ligne, en sécurité et à jour. 3 mois offerts au comptant, comprise dans la formule 24 mois.",
           "items": [
             "Hébergement sécurisé et certificat SSL",
             "Sauvegardes automatiques",
@@ -4549,6 +4561,19 @@
             "Mises à jour de sécurité",
             "Réponse sous 48 h",
             "Une petite modification par mois comprise ; les suivantes : 30 € la petite, ou 40 € par mois pour 2"
+          ]
+        },
+        {
+          "name": "Hébergement seul",
+          "price": "5 €",
+          "unit": "/ mois",
+          "tagline": "Le site reste en ligne, sans intervention de ma part. Pour ceux qui n'ont pas besoin de maintenance.",
+          "items": [
+            "Hébergement sécurisé et certificat SSL",
+            "Sauvegardes automatiques",
+            "Aucune modification ni mise à jour du contenu comprise",
+            "Pas de remise en ligne en cas de problème (sur devis, ou avec la maintenance)",
+            "Inutile avec la maintenance à 19 € par mois : l'hébergement y est déjà compris"
           ]
         }
       ],
@@ -4618,7 +4643,7 @@
         },
         {
           "q": "Puis-je arrêter quand je veux ?",
-          "a": "Après un paiement comptant, oui : la maintenance est sans engagement, avec un préavis d'un mois. Dans la formule 24 mois, elle est comprise dans la mensualité jusqu'à la fin. Dans tous les cas, votre nom de domaine reste à vous."
+          "a": "Après un achat unique, oui : la maintenance est sans engagement, avec un préavis d'un mois, et vos 3 premiers mois sont offerts. Vous pouvez ensuite garder l'hébergement seul à 5 € par mois, ou remettre le site en ligne ailleurs, à vos frais. Dans la formule tout compris 24 mois, la maintenance est comprise dans la mensualité jusqu'à la fin. Dans tous les cas, votre nom de domaine reste à vous."
         },
         {
           "q": "Qu'est-ce qu'une modification ?",
@@ -5000,7 +5025,7 @@
     "domaine-a-votre-nom": "Nom de domaine à votre nom : j'achète, je règle et je renouvelle votre adresse, vous restez propriétaire et vous en gardez l'accès sur simple demande.",
     "fonctions-sur-mesure": "Ajoutez à votre site les fonctions dont votre activité a besoin : réservation en ligne, commande à retirer, paiement en ligne, rendez-vous, devis, avis et fidélité. Prix affichés, sans engagement.",
     "refonte-site-internet": "Refonte de site internet dès 590 € : audit, nouveau design lisible sur mobile, redirections pour garder votre référencement Google. Votre ancien site reste en ligne pendant les travaux.",
-    "maintenance-site-internet": "Maintenance de site internet à 19 € par mois : hébergement sécurisé, sauvegardes, surveillance, mises à jour de sécurité et une petite modification par mois. 1er mois offert, comprise dans la formule 24 mois.",
+    "maintenance-site-internet": "Maintenance de site internet à 19 € par mois : hébergement sécurisé, sauvegardes, surveillance, mises à jour de sécurité et une petite modification par mois. 3 mois offerts au comptant, comprise dans la formule 24 mois.",
     "referencement-local": "Référencement local : fiche Google Business, réglages du site, avis clients et rapport chiffré. Mise en place 290 €. Aucune place sur Google n'est promise.",
     "services": "Services autour de votre site : maintenance et hébergement à 19 € par mois, refonte dès 590 €, mises à jour, emails professionnels, référencement local. Prix affichés.",
     "site-pizzeria": "Site internet pour pizzeria : votre carte en ligne, un bouton d'appel et de commande, vos horaires et votre adresse. Maquette gratuite sous 48 h, dès 390 €.",
