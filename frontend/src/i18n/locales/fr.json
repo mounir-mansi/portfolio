@@ -2791,6 +2791,19 @@
       "prices_title": "Ce que vous payez vraiment",
       "prices": [
         {
+          "name": "Site 1 page + Contact",
+          "mode": "mensuel",
+          "cta": "Choisir la formule 1 page",
+          "price": "39 €",
+          "unit": "/ mois pendant 24 mois",
+          "tagline": "Total sur 24 mois : 936 €, maintenance comprise.",
+          "items": [
+            "Un accueil en plusieurs sections (jusqu'à 6) et une page Contact avec formulaire",
+            "Hébergement, sauvegardes, surveillance et mises à jour compris",
+            "Page en plus : +6 € par mois"
+          ]
+        },
+        {
           "name": "Site 3 pages",
           "mode": "mensuel",
           "cta": "Choisir la formule 3 pages",
