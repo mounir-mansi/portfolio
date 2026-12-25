@@ -68,6 +68,7 @@ function ArticleContent({ article }) {
         dateModified: article.date,
         inLanguage: "fr-FR",
         keywords: article.keyword,
+        image: `${SITE}/og-image.png`,
         url,
         mainEntityOfPage: { "@type": "WebPage", "@id": url },
         author: { "@type": "Organization", name: "ManDev Web", url: SITE },

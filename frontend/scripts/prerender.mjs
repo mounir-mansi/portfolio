@@ -23,6 +23,19 @@ const PAGES = ["", "/a-propos", "/contact", "/mentions-legales", "/confidentiali
 const echapper = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 
+// Le socle ProfessionalService complet (offres, prix, réseaux) n'est utile que sur l'accueil ; les autres pages en gardent une version légère
+// avec le même @id, pour que les données Service et BlogPosting qui y renvoient restent résolues sur la page.
+const SOCLE_LEGER = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://mandev.fr/#service",
+  name: "ManDev Web",
+  url: "https://mandev.fr",
+  image: "https://mandev.fr/og-image.png",
+  telephone: "+33766099912",
+  email: "contact@mandev.fr",
+};
+
 // projets : liste des numéros de projets visibles si l'API a répondu, null sinon (pages projets non prérendues)
 export function routes({ projets = null } = {}) {
   const base = LANGS.flatMap((lang) => PAGES.map((p) => `/${lang}${p}`));
@@ -93,6 +106,12 @@ export function composer(modele, url, rendu, donnees = {}) {
     .replace(/<meta property="og:(title|description|url|locale)"[^>]*>\s*/g, "")
     .replace(/<meta name="twitter:(title|description)"[^>]*>\s*/g, "")
     .replace(/<link rel="canonical"[^>]*>\s*/, "");
+
+  // Accueil = « /fr », « /en »… ; toute autre page reçoit le socle léger à la place du socle complet
+  if (url.split("/").length > 2) {
+    page = page.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, (bloc) =>
+      bloc.includes('"ProfessionalService"') ? `<script type="application/ld+json">${json(SOCLE_LEGER)}</script>` : bloc);
+  }
 
   const description = head.description || "";
   const balises = [
