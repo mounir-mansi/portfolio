@@ -1319,12 +1319,12 @@
     },
     "colomiers": {
       "meta_title": "Création de site internet à Colomiers",
-      "seo_title": "Création de site internet à Colomiers dès 390 €",
+      "seo_title": "Site commerçant à Colomiers dès 390 €",
       "eyebrow": "Création de site internet à Colomiers",
-      "title_a": "Commerçants et artisans de",
+      "title_a": "À",
       "title_em": "Colomiers",
-      "title_b": ": un site à votre image, qui vous démarque des grandes enseignes.",
-      "sub": "Commerçant du centre-ville, indépendant installé près des grandes enseignes ou artisan en zone d'activités : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Colomiers sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "title_b": ": faites peser la proximité face aux grandes enseignes.",
+      "sub": "Commerçant ou artisan indépendant : un site qui met en avant votre conseil, votre disponibilité et vos clients du quartier, là où les grandes enseignes misent sur le volume. À distance, avec déplacement à Colomiers sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir ma maquette gratuite",
       "points_eyebrow": "Pourquoi travailler avec moi",
       "points_title": "Un site qui vous distingue des grandes enseignes",
@@ -1338,20 +1338,20 @@
           "text": "Colomiers a un centre-ville commerçant, plusieurs quartiers et des zones d'activités comme En Jacca, où sont installés artisans et petites entreprises. Chacun a ses besoins : horaires et produits pour une boutique, réalisations et demande de devis pour un artisan."
         },
         {
+          "name": "Une identité humaine plutôt qu'un catalogue générique",
+          "text": "Une grande plateforme optimise le volume et la remise ; votre site doit optimiser la pertinence et la confiance. Qui tient la boutique, comment vous choisissez vos produits, ce qui est disponible avant de se déplacer : ce sont ces repères qui font choisir un indépendant."
+        },
+        {
+          "name": "Fidéliser plutôt que reconquérir",
+          "text": "Faire revenir un client coûte moins cher que d'en attirer un nouveau. Une carte de fidélité numérique (dès 490 €) et l'affichage de vrais avis clients (dès 290 €) construisent un actif qui vous appartient, indépendant d'une fiche unique."
+        },
+        {
           "name": "À distance d'abord, sur place sur demande",
           "text": "Nous échangeons par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange. Colomiers faisant partie de l'agglomération toulousaine, je me déplace sans difficulté si vous souhaitez que l'on se rencontre."
         },
         {
-          "name": "Des prix annoncés",
-          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
-        },
-        {
-          "name": "Visible sur votre commune",
-          "text": "On cherche « boulangerie Colomiers », « coiffeur Colomiers » ou « garage Colomiers ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
-        },
-        {
-          "name": "La maquette d'abord, votre site en main",
-          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vos contenus vous-même depuis un espace d'administration."
+          "name": "Un site qui grandit avec vous",
+          "text": "Vous pouvez commencer par 1 page et passer à 3 ou 5 pages plus tard sans repartir de zéro. Maquette gratuite sous 48 h, nom de domaine enregistré à votre nom."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -1375,8 +1375,20 @@
           "a": "Un site à votre nom vous appartient : vous choisissez ce que vous montrez, et vos clients vous trouvent sur Google sans dépendre d'une plateforme. Il complète votre fiche Google et vos réseaux, il ne les remplace pas."
         },
         {
-          "q": "Avez-vous un local où venir vous voir ?",
-          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+          "q": "Puis-je faire évoluer le site de 1 page vers 3 ou 5 pages plus tard ?",
+          "a": "Oui. Le site est prévu pour grandir progressivement, sans repartir de zéro."
+        },
+        {
+          "q": "Comment mettre à jour mes nouveautés saisonnières ?",
+          "a": "Avec le panel admin (compris dès 5 pages), vous modifiez vos contenus vous-même. Sinon, vous me confiez les modifications : 30 € la petite modification, ou 40 € par mois pour 2 modifications."
+        },
+        {
+          "q": "Ce format convient-il aussi aux artisans de proximité ?",
+          "a": "Oui, à condition de mettre en avant vos réalisations, votre zone d'intervention et un formulaire de contact ou de devis clair."
+        },
+        {
+          "q": "Le nom de domaine reste-t-il bien à mon nom ?",
+          "a": "Oui. Il est enregistré à votre nom : vous gardez la pleine propriété de votre adresse."
         },
         {
           "q": "Combien coûte un site internet à Colomiers ?",
@@ -1387,17 +1399,62 @@
           "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre site à Colomiers",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+      "final_title": "Donnez plus de relief à votre commerce à Colomiers",
+      "final_text": "Décrivez-moi votre activité : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Un commerce indépendant à Colomiers : se démarquer en ligne",
+        "sections": [
+          {
+            "h": "Pourquoi copier une marketplace est une impasse",
+            "p": "Face aux budgets des chaînes nationales et aux places de marché standardisées, copier un catalogue générique est rarement gagnant. Ce qui fait choisir un indépendant, c'est la précision du conseil, la disponibilité réelle (un article, une taille ou un créneau existe-t-il avant de se déplacer ?), la preuve locale (des retours d'habitants et de clients réguliers) et des conditions claires : garanties, délais, modalités de contact."
+          },
+          {
+            "h": "Leviers de fidélisation pour les commerçants de Colomiers",
+            "p": "Votre site peut devenir un relais discret de rétention : mise en avant de vos nouveautés et de vos séries limitées, pages dédiées aux besoins récurrents, collecte d'avis après passage, offres réservées aux clients enregistrés. Il se combine avec la fidélité et la base clients, et avec l'affichage et le suivi des avis, pour un résultat que vous gardez."
+          },
+          {
+            "h": "Une organisation de page qui tient la route",
+            "p": "Plutôt qu'un empilement de textes copiés d'une commune à l'autre : une ouverture qui dit ce que vous faites, pour qui, et comment vous joindre ; deux ou trois familles de produits ou de prestations lisibles ; un socle de réassurance (engagements, accompagnement après achat, zones couvertes, réponses aux objections) ; puis une passerelle vers l'action, selon votre activité : demande de devis, rendez-vous ou retrait en boutique."
+          },
+          {
+            "h": "Ce qui est inclus dès 390 € et le suivi dans la durée",
+            "p": "Vous démarrez avec une maquette gratuite sous 48 h pour valider la structure avant production. Les échanges se font à distance par défaut, avec déplacement à Colomiers sur demande, et le nom de domaine est enregistré à votre nom. Pour publier vos nouveautés vous-même, le panel admin est compris dès 5 pages ; la maintenance facultative coûte 19 € par mois, avec un préavis d'un mois."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/fidelite-clients",
+            "label": "Fidélité et base clients"
+          },
+          {
+            "to": "/fr/avis-clients-site-internet",
+            "label": "Affichage et suivi des avis clients"
+          },
+          {
+            "to": "/fr/blog/avis-google-comment-en-obtenir",
+            "label": "Comment obtenir des avis Google"
+          },
+          {
+            "to": "/fr/offres",
+            "label": "Offres et prix"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          }
+        ]
+      }
     },
     "blagnac": {
       "meta_title": "Création de site internet à Blagnac",
-      "seo_title": "Création de site internet à Blagnac dès 390 €",
+      "seo_title": "Click & collect et site à Blagnac dès 390 €",
       "eyebrow": "Création de site internet à Blagnac",
       "title_a": "À",
       "title_em": "Blagnac",
-      "title_b": ": un site pour que vos clients vous trouvent, restaurant, boutique ou atelier.",
-      "sub": "Restaurant, coiffeur, commerce du centre ancien ou artisan : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Blagnac sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "title_b": ": captez les commandes rapides du midi et du soir.",
+      "sub": "Restaurant, snack, traiteur ou boutique : un site qui absorbe les questions répétitives du coup de feu et transforme une recherche de proximité en commande à retirer. À distance, avec déplacement à Blagnac sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir ma maquette gratuite",
       "points_eyebrow": "Pourquoi travailler avec moi",
       "points_title": "Un site pour les clients de Blagnac",
@@ -1411,20 +1468,20 @@
           "text": "Blagnac compte beaucoup d'emplois autour de l'aéroport et de l'aéronautique, donc beaucoup de personnes qui passent dans la commune pour travailler. Pour un restaurant, un coiffeur ou une boutique, les horaires, la réservation ou la commande à retirer doivent se trouver en un clic."
         },
         {
+          "name": "Réduire l'attente téléphonique aux heures de pointe",
+          "text": "Une carte lisible sans zoom, des créneaux de retrait calés sur votre cadence réelle, vos horaires de coupure et un bouton d'itinéraire : le site répond aux questions qui saturent votre ligne entre 11 h 45 et 13 h 30 ou au service du soir."
+        },
+        {
+          "name": "Zéro commission d'intermédiaire",
+          "text": "Vos ventes directes gardent leur marge, et vous gardez la relation avec vos habitués de Blagnac. Le site complète les plateformes de livraison, il ne les remplace pas."
+        },
+        {
+          "name": "Commencer simple, ajouter ensuite",
+          "text": "Vous pouvez démarrer avec une commande à retirer simple, avec confirmation de créneau, puis activer le paiement par carte (dès 490 €, frais de Stripe en plus) quand votre équipe est prête."
+        },
+        {
           "name": "À distance d'abord, sur place sur demande",
-          "text": "Nous échangeons par téléphone, WhatsApp ou visioconférence. Blagnac faisant partie de l'agglomération toulousaine, je me déplace facilement si vous préférez que l'on se rencontre."
-        },
-        {
-          "name": "Des prix annoncés",
-          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
-        },
-        {
-          "name": "Visible quand on cherche à Blagnac",
-          "text": "On cherche « restaurant Blagnac », « coiffeur Blagnac » ou « boulangerie Blagnac ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
-        },
-        {
-          "name": "La maquette d'abord, votre site en main",
-          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous mettez à jour vos contenus vous-même depuis un espace d'administration."
+          "text": "Les échanges se font par téléphone, visioconférence ou messages, pour préserver votre temps de service. Le nom de domaine est enregistré à votre nom, et la maintenance reste facultative, à 19 € par mois."
         }
       ],
       "demo_eyebrow": "Un exemple",
@@ -1448,8 +1505,16 @@
           "a": "L'essentiel pour vos clients : ce que vous proposez, vos horaires, votre adresse avec le plan d'accès, et un moyen de vous joindre ou de réserver. Je vous aide à choisir ce qui compte avant de dessiner la maquette."
         },
         {
-          "q": "Avez-vous un local où venir vous voir ?",
-          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+          "q": "Puis-je démarrer sans paiement par carte en ligne ?",
+          "a": "Oui. Vous pouvez lancer une commande à retirer simple avec confirmation de créneau, puis activer le paiement en ligne quand votre équipe est prête."
+        },
+        {
+          "q": "Comment gérer les jours de forte affluence ?",
+          "a": "Vous choisissez vos horaires et vos créneaux de retrait, pour ne pas accepter plus de commandes que votre cuisine ou votre comptoir ne peut absorber."
+        },
+        {
+          "q": "Est-ce pertinent si je travaille déjà avec des plateformes de livraison ?",
+          "a": "Oui : le site oriente vos clients réguliers vers un canal direct, sans commission, et rééquilibre vos marges."
         },
         {
           "q": "Combien coûte un site internet à Blagnac ?",
@@ -1460,17 +1525,62 @@
           "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre site à Blagnac",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+      "final_title": "Prêt à fluidifier vos commandes à Blagnac ?",
+      "final_text": "Décrivez-moi votre activité et votre rythme de service : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Un site pour restaurant et commerce à Blagnac : l'essentiel",
+        "sections": [
+          {
+            "h": "Réduire l'attente téléphonique aux heures de pointe",
+            "p": "Un bon site local ne remplace pas l'accueil humain : il absorbe les questions répétitives qui saturent votre ligne pendant le coup de feu. Sur mobile, où se jouent les recherches de dernière minute, chaque friction coûte cher. Il faut une carte lisible sans zoom ni PDF lourd, des créneaux de retrait maîtrisés pour éviter les files au comptoir, des horaires de coupure sans ambiguïté et un bouton d'itinéraire."
+          },
+          {
+            "h": "Ce qui convertit vraiment sur les recherches à Blagnac",
+            "p": "Les habitants et les personnes qui travaillent à Blagnac ont déjà une intention marquée. Avant de commander ou de se déplacer, ils vérifient la rapidité de prise en charge, la clarté de l'offre (formules express, menus, disponibilités) et la fiabilité du lieu. Un bouton « Commander à retirer » visible dès l'arrivée, des photos fidèles à vos assiettes ou à vos produits et des horaires réels, fermetures exceptionnelles comprises, réduisent les abandons."
+          },
+          {
+            "h": "Parcours type : une commande à retirer sans friction",
+            "p": "Un client quitte son bureau à 12 h 10 avec trente-cinq minutes devant lui. Il ouvre votre site sur son téléphone, choisit sa formule du midi, sélectionne un créneau de retrait à 12 h 30 et valide ses coordonnées. La demande vous arrive structurée et lisible : vous préparez au bon moment, sans interrompre le service pour noter une commande. La même logique convient aux paniers du jour, aux coffrets et aux préparations sur commande."
+          },
+          {
+            "h": "Ce qui est inclus dès 390 € et comment on avance",
+            "p": "Chaque projet démarre par une maquette gratuite sous 48 h, sans engagement. Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €. La commande à retirer et le paiement en ligne s'ajoutent selon vos besoins. Si vous préférez déléguer les mises à jour de carte et de tarifs, la maintenance est facultative à 19 € par mois, avec un préavis d'un mois."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/commande-a-retirer",
+            "label": "Commande à retirer pour votre site"
+          },
+          {
+            "to": "/fr/commande-avec-paiement-en-ligne",
+            "label": "Commande à retirer avec paiement par carte"
+          },
+          {
+            "to": "/fr/site-restaurant",
+            "label": "Site pour restaurant"
+          },
+          {
+            "to": "/fr/site-pizzeria",
+            "label": "Site pour pizzeria"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          }
+        ]
+      }
     },
     "tournefeuille": {
       "meta_title": "Création de site internet à Tournefeuille",
       "seo_title": "Site santé et RDV à Tournefeuille dès 390 €",
       "eyebrow": "Création de site internet à Tournefeuille",
-      "title_a": "Votre site internet à",
+      "title_a": "À",
       "title_em": "Tournefeuille",
-      "title_b": ": pour que vos clients vous trouvent facilement.",
-      "sub": "Commerçant du centre-ville, professionnel de santé ou de bien-être, artisan installé dans la commune : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Tournefeuille sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "title_b": ": rassurez et facilitez la prise de rendez-vous en ligne.",
+      "sub": "Praticien, cabinet paramédical, espace bien-être, opticien ou commerce de proximité : un site sobre, rapide et accessible qui explique votre pratique sans jargon et rend la prise de rendez-vous évidente. À distance, avec déplacement à Tournefeuille sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir ma maquette gratuite",
       "points_eyebrow": "Pourquoi travailler avec moi",
       "points_title": "Un site pensé pour les habitants de Tournefeuille",
@@ -1480,73 +1590,69 @@
           "text": "Avec près de 30 000 habitants, Tournefeuille compte beaucoup de familles qui privilégient les services de proximité. Avant de se déplacer ou de prendre rendez-vous, elles cherchent vos horaires, vos prestations et vos coordonnées sur leur téléphone."
         },
         {
-          "name": "Se distinguer des grandes surfaces voisines",
-          "text": "Un commerce ou un indépendant de Tournefeuille ne joue pas sur les prix des grandes enseignes : il joue sur ce qu'il propose et sur la confiance. Un site clair, avec vos produits, vos tarifs et votre histoire, le montre mieux qu'une simple fiche."
+          "name": "Ce que recherchent vos patients et clients",
+          "text": "Avant de réserver, ils veulent comprendre le déroulé d'une première consultation et sa durée, connaître la logistique (accès PMR, stationnement, transports, consignes de préparation), et trouver un formulaire court, sans demande d'informations superflues."
+        },
+        {
+          "name": "Un parcours de rendez-vous fiable",
+          "text": "Séparer clairement les motifs de consultation (premier bilan, suivi, renouvellement, demande d'information) limite les créneaux mal calibrés et les appels d'ajustement. La prise de rendez-vous en ligne s'ajoute au site dès 290 €."
+        },
+        {
+          "name": "Des informations toujours à jour",
+          "text": "Congés d'été, remplacements, nouveaux horaires : une page obsolète fait fuir les patients. Avec le panel admin (compris dès 5 pages) vous mettez à jour vous-même ; sinon, la maintenance à 19 € par mois peut s'en charger."
         },
         {
           "name": "À distance d'abord, sur place sur demande",
           "text": "Nous échangeons par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange. Tournefeuille fait partie de l'agglomération toulousaine : si vous préférez me rencontrer, je me déplace."
         },
         {
-          "name": "Des prix annoncés",
-          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
-        },
-        {
-          "name": "Visible quand on cherche près de chez soi",
-          "text": "On tape « boulangerie Tournefeuille », « coiffeur Tournefeuille » ou « ostéopathe Tournefeuille ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
-        },
-        {
-          "name": "La maquette d'abord, votre site en main",
-          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vous-même vos contenus depuis un espace d'administration."
+          "name": "Sans engagement de longue durée",
+          "text": "Maquette gratuite de votre page d'accueil sous 48 h, nom de domaine enregistré à votre nom, maintenance facultative avec un préavis d'un mois."
         }
       ],
       "demo_eyebrow": "Un exemple",
       "guide": {
         "eyebrow": "Le guide local",
-        "title": "Faire créer son site à Tournefeuille : ce qu'il faut savoir",
+        "title": "Un site pour cabinet et commerce de proximité à Tournefeuille : l'essentiel",
         "sections": [
           {
-            "h": "Pourquoi un site local compte à Tournefeuille",
-            "p": "Les habitants de Tournefeuille cherchent d'abord près de chez eux : « boulangerie Tournefeuille », « coiffeur Tournefeuille », « kiné Tournefeuille ». Quand la fiche d'un commerce renvoie vers un site clair, avec les horaires, les prix et un bouton pour appeler, c'est celui-là qu'on choisit. Quand il n'y a rien, ou un site qui s'affiche mal sur téléphone, on passe au suivant."
+            "h": "Ce que recherchent vos patients et clients à Tournefeuille",
+            "p": "Une démarche liée à la santé ou au bien-être demande un cadre apaisant. Un site saturé de fenêtres intrusives ou de formulations floues crée de la méfiance. Avant de réserver ou d'appeler, les visiteurs évaluent la pédagogie (déroulé et durée d'une consultation), la logistique (accès PMR, stationnement, transports, horaires, consignes de préparation), la discrétion (un formulaire court) et la fiabilité des informations, sans contradiction avec votre fiche locale."
           },
           {
-            "h": "Combien prévoir pour un site vitrine",
-            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+            "h": "Structurer un parcours de rendez-vous fiable",
+            "p": "Un bon site ne se contente pas d'un bouton « Contact » : il oriente la demande dès l'entrée. Séparer les motifs de consultation limite les créneaux mal calibrés. Si vous utilisez déjà un agenda ou une plateforme dédiée, je peux placer un lien ou un bouton vers cet outil, ou mettre en place la prise de rendez-vous en ligne du site."
           },
           {
-            "h": "Comment se passe le projet",
-            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Tournefeuille si vous préférez me rencontrer. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
+            "h": "Garder des informations à jour",
+            "p": "Dans les métiers du soin et du service de proximité, la fraîcheur des informations est un signal de sérieux. Remplacements, congés d'été, nouveaux horaires ou nouvelles spécialités doivent pouvoir être répercutés proprement. Vous gardez la main avec le panel admin, ou vous déléguez via la maintenance facultative à 19 € par mois (préavis d'un mois)."
           },
           {
-            "h": "Ce que vous gardez",
-            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
-          },
-          {
-            "h": "Pour quels commerces et métiers",
-            "p": "Boulangeries, coiffeurs, restaurants, professions de santé et de bien-être, artisans : j'ai construit des exemples pour plusieurs de ces activités. Chaque site met en avant ce qui compte pour votre métier : les horaires, la carte ou les produits et un moyen de réserver pour un commerce, vos prestations et la prise de rendez-vous pour une profession de service."
+            "h": "Comment se déroule la création dès 390 €",
+            "p": "Chaque projet commence par une maquette gratuite sous 48 h pour valider la lisibilité, la hiérarchie typographique et l'ambiance générale. Les échanges se font à distance par défaut, avec déplacement à Tournefeuille sur demande. Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €."
           }
         ],
         "links_title": "À lire aussi",
         "links": [
           {
-            "to": "/fr/blog/cout-site-internet-toulouse",
-            "label": "Combien coûte un site internet à Toulouse"
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
           },
           {
-            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
-            "label": "Agence web ou freelance"
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/maintenance-site-internet",
+            "label": "Maintenance de site internet"
+          },
+          {
+            "to": "/fr/blog/site-internet-invisible-google",
+            "label": "Pourquoi un site reste invisible sur Google"
           },
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
-          },
-          {
-            "to": "/fr/site-boulangerie-patisserie",
-            "label": "Site pour boulangerie et pâtisserie"
-          },
-          {
-            "to": "/fr/site-coiffeur-barbier",
-            "label": "Site pour coiffeur et barbier"
           }
         ]
       },
@@ -1566,49 +1672,37 @@
           "a": "Oui. Je travaille d'abord à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace à Tournefeuille sur demande."
         },
         {
-          "q": "Pourquoi un site plutôt qu'une page sur un réseau social ?",
-          "a": "Un site à votre nom vous appartient : vous choisissez ce que vous montrez, et vos clients vous trouvent sur Google sans dépendre d'une plateforme. Il complète votre fiche Google et vos réseaux, il ne les remplace pas."
+          "q": "Puis-je garder mon outil de prise de rendez-vous actuel ?",
+          "a": "Oui : je peux placer un lien ou un bouton vers votre outil actuel, ou mettre en place la prise de rendez-vous en ligne du site (dès 290 €), selon ce qui convient à votre organisation."
         },
         {
-          "q": "Combien coûte un site internet à Tournefeuille ?",
-          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (39 €, 49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité, les sauvegardes et une petite modification par mois, coûte 19 € par mois, avec un préavis d'un mois."
+          "q": "Le site est-il confortable à lire sur smartphone et tablette ?",
+          "a": "Oui. La mise en page s'adapte à tous les écrans, avec des contrastes et des tailles de police pensés pour une lecture rapide."
         },
         {
-          "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "q": "Y a-t-il un engagement de longue durée ?",
+          "a": "Non. La création est facturée selon la formule choisie, et la maintenance éventuelle se résilie avec un préavis d'un mois."
         },
         {
-          "q": "Avez-vous un local où venir vous voir ?",
-          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+          "q": "Cette approche convient-elle aux commerces de proximité non médicaux ?",
+          "a": "Oui, notamment aux opticiens, audioprothésistes, salons et studios qui misent sur l'accueil personnalisé."
         },
         {
           "q": "Mon site sera-t-il visible sur Google à Tournefeuille ?",
           "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
-        },
-        {
-          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
-          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
-        },
-        {
-          "q": "Mon nom de domaine sera-t-il à mon nom ?",
-          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
-        },
-        {
-          "q": "Un site vitrine suffit-il pour mon commerce ou mon cabinet à Tournefeuille ?",
-          "a": "Pour la plupart des commerces, artisans et professions de proximité, oui : présenter l'activité, les prix, les horaires et permettre d'être contacté ou de prendre rendez-vous. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
         }
       ],
-      "final_title": "Recevez la maquette de votre site à Tournefeuille",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+      "final_title": "Simplifiez vos prises de rendez-vous à Tournefeuille",
+      "final_text": "Décrivez-moi votre activité : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement."
     },
     "balma": {
       "meta_title": "Création de site internet à Balma",
-      "seo_title": "Création de site internet à Balma dès 390 €",
+      "seo_title": "Site B2B et devis à Balma dès 390 €",
       "eyebrow": "Création de site internet à Balma",
-      "title_a": "Artisans et entreprises de",
+      "title_a": "À",
       "title_em": "Balma",
-      "title_b": ": un site qui vous fait trouver, et contacter en un clic.",
-      "sub": "Artisan, commerçant du centre, profession de service ou petite entreprise des zones d'activités : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Balma sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "title_b": ": renforcez votre crédibilité et qualifiez vos demandes de devis.",
+      "sub": "Artisan, bureau d'études, entreprise de service ou commerçant : un site clair cadre le besoin, pose les bons repères et filtre naturellement les prospects. À distance, avec déplacement à Balma sur demande. Maquette gratuite sous 48 h, dès 390 €.",
       "cta": "Recevoir ma maquette gratuite",
       "points_eyebrow": "Pourquoi travailler avec moi",
       "points_title": "Un site pensé pour les clients de Balma",
@@ -1622,69 +1716,65 @@
           "text": "Balma réunit un centre-ville et des zones d'activités où travaillent entreprises et indépendants. Chacun a ses besoins : horaires et produits pour une boutique, réalisations et demande de devis pour un artisan, prise de contact pour une profession de service."
         },
         {
-          "name": "À distance d'abord, sur place sur demande",
-          "text": "Je travaille surtout par téléphone, WhatsApp et visioconférence, ce qui vous évite de perdre du temps entre deux chantiers ou deux clients. Balma fait partie de l'agglomération toulousaine : si vous préférez me rencontrer, je me déplace."
+          "name": "Des périmètres et des preuves explicites",
+          "text": "Ce qui est inclus, les délais moyens, les communes d'intervention, votre méthode et vos références : un décideur juge votre sérieux avant le premier appel. Un site trop vague attire des demandes hors cible ou mal chiffrées."
         },
         {
-          "name": "Des prix annoncés",
-          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
+          "name": "Un formulaire de devis qui qualifie",
+          "text": "Quelques champs ciblés (nature de la prestation, contexte, échéance, code postal) cadrent le besoin dès le premier échange. La demande de devis en ligne, adaptée à votre métier et avec photos jointes, s'ajoute dès 290 €."
         },
         {
-          "name": "Visible quand on cherche près de chez soi",
-          "text": "On tape « plombier Balma », « électricien Balma » ou « coiffeur Balma ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
+          "name": "Évoluer sans refonte complète",
+          "text": "Commencez avec 1, 3 ou 5 pages, puis ajoutez des pages de services ou une refonte ciblée sans repartir de zéro. Si votre site actuel vieillit, un audit permet de garder ce qui fonctionne."
         },
         {
-          "name": "La maquette d'abord, votre site en main",
-          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vous-même vos contenus depuis un espace d'administration."
+          "name": "À distance d'abord, prix affichés",
+          "text": "Visio, téléphone et partage de documents, avec déplacement à Balma sur demande. Site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance facultative à 19 € par mois."
         }
       ],
       "demo_eyebrow": "Un exemple",
       "guide": {
         "eyebrow": "Le guide local",
-        "title": "Faire créer son site à Balma : ce qu'il faut savoir",
+        "title": "Un site pour artisan et entreprise à Balma : l'essentiel",
         "sections": [
           {
-            "h": "Pourquoi un site compte pour un artisan à Balma",
-            "p": "Quand un habitant de Balma cherche un artisan, il tape « plombier Balma » ou « électricien Balma », compare quelques fiches, puis ouvre les sites. Celui qui montre ses réalisations, sa zone d'intervention et un moyen de demander un devis rassure tout de suite. Celui qui n'a rien, ou un site qui s'affiche mal sur téléphone, laisse la place au suivant."
+            "h": "Ce qui fait signer un devis dans l'est toulousain",
+            "p": "Dans un contexte professionnel ou technique, la prise de contact suit une phase de comparaison rapide. Pour la gagner : des périmètres explicites (inclus, livrables, délais, communes d'intervention), des preuves concrètes (méthode, références, garanties), un formulaire utile qui cadre le besoin, et des pages distinctes par pôle d'expertise plutôt qu'un seul document fourre-tout."
           },
           {
-            "h": "Combien prévoir pour un site vitrine",
-            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+            "h": "Architecture recommandée pour PME et artisans techniques",
+            "p": "Plutôt que de renvoyer chaque visiteur vers un formulaire générique en pied de page, associez une page par grand domaine d'intervention à des appels à l'action contextuels : un visiteur qui consulte vos prestations peut demander un chiffrage directement depuis la fiche concernée."
           },
           {
-            "h": "Comment se passe le projet",
-            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange entre deux interventions : pas de déplacement à prévoir de votre côté, et je viens à Balma si vous préférez me rencontrer. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour ajouter vos réalisations."
+            "h": "Évolutivité sans refonte complète",
+            "p": "Une entreprise évolue : nouvelles offres, recrutements, extension de zone, ancien site devenu trop lent. Commencer avec une base claire (1, 3 ou 5 pages) permet de publier vite, puis d'ajouter des pages techniques ou une refonte de site ciblée, dès 590 €, sans repartir de zéro."
           },
           {
-            "h": "Ce que vous gardez",
-            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
-          },
-          {
-            "h": "Pour quels métiers",
-            "p": "Plombiers, électriciens, chauffagistes, garagistes, mais aussi commerçants et professions de service : j'ai construit des exemples pour plusieurs de ces activités. Un artisan a besoin de galerie de chantiers et de demande de devis ; un commerce, d'horaires, de produits et d'un plan d'accès."
+            "h": "Méthode de travail et transparence tarifaire",
+            "p": "Vous recevez une maquette gratuite de votre page d'accueil sous 48 h pour valider la structure. Les échanges se font à distance par défaut, avec déplacement à Balma sur demande. Le nom de domaine est enregistré à votre nom, et la maintenance reste facultative à 19 € par mois (préavis d'un mois)."
           }
         ],
         "links_title": "À lire aussi",
         "links": [
           {
-            "to": "/fr/blog/cout-site-internet-toulouse",
-            "label": "Combien coûte un site internet à Toulouse"
-          },
-          {
-            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
-            "label": "Agence web ou freelance"
-          },
-          {
-            "to": "/fr/creation-site-internet-toulouse",
-            "label": "Création de site à Toulouse"
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
           },
           {
             "to": "/fr/site-artisan-batiment",
             "label": "Site pour artisan du bâtiment"
           },
           {
-            "to": "/fr/site-garage",
-            "label": "Site pour garage"
+            "to": "/fr/refonte-site-internet",
+            "label": "Refonte de site internet"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Services autour de votre site"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
           }
         ]
       },
@@ -1708,36 +1798,24 @@
           "a": "L'essentiel : vos prestations, vos réalisations en photos, votre zone d'intervention, vos coordonnées et un formulaire de demande de devis. Je vous aide à choisir ce qui compte avant de dessiner la maquette."
         },
         {
-          "q": "Combien coûte un site internet à Balma ?",
-          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (39 €, 49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité, les sauvegardes et une petite modification par mois, coûte 19 € par mois, avec un préavis d'un mois."
+          "q": "Peut-on adapter le formulaire aux spécificités de mon métier ?",
+          "a": "Oui. Les champs sont calibrés selon votre processus de chiffrage, pour gagner du temps avant le premier rendez-vous."
         },
         {
-          "q": "En combien de temps mon site est-il en ligne ?",
-          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+          "q": "Le site est-il pensé pour le référencement local ?",
+          "a": "Il est construit pour être bien lu par Google : arborescence cohérente, titres clairs, pages rapides, maillage vers vos pages clés. Je ne promets pas de position : le classement dépend aussi de la concurrence et du temps."
         },
         {
-          "q": "Avez-vous un local où venir vous voir ?",
-          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+          "q": "J'ai déjà un site vieillissant : faut-il tout refaire ?",
+          "a": "Pas nécessairement. La refonte (dès 590 €) commence par un audit de l'existant pour conserver ce qui fonctionne et corriger la structure ou le rendu."
         },
         {
-          "q": "Mon site sera-t-il visible sur Google à Balma ?",
-          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
-        },
-        {
-          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
-          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
-        },
-        {
-          "q": "Mon nom de domaine sera-t-il à mon nom ?",
-          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
-        },
-        {
-          "q": "Un site vitrine suffit-il pour mon entreprise à Balma ?",
-          "a": "Pour la plupart des artisans, commerces et professions de service, oui : présenter l'activité, les prix, les réalisations et permettre d'être contacté ou de demander un devis. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
+          "q": "Puis-je ajouter des pages de services plus tard ?",
+          "a": "Oui. Le site est conçu pour accueillir de nouvelles prestations au fil de votre développement."
         }
       ],
-      "final_title": "Recevez la maquette de votre site à Balma",
-      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+      "final_title": "Cadrons votre prochain site à Balma",
+      "final_text": "Décrivez-moi votre activité et la façon dont vous chiffrez : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement."
     },
     "cugnaux": {
       "meta_title": "Création de site internet à Cugnaux",
@@ -5003,10 +5081,10 @@
     "site-garage": "Site internet pour garage : prestations, prise de rendez-vous en ligne, demande de devis et horaires. Maquette gratuite sous 48 h, dès 390 €.",
     "creation-site-internet-toulouse": "Création de site internet à Toulouse et dans l'agglomération : maquette gratuite sous 48 h, dès 390 €. Je me déplace pour vous rencontrer.",
     "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
-    "creation-site-internet-colomiers": "Création de site internet à Colomiers pour commerçants et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "creation-site-internet-blagnac": "Création de site internet à Blagnac pour restaurants, commerces et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "creation-site-internet-tournefeuille": "Site internet à Tournefeuille pour cabinets, commerces et artisans : horaires, rendez-vous et contact clair. Maquette gratuite sous 48 h, dès 390 €.",
-    "creation-site-internet-balma": "Création de site internet à Balma pour artisans, commerçants et entreprises : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
+    "creation-site-internet-colomiers": "Démarquez-vous des grandes enseignes à Colomiers : site vitrine, catalogue local et fidélité client dès 390 € avec ManDev Web.",
+    "creation-site-internet-blagnac": "Site internet à Blagnac pour restaurants, snacks et boutiques : commande à retirer, carte claire et SEO local dès 390 €.",
+    "creation-site-internet-tournefeuille": "Création de site à Tournefeuille pour professions de santé, bien-être et commerces : prise de RDV claire, accessibilité et SEO local dès 390 €.",
+    "creation-site-internet-balma": "Création de site à Balma pour entreprises, bureaux d'études et artisans : crédibilité B2B, pages de services et devis qualifiés dès 390 €.",
     "creation-site-internet-cugnaux": "Site internet à Cugnaux axé prise de rendez-vous et mobile : maquette 48 h dès 390 €. Coiffeurs, ateliers et commerces locaux.",
     "creation-site-internet-ramonville": "Création de site à Ramonville-Saint-Agne pour coachs, studios et commerces : offres d'essai, réservation et SEO local dès 390 €.",
     "site-coach-sportif": "Site pour coach sportif à Toulouse : formules, planning, tarifs et séance d'essai réservée en ligne. Maquette gratuite sous 48 h, dès 390 €.",
