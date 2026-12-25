@@ -2530,6 +2530,24 @@
           ]
         },
         {
+          "title": "Cas concret : stabiliser son activité par la récurrence",
+          "paragraphs": [
+            "Un coach indépendant subit les variations saisonnières : la rentrée, janvier, l'avant-été. En associant son site à la prise de rendez-vous en ligne et à des relances de fidélité, il peut structurer des packs de séances ou des bilans trimestriels. Le prospect comprend tout de suite la valeur d'un accompagnement suivi plutôt que d'une séance isolée.",
+            "Sur la page, une offre d'essai visible (« Réserver mon bilan ») précise la durée, le lieu (domicile, parc, studio ou visio) et l'objectif. Les formats (individuel, duo, petit groupe, suivi à distance) sont lisibles, et la méthode (évaluation initiale, adaptation des charges, suivi entre deux séances) rassure les débutants."
+          ],
+          "links_title": "Pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            },
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité et base clients"
+            }
+          ]
+        },
+        {
           "title": "De la recherche Google à la séance d'essai",
           "paragraphs": [
             "Une personne cherche « coach sportif Colomiers » sur son téléphone un soir. Elle arrive sur votre page des formules, voit un prix et un rythme qui lui conviennent, lit votre parcours, puis réserve une séance d'essai sans vous appeler. Vous recevez sa demande avec son prénom, son objectif et son numéro. Le lendemain, vous lui répondez en sachant déjà ce qu'elle cherche."
@@ -2597,6 +2615,18 @@
         {
           "q": "Puis-je mettre des vidéos de mes séances ?",
           "a": "Oui. Je les intègre de façon à ne pas ralentir la page, par exemple depuis YouTube."
+        },
+        {
+          "q": "Comment rassurer les débutants ou les personnes en reprise ?",
+          "a": "En mettant en avant l'adaptation progressive, l'écoute et des retours de profils similaires, sans promesse irréaliste. La méthode d'évaluation initiale et de suivi lève la peur de ne pas avoir le niveau."
+        },
+        {
+          "q": "Puis-je faire payer la séance d'essai ou un acompte en ligne ?",
+          "a": "Oui, avec l'option de paiement en ligne des réservations (dès 390 €, frais de Stripe en plus), si vous le souhaitez."
+        },
+        {
+          "q": "Le site convient-il aussi aux interventions en entreprise ?",
+          "a": "Oui, avec un bloc dédié aux ateliers posture, mobilité ou renforcement."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
@@ -2776,6 +2806,24 @@
           ]
         },
         {
+          "title": "Cas concret : réduire les appels répétitifs au secrétariat",
+          "paragraphs": [
+            "Prenons une agence qui reçoit de nombreuses demandes à l'approche des vacances scolaires ou de la rentrée. Avec une page structurée et la prise de rendez-vous en ligne, le candidat compare les formules (permis B en boîte manuelle ou automatique, conduite accompagnée, conduite supervisée, formules accélérées), vérifie les documents à préparer et réserve un créneau d'évaluation initiale. L'équipe gagne du temps sur la qualification et se concentre sur l'accompagnement des élèves.",
+            "La liste des pièces à fournir, expliquée avant le passage en agence (pièce d'identité, photo et signature numériques, ASSR2 ou ASR, justificatif de domicile, attestation de la journée défense et citoyenneté), et les repères de financement que vous proposez (CPF, paiement échelonné) rassurent aussi les parents."
+          ],
+          "links_title": "Pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            },
+            {
+              "to": "/fr/demande-de-devis-en-ligne",
+              "label": "Demande de devis en ligne"
+            }
+          ]
+        },
+        {
           "title": "De « permis conduite accompagnée » à l'inscription",
           "paragraphs": [
             "Un lycéen cherche « permis conduite accompagnée Blagnac ». Il arrive sur votre page des formules, compare deux offres, lit les étapes, puis s'inscrit en ligne avec ses documents. Vous recevez un dossier presque complet et vous le rappelez pour fixer l'évaluation de départ, qui précède le contrat."
@@ -2847,6 +2895,18 @@
         {
           "q": "Puis-je mettre en avant mon agrément et mes labels ?",
           "a": "Oui. Si vous les détenez, j'affiche votre numéro d'agrément préfectoral et vos labels ou certifications (par exemple Qualiopi ou le permis à 1 € par jour) dans un bloc de réassurance."
+        },
+        {
+          "q": "Comment expliquer simplement la passerelle de la boîte automatique à la boîte manuelle ?",
+          "a": "Avec un bloc dédié qui précise la durée de formation complémentaire et les conditions pratiques."
+        },
+        {
+          "q": "Puis-je intégrer un lien vers mon espace élève existant ?",
+          "a": "Oui. Le site reste le point d'entrée pour l'inscription et renvoie vers votre espace élève."
+        },
+        {
+          "q": "Où afficher la liste des pièces à fournir ?",
+          "a": "Dans une page ou un bloc dédié, avant le passage en agence, pour limiter les appels au secrétariat."
         },
         {
           "q": "En combien de temps mon site est-il en ligne ?",
