@@ -20,6 +20,13 @@ const MODELE = `<!doctype html>
     <div id="root"></div>
   </body>
 </html>`;
+const SOCLE = `<script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://mandev.fr/#service", "name": "ManDev Web", "url": "https://mandev.fr", "telephone": "+33766099912", "makesOffer": [{ "@type": "Offer", "name": "Site vitrine" }] }
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://mandev.fr/#website", "name": "ManDev Web" }
+    </script>`;
+const MODELE_SOCLE = MODELE.replace("</head>", SOCLE + "</head>");
 const MOTS = Array.from({ length: 80 }, (_, i) => `mot${i}`).join(" ");
 const rendu = (surcharge = {}) => ({
   html: `<h1>Titre</h1><p>${MOTS}</p>`,
@@ -53,6 +60,17 @@ test("composer : le JSON-LD ne peut pas fermer la balise script", () => {
   const page = composer(MODELE, "/en/contact", rendu());
   assert.ok(!page.includes("</script><b>"));
   assert.match(page, /<script type="application\/ld\+json" id="faq-jsonld">.*\u003c\/script>/);
+});
+
+test("composer : le socle ProfessionalService complet reste sur l'accueil, les autres pages en reçoivent une version légère (même @id, sans offres)", () => {
+  const accueil = composer(MODELE_SOCLE, "/fr", rendu());
+  assert.match(accueil, /makesOffer/);
+  const autre = composer(MODELE_SOCLE, "/fr/contact", rendu());
+  assert.ok(!autre.includes("makesOffer"));
+  assert.match(autre, /"@id":"https:\/\/mandev\.fr\/#service"/);
+  assert.match(autre, /"name":"ManDev Web"/);
+  assert.match(autre, /"@type": "WebSite"/);
+  assert.equal((autre.match(/"@type":"ProfessionalService"/g) || []).length, 1);
 });
 
 test("composer : refuse une page sans titre ou sans adresse canonique", () => {
