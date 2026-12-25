@@ -7,6 +7,7 @@ import usePageTitle from "../../utils/usePageTitle";
 import useNoindex from "../../utils/useNoindex";
 import useReveal from "../../utils/useReveal";
 import useJsonLd from "../../utils/useJsonLd";
+import { liensBlog } from "../../data/blogLiens";
 import { corpsArticle, minutesLecture } from "../../utils/blogContent";
 import { extraireFaq, parseMarkdown, typoFr } from "../../utils/markdown";
 import { faqJsonLd } from "../../utils/ssrHead";
@@ -90,6 +91,8 @@ function ArticleContent({ article }) {
     ...(faq.length ? [{ id: "blog-faq-jsonld", data: faqJsonLd(faq) }] : []),
   ]);
 
+  const pagesLiees = liensBlog(article.slug);
+
   // Trois autres articles à lire ensuite (les suivants dans la liste)
   const index = BLOG_ARTICLES.findIndex((a) => a.slug === article.slug);
   const lies = [1, 2, 3].map((n) => BLOG_ARTICLES[(index + n) % BLOG_ARTICLES.length]);
@@ -121,6 +124,19 @@ function ArticleContent({ article }) {
           </div>
         </div>
       </article>
+
+      {pagesLiees.length > 0 && (
+        <section className="block" aria-labelledby="blog-liens-titre">
+          <div className="container blog-liens">
+            <h2 id="blog-liens-titre" className="blog-related-title">Pour aller plus loin</h2>
+            <ul className="blog-liens-liste">
+              {pagesLiees.map((l) => (
+                <li key={l.to}><Link to={l.to}>{l.label}</Link></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="block block--raised" aria-labelledby="blog-lies-titre">
         <div className="container">

@@ -744,6 +744,10 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie-pâtisserie"
           }
         ]
       }
@@ -1017,6 +1021,10 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie-pâtisserie"
           }
         ]
       }
@@ -1151,6 +1159,14 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-restaurant",
+            "label": "Site pour restaurant"
+          },
+          {
+            "to": "/fr/site-pizzeria",
+            "label": "Site pour pizzeria"
           }
         ]
       }
@@ -1423,6 +1439,10 @@
           {
             "to": "/fr/offres",
             "label": "Offres et prix"
+          },
+          {
+            "to": "/fr/creation-site-internet-cugnaux",
+            "label": "Création de site à Cugnaux"
           }
         ]
       }
@@ -1795,6 +1815,10 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie-pâtisserie"
           }
         ]
       }
@@ -2005,6 +2029,14 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-coach-sportif",
+            "label": "Site pour coach sportif"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie-pâtisserie"
           }
         ]
       },
@@ -2127,6 +2159,10 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-garage",
+            "label": "Site pour garage automobile"
           }
         ]
       },
@@ -2249,6 +2285,10 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-garage",
+            "label": "Site pour garage automobile"
           }
         ]
       },
@@ -2367,6 +2407,10 @@
           {
             "to": "/fr/creation-site-internet-toulouse",
             "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-auto-ecole",
+            "label": "Site pour auto-école"
           }
         ]
       },
