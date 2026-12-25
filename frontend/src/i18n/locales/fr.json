@@ -578,6 +578,8 @@
       "blagnac": "Blagnac",
       "tournefeuille": "Tournefeuille",
       "balma": "Balma",
+      "cugnaux": "Cugnaux",
+      "ramonville": "Ramonville",
       "reservation": "Réservation en ligne",
       "rendezvous": "Prise de rendez-vous",
       "commande": "Commande à retirer",
@@ -1735,6 +1737,282 @@
         }
       ],
       "final_title": "Recevez la maquette de votre site à Balma",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+    },
+    "cugnaux": {
+      "meta_title": "Création de site internet à Cugnaux",
+      "seo_title": "Création de site internet à Cugnaux dès 390 €",
+      "eyebrow": "Création de site internet à Cugnaux",
+      "title_a": "Votre site internet à",
+      "title_em": "Cugnaux",
+      "title_b": ": vos clients vous trouvent et réservent en ligne.",
+      "sub": "Coiffeur, barbier, commerçant du centre ou artisan : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Cugnaux sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site pensé pour les clients de Cugnaux",
+      "points": [
+        {
+          "name": "Une ville de 20 000 habitants à portée de main",
+          "text": "Avec environ 20 000 habitants, Cugnaux a sa propre clientèle de proximité. Un site clair, avec vos horaires, vos tarifs et un moyen de réserver, vous place devant les commerces et artisans qui n'ont qu'une simple fiche."
+        },
+        {
+          "name": "Du centre historique aux zones d'activités",
+          "text": "Cugnaux a un centre historique avec ses commerces et des zones économiques où travaillent artisans et petites entreprises. Un commerçant a besoin d'horaires, de produits et d'un plan d'accès ; un artisan, de réalisations et d'une demande de devis ; un coiffeur, d'une prise de rendez-vous."
+        },
+        {
+          "name": "À distance d'abord, sur place sur demande",
+          "text": "Nous échangeons par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange. Cugnaux fait partie de Toulouse Métropole : si vous préférez me rencontrer, je me déplace."
+        },
+        {
+          "name": "Des prix annoncés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
+        },
+        {
+          "name": "Visible quand on cherche près de chez soi",
+          "text": "On tape « coiffeur Cugnaux », « plombier Cugnaux » ou « restaurant Cugnaux ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
+        },
+        {
+          "name": "La maquette d'abord, votre site en main",
+          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vous-même vos contenus depuis un espace d'administration."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Cugnaux : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site local compte à Cugnaux",
+            "p": "Les habitants de Cugnaux cherchent d'abord près de chez eux : « coiffeur Cugnaux », « plombier Cugnaux », « restaurant Cugnaux ». Quand la fiche d'un commerce renvoie vers un site clair, avec les horaires, les prix et un bouton pour appeler ou réserver, c'est celui-là qu'on choisit. Quand il n'y a rien, ou un site qui s'affiche mal sur téléphone, on passe au suivant."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine",
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+          },
+          {
+            "h": "Comment se passe le projet",
+            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Cugnaux si vous préférez me rencontrer. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
+          },
+          {
+            "h": "Ce que vous gardez",
+            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
+          },
+          {
+            "h": "Pour quels commerces et métiers",
+            "p": "Coiffeurs et barbiers, restaurants, commerces du centre, artisans installés en zone d'activités, professions de service : j'ai construit des exemples pour plusieurs de ces activités. Chaque site met en avant ce qui compte pour votre métier : la prise de rendez-vous pour un salon, les horaires et la carte pour un commerce, les réalisations et la demande de devis pour un artisan."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Combien coûte un site internet à Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agence web ou freelance"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-coiffeur-barbier",
+            "label": "Site pour coiffeur et barbier"
+          },
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un salon de coiffure",
+      "demo_text": "{{name}}, un coiffeur et barbier : les prestations avec leurs prix, une galerie, et la prise de rendez-vous en ligne sur des créneaux que le patron gère lui-même. La même logique convient à un institut, un restaurant ou tout commerce qui prend des rendez-vous.",
+      "demo_points": [
+        "Prestations et tarifs modifiables depuis l'administration",
+        "Prise de rendez-vous en ligne sur des créneaux",
+        "Galerie photos que vous alimentez vous-même",
+        "Messages des clients et réponse depuis l'administration"
+      ],
+      "demo_note": "Site imaginé par ManDev pour un salon fictif : le vôtre portera votre nom, vos photos et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec la prise de rendez-vous en ligne, le paiement en ligne et un espace d'administration pour modifier vos contenus vous-même.",
+      "faq": [
+        {
+          "q": "Travaillez-vous à Cugnaux ?",
+          "a": "Oui. Je travaille d'abord à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace à Cugnaux sur demande."
+        },
+        {
+          "q": "Pourquoi un site plutôt qu'une page sur un réseau social ?",
+          "a": "Un site à votre nom vous appartient : vous choisissez ce que vous montrez, et vos clients vous trouvent sur Google sans dépendre d'une plateforme. Il complète votre fiche Google et vos réseaux, il ne les remplace pas."
+        },
+        {
+          "q": "Combien coûte un site internet à Cugnaux ?",
+          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (39 €, 49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité, les sauvegardes et une petite modification par mois, coûte 19 € par mois, avec un préavis d'un mois."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Avez-vous un local où venir vous voir ?",
+          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google à Cugnaux ?",
+          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
+        },
+        {
+          "q": "Mon nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
+        },
+        {
+          "q": "Un site vitrine suffit-il pour mon commerce ou mon entreprise à Cugnaux ?",
+          "a": "Pour la plupart des commerces, artisans et professions de proximité, oui : présenter l'activité, les prix, les horaires et permettre d'être contacté, de réserver ou de demander un devis. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site à Cugnaux",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+    },
+    "ramonville": {
+      "meta_title": "Création de site internet à Ramonville-Saint-Agne",
+      "seo_title": "Création de site internet à Ramonville-Saint-Agne dès 390 €",
+      "eyebrow": "Création de site internet à Ramonville-Saint-Agne",
+      "title_a": "Votre site internet à",
+      "title_em": "Ramonville",
+      "title_b": ": un site clair pour coachs et commerces.",
+      "sub": "Coach, praticien du bien-être, commerçant du centre ou artisan : je construis votre site avec vous, par téléphone ou en visioconférence, et je me déplace à Ramonville-Saint-Agne sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site pensé pour les clients de Ramonville-Saint-Agne",
+      "points": [
+        {
+          "name": "Une commune de 15 000 habitants sur le canal du Midi",
+          "text": "Ramonville-Saint-Agne, traversée par le canal du Midi classé à l'UNESCO, compte environ 15 000 habitants. Pour un coach, un praticien ou un commerce de proximité, un site clair présente votre activité, vos tarifs et vos horaires à ceux qui cherchent près de chez eux."
+        },
+        {
+          "name": "Sport et bien-être : réserver sans échanger dix messages",
+          "text": "Séance d'essai, planning des cours avec les places restantes, formules et tarifs : tout se lit en quelques secondes, et votre futur client réserve en ligne sans attendre votre réponse."
+        },
+        {
+          "name": "À distance d'abord, sur place sur demande",
+          "text": "Nous échangeons par téléphone, WhatsApp ou visioconférence, au moment qui vous arrange. Ramonville-Saint-Agne fait partie de l'agglomération toulousaine : si vous préférez me rencontrer, je me déplace."
+        },
+        {
+          "name": "Des prix annoncés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois, affichés avant tout échange."
+        },
+        {
+          "name": "Visible quand on cherche près de chez soi",
+          "text": "On tape « coach sportif Ramonville », « ostéopathe Ramonville » ou « boulangerie Ramonville ». Votre site répond à ces recherches avec une page rapide sur téléphone et les informations utiles. Sans promesse de position : cela dépend aussi de la concurrence et du temps."
+        },
+        {
+          "name": "La maquette d'abord, votre site en main",
+          "text": "Vous voyez votre page d'accueil avant de vous engager, et avec un panel admin (compris dès 5 pages) vous modifiez vous-même vos contenus depuis un espace d'administration."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Ramonville-Saint-Agne : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site local compte à Ramonville-Saint-Agne",
+            "p": "Les habitants de Ramonville-Saint-Agne cherchent d'abord près de chez eux : « coach sportif Ramonville », « ostéopathe Ramonville », « boulangerie Ramonville ». Quand la fiche d'un professionnel renvoie vers un site clair, avec les horaires, les tarifs et un bouton pour réserver ou appeler, c'est celui-là qu'on choisit. Quand il n'y a rien, ou un site qui s'affiche mal sur téléphone, on passe au suivant."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine",
+            "p": "Les prix de départ annoncés publiquement par des agences et des indépendants de la région toulousaine pour un site vitrine simple se situent en général entre 1 500 et 3 500 € (relevé de novembre 2026, à vérifier auprès de chacun). Mes prix sont affichés avant tout échange : site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Je conçois vos sites de A à Z, avec un interlocuteur unique, par téléphone ou en visio, et la réactivité d'une structure légère."
+          },
+          {
+            "h": "Comment se passe le projet",
+            "p": "Tout se fait par téléphone, WhatsApp ou visioconférence : pas de déplacement à prévoir de votre côté, et je viens à Ramonville-Saint-Agne si vous préférez me rencontrer. Je vous envoie gratuitement, sous 48 h, la maquette de votre page d'accueil. Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours, un site 5 pages et plus en 2 semaines. Une heure de formation en visioconférence vous rend autonome pour modifier vos contenus."
+          },
+          {
+            "h": "Ce que vous gardez",
+            "p": "Le nom de domaine est enregistré à votre nom, donc votre adresse vous appartient. La maintenance, qui comprend l'hébergement, les sauvegardes et les mises à jour de sécurité, se résilie avec un préavis d'un mois. Si la maquette ne vous convient pas, vous ne payez rien."
+          },
+          {
+            "h": "Pour quels métiers",
+            "p": "Coachs sportifs et studios, praticiens du bien-être et de la santé, commerçants du centre, artisans : j'ai construit des exemples pour plusieurs de ces activités. Un coach a besoin d'un planning, de formules et d'une séance d'essai à réserver ; un commerce, d'horaires, de produits et d'un plan d'accès ; un artisan, de réalisations et d'une demande de devis."
+          }
+        ],
+        "links_title": "À lire aussi",
+        "links": [
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Combien coûte un site internet à Toulouse"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agence web ou freelance"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/site-coach-sportif",
+            "label": "Site pour coach sportif"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie et pâtisserie"
+          }
+        ]
+      },
+      "demo_title": "Voyez un site de coach en action",
+      "demo_text": "{{name}}, un studio de coaching fictif : réservation d'une séance d'essai, planning des cours avec les places restantes, formules et tarifs, formulaire de contact et carte. Cliquez, réservez un créneau : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Réservation d'une séance d'essai : formule, jour, créneau",
+        "Planning des cours avec les places restantes",
+        "Formules, tarifs et questions fréquentes",
+        "Formulaire de contact, carte et horaires"
+      ],
+      "demo_note": "Studio imaginé par ManDev Web : le vôtre portera votre nom, vos photos et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec la réservation ou la prise de rendez-vous en ligne, le paiement en ligne et un espace d'administration pour modifier vos contenus vous-même.",
+      "faq": [
+        {
+          "q": "Travaillez-vous à Ramonville-Saint-Agne ?",
+          "a": "Oui. Je travaille d'abord à distance, par téléphone, WhatsApp ou visioconférence, et je me déplace à Ramonville-Saint-Agne sur demande."
+        },
+        {
+          "q": "Je suis coach ou praticien : que mettre sur mon site ?",
+          "a": "L'essentiel : vos prestations ou formules avec leurs tarifs, vos horaires, votre parcours et vos diplômes, et un moyen de réserver ou de vous joindre. Je vous aide à choisir ce qui compte avant de dessiner la maquette."
+        },
+        {
+          "q": "Combien coûte un site internet à Ramonville-Saint-Agne ?",
+          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages et plus à 990 € (panel admin compris). Vous pouvez aussi payer en 24 mensualités (39 €, 49 € ou 69 € par mois, maintenance comprise). La maintenance seule, qui comprend l'hébergement, le nom de domaine, les mises à jour de sécurité, les sauvegardes et une petite modification par mois, coûte 19 € par mois, avec un préavis d'un mois."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "Une fois la maquette validée et vos contenus reçus, un site 3 pages est en ligne en 7 jours et un site 5 pages et plus en 2 semaines. Le délai exact est confirmé dès notre premier échange, avant tout engagement."
+        },
+        {
+          "q": "Avez-vous un local où venir vous voir ?",
+          "a": "Non, je n'ai pas de local ouvert au public. Nous échangeons à distance, ou je viens à vous sur demande."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google à Ramonville-Saint-Agne ?",
+          "a": "Il est construit pour être bien lu par Google dès le départ : pages rapides, titres clairs, informations locales. Je ne promets pas de position, car le classement dépend de la concurrence et prend du temps. Une fiche Google Business Profile bien remplie et des avis de clients aident aussi."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est gratuite et sans engagement : c'est pour que vous voyiez le résultat avant de décider."
+        },
+        {
+          "q": "Mon nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, pour que vous puissiez le garder si vous changez de prestataire."
+        },
+        {
+          "q": "Un site vitrine suffit-il pour mon activité à Ramonville-Saint-Agne ?",
+          "a": "Pour la plupart des coachs, praticiens, commerces et artisans, oui : présenter l'activité, les prix, les horaires et permettre d'être contacté, de réserver ou de demander un devis. Une boutique en ligne n'est utile que si vous voulez vendre à distance. Nous en parlons lors du premier échange, avant tout engagement."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site à Ramonville-Saint-Agne",
       "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
     },
     "coach": {
@@ -4737,6 +5015,8 @@
     "creation-site-internet-blagnac": "Création de site internet à Blagnac pour restaurants, commerces et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "creation-site-internet-tournefeuille": "Création de site internet à Tournefeuille pour commerçants, professions de santé et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "creation-site-internet-balma": "Création de site internet à Balma pour artisans, commerçants et entreprises : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
+    "creation-site-internet-cugnaux": "Création de site internet à Cugnaux pour coiffeurs, commerçants et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
+    "creation-site-internet-ramonville": "Création de site internet à Ramonville-Saint-Agne pour coachs, praticiens et commerçants : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
     "site-coach-sportif": "Site pour coach sportif à Toulouse : formules, planning, tarifs et séance d'essai réservée en ligne. Maquette gratuite sous 48 h, dès 390 €.",
     "site-auto-ecole": "Site pour auto-école à Toulouse : formules, tarifs, étapes du permis et inscription en ligne. Maquette gratuite sous 48 h, dès 390 €."
   }

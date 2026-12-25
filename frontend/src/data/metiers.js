@@ -97,6 +97,20 @@ export const METIERS = [
     frSeul: true,
     demo: { name: "Garonne Plomberie Chauffage", url: "https://plombier.mandev.fr", image: "/main-plombier.webp" },
   },
+  {
+    slug: "creation-site-internet-cugnaux",
+    key: "cugnaux",
+    ville: "Cugnaux",
+    frSeul: true,
+    demo: { name: "Le Cercle Barbier", url: "https://cerclebarbier.mandev.fr", image: "/main-cerclebarbier.webp" },
+  },
+  {
+    slug: "creation-site-internet-ramonville",
+    key: "ramonville",
+    ville: "Ramonville",
+    frSeul: true,
+    demo: { name: "Studio Cadence", url: "https://coach.mandev.fr", image: "/main-coach.webp" },
+  },
 ];
 
 // Pages par ville et pages par activité, séparées (pied de page, liens entre villes)
