@@ -124,7 +124,8 @@ export default function CgvPage() {
         à 5 € par mois, sans engagement de durée et avec le même préavis d'un mois. Il comprend l'hébergement sécurisé
         et les sauvegardes automatiques ; il ne comprend ni modification de contenu, ni mise à jour du contenu, ni
         remise en ligne du site en cas d'incident, qui sont faites sur devis ou avec la maintenance. Avec l'hébergement
-        seul, le renouvellement du nom de domaine est pris en charge par le client, au prix coûtant (article 10).
+        seul, la première année du nom de domaine est déjà réglée ; dès l'année suivante, le client paie lui-même le
+        renouvellement, au prix coûtant (article 10).
         Le client peut aussi remettre son site en ligne ailleurs, à ses frais, avec les fichiers remis selon
         l'article 11.
       </p>
