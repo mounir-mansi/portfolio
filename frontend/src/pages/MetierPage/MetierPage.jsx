@@ -7,6 +7,7 @@ import QuoteSection from "../../components/QuickQuote/QuoteSection";
 import useReveal from "../../utils/useReveal";
 import usePageTitle from "../../utils/usePageTitle";
 import { VILLES, lienPublie } from "../../data/metiers";
+import { vatArticle } from "../../data/legal";
 import { collecterJsonLd, faqJsonLd } from "../../utils/ssrHead";
 import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF, CONTACT_WHATSAPP_HREF } from "../../utils/contactInfo";
 import "./MetierPage.css";
@@ -254,6 +255,7 @@ function MetierContent({ metier }) {
                 {offerNote.text} <Link to={offerNote.to}>{offerNote.label} <span aria-hidden="true">↗</span></Link>
               </p>
             )}
+            {metier.ville && <p className="metier-note reveal">{t("home.price_note", { article: vatArticle() })}</p>}
           </div>
         </section>
       )}
