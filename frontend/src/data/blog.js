@@ -127,7 +127,7 @@ export const BLOG_ARTICLES = [
     "metaTitle": "Restaurant : remplir la salle, la méthode",
     "description": "Fiche Google, site, réservation de table, acompte, avis, rappels, fidélité, Instagram : la méthode pour qu'un restaurant remplisse sa salle.",
     "keyword": "site internet restaurant",
-    "date": "2026-12-25"
+    "date": "2026-12-27"
   }
 ];
 

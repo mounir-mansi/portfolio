@@ -1613,6 +1613,16 @@
               "to": "/fr/site-auto-ecole",
               "label": "Auto-école",
               "angle": "Formules comparées, pièces du dossier et inscription en ligne."
+            },
+            {
+              "to": "/fr/site-institut-de-beaute",
+              "label": "Institut de beauté",
+              "angle": "Carte des soins, rendez-vous en ligne et cartes cadeaux."
+            },
+            {
+              "to": "/fr/site-massage-spa",
+              "label": "Massage et spa",
+              "angle": "Soins et tarifs clairs, réservation en ligne et bons cadeaux."
             }
           ]
         }
@@ -6127,7 +6137,6 @@
     "site-garage": "Site pour garage et atelier auto : prise de RDV révision/pneus, demande de devis rapide, cas concret et horaires dès 390 €. Maquette 48 h.",
     "creation-site-internet-toulouse": "Création de site internet à Toulouse et dans l'agglomération : maquette gratuite sous 48 h, dès 390 €. Je me déplace pour vous rencontrer.",
     "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
-<<<<<<< HEAD
     "creation-site-internet-colomiers": "Démarquez-vous des grandes enseignes à Colomiers : site vitrine, catalogue local et fidélité client dès 390 € avec ManDev Web.",
     "creation-site-internet-blagnac": "Site internet à Blagnac pour restaurants, snacks et boutiques : commande à retirer, carte claire et SEO local dès 390 €.",
     "creation-site-internet-tournefeuille": "Création de site à Tournefeuille pour professions de santé, bien-être et commerces : prise de RDV claire, accessibilité et SEO local dès 390 €.",
@@ -6135,16 +6144,8 @@
     "creation-site-internet-cugnaux": "Site internet à Cugnaux axé prise de rendez-vous et mobile : maquette 48 h dès 390 €. Coiffeurs, ateliers et commerces locaux.",
     "creation-site-internet-ramonville": "Création de site à Ramonville-Saint-Agne pour coachs, studios et commerces : offres d'essai, réservation et SEO local dès 390 €.",
     "site-coach-sportif": "Site internet pour coach sportif : séance d'essai, coaching individuel ou duo, suivi récurrent et preuves clients dès 390 €. Maquette 48 h.",
-    "site-auto-ecole": "Site internet pour auto-école : comparatif permis B/AAC, checklist dossier, financements CPF et pré-inscription en ligne dès 390 €. Maquette 48 h."
-=======
-    "creation-site-internet-colomiers": "Création de site internet à Colomiers pour commerçants et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "creation-site-internet-blagnac": "Création de site internet à Blagnac pour restaurants, commerces et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "creation-site-internet-tournefeuille": "Création de site internet à Tournefeuille pour commerçants, professions de santé et artisans : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "creation-site-internet-balma": "Création de site internet à Balma pour artisans, commerçants et entreprises : maquette gratuite sous 48 h, dès 390 €. À distance, déplacement sur demande.",
-    "site-coach-sportif": "Site pour coach sportif à Toulouse : formules, planning, tarifs et séance d'essai réservée en ligne. Maquette gratuite sous 48 h, dès 390 €.",
-    "site-auto-ecole": "Site pour auto-école à Toulouse : formules, tarifs, étapes du permis et inscription en ligne. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-auto-ecole": "Site internet pour auto-école : comparatif permis B/AAC, checklist dossier, financements CPF et pré-inscription en ligne dès 390 €. Maquette 48 h.",
     "site-institut-de-beaute": "Site pour institut de beauté à Toulouse : carte des soins, prix, rendez-vous en ligne et cartes cadeaux. Maquette gratuite sous 48 h, dès 390 €.",
     "site-massage-spa": "Site pour massage bien-être et spa à Toulouse : soins, prix, réservation en ligne et bons cadeaux. Maquette gratuite sous 48 h, dès 390 €."
->>>>>>> feat/pages-metier-institut-massage
   }
 }
