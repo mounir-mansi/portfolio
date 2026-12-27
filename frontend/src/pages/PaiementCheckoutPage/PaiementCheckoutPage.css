@@ -1,0 +1,57 @@
+/* Page /fr/paiement : autorisation de prélèvement avec le formulaire Stripe intégré. Classes propres à cette page (préfixe payer-). */
+.payer-head .page-title { max-width: 22ch; }
+.payer-head .page-intro { margin-top: 1rem; }
+
+/* Colonne étroite : sous cette largeur le formulaire Stripe s'empile sur une seule colonne (au-dessus, il met deux colonnes).
+   « .container.payer-body » pour passer devant la largeur maximale de .container. */
+.container.payer-body { max-width: 36rem; margin-inline: auto; }
+.container.payer-head { max-width: 36rem; margin-inline: auto; }
+
+.payer-recap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 0.75rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.payer-recap div { display: flex; flex-direction: column; gap: 0.15rem; }
+.payer-recap dt { font-family: var(--font-mono); font-size: var(--step--1); letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-muted); }
+.payer-recap dd { margin: 0; font-size: var(--step-0); color: var(--fg); }
+
+@media (min-width: 640px) {
+  .payer-recap { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.payer-note { margin: 0 0 1.5rem; color: var(--fg-muted); font-size: var(--step--1); }
+
+/* Le formulaire Stripe est clair : on le pose dans une carte blanche, lisible quel que soit le thème du site */
+.payer-checkout {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 0.5rem;
+  min-height: 24rem;
+}
+
+.payer-erreur {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+}
+.payer-erreur p { margin: 0 0 0.6rem; }
+.payer-erreur p:last-child { margin-bottom: 0; }
+.payer-erreur a, .payer-contact a { color: var(--accent-text); }
+
+.payer-contact { margin: 1.5rem 0 0; color: var(--fg-muted); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .payer-recap, .payer-checkout, .payer-erreur { animation: payer-entree 0.6s var(--ease) both; }
+  .payer-checkout { animation-delay: 0.12s; }
+  @keyframes payer-entree {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}

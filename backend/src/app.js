@@ -61,6 +61,15 @@ const reviewLimiter = rateLimit({
 });
 app.use("/api/reviews", reviewLimiter);
 
+// Rate limit page de paiement (un client ouvre son lien quelques fois, pas des dizaines)
+const paiementLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 20,
+  skip: () => process.env.NODE_ENV !== "production",
+  message: { error: "Trop de tentatives, réessayez dans quelques minutes." },
+});
+app.use("/api/paiement", paiementLimiter);
+
 // Routes API
 app.use(router);
 
