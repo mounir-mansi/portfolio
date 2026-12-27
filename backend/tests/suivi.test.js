@@ -55,6 +55,14 @@ describe("avancement", () => {
       expect((await lire(c)).status).toBe(400);
     }
   });
+  test("préremplissage : liste blanche, types vérifiés, rien d'autre n'est exposé", async () => {
+    ecrireClient("demo", { nom: "Boutique Demo", boutique: true, etapes: {}, secret: "ne-pas-exposer",
+      prerempli: { domaines: ["a.fr", "b.com", "c.be", "d.org", 42], logoRecu: true, societe: "Demo SRL", pays: 12, inconnu: "x" } });
+    const r = await lire(lien("suivi:demo"));
+    expect(r.body.prerempli).toEqual({ societe: "Demo SRL", domaines: ["a.fr", "b.com", "c.be"], logoRecu: true });
+    expect(JSON.stringify(r.body)).not.toContain("ne-pas-exposer");
+  });
+  test("sans préremplissage : null", async () => expect((await lire(lien("suivi:demo"))).body.prerempli).toBeNull());
   test("l'étape « elements » faite verrouille la modification", async () => {
     ecrireClient("demo", { nom: "Boutique Demo", boutique: true, etapes: { elements: { statut: "fait" } } });
     expect((await lire(lien("suivi:demo"))).body.elementsModifiable).toBe(false);
