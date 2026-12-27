@@ -10,7 +10,7 @@ export const LEGAL = {
   siret: "794 472 613 00023",
   // OBLIGATOIRE pour un site professionnel : adresse professionnelle déclarée ou de domiciliation.
   // Tant qu'elle est vide, la ligne n'apparaît pas et `npm run build` affiche un avertissement.
-  address: "121 boulevard National, 13003 Marseille",
+  address: "13 Port Saint-Étienne, 31000 Toulouse",
   email: CONTACT_EMAIL,
   phone: CONTACT_PHONE_DISPLAY,
   host: {
@@ -18,7 +18,7 @@ export const LEGAL = {
     address: "7 place de la Gare, BP 70109, 57200 Sarreguemines Cedex, France",
     phone: "0970 808 911",
   },
-  updated: "26 octobre 2026",
+  updated: "27 décembre 2026",
   jurisdiction: "Toulouse",
 };
 
