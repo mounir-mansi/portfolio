@@ -5,15 +5,12 @@ const PHASES = [
   {
     titre: "Démarrage",
     etapes: [
-      { id: "contrat", titre: "Contrat signé" },
-      { id: "sepa", titre: "Autorisation de prélèvement SEPA signée" },
       {
         id: "elements",
         titre: "Éléments à me fournir",
-        client: "Logo, informations de votre société (forme, pays, numéro d'entreprise, TVA), nom de votre fournisseur, adresse e-mail qui recevra les demandes des clients, et les 3 noms de domaine à votre nom.",
+        client: "Remplissez le formulaire ci-dessous : informations de votre société, fournisseur, adresse e-mail de réception, noms de domaine et logo.",
         boutique: true,
       },
-      { id: "prelevement", titre: "Premier prélèvement" },
     ],
   },
   {

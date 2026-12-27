@@ -196,4 +196,24 @@ async function sendReviewNotification({ name, lastName, role, rating, text, emai
   });
 }
 
-module.exports = { splitIntoBatches, sendContactNotification, sendBriefNotification, sendReply, sendReviewNotification };
+// Notification à Mounir : un client vient d'envoyer (ou de corriger) les éléments demandés sur sa page de suivi. Le logo est joint.
+async function sendSuiviElements({ nomClient, valeurs, logo }) {
+  const v = valeurs;
+  const ligne = (label, val) => (val ? `<p><strong>${label} :</strong> ${escapeHtml(String(val)).replace(/\n/g, "<br>")}</p>` : "");
+  const domaines = (v.domaines || []).filter(Boolean);
+  await resend.emails.send({
+    from: process.env.EMAIL_FROM,
+    to: process.env.EMAIL_CONTACT,
+    subject: `Suivi ${nomClient} : éléments reçus`,
+    html: [
+      `<h2>${escapeHtml(nomClient)} : éléments reçus sur la page de suivi</h2>`,
+      ligne("Société", v.societe), ligne("Forme juridique", v.forme), ligne("Pays", v.pays), ligne("Numéro d'entreprise", v.numero),
+      ligne("TVA", v.tva), ligne("Adresse", v.adresse), ligne("Fournisseur", v.fournisseur),
+      ligne("E-mail de réception des demandes", v.emailReception), ligne("Domaines", domaines.join(", ")), ligne("Message", v.message),
+      logo ? "<p><strong>Logo :</strong> en pièce jointe</p>" : v.logo ? "<p><strong>Logo :</strong> envoyé lors d'un envoi précédent</p>" : "<p><strong>Logo :</strong> pas encore envoyé</p>",
+    ].join("\n"),
+    attachments: logo ? [{ filename: `logo.${logo.ext}`, content: logo.buffer }] : undefined,
+  });
+}
+
+module.exports = { sendSuiviElements, splitIntoBatches, sendContactNotification, sendBriefNotification, sendReply, sendReviewNotification };

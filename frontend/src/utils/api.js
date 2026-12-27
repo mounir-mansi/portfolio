@@ -10,6 +10,11 @@ export async function apiUpload(path, formData, briefToken) {
   });
 }
 
+// Envoi multipart avec en-têtes libres (page de suivi : le lien signé voyage dans un en-tête, vérifié avant la lecture du fichier)
+export async function apiEnvoi(path, formData, headers = {}) {
+  return fetch(`${BASE}${path}`, { method: "POST", headers, body: formData });
+}
+
 export async function apiFetch(path, options = {}) {
   const res = await fetch(`${BASE}${path}`, {
     credentials: "include",
