@@ -1,0 +1,12 @@
+{
+  "nom": "Nom de la boutique",
+  "contact": "Prénom Nom",
+  "boutique": true,
+  "maj": "2027-01-01",
+  "message": "Phrase affichée sous le titre (facultative).",
+  "etapes": {
+    "contrat": { "statut": "fait", "date": "2027-01-01" },
+    "elements": { "statut": "client" },
+    "prelevement": { "statut": "avenir", "note": "Prévu le 6 du mois" }
+  }
+}

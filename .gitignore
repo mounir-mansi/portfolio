@@ -38,3 +38,6 @@ playwright-report/
 
 # Worktrees et réglages locaux de Claude Code
 .claude/
+
+# Suivi de projet des clients : donnees privees (noms, boutiques), jamais dans le depot public
+backend/data/suivi/
