@@ -41,6 +41,27 @@
   border-radius: var(--radius);
   background: var(--bg-raised);
 }
+.payer-deja {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent-dim);
+}
+.payer-deja p { margin: 0; }
+.payer-deja-coche {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 1.3rem;
+}
 .payer-erreur p { margin: 0 0 0.6rem; }
 .payer-erreur p:last-child { margin-bottom: 0; }
 .payer-erreur a, .payer-contact a { color: var(--accent-text); }

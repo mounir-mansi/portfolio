@@ -13,7 +13,8 @@ jest.mock("../src/lib/emailSender", () => ({
 }));
 
 const mockCreate = jest.fn();
-jest.mock("stripe", () => jest.fn().mockImplementation(() => ({ checkout: { sessions: { create: mockCreate } } })));
+const mockSearch = jest.fn();
+jest.mock("stripe", () => jest.fn().mockImplementation(() => ({ checkout: { sessions: { create: mockCreate } }, subscriptions: { search: mockSearch } })));
 
 const request = require("supertest");
 const app = require("../src/app");
@@ -25,6 +26,8 @@ const lien = (formule = "site3", expire = dans(7), email = EMAIL) => signer({ fo
 
 beforeEach(() => {
   mockCreate.mockReset();
+  mockSearch.mockReset();
+  mockSearch.mockResolvedValue({ data: [] });
   mockCreate.mockResolvedValue({ client_secret: "cs_test_secret_factice" });
 });
 
@@ -69,7 +72,9 @@ describe("POST /api/paiement/session", () => {
     expect(p.customer_email).toBe(EMAIL);
     expect(p.line_items[0].price_data.unit_amount).toBe(4900);
     expect(p.line_items[0].price_data.recurring).toEqual({ interval: "month" });
-    expect(p.subscription_data.metadata).toEqual({ formule: "site3", mode: "mensualites", occurrences: "24" });
+    expect(p.subscription_data.metadata).toMatchObject({ formule: "site3", mode: "mensualites", occurrences: "24" });
+    expect(p.subscription_data.metadata.lien).toMatch(/^[0-9a-f]{24}$/);
+    expect(p.metadata.lien).toBe(p.subscription_data.metadata.lien);
     expect(p.return_url).toBe("https://exemple.test/fr/paiement-reussi?type=mensualites&session_id={CHECKOUT_SESSION_ID}");
   });
 
@@ -116,6 +121,48 @@ describe("POST /api/paiement/session", () => {
     process.env.STRIPE_SECRET_KEY = cle;
     espion.mockRestore();
     expect(res.status).toBe(503);
+    expect(mockCreate).not.toHaveBeenCalled();
+  });
+});
+
+describe("un lien = un abonnement", () => {
+  const post = (c) => request(app).post("/api/paiement/session").send({ c });
+
+  test.each(["trialing", "active", "past_due"])("abonnement déjà %s : 409, aucune nouvelle session", async (status) => {
+    mockSearch.mockResolvedValue({ data: [{ status }] });
+    const res = await post(lien("site3"));
+    expect(res.status).toBe(409);
+    expect(res.body.dejaUtilise).toBe(true);
+    expect(mockCreate).not.toHaveBeenCalled();
+  });
+
+  test.each(["incomplete", "incomplete_expired", "canceled"])("abonnement %s : le client peut réessayer avec le même lien", async (status) => {
+    mockSearch.mockResolvedValue({ data: [{ status }] });
+    const res = await post(lien("site3"));
+    expect(res.status).toBe(200);
+    expect(mockCreate).toHaveBeenCalledTimes(1);
+  });
+
+  test("aucun abonnement (paiement échoué ou page fermée) : le lien fonctionne", async () => {
+    const res = await post(lien("site3"));
+    expect(res.status).toBe(200);
+  });
+
+  test("la recherche porte sur l'empreinte du lien, pas sur l'email ni le lien brut", async () => {
+    const c = lien("site3");
+    await post(c);
+    const requete = mockSearch.mock.calls[0][0].query;
+    expect(requete).toMatch(/^metadata\['lien'\]:'[0-9a-f]{24}'$/);
+    expect(requete).not.toContain(c);
+    expect(requete).not.toContain("exemple.fr");
+  });
+
+  test("Stripe ne répond pas à la recherche : on s'arrête (502), pas de doublon risqué", async () => {
+    const espion = jest.spyOn(console, "error").mockImplementation(() => {});
+    mockSearch.mockRejectedValue(new Error("search indisponible"));
+    const res = await post(lien("site3"));
+    espion.mockRestore();
+    expect(res.status).toBe(502);
     expect(mockCreate).not.toHaveBeenCalled();
   });
 });

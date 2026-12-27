@@ -43,4 +43,9 @@ function verifier(token) {
   return { formule: data.f, email: data.e, expire: data.x };
 }
 
-module.exports = { signer, verifier };
+// Empreinte stable d'un lien : copiée dans l'abonnement Stripe pour savoir si ce lien a déjà servi (un lien = un abonnement).
+function identifiant(token) {
+  return crypto.createHash("sha256").update(String(token)).digest("hex").slice(0, 24);
+}
+
+module.exports = { signer, verifier, identifiant };

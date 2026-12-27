@@ -19,7 +19,7 @@ const prix = (n) => `${new Intl.NumberFormat("fr-FR", { useGrouping: "always" })
 export default function PaiementCheckoutPage() {
   const [params] = useSearchParams();
   const lien = params.get("c");
-  const [etat, setEtat] = useState(lien ? "chargement" : "invalide"); // chargement | pret | invalide | erreur
+  const [etat, setEtat] = useState(lien ? "chargement" : "invalide"); // chargement | pret | deja | invalide | erreur
   const [session, setSession] = useState(null);
   const [message, setMessage] = useState("");
   const [stripe, setStripe] = useState(null);
@@ -36,6 +36,12 @@ export default function PaiementCheckoutPage() {
       try {
         const res = await apiFetch("/api/paiement/session", { method: "POST", body: JSON.stringify({ c: lien }) });
         const data = await res.json().catch(() => ({}));
+        if (res.status === 409 && data.dejaUtilise) {
+          // Lien déjà utilisé : l'autorisation est enregistrée, ce n'est pas une erreur
+          setMessage(data.error);
+          setEtat("deja");
+          return;
+        }
         if (!res.ok || !data.clientSecret) {
           setMessage(data.error || "Le paiement n'a pas pu démarrer.");
           setEtat(res.status === 400 ? "invalide" : "erreur");
@@ -82,6 +88,13 @@ export default function PaiementCheckoutPage() {
               </EmbeddedCheckoutProvider>
             </div>
           </>
+        )}
+
+        {etat === "deja" && (
+          <div className="payer-deja" role="status">
+            <p className="payer-deja-coche" aria-hidden="true">✓</p>
+            <p>{message}</p>
+          </div>
         )}
 
         {(etat === "invalide" || etat === "erreur") && (

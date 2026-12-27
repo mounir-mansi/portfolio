@@ -1,6 +1,10 @@
 const Stripe = require("stripe");
 const { FORMULES, OCCURRENCES } = require("../lib/paiementFormules");
-const { verifier } = require("../lib/lienPaiement");
+const { verifier, identifiant } = require("../lib/lienPaiement");
+
+// Un abonnement dans l'un de ces états = l'autorisation du client est bien enregistrée : le lien a déjà servi.
+// « incomplete », « incomplete_expired » et « canceled » ne comptent pas : le client peut réessayer avec le même lien.
+const ETATS_DEJA_PAYE = ["trialing", "active", "past_due", "unpaid", "paused"];
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -28,6 +32,17 @@ async function createPaiementSession(req, res) {
 
   try {
     const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
+    const idLien = identifiant(req.body.c);
+
+    // Ce lien a-t-il déjà donné un abonnement ? (si Stripe ne répond pas, on s'arrête : mieux vaut réessayer que créer un doublon)
+    const existants = await stripe.subscriptions.search({ query: `metadata['lien']:'${idLien}'`, limit: 10 });
+    if (existants.data.some((s) => ETATS_DEJA_PAYE.includes(s.status))) {
+      return res.status(409).json({
+        dejaUtilise: true,
+        error: "Ce lien a déjà été utilisé : votre autorisation de prélèvement est bien enregistrée. Il n'y a rien d'autre à faire.",
+      });
+    }
+
     const total = formule.mensualite * OCCURRENCES;
     const session = await stripe.checkout.sessions.create({
       ui_mode: "embedded_page", // paquet stripe 23 : l'ancienne valeur « embedded » est refusée
@@ -57,8 +72,9 @@ async function createPaiementSession(req, res) {
         },
       },
       subscription_data: {
-        metadata: { formule: lien.formule, mode: "mensualites", occurrences: String(OCCURRENCES) },
+        metadata: { formule: lien.formule, mode: "mensualites", occurrences: String(OCCURRENCES), lien: idLien },
       },
+      metadata: { lien: idLien },
     });
 
     res.json({
