@@ -1,31 +1,40 @@
 /* Page /fr/paiement : autorisation de prélèvement avec le formulaire Stripe intégré. Classes propres à cette page (préfixe payer-). */
-.payer-head .page-title { max-width: 22ch; }
-.payer-head .page-intro { margin-top: 1rem; }
 
 /* Colonne étroite : sous cette largeur le formulaire Stripe s'empile sur une seule colonne (au-dessus, il met deux colonnes).
-   « .container.payer-body » pour passer devant la largeur maximale de .container. */
+   « .container.payer-… » pour passer devant la largeur maximale de .container. */
+.container.payer-head,
 .container.payer-body { max-width: 36rem; margin-inline: auto; }
-.container.payer-head { max-width: 36rem; margin-inline: auto; }
 
+/* Titre plus compact que les autres pages : c'est un formulaire à remplir, pas une page éditoriale */
+.payer-head { padding-block: clamp(1.5rem, 4vh, 3rem) clamp(0.75rem, 2vh, 1.5rem); }
+.payer-head .page-title { font-size: var(--step-2); line-height: 1.08; letter-spacing: -0.02em; max-width: none; text-wrap: balance; }
+.payer-head .page-intro { margin-top: 0.75rem; font-size: var(--step-0); line-height: 1.5; text-wrap: pretty; }
+
+/* Récapitulatif : la mensualité et le total ressortent, chiffres alignés */
 .payer-recap {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin: 0 0 0.75rem;
+  gap: 1rem 1.25rem;
+  margin: 0 0 0.6rem;
   padding: 1.1rem 1.25rem;
   background: var(--bg-raised);
   border: 1px solid var(--line);
   border-radius: var(--radius);
+  font-variant-numeric: tabular-nums;
 }
 .payer-recap div { display: flex; flex-direction: column; gap: 0.15rem; }
 .payer-recap dt { font-family: var(--font-mono); font-size: var(--step--1); letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-muted); }
-.payer-recap dd { margin: 0; font-size: var(--step-0); color: var(--fg); }
+.payer-recap dd { margin: 0; font-size: var(--step-0); color: var(--fg); white-space: nowrap; }
+.payer-recap .payer-fort { font-size: var(--step-2); line-height: 1.1; font-weight: 500; }
+.payer-recap .payer-fort span { font-size: var(--step--1); font-weight: 400; color: var(--fg-muted); margin-left: 0.2rem; }
+.payer-recap-total dd { color: var(--accent-text); }
 
-@media (min-width: 640px) {
-  .payer-recap { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
+.payer-note { margin: 0 0 1.25rem; color: var(--fg-muted); font-size: var(--step--1); }
 
-.payer-note { margin: 0 0 1.5rem; color: var(--fg-muted); font-size: var(--step--1); }
+/* Blocs d'information (ce qui est compris, droits SEPA) */
+.payer-bloc { margin: 0 0 1.25rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); }
+.payer-bloc h2 { margin: 0 0 0.6rem; font-family: var(--font-mono); font-size: var(--step--1); font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-muted); }
+.payer-bloc ul { margin: 0; padding-left: 1.1rem; list-style: disc; display: flex; flex-direction: column; gap: 0.35rem; font-size: var(--step--1); line-height: 1.5; }
 
 /* Le formulaire Stripe est clair : on le pose dans une carte blanche, lisible quel que soit le thème du site */
 .payer-checkout {
@@ -33,14 +42,9 @@
   border-radius: var(--radius);
   padding: 0.5rem;
   min-height: 24rem;
+  margin-bottom: 1.25rem;
 }
 
-.payer-erreur {
-  padding: 1.25rem 1.5rem;
-  border: 1px solid var(--danger);
-  border-radius: var(--radius);
-  background: var(--bg-raised);
-}
 .payer-deja {
   display: flex;
   align-items: center;
@@ -62,14 +66,23 @@
   color: var(--accent-ink);
   font-size: 1.3rem;
 }
+
+.payer-erreur {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+}
 .payer-erreur p { margin: 0 0 0.6rem; }
 .payer-erreur p:last-child { margin-bottom: 0; }
-.payer-erreur a, .payer-contact a { color: var(--accent-text); }
+.payer-erreur a, .payer-identite a { color: var(--accent-text); }
 
-.payer-contact { margin: 1.5rem 0 0; color: var(--fg-muted); }
+/* Identité de la société et liens légaux */
+.payer-identite { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--fg-muted); font-size: var(--step--1); line-height: 1.6; }
+.payer-identite p { margin: 0 0 0.5rem; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .payer-recap, .payer-checkout, .payer-erreur { animation: payer-entree 0.6s var(--ease) both; }
+  .payer-recap, .payer-bloc, .payer-checkout, .payer-erreur, .payer-deja { animation: payer-entree 0.6s var(--ease) both; }
   .payer-checkout { animation-delay: 0.12s; }
   @keyframes payer-entree {
     from { opacity: 0; transform: translateY(14px); }

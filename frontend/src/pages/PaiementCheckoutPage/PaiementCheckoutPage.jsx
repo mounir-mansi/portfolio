@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { loadStripe } from "@stripe/stripe-js";
 import { EmbeddedCheckoutProvider, EmbeddedCheckout } from "@stripe/react-stripe-js";
 import Layout from "../../components/Layout/Layout";
@@ -7,16 +7,27 @@ import usePageTitle from "../../utils/usePageTitle";
 import useNoindex from "../../utils/useNoindex";
 import { apiFetch } from "../../utils/api";
 import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from "../../utils/contactInfo";
+import { LEGAL, vatMention } from "../../data/legal";
 import { STRIPE_PUBLISHABLE_KEY } from "../../data/stripePublic";
 import "./PaiementCheckoutPage.css";
 
 // Page /fr/paiement?c=… : le client autorise son prélèvement SEPA sans quitter mandev.fr (formulaire Stripe intégré, une seule colonne).
 // Le lien « c » est fabriqué par Mounir (backend/scripts/lien-paiement.js) : il fixe la formule et l'email, le prix vient du serveur.
 // Français seulement, jamais indexée. Le retour après paiement est la page /fr/paiement-reussi existante.
-// « 1 176 € » : espace insécable ordinaire (l'espace fine du français est presque invisible dans la police du site)
-const prix = (n) => `${new Intl.NumberFormat("fr-FR", { useGrouping: "always" }).format(n).replace(/\u202f/g, "\u00a0")} €`;
+
+// « 1 176 € » : espaces insécables ordinaires (l'espace fine du français est presque invisible dans la police du site),
+// donc jamais de « € » seul en début de ligne.
+const prix = (n) => `${new Intl.NumberFormat("fr-FR", { useGrouping: "always" }).format(n).replace(/\u202f/g, "\u00a0")}\u00a0€`;
+
+const INCLUS = [
+  "Création du site, avec les retouches pendant la réalisation",
+  "Hébergement sécurisé, sauvegardes et mises à jour",
+  "Nom de domaine à votre nom",
+  "Support par e-mail, réponse sous 48 h",
+];
 
 export default function PaiementCheckoutPage() {
+  const { lang = "fr" } = useParams();
   const [params] = useSearchParams();
   const lien = params.get("c");
   const [etat, setEtat] = useState(lien ? "chargement" : "invalide"); // chargement | pret | deja | invalide | erreur
@@ -25,7 +36,7 @@ export default function PaiementCheckoutPage() {
   const [stripe, setStripe] = useState(null);
   const lance = useRef(false);
 
-  usePageTitle("Autoriser le prélèvement");
+  usePageTitle("Autoriser le prélèvement SEPA");
   useNoindex();
 
   useEffect(() => {
@@ -63,10 +74,11 @@ export default function PaiementCheckoutPage() {
     <Layout>
       <header className="page-head container payer-head">
         <p className="eyebrow">Paiement sécurisé</p>
-        <h1 className="page-title">Autoriser votre prélèvement</h1>
+        <h1 className="page-title">Autoriser le prélèvement SEPA</h1>
         {etat === "pret" && (
           <p className="page-intro">
-            Vous autorisez ManDev Web à prélever {prix(f.mensualite)} par mois pendant {f.mensualites} mois sur votre compte bancaire.
+            Vous autorisez {LEGAL.brand} à prélever {prix(f.mensualite)} par mois pendant {f.mensualites}&nbsp;mois, soit {prix(f.total)} au total,
+            conformément au contrat de votre formule.
           </p>
         )}
         {etat === "chargement" && <p className="page-intro" role="status">Préparation du paiement…</p>}
@@ -77,16 +89,32 @@ export default function PaiementCheckoutPage() {
           <>
             <dl className="payer-recap">
               <div><dt>Formule</dt><dd>{f.nom}</dd></div>
-              <div><dt>Mensualité</dt><dd>{prix(f.mensualite)}</dd></div>
-              <div><dt>Durée</dt><dd>{f.mensualites} mois</dd></div>
-              <div><dt>Total</dt><dd>{prix(f.total)}</dd></div>
+              <div><dt>Durée</dt><dd>{f.mensualites}&nbsp;mois</dd></div>
+              <div><dt>Mensualité</dt><dd className="payer-fort">{prix(f.mensualite)}<span>/&nbsp;mois</span></dd></div>
+              <div className="payer-recap-total"><dt>Total</dt><dd className="payer-fort">{prix(f.total)}</dd></div>
             </dl>
-            <p className="payer-note">Hébergement et maintenance compris. TVA non applicable, art. 293 B du CGI.</p>
+            <p className="payer-note">Prix nets : {vatMention()}.</p>
+
+            <section className="payer-bloc" aria-labelledby="payer-inclus">
+              <h2 id="payer-inclus">Ce que comprend votre mensualité</h2>
+              <ul>{INCLUS.map((i) => <li key={i}>{i}</li>)}</ul>
+            </section>
+
             <div className="payer-checkout">
               <EmbeddedCheckoutProvider stripe={stripe} options={{ clientSecret: session.clientSecret }}>
                 <EmbeddedCheckout />
               </EmbeddedCheckoutProvider>
             </div>
+
+            <section className="payer-bloc" aria-labelledby="payer-sepa">
+              <h2 id="payer-sepa">Prélèvement SEPA : vos droits</h2>
+              <ul>
+                <li>Vous êtes prévenu par e-mail jusqu'à 2&nbsp;jours avant chaque prélèvement.</li>
+                <li>Vous pouvez demander à votre banque le remboursement d'un prélèvement autorisé pendant 8&nbsp;semaines.</li>
+                <li>Les prélèvements s'arrêtent d'eux-mêmes après la {f.mensualites}ᵉ mensualité : aucune reconduction automatique.</li>
+                <li>La référence unique de votre mandat vous est envoyée par Stripe, le prestataire de paiement, dès la validation.</li>
+              </ul>
+            </section>
           </>
         )}
 
@@ -104,9 +132,16 @@ export default function PaiementCheckoutPage() {
           </div>
         )}
 
-        <p className="payer-contact">
-          Une question ? <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> ou <a href={`tel:${CONTACT_PHONE_HREF}`}>{CONTACT_PHONE_DISPLAY}</a>.
-        </p>
+        <footer className="payer-identite">
+          <p>
+            <strong>{LEGAL.brand}</strong> · {LEGAL.publisher}, {LEGAL.status.toLowerCase()} · SIRET {LEGAL.siret}<br />
+            {LEGAL.address}
+          </p>
+          <p>
+            <Link to={`/${lang}/cgv`}>Conditions générales de vente</Link> · <Link to={`/${lang}/confidentialite`}>Confidentialité</Link> · <Link to={`/${lang}/mentions-legales`}>Mentions légales</Link>
+          </p>
+          <p>Une question ? <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> ou <a href={`tel:${CONTACT_PHONE_HREF}`}>{CONTACT_PHONE_DISPLAY}</a>.</p>
+        </footer>
       </div>
     </Layout>
   );

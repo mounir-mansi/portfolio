@@ -1,6 +1,7 @@
 const Stripe = require("stripe");
 const { FORMULES, OCCURRENCES } = require("../lib/paiementFormules");
 const { verifier, identifiant } = require("../lib/lienPaiement");
+const { mentionTva } = require("../lib/mentionTva");
 
 // Un abonnement dans l'un de ces états = l'autorisation du client est bien enregistrée : le lien a déjà servi.
 // « incomplete », « incomplete_expired » et « canceled » ne comptent pas : le client peut réessayer avec le même lien.
@@ -57,7 +58,7 @@ async function createPaiementSession(req, res) {
             recurring: { interval: "month" },
             product_data: {
               name: `${formule.nom} : ${OCCURRENCES} mensualités`,
-              description: "Hébergement et maintenance compris. TVA non applicable, art. 293 B du CGI.",
+              description: `Hébergement et maintenance compris. ${mentionTva()}`,
             },
           },
         },

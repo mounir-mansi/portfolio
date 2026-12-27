@@ -19,6 +19,7 @@ jest.mock("stripe", () => jest.fn().mockImplementation(() => ({ checkout: { sess
 const request = require("supertest");
 const app = require("../src/app");
 const { signer, verifier } = require("../src/lib/lienPaiement");
+const { mentionTva } = require("../src/lib/mentionTva");
 
 const EMAIL = "client@exemple.fr";
 const dans = (jours) => Date.now() + jours * 24 * 3600 * 1000;
@@ -164,5 +165,19 @@ describe("un lien = un abonnement", () => {
     espion.mockRestore();
     expect(res.status).toBe(502);
     expect(mockCreate).not.toHaveBeenCalled();
+  });
+});
+
+describe("mention de TVA", () => {
+  test("avant le 1er janvier 2027 : article 293 B du CGI", () => {
+    expect(mentionTva(new Date("2026-12-31T12:00:00"))).toBe("TVA non applicable, art. 293 B du CGI.");
+  });
+  test("à partir du 1er janvier 2027 : article L. 223-3 du CIBS", () => {
+    expect(mentionTva(new Date("2027-01-01T00:00:00"))).toBe("TVA non applicable, article L. 223-3 du CIBS.");
+    expect(mentionTva(new Date("2027-06-15T12:00:00"))).toContain("CIBS");
+  });
+  test("la session Stripe reprend la mention du jour dans la description du produit", async () => {
+    await request(app).post("/api/paiement/session").send({ c: lien("site3") });
+    expect(mockCreate.mock.calls[0][0].line_items[0].price_data.product_data.description).toContain(mentionTva());
   });
 });
