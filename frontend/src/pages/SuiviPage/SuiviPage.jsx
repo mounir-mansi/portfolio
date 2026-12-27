@@ -105,6 +105,7 @@ export default function SuiviPage() {
               <FormElements
                 lien={lien}
                 elements={suivi.elements}
+                prerempli={suivi.prerempli}
                 modifiable={suivi.elementsModifiable}
                 onEnregistre={(el) => setSuivi((prec) => ({ ...prec, elements: el }))}
               />

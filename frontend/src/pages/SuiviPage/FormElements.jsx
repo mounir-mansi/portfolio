@@ -22,8 +22,10 @@ function Champ({ id, label, requis, aide, erreur, children }) {
   );
 }
 
-export default function FormElements({ lien, elements, modifiable, onEnregistre }) {
-  const e = elements || {};
+export default function FormElements({ lien, elements, prerempli, modifiable, onEnregistre }) {
+  // Tant que le client n'a rien envoyé, on affiche ce que Mounir sait déjà (prérempli) ; ensuite ses propres réponses.
+  const e = elements || prerempli || {};
+  const logoRecu = !(elements && elements.logo) && Boolean(prerempli && prerempli.logoRecu);
   const [envoi, setEnvoi] = useState(false);
   const [erreurs, setErreurs] = useState({});
   const [retour, setRetour] = useState(null); // { ok, texte }
@@ -84,6 +86,8 @@ export default function FormElements({ lien, elements, modifiable, onEnregistre 
       <h2 id="suivi-form-titre">Éléments à me fournir</h2>
       {elements && e.envoyeLe && <p className="suivi-recu-date" role="status">Envoyé le {dateHeure(e.envoyeLe)}. Vous pouvez corriger ci-dessous.</p>}
 
+      {!elements && prerempli && <p className="suivi-recu-date" role="note">J'ai déjà rempli ce que je savais{logoRecu ? " et j'ai bien reçu votre logo" : ""}. Vérifiez, complétez le reste, puis envoyez.</p>}
+
       <form onSubmit={soumettre} noValidate encType="multipart/form-data">
         <fieldset disabled={envoi}>
           <legend>Votre société</legend>
@@ -117,6 +121,7 @@ export default function FormElements({ lien, elements, modifiable, onEnregistre 
           <Champ id="el-logo" label="Votre logo" erreur={erreurs.logo} aide="PNG, JPG ou WebP, 2 Mo maximum">
             <input type="file" id="el-logo" name="logo" accept="image/png,image/jpeg,image/webp" aria-invalid={erreurs.logo ? "true" : undefined} aria-describedby={erreurs.logo ? "el-logo-err" : undefined} />
           </Champ>
+          {logoRecu && <p className="suivi-logo-actuel">Votre logo est déjà reçu : vous n'avez rien à envoyer. Choisissez un fichier seulement si vous voulez m'en donner un autre.</p>}
           {e.logo && <p className="suivi-logo-actuel">Logo déjà envoyé : {e.logo.nom} ({taille(e.logo.taille)}). Choisissez un autre fichier seulement pour le remplacer.</p>}
           <Champ id="el-message" label="Autre chose à me dire ?" erreur={erreurs.message}><textarea rows={3} maxLength={1000} {...champ("message")} /></Champ>
         </fieldset>

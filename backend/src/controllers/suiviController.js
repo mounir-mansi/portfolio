@@ -2,7 +2,7 @@ const multer = require("multer");
 const { verifier } = require("../lib/lienPaiement");
 const { assembler } = require("../lib/suiviModele");
 const { ID_VALIDE, lireClient, lireElements, ecrireElements, ecrireLogo } = require("../lib/suiviStockage");
-const { valider } = require("../lib/suiviElements");
+const { valider, MAX, NB_DOMAINES } = require("../lib/suiviElements");
 const { detectFileType } = require("../lib/fileType");
 const { sendSuiviElements } = require("../lib/emailSender");
 
@@ -29,6 +29,16 @@ function elementsPublics(e) {
     domaines: Array.isArray(e.domaines) ? e.domaines.map(String) : [], message: e.message || "",
     envoyeLe: e.envoyeLe || "", logo: e.logo ? { nom: String(e.logo.nom), taille: Number(e.logo.taille) } : null,
   };
+}
+
+// Ce que Mounir sait déjà et affiche prérempli dans le formulaire (rubrique « prerempli » du fichier du client). Liste blanche stricte.
+function preremplisPublics(p) {
+  if (!p || typeof p !== "object") return null;
+  const out = {};
+  for (const k of Object.keys(MAX)) if (typeof p[k] === "string" && p[k]) out[k] = p[k].slice(0, MAX[k]);
+  if (Array.isArray(p.domaines)) out.domaines = p.domaines.filter((d) => typeof d === "string").slice(0, NB_DOMAINES).map((d) => d.slice(0, 100));
+  if (p.logoRecu === true) out.logoRecu = true;
+  return Object.keys(out).length ? out : null;
 }
 
 const etapeElementsFaite = (client) => Boolean(client && client.etapes && client.etapes.elements && client.etapes.elements.statut === "fait");
@@ -70,6 +80,7 @@ function getSuivi(req, res) {
     total,
     faites,
     elements,
+    prerempli: preremplisPublics(client.prerempli),
     elementsModifiable: !etapeElementsFaite(client),
   });
 }
