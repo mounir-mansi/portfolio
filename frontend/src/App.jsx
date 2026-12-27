@@ -8,6 +8,7 @@ import ProjectsPage from "./pages/ProjectsPage/ProjectsPage";
 import ContactPage from "./pages/ContactPage/ContactPage";
 import PropositionPage from "./pages/PropositionPage/PropositionPage";
 import PaiementPage from "./pages/PaiementPage/PaiementPage";
+import PaiementCheckoutPage from "./pages/PaiementCheckoutPage/PaiementCheckoutPage";
 import AvisPage from "./pages/AvisPage/AvisPage";
 import ProjectDetailPage from "./pages/ProjectDetailPage/ProjectDetailPage";
 import MentionsLegalesPage from "./pages/LegalPages/MentionsLegalesPage";
@@ -73,6 +74,7 @@ function LangRouter() {
       <Route path="projets/:id" element={<ProjectDetailPage />} />
       <Route path="contact" element={<ContactPage />} />
       <Route path="proposition" element={<PropositionPage />} />
+      <Route path="paiement" element={<PaiementCheckoutPage />} />
       <Route path="paiement-reussi" element={<PaiementPage />} />
       <Route path="paiement-annule" element={<PaiementPage annule />} />
       <Route path="avis" element={<AvisPage />} />

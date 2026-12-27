@@ -10,6 +10,7 @@ const { getProjects, getAllProjects, getProjectById, createProject, updateProjec
 const { getSkills, createSkill, updateSkill, deleteSkill } = require("../controllers/skillController");
 const { getSections, uploadSection } = require("../controllers/sectionController");
 const { getReviews, submitReview, getAllReviews, setReviewStatus, deleteReview } = require("../controllers/reviewController");
+const { createPaiementSession } = require("../controllers/paiementController");
 
 // Auth
 router.post("/login", login);
@@ -33,6 +34,9 @@ router.post("/api/reviews", submitReview);
 router.get("/admin/reviews", verifyToken, getAllReviews);
 router.patch("/admin/reviews/:id/status", verifyToken, setReviewStatus);
 router.delete("/admin/reviews/:id", verifyToken, deleteReview);
+
+// Page de paiement intégrée : session Stripe créée à partir d'un lien personnel signé
+router.post("/api/paiement/session", createPaiementSession);
 
 // Projets
 router.get("/api/projects", getProjects);
