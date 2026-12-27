@@ -8,7 +8,7 @@ const PHASES = [
       {
         id: "elements",
         titre: "Éléments à me fournir",
-        client: "Remplissez le formulaire ci-dessous : informations de votre société, fournisseur, adresse e-mail de réception, noms de domaine et logo.",
+        client: "Cliquez sur « Éléments à me fournir » ci-dessous pour remplir : informations de votre société, fournisseur, adresse e-mail de réception, noms de domaine.",
         boutique: true,
       },
     ],
