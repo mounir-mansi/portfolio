@@ -6,6 +6,7 @@ import useNoindex from "../../utils/useNoindex";
 import { apiFetch } from "../../utils/api";
 import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from "../../utils/contactInfo";
 import { LEGAL } from "../../data/legal";
+import FormElements from "./FormElements";
 import "./SuiviPage.css";
 
 // Page /fr/suivi?c=… : le client suit l'avancement de son projet, sans compte.
@@ -53,6 +54,8 @@ export default function SuiviPage() {
   }, [lien]);
 
   const aFaire = suivi ? suivi.phases.flatMap((p) => p.etapes).filter((e) => e.statut === "client") : [];
+  const aElements = suivi ? suivi.phases.some((p) => p.etapes.some((e) => e.id === "elements")) : false;
+  const autresAFaire = aFaire.some((e) => e.id !== "elements");
   const pct = suivi && suivi.total ? Math.round((suivi.faites / suivi.total) * 100) : 0;
   const maj = suivi ? dateLongue(suivi.maj) : "";
 
@@ -86,13 +89,25 @@ export default function SuiviPage() {
                     <li key={e.id}>
                       <strong>{e.titre}</strong>
                       {e.aFaire && <span>{e.aFaire}</span>}
+                      {e.id === "elements" && <a href="#elements">Aller au formulaire</a>}
                     </li>
                   ))}
                 </ul>
-                <p>
-                  Répondez-moi par e-mail à <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, je m'occupe du reste.
-                </p>
+                {autresAFaire && (
+                  <p>
+                    Répondez-moi par e-mail à <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, je m'occupe du reste.
+                  </p>
+                )}
               </section>
+            )}
+
+            {aElements && (
+              <FormElements
+                lien={lien}
+                elements={suivi.elements}
+                modifiable={suivi.elementsModifiable}
+                onEnregistre={(el) => setSuivi((prec) => ({ ...prec, elements: el }))}
+              />
             )}
 
             {suivi.phases.map((p) => (
