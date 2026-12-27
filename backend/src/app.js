@@ -68,7 +68,7 @@ const paiementLimiter = rateLimit({
   skip: () => process.env.NODE_ENV !== "production",
   message: { error: "Trop de tentatives, réessayez dans quelques minutes." },
 });
-app.use("/api/paiement", paiementLimiter);
+app.use(["/api/paiement", "/api/suivi"], paiementLimiter);
 
 // Routes API
 app.use(router);

@@ -1,0 +1,65 @@
+/* Page /fr/suivi : avancement du projet d'un client. Classes propres à cette page (préfixe suivi-). */
+.container.suivi-head,
+.container.suivi-body { max-width: 40rem; margin-inline: auto; }
+
+.suivi-head { padding-block: clamp(1.5rem, 4vh, 3rem) clamp(0.75rem, 2vh, 1.5rem); }
+.suivi-head .page-title { font-size: var(--step-2); line-height: 1.08; letter-spacing: -0.02em; max-width: none; text-wrap: balance; }
+.suivi-head .page-intro { margin-top: 0.75rem; font-size: var(--step-0); line-height: 1.5; text-wrap: pretty; }
+
+.suivi-avance { margin-bottom: 1.25rem; }
+.suivi-avance-texte { margin: 0 0 0.5rem; color: var(--fg-muted); font-size: var(--step--1); font-variant-numeric: tabular-nums; }
+.suivi-avance-texte strong { color: var(--fg); }
+.suivi-barre { height: 0.5rem; border-radius: 99px; background: var(--bg-raised); border: 1px solid var(--line); overflow: hidden; }
+.suivi-barre span { display: block; height: 100%; background: var(--accent); border-radius: inherit; transform-origin: left; }
+
+/* Ce que le client doit faire : bloc mis en avant */
+.suivi-action { margin-bottom: 1.5rem; padding: 1.1rem 1.25rem; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--accent-dim); }
+.suivi-action h2 { margin: 0 0 0.6rem; font-family: var(--font-mono); font-size: var(--step--1); font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-text); }
+.suivi-action ul { margin: 0 0 0.75rem; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+.suivi-action li { display: flex; flex-direction: column; gap: 0.2rem; line-height: 1.5; }
+.suivi-action li span { color: var(--fg-muted); font-size: var(--step--1); }
+.suivi-action p { margin: 0; font-size: var(--step--1); }
+.suivi-action a, .suivi-erreur a, .suivi-identite a { color: var(--accent-text); }
+
+.suivi-phase { margin-bottom: 1.25rem; }
+.suivi-phase h2 { margin: 0 0 0.5rem; font-family: var(--font-mono); font-size: var(--step--1); font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-muted); }
+.suivi-phase ol { margin: 0; padding: 0; list-style: none; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+
+.suivi-etape { display: flex; align-items: center; gap: 0.85rem; padding: 0.8rem 1rem; }
+.suivi-etape + .suivi-etape { border-top: 1px solid var(--line); }
+.suivi-pastille { flex: none; display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid var(--line); font-size: 0.85rem; line-height: 1; }
+.suivi-etape-texte { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.1rem; }
+.suivi-etape-titre { line-height: 1.35; text-wrap: pretty; }
+.suivi-etape-note { color: var(--fg-muted); font-size: var(--step--1); }
+.suivi-etat { flex: none; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--fg-muted); white-space: nowrap; }
+
+.suivi-etape.is-fait .suivi-pastille { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.suivi-etape.is-fait .suivi-etape-titre { color: var(--fg-muted); }
+.suivi-etape.is-encours .suivi-pastille { border-color: var(--accent); background: radial-gradient(circle, var(--accent) 38%, transparent 42%); }
+.suivi-etape.is-encours .suivi-etat { color: var(--accent-text); }
+.suivi-etape.is-client { background: var(--accent-dim); }
+.suivi-etape.is-client .suivi-pastille { border-color: var(--accent); }
+.suivi-etape.is-client .suivi-etat { color: var(--accent-text); font-weight: 600; }
+.suivi-etape.is-avenir .suivi-etape-titre { color: var(--fg-muted); }
+
+.suivi-erreur { padding: 1.25rem 1.5rem; border: 1px solid var(--danger); border-radius: var(--radius); background: var(--bg-raised); }
+.suivi-erreur p { margin: 0 0 0.6rem; }
+.suivi-erreur p:last-child { margin-bottom: 0; }
+
+.suivi-identite { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--fg-muted); font-size: var(--step--1); line-height: 1.6; }
+.suivi-identite p { margin: 0 0 0.5rem; }
+
+@media (max-width: 30rem) {
+  .suivi-etape { flex-wrap: wrap; row-gap: 0.25rem; }
+  .suivi-etat { margin-left: calc(1.5rem + 0.85rem); width: 100%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .suivi-avance, .suivi-action, .suivi-phase, .suivi-erreur { animation: suivi-entree 0.6s var(--ease) both; }
+  .suivi-phase:nth-of-type(2) { animation-delay: 0.08s; }
+  .suivi-phase:nth-of-type(3) { animation-delay: 0.14s; }
+  .suivi-phase:nth-of-type(n+4) { animation-delay: 0.2s; }
+  .suivi-barre span { animation: suivi-barre 0.9s var(--ease) 0.2s both; }
+  @keyframes suivi-entree { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes suivi-barre { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
