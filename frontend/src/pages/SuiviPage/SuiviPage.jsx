@@ -28,6 +28,7 @@ export default function SuiviPage() {
   const [suivi, setSuivi] = useState(null);
   const [message, setMessage] = useState("");
   const lance = useRef(false);
+  const [ouvert, setOuvert] = useState(() => typeof window !== "undefined" && window.location.hash === "#elements"); // formulaire replié par défaut
 
   usePageTitle("Suivi de votre projet");
   useNoindex();
@@ -54,10 +55,20 @@ export default function SuiviPage() {
   }, [lien]);
 
   const aFaire = suivi ? suivi.phases.flatMap((p) => p.etapes).filter((e) => e.statut === "client") : [];
-  const aElements = suivi ? suivi.phases.some((p) => p.etapes.some((e) => e.id === "elements")) : false;
   const autresAFaire = aFaire.some((e) => e.id !== "elements");
   const pct = suivi && suivi.total ? Math.round((suivi.faites / suivi.total) * 100) : 0;
   const maj = suivi ? dateLongue(suivi.maj) : "";
+  const formAAfficher = Boolean(suivi && (suivi.elementsModifiable || suivi.elements));
+
+  // « Aller au formulaire » et le clic sur la ligne ouvrent le formulaire ; on amène la ligne en haut de l'écran à l'ouverture
+  function ouvrirFormulaire(ev) {
+    if (ev) ev.preventDefault();
+    setOuvert(true);
+    requestAnimationFrame(() => {
+      const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      document.getElementById("ligne-elements")?.scrollIntoView({ behavior: reduit ? "auto" : "smooth", block: "start" });
+    });
+  }
 
   return (
     <Layout>
@@ -89,7 +100,7 @@ export default function SuiviPage() {
                     <li key={e.id}>
                       <strong>{e.titre}</strong>
                       {e.aFaire && <span>{e.aFaire}</span>}
-                      {e.id === "elements" && <a href="#elements">Aller au formulaire</a>}
+                      {e.id === "elements" && <a href="#elements" onClick={ouvrirFormulaire}>Ouvrir le formulaire</a>}
                     </li>
                   ))}
                 </ul>
@@ -101,30 +112,43 @@ export default function SuiviPage() {
               </section>
             )}
 
-            {aElements && (
-              <FormElements
-                lien={lien}
-                elements={suivi.elements}
-                prerempli={suivi.prerempli}
-                modifiable={suivi.elementsModifiable}
-                onEnregistre={(el) => setSuivi((prec) => ({ ...prec, elements: el }))}
-              />
-            )}
-
             {suivi.phases.map((p) => (
               <section className="suivi-phase" key={p.titre} aria-labelledby={`ph-${p.titre}`}>
                 <h2 id={`ph-${p.titre}`}>{p.titre}</h2>
                 <ol>
-                  {p.etapes.map((e) => (
-                    <li key={e.id} className={`suivi-etape is-${e.statut}`}>
-                      <span className="suivi-pastille" aria-hidden="true">{e.statut === "fait" ? "✓" : ""}</span>
-                      <span className="suivi-etape-texte">
-                        <span className="suivi-etape-titre">{e.titre}</span>
-                        {(e.note || e.date) && <span className="suivi-etape-note">{e.note || dateLongue(e.date)}</span>}
-                      </span>
-                      <span className="suivi-etat">{LIBELLES[e.statut]}</span>
-                    </li>
-                  ))}
+                  {p.etapes.map((e) => {
+                    const contenu = (
+                      <>
+                        <span className="suivi-pastille" aria-hidden="true">{e.statut === "fait" ? "✓" : ""}</span>
+                        <span className="suivi-etape-texte">
+                          <span className="suivi-etape-titre">{e.titre}</span>
+                          {(e.note || e.date) && <span className="suivi-etape-note">{e.note || dateLongue(e.date)}</span>}
+                        </span>
+                        <span className="suivi-etat">{LIBELLES[e.statut]}</span>
+                      </>
+                    );
+                    // « Éléments à me fournir » : la ligne se déplie et affiche le formulaire juste dessous
+                    if (e.id === "elements" && formAAfficher) {
+                      return (
+                        <li key={e.id} id="ligne-elements" className={`suivi-etape suivi-etape-pliable is-${e.statut}${ouvert ? " is-ouvert" : ""}`}>
+                          <button type="button" className="suivi-etape-ligne" aria-expanded={ouvert} aria-controls="elements" onClick={() => setOuvert((o) => !o)}>
+                            {contenu}
+                            <span className="suivi-chevron" aria-hidden="true" />
+                          </button>
+                          <div id="elements" hidden={!ouvert}>
+                            <FormElements
+                              lien={lien}
+                              elements={suivi.elements}
+                              prerempli={suivi.prerempli}
+                              modifiable={suivi.elementsModifiable}
+                              onEnregistre={(el) => setSuivi((prec) => ({ ...prec, elements: el }))}
+                            />
+                          </div>
+                        </li>
+                      );
+                    }
+                    return <li key={e.id} className={`suivi-etape is-${e.statut}`}>{contenu}</li>;
+                  })}
                 </ol>
               </section>
             ))}
