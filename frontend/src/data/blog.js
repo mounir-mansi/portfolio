@@ -120,6 +120,14 @@ export const BLOG_ARTICLES = [
     "description": "Site, fiche Google, avis, rappels de rendez-vous, fidélité, Instagram : la méthode pour qu'un salon de coiffure ou un institut remplisse son agenda.",
     "keyword": "site internet coiffeur institut",
     "date": "2026-12-20"
+  },
+  {
+    "slug": "strategie-restaurant-remplir-salle",
+    "title": "Restaurant : la stratégie complète pour remplir votre salle",
+    "metaTitle": "Restaurant : remplir la salle, la méthode",
+    "description": "Fiche Google, site, réservation de table, acompte, avis, rappels, fidélité, Instagram : la méthode pour qu'un restaurant remplisse sa salle.",
+    "keyword": "site internet restaurant",
+    "date": "2026-12-25"
   }
 ];
 
