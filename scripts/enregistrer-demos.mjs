@@ -37,6 +37,8 @@ const DEMOS = [
   { slug: "garage", url: "https://garage.mandev.fr" },
   { slug: "coach", url: "https://coach.mandev.fr" },
   { slug: "auto-ecole", url: "https://auto-ecole.mandev.fr" },
+  { slug: "institut", url: "https://institut.mandev.fr" },
+  { slug: "massage", url: "https://massage.mandev.fr" },
 ];
 
 const VIEWPORT = { width: 1440, height: 900 };
