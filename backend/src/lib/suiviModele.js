@@ -8,7 +8,7 @@ const PHASES = [
       {
         id: "elements",
         titre: "Éléments à me fournir",
-        client: "Cliquez sur « Éléments à me fournir » ci-dessous pour remplir : informations de votre société, fournisseur, adresse e-mail de réception, noms de domaine.",
+        client: "Quand vous aurez finalisé la création de votre société, cliquez sur « Éléments à me fournir » ci-dessous pour remplir : informations de votre société, fournisseur, adresse e-mail de réception, noms de domaine.",
         boutique: true,
       },
     ],
@@ -17,7 +17,7 @@ const PHASES = [
     titre: "Maquette",
     etapes: [
       { id: "maquette", titre: "Maquette de votre site" },
-      { id: "valid-maquette", titre: "Validation de la maquette", client: "Regardez la maquette et dites-moi si elle vous convient, ou ce que vous voulez changer." },
+      { id: "valid-maquette", titre: "Validation de la maquette", validation: true, client: "Regardez la maquette, puis dites-moi ci-dessous si elle vous convient ou ce que vous voulez changer." },
     ],
   },
   {
@@ -83,6 +83,12 @@ function assembler(client) {
             date: typeof e2.date === "string" ? e2.date : "",
             note: typeof e2.note === "string" ? e2.note : "",
             aFaire: statut === "client" && e.client ? e.client : "",
+            // Réponse du client possible tant que l'étape n'est pas terminée (voir POST /api/suivi/validation)
+            validable: Boolean(e.validation) && statut !== "fait",
+            // Accès à une maquette en ligne : lien https uniquement, identifiant et mot de passe écrits par Mounir dans le fichier du client
+            lien: typeof e2.lien === "string" && /^https:\/\/[^\s]+$/.test(e2.lien) ? e2.lien.slice(0, 200) : "",
+            identifiant: typeof e2.identifiant === "string" ? e2.identifiant.slice(0, 60) : "",
+            motdepasse: typeof e2.motdepasse === "string" ? e2.motdepasse.slice(0, 100) : "",
           };
         }),
     }))

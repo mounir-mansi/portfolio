@@ -7,6 +7,7 @@ import { apiFetch } from "../../utils/api";
 import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY, CONTACT_PHONE_HREF } from "../../utils/contactInfo";
 import { LEGAL } from "../../data/legal";
 import FormElements from "./FormElements";
+import ValidationEtape from "./ValidationEtape";
 import "./SuiviPage.css";
 
 // Page /fr/suivi?c=… : le client suit l'avancement de son projet, sans compte.
@@ -55,20 +56,10 @@ export default function SuiviPage() {
   }, [lien]);
 
   const aFaire = suivi ? suivi.phases.flatMap((p) => p.etapes).filter((e) => e.statut === "client") : [];
-  const autresAFaire = aFaire.some((e) => e.id !== "elements");
+  const autresAFaire = aFaire.some((e) => e.id !== "elements" && !e.validable);
   const pct = suivi && suivi.total ? Math.round((suivi.faites / suivi.total) * 100) : 0;
   const maj = suivi ? dateLongue(suivi.maj) : "";
   const formAAfficher = Boolean(suivi && (suivi.elementsModifiable || suivi.elements));
-
-  // « Aller au formulaire » et le clic sur la ligne ouvrent le formulaire ; on amène la ligne en haut de l'écran à l'ouverture
-  function ouvrirFormulaire(ev) {
-    if (ev) ev.preventDefault();
-    setOuvert(true);
-    requestAnimationFrame(() => {
-      const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      document.getElementById("ligne-elements")?.scrollIntoView({ behavior: reduit ? "auto" : "smooth", block: "start" });
-    });
-  }
 
   return (
     <Layout>
@@ -100,7 +91,7 @@ export default function SuiviPage() {
                     <li key={e.id}>
                       <strong>{e.titre}</strong>
                       {e.aFaire && <span>{e.aFaire}</span>}
-                      {e.id === "elements" && <a href="#elements" onClick={ouvrirFormulaire}>Ouvrir le formulaire</a>}
+                      {e.lien && <a href={e.lien} target="_blank" rel="noopener noreferrer">Ouvrir la maquette</a>}
                     </li>
                   ))}
                 </ul>
@@ -142,6 +133,22 @@ export default function SuiviPage() {
                               prerempli={suivi.prerempli}
                               modifiable={suivi.elementsModifiable}
                               onEnregistre={(el) => setSuivi((prec) => ({ ...prec, elements: el }))}
+                            />
+                          </div>
+                        </li>
+                      );
+                    }
+                    // Étape de validation (maquette) : la ligne reste fixe, la réponse du client s'affiche juste dessous
+                    if (e.validable && (e.statut === "client" || e.statut === "encours")) {
+                      return (
+                        <li key={e.id} className={`suivi-etape suivi-etape-pliable is-${e.statut}`}>
+                          <div className="suivi-etape-ligne suivi-etape-fixe">{contenu}</div>
+                          <div>
+                            <ValidationEtape
+                              lien={lien}
+                              etape={e}
+                              reponse={(suivi.validations || {})[e.id] || null}
+                              onEnregistre={(id, r) => setSuivi((prec) => ({ ...prec, validations: { ...(prec.validations || {}), [id]: r } }))}
                             />
                           </div>
                         </li>
