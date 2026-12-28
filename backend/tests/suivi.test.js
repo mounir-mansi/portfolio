@@ -9,12 +9,14 @@ process.env.SUIVI_DIR = dir;
 process.env.PAIEMENT_SECRET = "secret-de-test-".padEnd(48, "x");
 
 const mockNotif = jest.fn().mockResolvedValue(undefined);
+const mockValid = jest.fn().mockResolvedValue(undefined);
 jest.mock("../src/lib/emailSender", () => ({
   sendContactNotification: jest.fn().mockResolvedValue(undefined),
   sendBriefNotification: jest.fn().mockResolvedValue(undefined),
   sendReply: jest.fn().mockResolvedValue(undefined),
   sendReviewNotification: jest.fn().mockResolvedValue(undefined),
   sendSuiviElements: (...a) => mockNotif(...a),
+  sendSuiviValidation: (...a) => mockValid(...a),
 }));
 
 const request = require("supertest");
@@ -34,6 +36,7 @@ const VALIDE = {
 
 beforeEach(() => {
   mockNotif.mockClear();
+  mockValid.mockClear();
   for (const f of fs.readdirSync(dir)) fs.unlinkSync(path.join(dir, f));
   ecrireClient("demo", { nom: "Boutique Demo", boutique: true, etapes: { maquette: { statut: "fait" }, elements: { statut: "client" } } });
 });
@@ -177,5 +180,70 @@ describe("envoi du formulaire", () => {
     expect(fs.existsSync(path.join(dir, "demo.elements.json"))).toBe(true);
     expect(spy).toHaveBeenCalled();
     spy.mockRestore();
+  });
+});
+
+describe("POST /api/suivi/validation : validation de la maquette", () => {
+  const valider = (c, corps = {}) => request(app).post("/api/suivi/validation").send({ c, etape: "valid-maquette", decision: "valide", commentaire: "", ...corps });
+  beforeEach(() => {
+    ecrireClient("demo", {
+      nom: "Boutique Demo", boutique: true,
+      etapes: { maquette: { statut: "fait" }, "valid-maquette": { statut: "client", lien: "https://maquette.example.fr", identifiant: "xavier", motdepasse: "mdp-de-test" } },
+    });
+  });
+
+  test("le client valide : réponse enregistrée hors dépôt, e-mail envoyé, visible au rechargement", async () => {
+    const c = lien("suivi:demo");
+    const r = await valider(c);
+    expect(r.status).toBe(200);
+    expect(r.body.validation.decision).toBe("valide");
+    expect(JSON.parse(fs.readFileSync(path.join(dir, "demo.validations.json"), "utf8"))["valid-maquette"].decision).toBe("valide");
+    expect(mockValid).toHaveBeenCalledWith(expect.objectContaining({ nomClient: "Boutique Demo", decision: "valide" }));
+    const suivi = await request(app).post("/api/suivi").send({ c });
+    expect(suivi.body.validations["valid-maquette"].decision).toBe("valide");
+  });
+  test("demande de changements : les remarques sont obligatoires", async () => {
+    const c = lien("suivi:demo");
+    expect((await valider(c, { decision: "changements", commentaire: "  " })).status).toBe(422);
+    const ok = await valider(c, { decision: "changements", commentaire: "Le logo plus grand." });
+    expect(ok.status).toBe(200);
+    expect(mockValid).toHaveBeenCalledWith(expect.objectContaining({ decision: "changements", commentaire: "Le logo plus grand." }));
+  });
+  test("le client peut changer d'avis : la dernière réponse remplace la précédente", async () => {
+    const c = lien("suivi:demo");
+    await valider(c, { decision: "changements", commentaire: "À revoir." });
+    await valider(c);
+    const suivi = await request(app).post("/api/suivi").send({ c });
+    expect(suivi.body.validations["valid-maquette"]).toEqual(expect.objectContaining({ decision: "valide", commentaire: "" }));
+  });
+  test("étape terminée : 409 ; étape inconnue ou sans validation : 400", async () => {
+    const c = lien("suivi:demo");
+    expect((await valider(c, { etape: "serveur" })).status).toBe(400);
+    expect((await valider(c, { etape: "../../etc/passwd" })).status).toBe(400);
+    ecrireClient("demo", { nom: "Boutique Demo", boutique: true, etapes: { "valid-maquette": { statut: "fait" } } });
+    expect((await valider(c)).status).toBe(409);
+  });
+  test("lien invalide, expiré ou de paiement : 400, rien d'écrit", async () => {
+    for (const c of ["bidon", lien("suivi:demo", -1000), lien("pro")]) expect((await valider(c)).status).toBe(400);
+    expect(fs.existsSync(path.join(dir, "demo.validations.json"))).toBe(false);
+  });
+  test("remarques trop longues ou décision inconnue : 422", async () => {
+    const c = lien("suivi:demo");
+    expect((await valider(c, { decision: "changements", commentaire: "x".repeat(2001) })).status).toBe(422);
+    expect((await valider(c, { decision: "peut-etre" })).status).toBe(422);
+  });
+  test("e-mail en échec : la réponse est quand même enregistrée", async () => {
+    mockValid.mockRejectedValueOnce(new Error("Resend indisponible"));
+    const spy = jest.spyOn(console, "error").mockImplementation(() => {});
+    expect((await valider(lien("suivi:demo"))).status).toBe(200);
+    expect(fs.existsSync(path.join(dir, "demo.validations.json"))).toBe(true);
+    spy.mockRestore();
+  });
+  test("l'accès à la maquette est transmis au client, uniquement en https", async () => {
+    const c = lien("suivi:demo");
+    const lire = async () => (await request(app).post("/api/suivi").send({ c })).body.phases.flatMap((p) => p.etapes).find((e) => e.id === "valid-maquette");
+    expect(await lire()).toEqual(expect.objectContaining({ validable: true, lien: "https://maquette.example.fr", identifiant: "xavier", motdepasse: "mdp-de-test" }));
+    ecrireClient("demo", { nom: "B", boutique: true, etapes: { "valid-maquette": { statut: "client", lien: "javascript:alert(1)" } } });
+    expect((await lire()).lien).toBe("");
   });
 });

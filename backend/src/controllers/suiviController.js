@@ -1,10 +1,10 @@
 const multer = require("multer");
 const { verifier } = require("../lib/lienPaiement");
-const { assembler } = require("../lib/suiviModele");
-const { ID_VALIDE, lireClient, lireElements, ecrireElements, ecrireLogo } = require("../lib/suiviStockage");
+const { assembler, PHASES } = require("../lib/suiviModele");
+const { ID_VALIDE, lireClient, lireElements, ecrireElements, ecrireLogo, lireValidations, ecrireValidation } = require("../lib/suiviStockage");
 const { valider, MAX, NB_DOMAINES } = require("../lib/suiviElements");
 const { detectFileType } = require("../lib/fileType");
-const { sendSuiviElements } = require("../lib/emailSender");
+const { sendSuiviElements, sendSuiviValidation } = require("../lib/emailSender");
 
 const PREFIXE = "suivi:";
 const ERREUR = "Ce lien de suivi est invalide ou a expiré.";
@@ -41,6 +41,19 @@ function preremplisPublics(p) {
   return Object.keys(out).length ? out : null;
 }
 
+const MAX_REMARQUE = 2000;
+const ETAPES_VALIDABLES = new Map(PHASES.flatMap((p) => p.etapes).filter((e) => e.validation).map((e) => [e.id, e]));
+
+// Ce que le client a répondu à une étape de validation (décision, remarques, date) : rien d'autre.
+function validationsPubliques(v) {
+  const out = {};
+  for (const [id, r] of Object.entries(v || {})) {
+    if (!ETAPES_VALIDABLES.has(id) || !r) continue;
+    out[id] = { decision: r.decision === "valide" ? "valide" : "changements", commentaire: String(r.commentaire || "").slice(0, MAX_REMARQUE), le: String(r.le || "") };
+  }
+  return out;
+}
+
 const etapeElementsFaite = (client) => Boolean(client && client.etapes && client.etapes.elements && client.etapes.elements.statut === "fait");
 
 function chargerClient(id, res) {
@@ -69,6 +82,13 @@ function getSuivi(req, res) {
     console.error("suivi : lecture des éléments impossible", id, err.message);
   }
 
+  let validations = {};
+  try {
+    validations = validationsPubliques(lireValidations(id));
+  } catch (err) {
+    console.error("suivi : lecture des validations impossible", id, err.message);
+  }
+
   const { phases, total, faites } = assembler(client);
   res.set("Cache-Control", "no-store");
   res.json({
@@ -80,6 +100,7 @@ function getSuivi(req, res) {
     total,
     faites,
     elements,
+    validations,
     prerempli: preremplisPublics(client.prerempli),
     elementsModifiable: !etapeElementsFaite(client),
   });
@@ -144,4 +165,38 @@ async function enregistrerElements(req, res) {
   }
 }
 
-module.exports = { getSuivi, envoyerElements: [verifierLien, lireFichier, enregistrerElements] };
+// POST /api/suivi/validation : le client valide une étape (la maquette) ou demande des changements, avec ses remarques.
+// Corps JSON { c, etape, decision: "valide" | "changements", commentaire }. Mounir est prévenu par e-mail ; l'étape ne passe à « fait » que de son côté.
+async function enregistrerValidation(req, res) {
+  const corps = req.body || {};
+  const id = clientDuLien(corps.c);
+  if (!id) return res.status(400).json({ error: ERREUR });
+  const etape = ETAPES_VALIDABLES.get(String(corps.etape || ""));
+  if (!etape) return res.status(400).json({ error: "Étape inconnue." });
+  const decision = corps.decision === "valide" || corps.decision === "changements" ? corps.decision : null;
+  if (!decision) return res.status(422).json({ error: "Choisissez « Je valide » ou « Je demande des changements »." });
+  const commentaire = typeof corps.commentaire === "string" ? corps.commentaire.replace(/\r\n/g, "\n").trim() : "";
+  if (commentaire.length > MAX_REMARQUE) return res.status(422).json({ error: `Vos remarques dépassent ${MAX_REMARQUE} caractères.` });
+  if (decision === "changements" && !commentaire) return res.status(422).json({ error: "Dites-moi ce que vous voulez changer." });
+
+  const client = chargerClient(id, res);
+  if (!client) return;
+  const statut = client.etapes && client.etapes[etape.id] && client.etapes[etape.id].statut;
+  if (statut === "fait") return res.status(409).json({ error: "Cette étape est terminée. Écrivez-moi si quelque chose doit changer." });
+
+  const reponse = { decision, commentaire, le: new Date().toISOString() };
+  try {
+    ecrireValidation(id, etape.id, reponse);
+  } catch (err) {
+    console.error("suivi : enregistrement de la validation impossible", id, err.message);
+    return res.status(500).json({ error: "L'enregistrement a échoué. Réessayez, ou écrivez-moi." });
+  }
+  try {
+    await sendSuiviValidation({ nomClient: String(client.nom || id), titreEtape: etape.titre, decision, commentaire });
+  } catch (err) {
+    console.error("suivi : e-mail de validation en échec", err.message);
+  }
+  return res.json({ ok: true, validation: reponse });
+}
+
+module.exports = { getSuivi, envoyerElements: [verifierLien, lireFichier, enregistrerElements], enregistrerValidation };

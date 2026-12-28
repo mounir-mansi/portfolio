@@ -216,4 +216,18 @@ async function sendSuiviElements({ nomClient, valeurs, logo }) {
   });
 }
 
-module.exports = { sendSuiviElements, splitIntoBatches, sendContactNotification, sendBriefNotification, sendReply, sendReviewNotification };
+async function sendSuiviValidation({ nomClient, titreEtape, decision, commentaire }) {
+  const verdict = decision === "valide" ? "Le client valide" : "Le client demande des changements";
+  await resend.emails.send({
+    from: process.env.EMAIL_FROM,
+    to: process.env.EMAIL_CONTACT,
+    subject: `Suivi ${nomClient} : ${titreEtape} (${decision === "valide" ? "validé" : "changements demandés"})`,
+    html: [
+      `<h2>${escapeHtml(nomClient)} : ${escapeHtml(titreEtape)}</h2>`,
+      `<p><strong>${verdict}.</strong></p>`,
+      commentaire ? `<p><strong>Remarques :</strong><br>${escapeHtml(commentaire).replace(/\n/g, "<br>")}</p>` : "<p>Pas de remarque.</p>",
+    ].join("\n"),
+  });
+}
+
+module.exports = { sendSuiviElements, sendSuiviValidation, splitIntoBatches, sendContactNotification, sendBriefNotification, sendReply, sendReviewNotification };
