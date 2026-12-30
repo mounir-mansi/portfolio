@@ -220,8 +220,9 @@ export default function CgvPage() {
       <p>
         Je n'agis que sur instruction du client, et les personnes habilitées à accéder aux données sont tenues à la
         confidentialité. Mes mesures de sécurité : chiffrement des échanges (HTTPS), accès d'administration protégé par
-        identifiants, sauvegardes automatiques et mises à jour de sécurité. Mes sous-traitants ultérieurs sont : Contabo,
-        ou l'hébergeur indiqué au contrat du client (hébergement du serveur, Union européenne) ; Cloudflare (DNS et
+        identifiants, sauvegardes automatiques et mises à jour de sécurité. Mes sous-traitants ultérieurs sont :
+        l'hébergeur du serveur, situé dans l'Union européenne, dont je communique le nom au client avant la mise en
+        ligne du site, puis en cas de changement ; Cloudflare (DNS et
         réseau de diffusion, stockage d'images selon le projet ; société américaine, les transferts éventuels hors
         Union européenne étant encadrés par des clauses contractuelles types) ; le service d'envoi d'emails du site
         (Brevo ou Resend selon le projet). Je préviens le client avant tout changement de sous-traitant. Je l'aide, dans
