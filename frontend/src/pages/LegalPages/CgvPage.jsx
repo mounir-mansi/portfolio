@@ -102,14 +102,16 @@ export default function CgvPage() {
         compte GitHub, ou archive, avec les instructions de mise en ligne et, le cas échéant, un export de ses données.
         Avant le paiement intégral, le site reste hébergé chez moi ; le client peut toutefois récupérer à tout moment
         ses textes et ses photos. Les composants techniques réutilisables, non spécifiques au client, restent ma
-        propriété ; le client en conserve le droit d'usage pour son site.
+        propriété ; le client en conserve le droit d'usage pour son site. Après remise des fichiers, je ne garantis pas le
+        fonctionnement futur du site si une licence payante expire ou si un composant tiers (thème, extension) n'est plus
+        mis à jour.
       </p>
 
       <h2>12. Maintenance</h2>
       <p>
         La maintenance, à 19 € par mois (trois premiers mois offerts en cas d'achat unique), comprend les sauvegardes et la
         surveillance, les mises à jour de sécurité, une petite modification de contenu par mois (environ 30 minutes),
-        non reportable d'un mois sur l'autre, et un support avec réponse sous 48 heures. L'hébergement sécurisé et
+        non reportable d'un mois sur l'autre, et un support avec réponse sous 48 heures ouvrées (du lundi au vendredi, hors jours fériés). L'hébergement sécurisé et
         le nom de domaine (voir l'article 10) sont offerts avec tout contrat de maintenance. Hors formule en 24
         mensualités, le contrat est sans engagement de durée : il est facturé mensuellement et se renouvelle chaque
         mois, et chaque partie peut y mettre fin par email, sans frais, moyennant un{" "}
@@ -152,12 +154,16 @@ export default function CgvPage() {
           <strong>Engagement et arrêt avant la fin.</strong> Les 6 premières mensualités sont dues quoi qu'il arrive
           (engagement ferme de 6 mois). Passé ces 6 mois, le client peut mettre fin à la formule par email, moyennant un
           préavis de 30 jours ; les mensualités restent dues jusqu'à la fin du préavis. Le site est alors mis hors ligne
-          et les droits prévus à l'article 9 ne sont pas cédés.
+          et les droits prévus à l'article 9 ne sont pas cédés, sauf rachat (voir ci-dessous). Je conserve une sauvegarde
+          complète du site pendant 30 jours à compter de la date d'effet, puis je la supprime définitivement.
         </li>
         <li>
           <strong>Rachat.</strong> Tant qu'aucune mensualité n'est impayée, le client peut acquérir les droits avant la
           fin en payant un prix de rachat fixé à l'avance : 60 % des mensualités restant à courir jusqu'à la 24ᵉ. Ce
-          prix tient compte de l'hébergement et de la maintenance que je n'ai plus à fournir après le rachat. Le
+          prix tient compte de l'hébergement et de la maintenance que je n'ai plus à fournir après le rachat. Aucune
+          pénalité supplémentaire n'est appliquée. En cas de résiliation, ce droit reste ouvert, au même prix, pendant le
+          préavis puis pendant les 30 jours de conservation de la sauvegarde qui suivent la date d'effet ; passé ce
+          délai, la sauvegarde est supprimée et le rachat n'est plus possible. Le
           transfert intervient après l'encaissement intégral du prix. Il porte sur les éléments créés spécialement pour
           le client (article 9). Après le rachat, le client prend ma maintenance (article 12) ou héberge lui-même son
           site avec les fichiers remis selon l'article 11.
@@ -210,6 +216,17 @@ export default function CgvPage() {
         site du client auprès de ses propres clients (formulaires, réservations), le client est responsable de
         traitement et {LEGAL.brand} agit comme sous-traitant : je les héberge pour son compte et je les lui remets en
         export sur demande. À la fin du contrat, je les supprime après leur restitution.
+      </p>
+      <p>
+        Je n'agis que sur instruction du client, et les personnes habilitées à accéder aux données sont tenues à la
+        confidentialité. Mes mesures de sécurité : chiffrement des échanges (HTTPS), accès d'administration protégé par
+        identifiants, sauvegardes automatiques et mises à jour de sécurité. Mes sous-traitants ultérieurs sont : Contabo,
+        ou l'hébergeur indiqué au contrat du client (hébergement du serveur, Union européenne) ; Cloudflare (DNS et
+        réseau de diffusion, stockage d'images selon le projet ; société américaine, les transferts éventuels hors
+        Union européenne étant encadrés par des clauses contractuelles types) ; le service d'envoi d'emails du site
+        (Brevo ou Resend selon le projet). Je préviens le client avant tout changement de sous-traitant. Je l'aide, dans
+        la mesure du possible, à répondre aux demandes d'exercice des droits des personnes concernées et je lui notifie
+        toute violation de données dans les meilleurs délais.
       </p>
 
       <h2>17. Droit applicable et litiges</h2>
