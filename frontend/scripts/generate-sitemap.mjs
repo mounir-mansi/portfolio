@@ -1,12 +1,17 @@
 // Génère public/sitemap.xml (4 langues, avec hreflang). À relancer quand on ajoute une page : npm run sitemap
 // Les pages de détail de projet (/projets/:id) viennent de la base : elles ne sont pas listées ici.
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { METIERS, SLUGS_FR_SEUL } from "../src/data/metiers.js";
 import { SERVICES_SLUG, OFFRES_SLUG, SERVICE_PAGES } from "../src/data/services.js";
 import { BLOG_PUBLIC, BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
 
 const SITE = "https://mandev.fr";
 const LANGS = ["fr", "en", "it", "es"];
+// Dates de dernière modification réelles (scripts/pages-etat.json, tenu par scripts/indexnow.mjs) : page absente de l'état = pas de lastmod
+const FICHIER_ETAT = new URL("./pages-etat.json", import.meta.url);
+const ETAT = existsSync(FICHIER_ETAT) ? JSON.parse(readFileSync(FICHIER_ETAT, "utf8")) : {};
+const lastmod = (loc) => (ETAT[loc] ? `\n    <lastmod>${ETAT[loc].lastmod}</lastmod>` : "");
+
 const PAGES = ["", "/projets", "/a-propos", "/contact", "/mentions-legales", "/confidentialite", "/cgv"];
 
 const entry = (lang, page) => {
@@ -14,7 +19,7 @@ const entry = (lang, page) => {
     ...LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}/${l}${page}"/>`),
     `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/fr${page}"/>`,
   ].join("\n");
-  return `  <url>\n    <loc>${SITE}/${lang}${page}</loc>\n${alternates}\n  </url>`;
+  return `  <url>\n    <loc>${SITE}/${lang}${page}</loc>${lastmod(`${SITE}/${lang}${page}`)}\n${alternates}\n  </url>`;
 };
 
 // Offres, Services, pages dédiées à un service, pages par métier et par zone : 4 langues, avec hreflang
@@ -23,13 +28,13 @@ const offreUrls = pagesOffre.flatMap((slug) => LANGS.map((lang) => entry(lang, `
 
 // Pages métier v2 : en français seulement, sans hreflang (la page n'existe pas dans les autres langues)
 const metiersFrUrls = [...SLUGS_FR_SEUL].map((slug) => `  <url>
-    <loc>${SITE}/fr/${slug}</loc>
+    <loc>${SITE}/fr/${slug}</loc>${lastmod(`${SITE}/fr/${slug}`)}
   </url>`);
 
 // Blog : en français seulement, et seulement une fois publié (BLOG_PUBLIC dans src/data/blog.js) : caché tant qu'il est en relecture
 const blogUrls = BLOG_PUBLIC
   ? [BLOG_SLUG, ...BLOG_ARTICLES.map((a) => `${BLOG_SLUG}/${a.slug}`)].map((chemin) => `  <url>
-    <loc>${SITE}/fr/${chemin}</loc>
+    <loc>${SITE}/fr/${chemin}</loc>${lastmod(`${SITE}/fr/${chemin}`)}
   </url>`)
   : [];
 
