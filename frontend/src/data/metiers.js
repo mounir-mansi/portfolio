@@ -1,3 +1,4 @@
+/* global __DATE_BUILD__ */
 // Pages « Site internet pour [métier] ». Chaque métier a son adresse (/fr/<slug>) et ses textes dans fr.json (metiers.<key>).
 // Pour en ajouter un : une entrée ici, un bloc metiers.<key> dans fr.json, puis `npm run sitemap`.
 // Chemin (sans extension) des fichiers générés par scripts/enregistrer-demos.mjs : /demos/<sous-domaine>.webp (affiche) et .webm (vidéo)
@@ -6,7 +7,13 @@ export const demoMedia = (m) => `/demos/${new URL(m.demo.url).hostname.split("."
 // Les métiers demandés, dans l'ordre des clés (ex. metiersParCle(["restaurant", "barbier"]))
 export const metiersParCle = (cles) => cles.map((cle) => METIERS.find((m) => m.key === cle));
 
-export const METIERS = [
+// Date du jour pour la publication échelonnée : celle du build (vite define __DATE_BUILD__), sinon celle de l'ordinateur ; DATE_PUBLICATION=AAAA-MM-JJ la force (essais).
+export const dateDuJour = () => (typeof __DATE_BUILD__ !== "undefined" ? __DATE_BUILD__ : (globalThis.process?.env?.DATE_PUBLICATION || new Date().toISOString().slice(0, 10)));
+// Une page avec `publieLe` (AAAA-MM-JJ) n'existe sur le site (pages, sitemap, liens, menus) qu'à partir de ce jour : on la met en ligne en déployant ce jour-là.
+export const estPublie = (m, jour = dateDuJour()) => !m.publieLe || m.publieLe <= jour;
+
+// TOUS_METIERS = toutes les pages écrites ; METIERS = celles qui sont publiées aujourd'hui.
+export const TOUS_METIERS = [
   {
     slug: "site-pizzeria",
     key: "pizzeria",
@@ -74,6 +81,7 @@ export const METIERS = [
   },
   {
     slug: "site-yoga-pilates",
+    publieLe: "2027-01-03",
     key: "yoga",
     v2: true,
     frSeul: true,
@@ -82,6 +90,7 @@ export const METIERS = [
   },
   {
     slug: "site-onglerie-cils",
+    publieLe: "2027-01-03",
     key: "onglerie",
     v2: true,
     frSeul: true,
@@ -145,6 +154,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-labege",
+    publieLe: "2027-01-03",
     key: "labege",
     ville: "Labège",
     frSeul: true,
@@ -152,6 +162,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-castanet-tolosan",
+    publieLe: "2027-01-03",
     key: "castanet-tolosan",
     ville: "Castanet-Tolosan",
     frSeul: true,
@@ -159,6 +170,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-portet-sur-garonne",
+    publieLe: "2027-01-10",
     key: "portet-sur-garonne",
     ville: "Portet-sur-Garonne",
     frSeul: true,
@@ -166,6 +178,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-l-union",
+    publieLe: "2027-01-10",
     key: "l-union",
     ville: "L'Union",
     frSeul: true,
@@ -173,6 +186,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-plaisance-du-touch",
+    publieLe: "2027-01-17",
     key: "plaisance-du-touch",
     ville: "Plaisance-du-Touch",
     frSeul: true,
@@ -180,6 +194,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-saint-orens-de-gameville",
+    publieLe: "2027-01-17",
     key: "saint-orens-de-gameville",
     ville: "Saint-Orens-de-Gameville",
     frSeul: true,
@@ -187,6 +202,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-fonsorbes",
+    publieLe: "2027-01-24",
     key: "fonsorbes",
     ville: "Fonsorbes",
     frSeul: true,
@@ -194,6 +210,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-leguevin",
+    publieLe: "2027-01-24",
     key: "leguevin",
     ville: "Léguevin",
     frSeul: true,
@@ -201,6 +218,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-pibrac",
+    publieLe: "2027-01-31",
     key: "pibrac",
     ville: "Pibrac",
     frSeul: true,
@@ -208,6 +226,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-escalquens",
+    publieLe: "2027-01-31",
     key: "escalquens",
     ville: "Escalquens",
     frSeul: true,
@@ -215,6 +234,7 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-montauban",
+    publieLe: "2027-02-07",
     key: "montauban",
     ville: "Montauban",
     frSeul: true,
@@ -222,16 +242,21 @@ export const METIERS = [
   },
   {
     slug: "creation-site-internet-albi",
+    publieLe: "2027-02-07",
     key: "albi",
     ville: "Albi",
     frSeul: true,
     demo: { name: "Maison Camille", url: "https://restaurant.mandev.fr", image: "/main-restaurant.webp" },
   },
 ];
+export const METIERS = TOUS_METIERS.filter((m) => estPublie(m));
 
 // Pages par ville et pages par activité, séparées (pied de page, liens entre villes)
 export const VILLES = METIERS.filter((m) => m.ville);
 export const ACTIVITES = METIERS.filter((m) => !m.ville);
+// Les mêmes listes sans filtre de date (tests : le hub Toulouse doit connaître toutes les pages écrites)
+export const TOUS_VILLES = TOUS_METIERS.filter((m) => m.ville);
+export const TOUS_ACTIVITES = TOUS_METIERS.filter((m) => !m.ville);
 
 // Pages disponibles en français seulement (pas de traduction en, it, es) : leur adresse sans segment de langue
 export const SLUGS_FR_SEUL = new Set(METIERS.filter((m) => m.frSeul).map((m) => m.slug));
@@ -246,5 +271,7 @@ const PAGES_V2 = ["site-coach-sportif", "site-auto-ecole", "site-institut-de-bea
 // Les autres adresses (offres, villes, blog…) ne sont pas concernées.
 export const lienPublie = (chemin) => {
   const slug = String(chemin).split("#")[0].replace(/^\/fr\//, "");
+  // une page écrite mais pas encore publiée (date de publication à venir) n'a pas de lien non plus
+  if (TOUS_METIERS.some((m) => m.slug === slug) && !METIERS.some((m) => m.slug === slug)) return false;
   return !PAGES_V2.includes(slug) || METIERS.some((m) => m.slug === slug);
 };

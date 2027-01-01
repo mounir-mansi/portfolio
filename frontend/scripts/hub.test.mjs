@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { VILLES, ACTIVITES } from "../src/data/metiers.js";
+import { TOUS_VILLES as VILLES, TOUS_ACTIVITES as ACTIVITES } from "../src/data/metiers.js";
 
 const fr = JSON.parse(readFileSync(new URL("../src/i18n/locales/fr.json", import.meta.url), "utf8")).metiers;
 
