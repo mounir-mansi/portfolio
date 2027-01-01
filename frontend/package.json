@@ -10,6 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "sitemap": "node scripts/generate-sitemap.mjs",
+    "bing": "node scripts/indexnow.mjs",
     "test": "node --test scripts/"
   },
   "dependencies": {
