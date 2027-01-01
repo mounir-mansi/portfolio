@@ -574,6 +574,8 @@
       "autoecole": "Auto-école",
       "institut": "Institut de beauté",
       "massage": "Massage et spa",
+      "yoga": "Yoga et pilates",
+      "onglerie": "Onglerie et cils",
       "toulouse": "Toulouse",
       "muret": "Muret",
       "colomiers": "Colomiers",
@@ -1825,6 +1827,16 @@
               "to": "/fr/site-massage-spa",
               "label": "Massage et spa",
               "angle": "Soins et tarifs clairs, réservation en ligne et bons cadeaux."
+            },
+            {
+              "to": "/fr/site-yoga-pilates",
+              "label": "Yoga et pilates",
+              "angle": "Planning des cours, places restantes et réservation en ligne."
+            },
+            {
+              "to": "/fr/site-onglerie-cils",
+              "label": "Onglerie et cils",
+              "angle": "Prestations et tarifs clairs, rendez-vous selon la durée de la pose."
             }
           ]
         }
@@ -3949,6 +3961,570 @@
       ],
       "demo_note": "Spa imaginé par ManDev Web : tarifs et avis sont fictifs, le vôtre portera vos informations.",
       "final_title": "Recevez la maquette de votre site de massage",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil."
+    },
+    "yoga": {
+      "meta_title": "Site internet pour studio de yoga et pilates",
+      "seo_title": "Création site internet yoga pilates Toulouse",
+      "eyebrow": "Sites pour studios de yoga et de pilates",
+      "title_a": "Un site pour votre studio où l'on",
+      "title_em": "trouve son cours",
+      "title_b": "et sa place tout de suite.",
+      "sub": "Votre planning, vos niveaux, vos tarifs et un bouton pour réserver un tapis : vos élèves savent quand venir, et vous ne tenez plus la liste à la main.",
+      "cta": "Recevoir la maquette de mon studio",
+      "points_title": "Ce que vos élèves cherchent avant le premier cours",
+      "points": [
+        {
+          "name": "Le planning de la semaine",
+          "text": "Jour, heure, professeur et niveau : le cours qui convient se trouve d'un coup d'œil."
+        },
+        {
+          "name": "Réserver sa place",
+          "text": "L'élève réserve son tapis en ligne. Quand le cours est plein, il s'affiche complet."
+        },
+        {
+          "name": "Les styles et les niveaux",
+          "text": "Vinyasa, yin, pilates au sol ou sur machine : chaque cours dit à qui il s'adresse, débutants compris."
+        },
+        {
+          "name": "Cours à l'unité, cartes et abonnements",
+          "text": "Vos tarifs côte à côte, avec la durée de validité, pour choisir sans mauvaise surprise."
+        },
+        {
+          "name": "Stages et ateliers",
+          "text": "Une page pour vos stages et retraites, avec la date, le programme et l'inscription."
+        },
+        {
+          "name": "Un site rapide, pensé pour Google",
+          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche un cours de yoga ou de pilates près de chez soi."
+        }
+      ],
+      "sections_avant": [
+        {
+          "title": "Le cours qu'on cherche : horaire, niveau, prix",
+          "paragraphs": [
+            "On cherche « cours de yoga Toulouse », « studio de yoga », « pilates près de chez moi », « yoga prénatal » ou « yoga le soir à Colomiers ». Ce qui décide, c'est la réponse à trois questions : y a-t-il un cours à l'horaire qui m'arrange, est-ce adapté à mon niveau, et combien cela coûte-t-il pour essayer ? Ces trois réponses doivent se trouver en deux clics.",
+            "Le planning est votre meilleur argument. Écrit en texte (et pas en image), il est lu par Google comme par vos élèves : jour, heure, style, niveau, durée. Les mots des styles (hatha, vinyasa, pilates matwork…) placés dans les titres vous font apparaître sur des recherches précises."
+          ]
+        },
+        {
+          "title": "Ce qui vide les cours : quatre erreurs de site",
+          "items": [
+            {
+              "h": "Un planning en image",
+              "p": "Une photo de planning est illisible sur téléphone et invisible pour Google. Un planning en texte se lit, se met à jour et se partage."
+            },
+            {
+              "h": "Ne pas dire à qui s'adresse chaque cours",
+              "p": "Débutant, tous niveaux, perfectionnement : un novice qui ne sait pas s'il peut venir ne viendra pas. Écrivez-le clairement, avec ce qu'il faut apporter."
+            },
+            {
+              "h": "Cacher les formules",
+              "p": "Cours à l'unité, carte de 10 cours, abonnement mensuel : affichez-les côte à côte avec la durée de validité. La personne compare et choisit sans vous écrire."
+            },
+            {
+              "h": "Ne réserver que par message",
+              "p": "Les places sont limitées et les gens réservent au dernier moment. Une réservation en ligne évite les échanges de messages et les cours à moitié vides."
+            }
+          ]
+        }
+      ],
+      "offer": [
+        {
+          "name": "Site 1 page + Contact, dès 390 €",
+          "text": "Une page d'accueil et une page Contact, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact. Pour être trouvé et joint simplement."
+        },
+        {
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix pour votre planning, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+        },
+        {
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Jusqu'à 5 pages, avec un espace d'administration pour modifier votre planning, vos tarifs et vos photos vous-même."
+        },
+        {
+          "name": "Maintenance, 19 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+        },
+        {
+          "name": "Délai",
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
+        }
+      ],
+      "offer_note": {
+        "text": "Vous préférez étaler le paiement ? Les trois formules existent aussi en 24 mensualités, à 39, 49 ou 69 € par mois selon le nombre de pages.",
+        "label": "Voir les offres en paiement sur 24 mois",
+        "to": "/fr/formule-24-mois"
+      },
+      "sections_apres": [
+        {
+          "title": "Réservation de cours en ligne pour votre studio",
+          "paragraphs": [
+            "Vos élèves réservent leur place au cours de leur choix à toute heure. Le planning affiche les places restantes et passe un cours en « complet » quand il est plein."
+          ],
+          "items": [
+            {
+              "h": "Vendez vos cartes de cours en ligne",
+              "p": "Avec le paiement par carte sécurisé par Stripe, une carte de 10 cours s'achète en ligne. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/reservation-en-ligne",
+              "label": "Réservation en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
+        {
+          "title": "Outil de fidélité clients intégré à votre site",
+          "paragraphs": [
+            "Carte de fidélité numérique, suivi des visites et offres envoyées par email ou WhatsApp pour que vos clients reviennent."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité clients et offres"
+            }
+          ]
+        },
+        {
+          "title": "Quelles pages pour un studio de yoga ou de pilates",
+          "paragraphs": [
+            "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser le visiteur : rassurer, présenter vos cours, faire réserver une place. L'accueil donne votre approche, le prochain cours et un bouton de réservation. La page Planning et tarifs liste les cours (jour, horaire, niveau, lieu) et les formules (cours à l'unité, cartes, abonnements), avec une courte FAQ sur le matériel et l'annulation. La page Contact réunit les lieux, l'accès, le téléphone et la prise de contact.",
+            "Avec 5 pages, je garde ces trois pages et j'en ajoute deux : une page À propos, pour votre parcours et votre formation, et une page Stages et ateliers, si vous en organisez."
+          ],
+          "links_title": "Le détail des formules",
+          "links": [
+            {
+              "to": "/fr/site-1-page",
+              "label": "Site 1 page + Contact"
+            },
+            {
+              "to": "/fr/site-3-pages",
+              "label": "Site 3 pages"
+            },
+            {
+              "to": "/fr/site-5-pages",
+              "label": "Site 5 pages et plus"
+            },
+            {
+              "to": "/fr/formule-24-mois",
+              "label": "Formule 24 mois"
+            }
+          ]
+        },
+        {
+          "title": "Du premier clic à la place réservée",
+          "paragraphs": [
+            "Une personne cherche « pilates Blagnac » un lundi. Elle voit votre planning, repère un cours du jeudi soir marqué « débutant », réserve sa place et règle son essai. Vous recevez la réservation, elle reçoit sa confirmation, et vous n'avez répondu à personne."
+          ]
+        },
+        {
+          "title": "Plusieurs lieux, plusieurs villes : l'écrire sans bourrer de mots-clés",
+          "paragraphs": [
+            "Si vous donnez cours dans plusieurs lieux, chaque lieu apparaît avec son adresse et ses jours. Les lieux et les villes (Toulouse, Colomiers, Blagnac, Muret…) sont écrits dans le texte, là où un élève les chercherait, pas dans une liste de mots-clés. Je travaille depuis la région toulousaine, à distance, avec déplacement possible sur demande."
+          ],
+          "links_title": "Mes pages par ville et pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/creation-site-internet-toulouse",
+              "label": "Toulouse"
+            },
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret"
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers"
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac"
+            },
+            {
+              "to": "/fr/referencement-local",
+              "label": "Le référencement local"
+            },
+            {
+              "to": "/fr/blog/visibilite-locale-systeme-complet",
+              "label": "Visibilité locale : le système complet"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mes élèves peuvent-ils réserver leur place ?",
+          "a": "Oui. Vous fixez le nombre de places par cours, et le site arrête les réservations quand il est plein."
+        },
+        {
+          "q": "Puis-je annuler ou déplacer un cours moi-même ?",
+          "a": "Oui. Avec la réservation en ligne, vous annulez ou déplacez un cours, et le planning change tout de suite sur le site."
+        },
+        {
+          "q": "Puis-je vendre des cartes de 10 cours en ligne ?",
+          "a": "Oui, le paiement en ligne peut être ajouté à votre formule."
+        },
+        {
+          "q": "Je donne cours dans plusieurs lieux, est-ce un problème ?",
+          "a": "Non. Chaque cours affiche son adresse, et le planning peut se lire par lieu."
+        },
+        {
+          "q": "Serai-je visible sur « yoga Toulouse » ?",
+          "a": "Les places dépendent de la concurrence, de l'ancienneté du site et de l'activité de votre fiche Google : je ne promets aucune position. Je pose les bases : un site rapide, un planning en texte, des titres clairs et une fiche Google à jour. Ensuite, la visibilité se construit dans la durée. Il faut continuer à alimenter le site (nouveaux cours, stages, photos, actualités), garder votre fiche Google vivante, demander un avis à vos élèves après un cours et répondre à chaque avis, positif ou non. Un site qui vit et une fiche active comptent plus qu'un site livré puis oublié."
+        },
+        {
+          "q": "Faut-il décrire chaque style de yoga ?",
+          "a": "Oui, et pas en deux lignes : un paragraphe, voire un article complet par style ou par niveau. Vous y expliquez à qui il s'adresse, comment se déroule un cours, ce qu'il apporte et ce qu'il faut prévoir. C'est ce qui rassure un débutant avant de réserver et ce qui peut vous faire trouver sur des recherches précises, comme « yoga doux débutant » ou « pilates dos ». Vous pouvez en ajouter un nouveau au fil du temps."
+        },
+        {
+          "q": "Puis-je afficher qu'un cours est complet ou annulé ?",
+          "a": "Oui. Avec la réservation en ligne, un cours s'affiche « complet » quand les places sont prises, et vous retirez un cours annulé du planning vous-même."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "7 jours pour 3 pages, 2 semaines pour 5 pages et plus, une fois la maquette validée et vos contenus reçus."
+        }
+      ],
+      "links_title": "Pour aller plus loin",
+      "links": [
+        {
+          "to": "/fr/reservation-en-ligne",
+          "label": "Réservation en ligne de cours"
+        },
+        {
+          "to": "/fr/commande-avec-paiement-en-ligne",
+          "label": "Paiement en ligne : cartes de cours et abonnements"
+        },
+        {
+          "to": "/fr/referencement-local",
+          "label": "Référencement local : être trouvé près de chez soi"
+        },
+        {
+          "to": "/fr/panel-admin",
+          "label": "L'espace d'administration pour modifier vous-même"
+        },
+        {
+          "to": "/fr/site-coach-sportif",
+          "label": "Site pour coach sportif"
+        },
+        {
+          "to": "/fr/site-massage-spa",
+          "label": "Site pour massage et spa"
+        },
+        {
+          "to": "/fr/services",
+          "label": "Tous mes services : site, maintenance, référencement local"
+        },
+        {
+          "to": "/fr/formule-24-mois",
+          "label": "La formule 24 mois : site, hébergement et maintenance en une mensualité"
+        },
+        {
+          "to": "/fr/creation-site-internet-toulouse",
+          "label": "Création de site internet à Toulouse et autour"
+        }
+      ],
+      "demo_eyebrow": "Démonstration",
+      "demo_title": "Voyez un site de studio de yoga en action",
+      "demo_text": "{{name}}, un studio fictif à Toulouse : planning de la semaine avec places restantes, réservation d'un cours d'essai, tarifs et cartes, présentation du lieu, formulaire de contact et carte. Cliquez, réservez un cours : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Planning des cours avec places restantes",
+        "Réservation d'un cours : formule, jour, créneau",
+        "Tarifs, cartes et cours particuliers",
+        "Présentation du studio, formulaire de contact et carte"
+      ],
+      "demo_note": "Studio imaginé par ManDev Web : horaires, tarifs et avis sont fictifs, le vôtre portera vos informations.",
+      "final_title": "Recevez la maquette de votre studio",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil."
+    },
+    "onglerie": {
+      "meta_title": "Site internet pour onglerie et extensions de cils",
+      "seo_title": "Création site internet onglerie cils Toulouse",
+      "eyebrow": "Sites pour ongleries et poseuses de cils",
+      "title_a": "Un site qui montre",
+      "title_em": "vos plus belles poses",
+      "title_b": "et remplit votre agenda.",
+      "sub": "Vos réalisations en photos, vos tarifs par prestation et un bouton pour prendre rendez-vous : vos clientes savent ce qu'elles veulent avant d'arriver.",
+      "cta": "Recevoir la maquette de mon site",
+      "points_title": "Ce que vos clientes regardent avant de réserver une pose",
+      "points": [
+        {
+          "name": "Vos réalisations en photos",
+          "text": "Ongles, nail art, extensions de cils : une galerie triée par style, plus simple à parcourir qu'un fil Instagram."
+        },
+        {
+          "name": "Vos tarifs, sans surprise",
+          "text": "Pose, remplissage, dépose, options : chaque prestation avec son prix et sa durée."
+        },
+        {
+          "name": "Prendre rendez-vous",
+          "text": "La cliente choisit sa prestation et un créneau de la bonne durée, sans échange de messages."
+        },
+        {
+          "name": "Vos règles, dites clairement",
+          "text": "Retard, annulation, acompte, garantie : tout est écrit avant le rendez-vous."
+        },
+        {
+          "name": "Préparer et entretenir la pose",
+          "text": "Vos conseils avant et après, sur une page que vous pouvez envoyer à chaque cliente."
+        },
+        {
+          "name": "Un site rapide, pensé pour Google",
+          "text": "Lisible sur mobile, rapide à charger et construit pour être bien référencé quand on cherche une onglerie près de chez soi."
+        }
+      ],
+      "sections_avant": [
+        {
+          "title": "Ce que les clientes cherchent avant de prendre rendez-vous",
+          "paragraphs": [
+            "Les recherches sont visuelles et locales : « pose de gel Toulouse », « prothésiste ongulaire », « nail art », « extensions de cils volume russe », « onglerie près de moi ». Les clientes veulent voir un résultat qui leur ressemble, connaître le prix et savoir si vous avez de la place. Elles regardent beaucoup de photos avant de choisir.",
+            "Votre site doit donc montrer vos poses en grand, avec un titre qui nomme la prestation (pose complète, remplissage, dépose, rehaussement de cils). Un nom de prestation clair sous chaque photo permet à Google de comprendre ce que vous faites, ce qu'un fil Instagram ne permet pas."
+          ]
+        },
+        {
+          "title": "Instagram ne suffit pas : les erreurs à éviter",
+          "items": [
+            {
+              "h": "Tout miser sur Instagram",
+              "p": "Instagram est une bonne vitrine, mais une cliente qui vous cherche sur Google ne vous y trouve pas toujours, et vous ne contrôlez ni l'affichage ni les règles. Un site est à vous, il s'affiche sur Google et vous pouvez y relier votre compte."
+            },
+            {
+              "h": "Des tarifs qui se découvrent en message",
+              "p": "Dites le prix de chaque prestation, ce qui est compris et la durée. Les demandes que vous recevez sont alors déjà qualifiées."
+            },
+            {
+              "h": "Ne pas écrire vos règles",
+              "p": "Retard, annulation, acompte ou arrhes, dépose obligatoire : écrites clairement avant la réservation, ces règles évitent les discussions et les rendez-vous manqués. Précisez si la somme versée est un acompte ou des arrhes : ce n'est pas la même chose quand la cliente annule."
+            },
+            {
+              "h": "Oublier l'entretien",
+              "p": "Un paragraphe sur la tenue d'une pose et le rythme de remplissage rassure et fait revenir la cliente. C'est aussi un contenu utile que Google peut lire."
+            }
+          ]
+        }
+      ],
+      "offer": [
+        {
+          "name": "Site 1 page + Contact, dès 390 €",
+          "text": "Une page d'accueil et une page Contact, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact. Pour être trouvé et joint simplement."
+        },
+        {
+          "name": "Site 3 pages, dès 490 €",
+          "text": "Accueil, Contact et une page de votre choix pour vos tarifs, avec vos horaires, votre adresse, un bouton d'appel et un formulaire de contact."
+        },
+        {
+          "name": "Site 5 pages et plus, dès 990 €",
+          "text": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos prestations, vos prix et vos photos vous-même."
+        },
+        {
+          "name": "Maintenance, 19 € par mois",
+          "text": "L'hébergement et le nom de domaine sont offerts, avec les mises à jour de sécurité, les sauvegardes et une petite modification par mois. 1er mois offert, préavis d'un mois, comprise dans la formule 24 mois."
+        },
+        {
+          "name": "Délai",
+          "text": "Une fois la maquette validée et vos contenus reçus, 7 jours pour un site 3 pages et 2 semaines pour un site 5 pages et plus."
+        }
+      ],
+      "offer_note": {
+        "text": "Vous préférez étaler le paiement ? Les trois formules existent aussi en 24 mensualités, à 39, 49 ou 69 € par mois selon le nombre de pages.",
+        "label": "Voir les offres en paiement sur 24 mois",
+        "to": "/fr/formule-24-mois"
+      },
+      "sections_apres": [
+        {
+          "title": "Prise de rendez-vous en ligne pour votre onglerie",
+          "paragraphs": [
+            "Vos clientes choisissent leur prestation et leur créneau à toute heure, selon la durée de la pose, et reçoivent une confirmation par email."
+          ],
+          "items": [
+            {
+              "h": "Limitez les rendez-vous non honorés avec un acompte",
+              "p": "Un acompte par carte sécurisé par Stripe à la réservation limite les absences, surtout pour les poses longues. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
+        {
+          "title": "Outil de fidélité clients intégré à votre site",
+          "paragraphs": [
+            "Carte de fidélité numérique, suivi des visites et offres envoyées par email ou WhatsApp pour que vos clients reviennent."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité clients et offres"
+            }
+          ]
+        },
+        {
+          "title": "Les pages d'un site d'onglerie ou de cils",
+          "paragraphs": [
+            "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser la visiteuse : rassurer, montrer vos réalisations, faire prendre rendez-vous. L'accueil montre vos plus belles poses et un bouton de rendez-vous. La page Tarifs et réalisations présente chaque prestation (durée, prix) avec ses photos, et vos règles essentielles (retard, annulation). La page Contact réunit l'adresse ou la zone, les horaires, le téléphone et la prise de rendez-vous.",
+            "Avec 5 pages, je garde ces trois pages et j'en ajoute deux : une page À propos, pour votre parcours, votre hygiène et vos produits, et une page Galerie plus complète, classée par prestation."
+          ],
+          "links_title": "Le détail des formules",
+          "links": [
+            {
+              "to": "/fr/site-1-page",
+              "label": "Site 1 page + Contact"
+            },
+            {
+              "to": "/fr/site-3-pages",
+              "label": "Site 3 pages"
+            },
+            {
+              "to": "/fr/site-5-pages",
+              "label": "Site 5 pages et plus"
+            },
+            {
+              "to": "/fr/formule-24-mois",
+              "label": "Formule 24 mois"
+            }
+          ]
+        },
+        {
+          "title": "De la photo vue chez une amie au créneau réservé",
+          "paragraphs": [
+            "Une cliente voit une pose chez une amie et cherche « onglerie Colomiers ». Elle arrive sur votre galerie, repère le style, lit le prix et la durée, vérifie vos règles, puis demande un créneau en versant un acompte. Elle arrive sans surprise et vous limitez les absences de dernière minute."
+          ]
+        },
+        {
+          "title": "Chez vous ou en salon : quoi afficher sur Google",
+          "paragraphs": [
+            "Si vous travaillez chez vous, vous n'avez pas l'obligation de publier votre adresse complète sur le site : on peut indiquer la commune et la communiquer à la réservation. Dans tous les cas, les mêmes informations apparaissent sur votre fiche Google, ce qui aide à vous montrer aux clientes proches. Je travaille depuis la région toulousaine, à distance, avec déplacement possible sur demande."
+          ],
+          "links_title": "Mes pages par ville et pour aller plus loin",
+          "links": [
+            {
+              "to": "/fr/creation-site-internet-toulouse",
+              "label": "Toulouse"
+            },
+            {
+              "to": "/fr/creation-site-internet-muret",
+              "label": "Muret"
+            },
+            {
+              "to": "/fr/creation-site-internet-colomiers",
+              "label": "Colomiers"
+            },
+            {
+              "to": "/fr/creation-site-internet-blagnac",
+              "label": "Blagnac"
+            },
+            {
+              "to": "/fr/referencement-local",
+              "label": "Le référencement local"
+            },
+            {
+              "to": "/fr/blog/visibilite-locale-systeme-complet",
+              "label": "Visibilité locale : le système complet"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tout passe par Instagram, ai-je besoin d'un site ?",
+          "a": "Gardez Instagram pour montrer vos poses. Le site donne les prix, les règles et le rendez-vous, et se trouve sur Google."
+        },
+        {
+          "q": "Puis-je demander un acompte ?",
+          "a": "Oui, le paiement en ligne d'un acompte peut être ajouté à votre formule."
+        },
+        {
+          "q": "Puis-je ajouter mes nouvelles photos moi-même ?",
+          "a": "Oui. Depuis l'espace d'administration, vous ajoutez une photo prise avec votre téléphone."
+        },
+        {
+          "q": "Je travaille chez moi, dois-je afficher mon adresse ?",
+          "a": "Non. Le site peut montrer seulement votre quartier, et vous donnez l'adresse quand vous confirmez le rendez-vous."
+        },
+        {
+          "q": "Pourrai-je être en première page de Google ?",
+          "a": "Je ne peux pas le garantir, et personne ne le peut honnêtement. Je prépare le site pour cela : photos légères, titres clairs par prestation, balises utiles et fiche Google bien remplie. Ensuite, la régularité compte : ajouter vos nouvelles réalisations au site, tenir la fiche Google à jour, demander un avis à chaque cliente et répondre à chacun."
+        },
+        {
+          "q": "Combien de photos dois-je fournir ?",
+          "a": "Une vingtaine de belles photos nettes suffit pour démarrer, de préférence lumineuses et sans filtre fort. Vous en ajoutez ensuite quand vous voulez, depuis l'espace d'administration."
+        },
+        {
+          "q": "Mon compte Instagram peut-il apparaître sur le site ?",
+          "a": "Oui, avec un lien ou un aperçu de vos dernières publications. Le site reste la base, et Instagram l'alimente sans le remplacer."
+        },
+        {
+          "q": "En combien de temps mon site est-il en ligne ?",
+          "a": "7 jours pour 3 pages, 2 semaines pour 5 pages et plus, une fois la maquette validée et vos contenus reçus."
+        }
+      ],
+      "links_title": "Pour aller plus loin",
+      "links": [
+        {
+          "to": "/fr/prise-de-rendez-vous-en-ligne",
+          "label": "Prise de rendez-vous en ligne"
+        },
+        {
+          "to": "/fr/commande-avec-paiement-en-ligne",
+          "label": "Acompte et paiement en ligne"
+        },
+        {
+          "to": "/fr/avis-clients-site-internet",
+          "label": "Afficher les avis clients sur votre site"
+        },
+        {
+          "to": "/fr/referencement-local",
+          "label": "Référencement local : être trouvé près de chez soi"
+        },
+        {
+          "to": "/fr/site-institut-de-beaute",
+          "label": "Site pour institut de beauté"
+        },
+        {
+          "to": "/fr/site-massage-spa",
+          "label": "Site pour massage et spa"
+        },
+        {
+          "to": "/fr/services",
+          "label": "Tous mes services : site, maintenance, référencement local"
+        },
+        {
+          "to": "/fr/formule-24-mois",
+          "label": "La formule 24 mois : site, hébergement et maintenance en une mensualité"
+        },
+        {
+          "to": "/fr/creation-site-internet-toulouse",
+          "label": "Création de site internet à Toulouse et autour"
+        }
+      ],
+      "demo_eyebrow": "Démonstration",
+      "demo_title": "Voyez un site d'onglerie en action",
+      "demo_text": "{{name}}, une onglerie fictive à Toulouse : carte des prestations avec filtres et tarifs, prise de rendez-vous selon la durée de la pose, présentation du salon, formulaire de contact et carte. Cliquez, réservez une prestation : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Réservation d'une prestation : prestation, jour, créneau",
+        "Carte des ongles et des cils avec filtres et tarifs",
+        "Questions fréquentes sur la pose et la dépose",
+        "Présentation du salon, formulaire de contact et carte"
+      ],
+      "demo_note": "Onglerie imaginée par ManDev Web : tarifs et avis sont fictifs, la vôtre portera vos informations.",
+      "final_title": "Recevez la maquette de votre onglerie",
       "final_text": "Gratuite et sans engagement. Je vous rappelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil."
     }
   },
@@ -6493,6 +7069,8 @@
     "site-coach-sportif": "Site internet pour coach sportif à Toulouse : séance d'essai, coaching individuel ou duo, suivi récurrent et preuves clients dès 390 €. Maquette 48 h.",
     "site-auto-ecole": "Site internet pour auto-école à Toulouse : comparatif permis B/AAC, checklist dossier, financements CPF et pré-inscription en ligne dès 390 €. Maquette 48 h.",
     "site-institut-de-beaute": "Site pour institut de beauté à Toulouse : carte des soins, prix, rendez-vous en ligne et cartes cadeaux. Maquette gratuite sous 48 h, dès 390 €.",
-    "site-massage-spa": "Site pour massage bien-être et spa à Toulouse : soins, prix, réservation en ligne et bons cadeaux. Maquette gratuite sous 48 h, dès 390 €."
+    "site-massage-spa": "Site pour massage bien-être et spa à Toulouse : soins, prix, réservation en ligne et bons cadeaux. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-yoga-pilates": "Site pour studio de yoga ou pilates à Toulouse : planning, niveaux, tarifs et réservation de cours en ligne. Maquette gratuite sous 48 h, dès 390 €.",
+    "site-onglerie-cils": "Site pour onglerie et extensions de cils à Toulouse : galerie, tarifs, règles et rendez-vous en ligne. Maquette gratuite sous 48 h, dès 390 €."
   }
 }

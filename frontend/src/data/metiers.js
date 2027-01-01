@@ -72,6 +72,22 @@ export const METIERS = [
     demoApresHero: true,
     demo: { name: "Maison Ambre", url: "https://massage.mandev.fr", image: "/main-massage.webp" },
   },
+  {
+    slug: "site-yoga-pilates",
+    key: "yoga",
+    v2: true,
+    frSeul: true,
+    demoApresHero: true,
+    demo: { name: "Prana Studio", url: "https://yoga.mandev.fr", image: "/main-yoga.webp" },
+  },
+  {
+    slug: "site-onglerie-cils",
+    key: "onglerie",
+    v2: true,
+    frSeul: true,
+    demoApresHero: true,
+    demo: { name: "L'Atelier", url: "https://onglerie.mandev.fr", image: "/main-onglerie.webp" },
+  },
   // Pages par ville (champ `ville`) : listées à part dans le pied de page, avec un lien vers les autres villes.
   // Elles reprennent la démo d'un métier déjà présent plus haut : DemoStrip écarte les doublons.
   {
