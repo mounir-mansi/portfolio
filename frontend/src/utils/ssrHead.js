@@ -9,6 +9,8 @@ export function collecterSeo({ canonical, alternates, description }) {
   ssrHead.alternates = alternates;
   if (description) ssrHead.description = description;
 }
+// Description propre à une page dont le texte vient de la base (fiche projet) : pas de clé de traduction possible
+export function collecterDescription(texte) { if (texte) ssrHead.description = texte; }
 export function collecterJsonLd(id, data) { ssrHead.jsonld.push({ id, data }); }
 // Page à ne pas indexer (ex. « noindex, nofollow ») : écrite dans le HTML prérendu, que Google lit avant tout JavaScript
 export function collecterRobots(valeur) { ssrHead.robots = valeur; }

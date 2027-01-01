@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
 import { apiFetch } from "../../utils/api";
 import usePageTitle from "../../utils/usePageTitle";
+import usePageDescription from "../../utils/usePageDescription";
 import { preloaded } from "../../utils/preload";
 import "./ProjectDetailPage.css";
 
@@ -18,6 +19,7 @@ export default function ProjectDetailPage() {
   const [loading, setLoading] = useState(() => preloaded(`/api/projects/${id}?lang=${lang}`) === undefined);
   const lp = (path) => `/${lang}${path}`;
   usePageTitle(project?.title);
+  usePageDescription(project?.description);
 
   useEffect(() => {
     apiFetch(`/api/projects/${id}?lang=${lang}`)

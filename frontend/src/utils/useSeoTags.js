@@ -12,7 +12,9 @@ export default function useSeoTags(lang, route) {
 
   // Une page peut avoir sa propre description (seo.<route>, ou celle d'un article du blog), sinon celle du site
   const own = (route ? t(`seo.${route}`, { defaultValue: "" }) : "") || blogDescription(route);
-  const description = own || t("meta.description");
+  // Fiche projet (projets/12) : sa description vient de la base et est posée par la page elle-même (usePageDescription)
+  const ficheProjet = /^projets\/[^/]+/.test(route || "");
+  const description = ficheProjet ? null : own || t("meta.description");
 
   // Prérendu : mêmes valeurs que celles posées par les effets ci-dessous, déposées dans le collecteur
   if (import.meta.env.SSR && LANGS.includes(lang)) {
