@@ -38,6 +38,7 @@
   </url>
   <url>
     <loc>https://mandev.fr/fr/projets</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/projets"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/projets"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/projets"/>
@@ -46,6 +47,7 @@
   </url>
   <url>
     <loc>https://mandev.fr/en/projets</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/projets"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/projets"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/projets"/>
@@ -54,6 +56,7 @@
   </url>
   <url>
     <loc>https://mandev.fr/it/projets</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/projets"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/projets"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/projets"/>
@@ -62,6 +65,7 @@
   </url>
   <url>
     <loc>https://mandev.fr/es/projets</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mandev.fr/fr/projets"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mandev.fr/en/projets"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://mandev.fr/it/projets"/>

@@ -1,5 +1,7 @@
 // IndexNow : prévient Bing (et Yandex, Seznam, Naver) des pages nouvelles ou modifiées, sans attendre leur passage.
-// Usage, après « npm run build » et AVANT le déploiement :
+// Construire d'abord avec les données de la prod, pour que les pages projets et À propos soient prérendues comme en ligne :
+//   PRERENDER_API=https://mandev.fr npm run build      (sous PowerShell : $env:PRERENDER_API="https://mandev.fr"; npm run build)
+// Usage, après ce build et AVANT le déploiement :
 //   npm run bing                   simulation : liste les pages changées, met à jour le sitemap (lastmod), n'envoie rien
 //   npm run bing -- --envoyer      envoie à Bing les pages changées (après mise en ligne du fichier clé et du site)
 //   npm run bing -- --envoyer --tout   envoie les 183 adresses du sitemap
