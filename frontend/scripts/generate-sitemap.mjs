@@ -8,7 +8,8 @@ import { BLOG_PUBLIC, BLOG_SLUG, BLOG_ARTICLES } from "../src/data/blog.js";
 const SITE = "https://mandev.fr";
 const LANGS = ["fr", "en", "it", "es"];
 // Dates de dernière modification réelles (scripts/pages-etat.json, tenu par scripts/indexnow.mjs) : page absente de l'état = pas de lastmod
-const FICHIER_ETAT = new URL("./pages-etat.json", import.meta.url);
+// SITEMAP_ETAT : autre fichier d'état (sur le serveur, hors de git) ; SITEMAP_SORTIE : autre fichier de sortie (sans toucher à public/ ni à llms.txt)
+const FICHIER_ETAT = process.env.SITEMAP_ETAT ? process.env.SITEMAP_ETAT : new URL("./pages-etat.json", import.meta.url);
 const ETAT = existsSync(FICHIER_ETAT) ? JSON.parse(readFileSync(FICHIER_ETAT, "utf8")) : {};
 const lastmod = (loc) => (ETAT[loc] ? `\n    <lastmod>${ETAT[loc].lastmod}</lastmod>` : "");
 
@@ -47,8 +48,9 @@ ${urls.join("\n")}
 </urlset>
 `;
 
-writeFileSync(new URL("../public/sitemap.xml", import.meta.url), xml);
+writeFileSync(process.env.SITEMAP_SORTIE ? process.env.SITEMAP_SORTIE : new URL("../public/sitemap.xml", import.meta.url), xml);
 console.log(`sitemap.xml écrit : ${urls.length} URL`);
+if (process.env.SITEMAP_SORTIE) process.exit(0); // mode serveur : rien d'autre à réécrire (llms.txt est suivi par git)
 
 // llms.txt : la liste des pages par activité et par zone suit METIERS (entre les repères <!-- metiers:debut --> et <!-- metiers:fin -->)
 const fr = JSON.parse(readFileSync(new URL("../src/i18n/locales/fr.json", import.meta.url), "utf8"));
