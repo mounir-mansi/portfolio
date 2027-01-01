@@ -584,6 +584,18 @@
       "balma": "Balma",
       "cugnaux": "Cugnaux",
       "ramonville": "Ramonville",
+      "labege": "Labège",
+      "castanet-tolosan": "Castanet-Tolosan",
+      "portet-sur-garonne": "Portet-sur-Garonne",
+      "l-union": "L'Union",
+      "plaisance-du-touch": "Plaisance-du-Touch",
+      "saint-orens-de-gameville": "Saint-Orens-de-Gameville",
+      "fonsorbes": "Fonsorbes",
+      "leguevin": "Léguevin",
+      "pibrac": "Pibrac",
+      "escalquens": "Escalquens",
+      "montauban": "Montauban",
+      "albi": "Albi",
       "reservation": "Réservation en ligne",
       "rendezvous": "Prise de rendez-vous",
       "commande": "Commande à retirer",
@@ -1734,7 +1746,7 @@
       },
       "grilles": [
         {
-          "title": "Votre commune dans l'agglomération toulousaine",
+          "title": "Votre commune autour de Toulouse et en Occitanie",
           "intro": "Une page par commune, avec l'angle qui compte pour les commerçants et les artisans du secteur.",
           "items": [
             {
@@ -1771,6 +1783,66 @@
               "to": "/fr/creation-site-internet-ramonville",
               "label": "Ramonville-Saint-Agne",
               "angle": "Coachs et studios : séance d'essai et offres récurrentes."
+            },
+            {
+              "to": "/fr/creation-site-internet-labege",
+              "label": "Labège",
+              "angle": "PME et indépendants de services : site B2B, devis et prise de contact."
+            },
+            {
+              "to": "/fr/creation-site-internet-castanet-tolosan",
+              "label": "Castanet-Tolosan",
+              "angle": "Commerces du centre, instituts et bien-être : prestations, tarifs et rendez-vous."
+            },
+            {
+              "to": "/fr/creation-site-internet-portet-sur-garonne",
+              "label": "Portet-sur-Garonne",
+              "angle": "Garages et artisans du bâtiment : prestations, devis et zone d'intervention."
+            },
+            {
+              "to": "/fr/creation-site-internet-l-union",
+              "label": "L'Union",
+              "angle": "Commerces et artisans du nord-est toulousain : horaires, devis et contact."
+            },
+            {
+              "to": "/fr/creation-site-internet-plaisance-du-touch",
+              "label": "Plaisance-du-Touch",
+              "angle": "Commerces de proximité et loisirs pour familles : horaires, planning et tarifs."
+            },
+            {
+              "to": "/fr/creation-site-internet-saint-orens-de-gameville",
+              "label": "Saint-Orens-de-Gameville",
+              "angle": "Bien-être, beauté et sport : carte des soins, tarifs et réservation."
+            },
+            {
+              "to": "/fr/creation-site-internet-fonsorbes",
+              "label": "Fonsorbes",
+              "angle": "Artisans qui se déplacent chez les particuliers : réalisations et devis."
+            },
+            {
+              "to": "/fr/creation-site-internet-leguevin",
+              "label": "Léguevin",
+              "angle": "Boulangeries, restaurants et commerces du bourg : carte et commande."
+            },
+            {
+              "to": "/fr/creation-site-internet-pibrac",
+              "label": "Pibrac",
+              "angle": "Restaurants et commerces autour du sanctuaire : carte, horaires et réservation."
+            },
+            {
+              "to": "/fr/creation-site-internet-escalquens",
+              "label": "Escalquens",
+              "angle": "Artisans et petites entreprises de zone d'activités : réalisations et devis."
+            },
+            {
+              "to": "/fr/creation-site-internet-montauban",
+              "label": "Montauban",
+              "angle": "Indépendants et commerces de Montauban : collaboration entièrement à distance."
+            },
+            {
+              "to": "/fr/creation-site-internet-albi",
+              "label": "Albi",
+              "angle": "Restauration, hébergement et artisans d'art de la cité épiscopale."
             }
           ]
         },
@@ -2774,6 +2846,1634 @@
       ],
       "final_title": "Un site qui remplit votre agenda à Ramonville-Saint-Agne",
       "final_text": "Décrivez-moi votre activité : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement."
+    },
+    "labege": {
+      "meta_title": "Création de site internet à Labège",
+      "seo_title": "Site B2B et PME à Labège dès 390 €",
+      "eyebrow": "Création de site internet à Labège",
+      "title_a": "Votre site professionnel taillé pour",
+      "title_em": "Labège",
+      "title_b": "et ses parcs d'activités.",
+      "sub": "Société de services, PME ou profession libérale : je conçois votre site B2B pour valoriser votre savoir-faire auprès d'une clientèle professionnelle exigeante. À distance et sur rendez-vous dans la région toulousaine. Maquette gratuite sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site tourné vers la clientèle B2B de Labège",
+      "points": [
+        {
+          "name": "Au cœur du pôle tertiaire",
+          "text": "Labège rassemble un technopole et de nombreuses zones d'activités tertiaires où évoluent des prestataires de services et des PME. Votre site doit refléter ce positionnement professionnel et rassurer dès les premières secondes."
+        },
+        {
+          "name": "Une structure orientée B2B",
+          "text": "Les décideurs cherchent des réponses nettes : périmètre de vos prestations, livrables, méthodes de travail et formulaires de contact rapides. Je structure vos pages pour transformer la curiosité d'un prospect en demande de devis qualifiée."
+        },
+        {
+          "name": "Des prix affichés sans détour",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 € avec panel admin inclus, maintenance à 19 € par mois. Tout est clair avant le premier échange pour respecter votre temps."
+        },
+        {
+          "name": "Visible pour vos futurs clients",
+          "text": "Le site est conçu pour être performant sur mobile et parfaitement lisible par Google lors des recherches locales d'entreprises. Aucune promesse de première place : le classement dépend de la concurrence et demande du temps."
+        },
+        {
+          "name": "Gardez la main sur vos contenus",
+          "text": "Dès la formule 5 pages, un espace d'administration simple vous permet de modifier vos actualités ou vos offres vous-même. L'hébergement et le nom de domaine enregistré à votre nom complètent la maintenance."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous découvrez le design de votre page d'accueil sous 48 h avant de prendre la moindre décision financière. Si le rendu ne correspond pas à vos attentes, vous ne payez absolument rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Créer un site web B2B à Labège : les clés du succès",
+        "sections": [
+          {
+            "h": "Ce qu'un client professionnel exige sur le web",
+            "p": "Dans la zone d'affaires de Labège Innopole et ses environs, les dirigeants et responsables achats comparent les prestataires en quelques clics. Ils recherchent une clarté immédiate sur vos expertises, des exemples de réalisations, et un moyen direct de planifier un échange sans passer par dix pages de formulaires complexes."
+          },
+          {
+            "h": "Structurer vos pages de services pour convaincre",
+            "p": "Plutôt qu'un texte institutionnel trop long, organisez votre site par grands domaines de compétence. Chaque page de service doit intégrer un appel à l'action contextuel permettant de demander un chiffrage ou de réserver un rendez-vous téléphonique en quelques secondes."
+          },
+          {
+            "h": "Transparence et budget pour les entreprises",
+            "p": "Mes tarifs débutent à 390 € pour une page vitrine avec contact, 490 € pour trois pages et 990 € pour un site complet avec administration. Le paiement en 24 mensualités est possible, et la maintenance mensuelle optionnelle à 19 € inclut l'hébergement sécurisé."
+          },
+          {
+            "h": "Organisation du projet et délais de réalisation",
+            "p": "Tout commence par un échange à distance ou une rencontre sur demande, suivi de la maquette gratuite de votre accueil sous 48 h. Après validation, un site de trois pages est mis en ligne en sept jours, et deux semaines suffisent pour cinq pages et plus."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
+          },
+          {
+            "to": "/fr/emails-professionnels",
+            "label": "Emails professionnels à votre nom"
+          },
+          {
+            "to": "/fr/panel-admin",
+            "label": "Espace d'administration pour modifier votre site"
+          },
+          {
+            "to": "/fr/maintenance-site-internet",
+            "label": "Maintenance de site internet"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/blog/cout-site-internet-toulouse",
+            "label": "Combien coûte un site internet"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un indépendant de services",
+      "demo_text": "{{name}}, un studio de coaching fictif : un indépendant y présente ses formules et son planning, prend des réservations et reçoit des messages. La même structure convient à un consultant, un formateur ou une profession libérale.",
+      "demo_points": [
+        "Réservation d'une séance d'essai : formule, jour, créneau",
+        "Planning des cours avec les places restantes",
+        "Formules, tarifs et questions fréquentes",
+        "Formulaire de contact, carte et horaires"
+      ],
+      "demo_note": "Site imaginé par ManDev Web pour un studio fictif : le vôtre portera votre nom, vos offres et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La réservation de séances et le paiement en ligne s'ajoutent en option.",
+      "faq": [
+        {
+          "q": "Travaillez-vous avec les entreprises de Labège ?",
+          "a": "Oui. Je réalise les projets à distance, par téléphone ou visioconférence, et je me déplace volontiers sur demande pour vous rencontrer dans la région."
+        },
+        {
+          "q": "Quels types de structures accompagnez-vous ?",
+          "a": "J'accompagne les PME, les indépendants, les consultants et les prestataires de services installés dans les zones d'activités et parcs d'affaires."
+        },
+        {
+          "q": "Combien de temps faut-il pour publier le site ?",
+          "a": "Comptez sept jours pour un site de trois pages après validation de la maquette, et environ deux semaines pour un format de cinq pages et plus."
+        },
+        {
+          "q": "Le nom de domaine m'appartient-il ?",
+          "a": "Tout à fait. Le nom de domaine est enregistré directement à votre nom pour que vous en conserviez la pleine et entière propriété."
+        },
+        {
+          "q": "Puis-je modifier mon site moi-même ensuite ?",
+          "a": "Oui, un espace d'administration simple est inclus à partir de la formule cinq pages pour vous permettre d'ajuster vos textes en autonomie."
+        },
+        {
+          "q": "Quel est le coût de la maintenance mensuelle ?",
+          "a": "La maintenance facultative s'élève à 19 € par mois et couvre l'hébergement, le nom de domaine, les sauvegardes ainsi qu'une modification mensuelle."
+        }
+      ],
+      "final_title": "Lancez votre projet web à Labège",
+      "final_text": "Partagez-moi vos besoins professionnels : je vous rappelle rapidement et je vous envoie une maquette gratuite sous 48 h, sans engagement."
+    },
+    "castanet-tolosan": {
+      "meta_title": "Création de site internet à Castanet-Tolosan",
+      "seo_title": "Création de site à Castanet-Tolosan dès 390 €",
+      "eyebrow": "Création de site internet à Castanet-Tolosan",
+      "title_a": "Votre site internet à",
+      "title_em": "Castanet-Tolosan",
+      "title_b": "pour commerces et bien-être.",
+      "sub": "Commerçant du centre ou professionnel du bien-être : un site clair pour valoriser votre savoir-faire et faciliter les prises de contact. À distance, avec déplacement sur demande. Maquette gratuite sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site taillé pour la clientèle locale de Castanet",
+      "points": [
+        {
+          "name": "Commerces et bien-être",
+          "text": "Instituts, cabinets de soins, salons et boutiques du centre : je crée des pages adaptées à votre activité, mettant en avant vos prestations, vos tarifs et vos horaires d'ouverture."
+        },
+        {
+          "name": "Proche du canal du Midi",
+          "text": "Commune résidentielle traversée par le canal du Midi, Castanet attire une clientèle qui cherche des services de proximité accessibles rapidement depuis son smartphone."
+        },
+        {
+          "name": "Un parcours simple",
+          "text": "Vos clients trouvent immédiatement ce qu'ils cherchent : description des soins, durée, prix et bouton pour appeler ou réserver sans perdre de temps."
+        },
+        {
+          "name": "Prix fixes affichés",
+          "text": "Site 1 page dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €. Pas de mauvaise surprise, tout est annoncé clairement avant le démarrage."
+        },
+        {
+          "name": "Vous gardez la main",
+          "text": "Modifiez vos actualités et vos offres vous-même grâce à l'espace d'administration compris dès 5 pages. Le nom de domaine reste enregistré à votre nom."
+        },
+        {
+          "name": "Maquette sous 48 heures",
+          "text": "Vous visualisez votre future page d'accueil avant de vous engager. Si le rendu ne vous satisfait pas, vous ne payez absolument rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Créer son site à Castanet-Tolosan : les clés du succès",
+        "sections": [
+          {
+            "h": "Miser sur la proximité et la confiance",
+            "p": "Les habitants de Castanet-Tolosan recherchent des prestations de qualité près de chez eux. Un site internet bien structuré rassure immédiatement le visiteur en affichant clairement vos spécialités, vos tarifs et vos coordonnées dès la page d'accueil, évitant ainsi qu'il ne se rende chez un concurrent."
+          },
+          {
+            "h": "Un affichage irréprochable sur smartphone",
+            "p": "Une grande partie des recherches locales se fait aujourd'hui depuis un téléphone portable. Je conçois chaque page pour qu'elle s'affiche instantanément sur mobile, avec des boutons d'appel direct et des formulaires simplifiés pour transformer chaque visite en rendez-vous."
+          },
+          {
+            "h": "Pourquoi éviter les plateformes génériques",
+            "p": "Les solutions toutes faites dépendent d'une plateforme et de ses conditions. Avec un site sur mesure, vous possédez votre propre vitrine en ligne, votre nom de domaine vous appartient et vous ne dépendez d'aucune commission d'intermédiaire."
+          },
+          {
+            "h": "Un accompagnement sur mesure et réactif",
+            "p": "Je travaille principalement à distance pour respecter votre emploi du temps chargé, avec un déplacement possible à Castanet-Tolosan sur simple demande. Chaque projet commence par une maquette gratuite sous 48 h, puis votre site est en ligne en quelques jours après validation."
+          },
+          {
+            "h": "Le canal du Midi, un atout à mettre en scène",
+            "p": "Vos clients passent peut-être le long du canal du Midi avant de pousser votre porte. Une photo de votre devanture, votre adresse et un itinéraire en un clic aident ceux qui se promènent à vous trouver. Pour un institut ou un cabinet, une page par soin, avec sa durée et son prix, répond aux questions avant même l'appel."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/site-institut-de-beaute",
+            "label": "Site pour institut de beauté"
+          },
+          {
+            "to": "/fr/site-massage-spa",
+            "label": "Site pour massage et spa"
+          },
+          {
+            "to": "/fr/avis-clients-site-internet",
+            "label": "Avis clients sur votre site"
+          },
+          {
+            "to": "/fr/fidelite-clients",
+            "label": "Fidélité clients et offres"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          }
+        ]
+      },
+      "demo_title": "Voyez un site d'institut de beauté en action",
+      "demo_text": "{{name}}, un institut de beauté fictif à Toulouse : carte des soins avec filtres et tarifs, prise de rendez-vous, cartes cadeaux, présentation de l'équipe, formulaire de contact et carte. Cliquez, réservez un soin : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Prise de rendez-vous : soin, jour, créneau",
+        "Carte des soins avec filtres et tarifs",
+        "Cartes cadeaux à offrir par email",
+        "Présentation de l'équipe, formulaire de contact et carte"
+      ],
+      "demo_note": "Institut imaginé par ManDev Web : équipe, tarifs et avis sont fictifs, le vôtre portera vos informations.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La prise de rendez-vous et les cartes cadeaux en ligne s'ajoutent en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous à Castanet-Tolosan ?",
+          "a": "Oui. Je travaille à distance et je me déplace à Castanet-Tolosan sur demande pour faire connaissance."
+        },
+        {
+          "q": "Combien coûte un site internet ici ?",
+          "a": "Le site 1 page démarre à 390 €, le 3 pages à 490 € et le 5 pages à 990 € avec administration."
+        },
+        {
+          "q": "En combien de temps le site sort ?",
+          "a": "Comptez 7 jours pour un site 3 pages et 2 semaines pour 5 pages après validation de la maquette."
+        },
+        {
+          "q": "Puis-je modifier mes tarifs moi-même ?",
+          "a": "Oui, grâce à l'espace d'administration inclus dès 5 pages ou via un forfait de mise à jour."
+        },
+        {
+          "q": "Le nom de domaine est-il à moi ?",
+          "a": "Absolument. Votre nom de domaine est enregistré à votre nom pour vous garantir une totale liberté."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne plaît pas ?",
+          "a": "Rien du tout. La maquette de votre page d'accueil est entièrement gratuite et sans engagement."
+        }
+      ],
+      "final_title": "Lancez votre site à Castanet-Tolosan",
+      "final_text": "Parlons de votre activité : je vous rappelle rapidement et prépare la maquette gratuite de votre page d'accueil."
+    },
+    "portet-sur-garonne": {
+      "meta_title": "Création de site internet à Portet-sur-Garonne",
+      "seo_title": "Site web et artisans à Portet-sur-Garonne dès 390 €",
+      "eyebrow": "Création de site internet à Portet-sur-Garonne",
+      "title_a": "Votre site internet à",
+      "title_em": "Portet-sur-Garonne",
+      "title_b": "pour garages et artisans du bâtiment.",
+      "sub": "Garagiste, artisan ou entrepreneur du bâtiment au sud de Toulouse et au bord de la Garonne : je construis votre site à distance, avec un déplacement sur demande à Portet-sur-Garonne. Maquette gratuite sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site taillé pour les professionnels de Portet-sur-Garonne",
+      "points": [
+        {
+          "name": "Zones d'activités",
+          "text": "Les entreprises et artisans installés dans les zones d'activités ont besoin d'un site qui explique clairement leurs prestations et leurs compétences aux clients locaux."
+        },
+        {
+          "name": "Garages et mécanique",
+          "text": "Présentez vos forfaits d'entretien, vos réparations et permettez aux automobilistes de demander un devis ou de réserver un créneau en quelques clics."
+        },
+        {
+          "name": "Artisans du bâtiment",
+          "text": "Montrez vos chantiers en photos, indiquez votre zone d'intervention autour de la Garonne et facilitez les demandes de devis avec un formulaire adapté."
+        },
+        {
+          "name": "Prix affichés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Aucun frais caché."
+        },
+        {
+          "name": "À distance et simple",
+          "text": "On échange par téléphone ou visio pour aller droit au but sans perdre de temps sur vos chantiers. Déplacement possible sur demande."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous voyez votre page d'accueil sous 48 h avant de vous engager. Si le rendu ne vous convient pas, vous ne payez absolument rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Créer son site à Portet-sur-Garonne : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Visibilité pour les artisans et garages",
+            "p": "Près de la Garonne et des axes du sud toulousain, les clients cherchent un professionnel sur leur téléphone pour une urgence ou un devis rapide. Un site clair avec vos spécialités et votre zone d'intervention fait toute la différence."
+          },
+          {
+            "h": "Un formulaire de devis qui qualifie",
+            "p": "Pour un garage ou une entreprise du bâtiment, un simple bouton d'appel ne suffit pas toujours. Un formulaire bien conçu demande la nature du problème, la marque du véhicule ou le type de travaux, ce qui vous fait gagner un temps précieux."
+          },
+          {
+            "h": "Gérer ses contenus en toute autonomie",
+            "p": "Vous réalisez de nouveaux chantiers ou changez vos tarifs ? Avec l'espace d'administration compris dès 5 pages, vous mettez à jour vos photos et vos textes vous-même, sans dépendre de personne."
+          },
+          {
+            "h": "Délais et propriété de votre adresse",
+            "p": "Votre nom de domaine est enregistré à votre nom pour que vous gardiez la pleine propriété de votre site. Un site 3 pages est en ligne en 7 jours après validation de la maquette et réception des éléments."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-garage",
+            "label": "Site pour garage automobile"
+          },
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          },
+          {
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
+          },
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/domaine-a-votre-nom",
+            "label": "Nom de domaine à votre nom"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un garage mécanique",
+      "demo_text": "{{name}}, un garage mécanique fictif : le client consulte les forfaits d'entretien et leurs prix de départ, réserve un créneau à l'atelier et décrit sa panne dans une demande de devis, avec une galerie de photos du garage.",
+      "demo_points": [
+        "Forfaits d'entretien et prix de départ modifiables",
+        "Créneaux d'atelier réservables en ligne",
+        "Demande de devis décrivant le véhicule et la panne",
+        "Galerie photos du garage"
+      ],
+      "demo_note": "Garage fictif imaginé par ManDev Web : le vôtre portera votre nom, vos photos et vos prix.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La demande de devis et la prise de rendez-vous en ligne s'ajoutent en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous directement à Portet-sur-Garonne ?",
+          "a": "Oui. Je travaille surtout à distance, par téléphone ou visioconférence, et je me déplace à Portet-sur-Garonne sur demande pour une rencontre."
+        },
+        {
+          "q": "Quel est le prix d'un site pour un garage ou un artisan ?",
+          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages à 990 €. Le paiement en 24 mensualités est possible."
+        },
+        {
+          "q": "En combien de temps mon site sera-t-il en ligne ?",
+          "a": "Un site 3 pages est mis en ligne en 7 jours après validation de la maquette gratuite et réception de vos textes et photos."
+        },
+        {
+          "q": "Puis-je modifier mes photos de chantiers moi-même ?",
+          "a": "Oui, avec l'espace d'administration compris dès 5 pages, vous ajoutez vos nouvelles photos et vos retours de chantier en quelques clics."
+        },
+        {
+          "q": "Le nom de domaine m'appartient-il ?",
+          "a": "Oui. Le nom de domaine est enregistré à votre nom, ce qui vous garantit d'en rester l'unique propriétaire."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "La maquette de votre page d'accueil est entièrement gratuite et sans engagement. Si le résultat ne vous satisfait pas, vous ne payez rien."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site",
+      "final_text": "Gratuite et sans engagement. Décrivez-moi votre activité à Portet-sur-Garonne, je vous rappelle et je vous envoie votre maquette sous 48 h."
+    },
+    "l-union": {
+      "meta_title": "Création de site internet à L'Union",
+      "seo_title": "Création de site web à L'Union dès 390 €",
+      "eyebrow": "Création de site internet à L'Union",
+      "title_a": "Un site vitrine performant pour les commerces et artisans de",
+      "title_em": "L'Union",
+      "title_b": "et du secteur.",
+      "sub": "Commerçant en zone commerciale, artisan itinérant ou prestataire de service : je conçois votre site web depuis la région toulousaine. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site sur mesure pour votre activité à L'Union",
+      "points": [
+        {
+          "name": "Commerces et zone active",
+          "text": "Que votre enseigne se situe en zone commerciale ou en secteur résidentiel, vos clients cherchent vos horaires, vos produits et un moyen de vous joindre rapidement sur leur smartphone."
+        },
+        {
+          "name": "Artisans en déplacement",
+          "text": "Vous intervenez sur un large périmètre nord-est de Toulouse. Votre site met en avant vos réalisations, votre zone d'intervention exacte et un formulaire de devis simple et direct."
+        },
+        {
+          "name": "Tarifs clairs affichés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Aucun frais caché avant notre premier échange."
+        },
+        {
+          "name": "Visibilité locale ciblée",
+          "text": "Des pages rapides et optimisées pour les recherches de proximité comme plombier ou commerçant dans votre commune. Sans promesse de position, car le classement dépend de la concurrence."
+        },
+        {
+          "name": "Autonomie complète",
+          "text": "Grâce à un espace d'administration inclus dès 5 pages, vous modifiez vos textes et vos photos vous-même. L'hébergement et le domaine sont inclus dans le suivi."
+        },
+        {
+          "name": "Maquette sans risque",
+          "text": "Vous visualisez votre future page d'accueil avant de vous décider. Si le rendu ne vous satisfait pas entièrement, vous ne versez pas un centime."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site web à L'Union : les points clés",
+        "sections": [
+          {
+            "h": "Pourquoi la proximité compte pour vos clients",
+            "p": "À L'Union et dans les communes voisines comme Balma, les clients potentiels comparent les offres en quelques secondes sur leur mobile. Un site rapide, lisible et doté de vos coordonnées exactes fait toute la différence face à un concurrent."
+          },
+          {
+            "h": "Combien prévoir pour un site professionnel",
+            "p": "Mes tarifs sont publics : à partir de 390 € pour un site 1 page, 490 € pour 3 pages, et 990 € pour 5 pages et plus avec administration."
+          },
+          {
+            "h": "Un fonctionnement simple et direct",
+            "p": "Je travaille à distance depuis la région toulousaine pour ne pas perturber votre journée de travail, avec un déplacement possible si besoin. Un site 3 pages est en ligne en 7 jours après validation de la maquette."
+          },
+          {
+            "h": "Ce que vous conservez en propre",
+            "p": "Votre nom de domaine est enregistré directement à votre nom. La maintenance à 19 € par mois comprend l'hébergement sécurisé, les sauvegardes et une modification mensuelle, résiliable avec un préavis d'un mois."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          },
+          {
+            "to": "/fr/site-garage",
+            "label": "Site pour garage automobile"
+          },
+          {
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/panel-admin",
+            "label": "Espace d'administration pour modifier votre site"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un plombier-chauffagiste",
+      "demo_text": "{{name}}, un plombier-chauffagiste fictif : une demande de rappel en dix secondes pour les urgences, une demande de devis avec photos du problème, des chantiers avant et après, et le suivi des demandes reçues.",
+      "demo_points": [
+        "Demande de rappel pour les urgences",
+        "Devis accompagné de photos, gardées privées",
+        "Chantiers avant et après ajoutés par vous",
+        "Suivi des demandes : nouvelle, en cours, traitée"
+      ],
+      "demo_note": "Artisan fictif imaginé par ManDev Web : le vôtre portera votre nom, vos zones d'intervention et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La demande de devis en ligne s'ajoute en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous directement sur place à L'Union ?",
+          "a": "Je travaille principalement à distance par téléphone et visio pour gagner du temps, mais je peux me déplacer à L'Union sur simple demande lors du projet."
+        },
+        {
+          "q": "Quels sont les tarifs pour un site à L'Union ?",
+          "a": "Le site 1 page commence à 390 €, le 3 pages à 490 € et le 5 pages à 990 €. Le paiement en 24 mensualités est également disponible selon vos préférences."
+        },
+        {
+          "q": "Combien de temps faut-il pour publier mon site ?",
+          "a": "Comptez 7 jours pour un site de 3 pages et 2 semaines pour 5 pages et plus, dès réception de vos éléments et validation de la maquette initiale."
+        },
+        {
+          "q": "Mon site sera-t-il visible sur Google ? ",
+          "a": "Oui, les pages sont optimisées pour les requêtes locales. Le positionnement exact dépend toutefois de la concurrence et du travail sur la durée."
+        },
+        {
+          "q": "Puis-je modifier mes contenus moi-même ?",
+          "a": "Oui, un espace d'administration simple est inclus à partir de 5 pages pour modifier vos textes, vos tarifs ou vos photos en toute autonomie."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "La maquette de votre page d'accueil est entièrement gratuite et sans aucun engagement. Si elle ne vous convient pas, vous ne payez rien."
+        }
+      ],
+      "final_title": "Lancez votre projet web à L'Union",
+      "final_text": "Parlons de votre activité dès aujourd'hui. Je vous prépare gratuitement une maquette de page d'accueil sous 48 h, sans le moindre engagement."
+    },
+    "plaisance-du-touch": {
+      "meta_title": "Création de site internet à Plaisance-du-Touch",
+      "seo_title": "Création de site internet à Plaisance-du-Touch dès 390 €",
+      "eyebrow": "Création de site internet à Plaisance-du-Touch",
+      "title_a": "Un site sur mesure pour les activités et commerces de",
+      "title_em": "Plaisance-du-Touch",
+      "title_b": "et de l'ouest toulousain.",
+      "sub": "Entre Tournefeuille et Colomiers, votre commune compte des familles en quête de services de proximité et d'activités de loisirs. Je conçois votre site à distance, avec un déplacement possible sur Plaisance-du-Touch à votre demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, à partir de 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un interlocuteur unique, un site adapté aux familles",
+      "points": [
+        {
+          "name": "Commerces de proximité",
+          "text": "Mettez en valeur vos produits et vos horaires pour attirer une clientèle locale attachée au centre-ville."
+        },
+        {
+          "name": "Loisirs et activités",
+          "text": "Présentez vos cours, vos plannings et vos formules d'abonnement de manière claire et lisible."
+        },
+        {
+          "name": "Prix transparents",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages dès 990 €, maintenance à 19 € par mois."
+        },
+        {
+          "name": "Lecture mobile rapide",
+          "text": "Vos clients consultent vos informations depuis leur smartphone entre deux activités familiales."
+        },
+        {
+          "name": "Autonomie totale",
+          "text": "Modifiez vos contenus vous-même grâce à un panneau d'administration simple et intuitif."
+        },
+        {
+          "name": "Maquette préalable",
+          "text": "Découvrez le design de votre page d'accueil sous 48 h avant de vous engager financièrement."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Développer votre activité à Plaisance-du-Touch",
+        "sections": [
+          {
+            "h": "Capter une clientèle familiale",
+            "p": "Plaisance-du-Touch est une commune résidentielle à l'ouest de Toulouse, non loin de Tournefeuille et de Colomiers. Les familles recherchent des commerces accueillants et des activités de loisirs accessibles rapidement. Un site web bien structuré rassure vos futurs clients et présente clairement vos prestations, vos tarifs et vos horaires pour faciliter leur venue."
+          },
+          {
+            "h": "Le long de la rivière du Touch",
+            "p": "La commune est traversée par la rivière du Touch. Votre communication en ligne doit refléter cette proximité et inspirer confiance. Un affichage rapide sur téléphone et des informations pratiques bien rangées évitent que le visiteur ne quitte votre page pour aller voir ailleurs."
+          },
+          {
+            "h": "Tarifs et forfaits affichés",
+            "p": "Mes prix sont publics et affichés avant tout échange. Le site vitrine démarre à 390 € pour une page, 490 € pour trois pages, et 990 € pour cinq pages et plus avec administration incluse. Vous savez exactement ce que vous payez dès le départ."
+          },
+          {
+            "h": "Un accompagnement à distance, déplacement sur demande",
+            "p": "Je réalise vos projets depuis la région toulousaine en privilégiant les échanges téléphoniques ou en visioconférence pour préserver votre temps. Je me déplace également à Plaisance-du-Touch sur simple demande si vous préférez une rencontre de vive voix. Le nom de domaine vous appartient et la maintenance reste sans engagement lourd."
+          },
+          {
+            "h": "Des informations pratiques qui évitent les appels",
+            "p": "Les parents comparent vite : horaires, tarifs, âge minimum, modalités d'inscription. Quand ces réponses sont sur la page, ils décident sans téléphoner, et vous gagnez du temps entre deux cours ou deux clients. Gardez ces informations à jour depuis l'espace d'administration, sans me solliciter à chaque changement."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-yoga-pilates",
+            "label": "Site pour studio de yoga et de pilates"
+          },
+          {
+            "to": "/fr/reservation-en-ligne",
+            "label": "Réservation en ligne"
+          },
+          {
+            "to": "/fr/paiement-reservation-en-ligne",
+            "label": "Paiement et acompte à la réservation"
+          },
+          {
+            "to": "/fr/site-coach-sportif",
+            "label": "Site pour coach sportif"
+          },
+          {
+            "to": "/fr/fidelite-clients",
+            "label": "Fidélité clients et offres"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Voyez un site de studio de yoga en action",
+      "demo_text": "{{name}}, un studio fictif à Toulouse : planning de la semaine avec places restantes, réservation d'un cours d'essai, tarifs et cartes, présentation du lieu, formulaire de contact et carte. Cliquez, réservez un cours : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Planning des cours avec places restantes",
+        "Réservation d'un cours : formule, jour, créneau",
+        "Tarifs, cartes et cours particuliers",
+        "Présentation du studio, formulaire de contact et carte"
+      ],
+      "demo_note": "Studio imaginé par ManDev Web : horaires, tarifs et avis sont fictifs, le vôtre portera vos informations.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La réservation de cours et le paiement des cartes en ligne s'ajoutent en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous directement à Plaisance-du-Touch ?",
+          "a": "Je travaille principalement à distance, par téléphone ou visioconférence, et je peux me déplacer à Plaisance-du-Touch sur demande."
+        },
+        {
+          "q": "Combien de temps faut-il pour créer mon site ?",
+          "a": "Un site de 3 pages est mis en ligne en 7 jours après validation de la maquette et réception de vos textes et photos."
+        },
+        {
+          "q": "Puis-je modifier mes plannings moi-même ?",
+          "a": "Oui, un espace d'administration inclus dès 5 pages vous permet de mettre à jour vos horaires et vos tarifs en autonomie."
+        },
+        {
+          "q": "Quel est le coût de la maintenance mensuelle ?",
+          "a": "La maintenance facultative coûte 19 € par mois et couvre l'hébergement, le nom de domaine et les mises à jour."
+        },
+        {
+          "q": "Le nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui, vous restez l'unique propriétaire de votre adresse internet, ce qui vous garantit une totale liberté."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "La maquette de votre page d'accueil est entièrement gratuite et sans engagement : si elle ne vous convient pas, vous ne payez rien."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site",
+      "final_text": "Gratuite et sans engagement. Je vous rappelle pour discuter de votre activité, puis je vous envoie la maquette de votre page d'accueil sous 48 h."
+    },
+    "saint-orens-de-gameville": {
+      "meta_title": "Création de site internet à Saint-Orens-de-Gameville",
+      "seo_title": "Site web à Saint-Orens-de-Gameville dès 390 €",
+      "eyebrow": "Création de site internet à Saint-Orens-de-Gameville",
+      "title_a": "Un site internet sur mesure pour les activités de",
+      "title_em": "Saint-Orens-de-Gameville",
+      "title_b": "et ses environs.",
+      "sub": "Commune résidentielle au sud-est de Toulouse, voisine de Balma et Labège : je conçois votre site pour toucher une clientèle locale en quête de prestations de bien-être, de beauté et de sport. Maquette gratuite de votre page d'accueil sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Une vitrine claire pour une clientèle résidentielle",
+      "points": [
+        {
+          "name": "Une commune résidentielle",
+          "text": "Saint-Orens-de-Gameville rassemble des habitants qui cherchent des services de proximité pour leur équilibre, leurs loisirs ou leur forme."
+        },
+        {
+          "name": "Des prix affichés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages dès 990 €. Zéro mauvaise surprise sur votre budget."
+        },
+        {
+          "name": "Pensé pour le bien-être",
+          "text": "Mettez en valeur vos cartes de soins, vos séances d'accompagnement ou vos abonnements sportifs avec une esthétique soignée."
+        },
+        {
+          "name": "Visible sur mobile",
+          "text": "Beaucoup de recherches locales se font sur smartphone. Votre site s'affiche bien et charge vite."
+        },
+        {
+          "name": "Autonomie totale",
+          "text": "Modifiez vos tarifs et vos disponibilités vous-même grâce à l'espace d'administration inclus dès 5 pages."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous visualisez votre future page d'accueil avant de vous engager. Si le rendu ne vous séduit pas, vous ne payez rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Saint-Orens-de-Gameville : l'essentiel",
+        "sections": [
+          {
+            "h": "Séduire une clientèle résidentielle",
+            "p": "À Saint-Orens-de-Gameville, vos futurs clients comparent rapidement les offres de la commune voisine ou de Labège. Un site rapide, rassurant et élégant fait toute la différence pour choisir un institut ou un coach près de chez soi."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine professionnel",
+            "p": "Mes tarifs démarrent à 390 € pour un site 1 page, 490 € pour 3 pages, avec un interlocuteur unique et un suivi personnalisé."
+          },
+          {
+            "h": "Valoriser les prestations de santé, beauté et sport",
+            "p": "Que vous teniez un salon de massage, un studio de sport ou un cabinet de soins, vos visiteurs veulent comprendre vos tarifs, la durée des séances et réserver facilement un créneau en quelques clics."
+          },
+          {
+            "h": "Un fonctionnement simple et direct à distance",
+            "p": "Tout se règle par téléphone ou visioconférence pour respecter votre temps, avec la possibilité d'un déplacement sur demande. Le nom de domaine vous appartient et la maintenance reste sans engagement lourd."
+          },
+          {
+            "h": "Un site qui rassure avant le premier rendez-vous",
+            "p": "Pour un premier soin ou un premier cours, on hésite. Présentez le déroulé d'une séance, sa durée, ce qu'il faut prévoir et vos conditions d'annulation. Quelques photos du lieu et une page de questions fréquentes lèvent la plupart des doutes avant même que la personne vous écrive, et elle arrive plus détendue à son premier rendez-vous."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-massage-spa",
+            "label": "Site pour massage et spa"
+          },
+          {
+            "to": "/fr/site-institut-de-beaute",
+            "label": "Site pour institut de beauté"
+          },
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/fidelite-clients",
+            "label": "Fidélité clients et offres"
+          },
+          {
+            "to": "/fr/avis-clients-site-internet",
+            "label": "Avis clients sur votre site"
+          },
+          {
+            "to": "/fr/blog/strategie-coiffeur-institut-remplir-agenda",
+            "label": "Remplir son agenda en institut ou en salon"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Voyez un site de massage en action",
+      "demo_text": "{{name}}, un spa fictif à Toulouse : carte des massages avec filtres et tarifs, réservation de créneaux, bons cadeaux, présentation du lieu, formulaire de contact et carte. Cliquez, réservez un massage : tout fonctionne comme sur un vrai site.",
+      "demo_points": [
+        "Réservation d'un massage : massage, jour, créneau",
+        "Carte des massages avec filtres et tarifs",
+        "Bons cadeaux à offrir par email",
+        "Présentation du lieu, formulaire de contact et carte"
+      ],
+      "demo_note": "Spa imaginé par ManDev Web : tarifs et avis sont fictifs, le vôtre portera vos informations.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La réservation et les bons cadeaux en ligne s'ajoutent en option.",
+      "faq": [
+        {
+          "q": "Travaillez-vous à Saint-Orens-de-Gameville ?",
+          "a": "Oui. Je travaille principalement à distance par téléphone ou visio, et je me déplace sur Saint-Orens-de-Gameville à votre demande."
+        },
+        {
+          "q": "Avez-vous un bureau sur place ?",
+          "a": "Non, je n'ai pas de local ouvert au public. On échange par visio ou je viens à votre rencontre."
+        },
+        {
+          "q": "Quels sont les tarifs pratiqués ?",
+          "a": "Le site 1 page démarre à 390 €, le 3 pages à 490 € et le 5 pages à 990 €. Le paiement en 24 mensualités est possible."
+        },
+        {
+          "q": "Quel est le délai de mise en ligne ?",
+          "a": "Comptez 7 jours pour un site 3 pages et 2 semaines pour un 5 pages, dès réception de vos éléments et validation de la maquette."
+        },
+        {
+          "q": "Mon site sera-t-il bien référencé par Google ?",
+          "a": "Il est optimisé techniquement dès le départ. Je ne garantis pas la première place, car la concurrence locale est active."
+        },
+        {
+          "q": "À qui appartient le nom de domaine ?",
+          "a": "Il est enregistré directement à votre nom. Vous en gardez la pleine et entière propriété si vous changez un jour de prestataire."
+        }
+      ],
+      "final_title": "Lancez votre projet à Saint-Orens-de-Gameville",
+      "final_text": "Gratuite et sans engagement. Décrivez-moi votre activité de bien-être, je vous prépare la maquette de votre page d'accueil sous 48 h."
+    },
+    "fonsorbes": {
+      "meta_title": "Création de site internet à Fonsorbes",
+      "seo_title": "Création de site internet à Fonsorbes dès 390 €",
+      "eyebrow": "Création de site internet à Fonsorbes",
+      "title_a": "Votre site internet à",
+      "title_em": "Fonsorbes",
+      "title_b": "pour décrocher des chantiers proches.",
+      "sub": "Artisan ou indépendant qui intervient chez les particuliers : je conçois un site clair pour rassurer vos futurs clients et leur permettre de vous joindre immédiatement. À distance, avec déplacement à Fonsorbes sur demande. Maquette gratuite sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site pensé pour les artisans qui se déplacent",
+      "points": [
+        {
+          "name": "Une commune résidentielle active",
+          "text": "Fonsorbes est une commune résidentielle où des familles cherchent régulièrement un professionnel de confiance pour des travaux. Votre site doit afficher clairement vos prestations, vos tarifs et votre zone d'intervention."
+        },
+        {
+          "name": "Mettre en avant vos réalisations",
+          "text": "Des photos avant-après de vos chantiers prouvent votre savoir-faire en un coup d'œil. Les particuliers veulent voir ce que vous savez faire avant de vous confier une installation ou une réparation chez eux."
+        },
+        {
+          "name": "Un formulaire de devis simple",
+          "text": "Finis les appels manqués en plein chantier. Le client remplit un formulaire court avec son problème et son code postal, et vous recevez sa demande complète directement par e-mail avec ses photos si besoin."
+        },
+        {
+          "name": "Des prix affichés sans surprise",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €. Les tarifs de la création et de la maintenance à 19 € par mois sont annoncés avant tout engagement."
+        },
+        {
+          "name": "À distance ou en rendez-vous",
+          "text": "Je travaille par téléphone et visioconférence pour respecter vos horaires de terrain. Fonsorbes étant proche de Muret et de Toulouse, je me déplace également sur simple demande pour notre premier échange."
+        },
+        {
+          "name": "Votre nom de domaine vous appartient",
+          "text": "L'adresse de votre site est enregistrée directement à votre nom. Vous restez totalement propriétaire de votre vitrine en ligne, sans dépendre d'une grande plateforme intermédiaire."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site d'artisan à Fonsorbes : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un artisan a besoin d'un site local",
+            "p": "Quand un chauffe-eau lâche ou qu'une fuite survient, les habitants cherchent sur leur smartphone une entreprise capable d'intervenir rapidement. Un site rapide, qui affiche votre numéro en gros et indique clairement les communes que vous couvrez, fait toute la différence face à un annuaire impersonnel."
+          },
+          {
+            "h": "Les éléments indispensables pour rassurer le client",
+            "p": "Un particulier hésite toujours avant de faire entrer un inconnu chez lui. Votre site doit lever ces doutes : affichez vos qualifications, vos assurances, des exemples de chantiers réalisés dans la région et vos vrais avis clients qui prouvent votre sérieux au quotidien."
+          },
+          {
+            "h": "Comment se déroule la création de votre site",
+            "p": "Tout commence par un échange téléphonique pour comprendre votre activité. Je vous prépare ensuite une maquette gratuite de votre page d'accueil sous 48 h. Une fois validée, un site de trois pages est mis en ligne en 7 jours, et un site plus complet demande deux semaines de travail."
+          },
+          {
+            "h": "Garder la main sur ses contenus",
+            "p": "Vous voulez ajouter un nouveau service ou modifier vos tarifs ? Le panneau d'administration inclus dès cinq pages vous permet de le faire vous-même. Vous pouvez aussi choisir la formule mensuelle si vous préférez me confier ces petites mises à jour."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          },
+          {
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
+          },
+          {
+            "to": "/fr/avis-clients-site-internet",
+            "label": "Avis clients sur votre site"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/maintenance-site-internet",
+            "label": "Maintenance de site internet"
+          },
+          {
+            "to": "/fr/domaine-a-votre-nom",
+            "label": "Nom de domaine à votre nom"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un artisan qui se déplace",
+      "demo_text": "{{name}}, un plombier-chauffagiste fictif : le client laisse son numéro pour être rappelé, ou envoie une demande de devis avec jusqu'à trois photos, et l'artisan suit chaque demande depuis un espace privé.",
+      "demo_points": [
+        "Rappel demandé en un seul champ",
+        "Devis avec photos du problème, visibles de vous seul",
+        "Galerie de chantiers avant et après",
+        "Email à chaque nouvelle demande"
+      ],
+      "demo_note": "Artisan fictif imaginé par ManDev Web : le vôtre portera votre nom, vos zones d'intervention et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La demande de devis en ligne s'ajoute en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous directement à Fonsorbes ?",
+          "a": "Oui, je propose mes services aux artisans et indépendants de Fonsorbes et des environs. Les échanges se font à distance et je me déplace sur demande."
+        },
+        {
+          "q": "Combien de temps faut-il pour créer mon site ?",
+          "a": "Un site vitrine de trois pages est prêt en sept jours après validation de la maquette gratuite et réception de vos textes."
+        },
+        {
+          "q": "Puis-je modifier mes photos moi-même ?",
+          "a": "Oui, un espace d'administration simple est inclus dès cinq pages pour vous rendre totalement autonome au quotidien."
+        },
+        {
+          "q": "Quels sont les tarifs de création ?",
+          "a": "Le premier niveau démarre à 390 € pour une page, 490 € pour trois pages et 990 € pour un site complet avec administration."
+        },
+        {
+          "q": "Le nom de domaine est-il à mon nom ?",
+          "a": "Absolument. Votre adresse internet est enregistrée à votre nom propre ou à celui de votre entreprise, vous en gardez la pleine propriété."
+        },
+        {
+          "q": "Que comprend la maintenance mensuelle ?",
+          "a": "Pour 19 € par mois, elle inclut l'hébergement, le nom de domaine, les sauvegardes de sécurité et une modification par mois si besoin."
+        }
+      ],
+      "final_title": "Développez votre activité à Fonsorbes",
+      "final_text": "Parlons de vos chantiers : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement."
+    },
+    "leguevin": {
+      "meta_title": "Création de site internet à Léguevin",
+      "seo_title": "Site internet et commerces à Léguevin dès 390 €",
+      "eyebrow": "Création de site internet à Léguevin",
+      "title_a": "Un site web sur mesure pour les commerces et les artisans de",
+      "title_em": "Léguevin",
+      "title_b": "et de la route d'Auch.",
+      "sub": "Commune résidentielle à l'ouest de Toulouse, Léguevin a un bourg avec ses commerces. Je conçois votre site à distance, par téléphone ou en visio, avec un déplacement sur demande. Maquette gratuite de votre page d'accueil sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site adapté au rythme de votre commune",
+      "points": [
+        {
+          "name": "Bourg et commerces",
+          "text": "Léguevin est une commune résidentielle le long de la route d'Auch. Les habitants cherchent d'abord des services de proximité : boulangeries, restaurants et commerces du bourg qui affichent clairement leurs horaires et leurs spécialités."
+        },
+        {
+          "name": "À distance, déplacement sur demande",
+          "text": "Je travaille par téléphone, WhatsApp ou visioconférence pour respecter votre temps de travail. Je travaille depuis la région toulousaine et je me déplace également à Léguevin sur simple demande si vous préférez que l'on se rencontre."
+        },
+        {
+          "name": "Tarifs clairs dès le départ",
+          "text": "Pas de surprise : site 1 page dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 € avec administration comprise. La maintenance est à 19 € par mois avec un préavis d'un mois."
+        },
+        {
+          "name": "Trouvé quand on cherche",
+          "text": "Votre site est construit pour apparaître clairement sur les recherches locales. Il charge rapidement sur mobile pour afficher vos informations en un clin d'œil. Sans promesse de position, car le classement dépend de la concurrence."
+        },
+        {
+          "name": "Vous gardez la main",
+          "text": "Grâce à l'espace d'administration inclus dès 5 pages, vous modifiez vos produits, vos prix et vos actualités vous-même. Le nom de domaine est enregistré à votre nom, et vous en restez propriétaire."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous découvrez le design de votre page d'accueil avant de valider quoi que ce soit. Si le résultat ne vous satisfait pas, la maquette est entièrement gratuite et vous ne devez absolument rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site à Léguevin : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi un site local compte à Léguevin",
+            "p": "Les habitants de Léguevin et des alentours privilégient les commerces du bourg. Quand ils cherchent une boulangerie ou un restaurant, ils utilisent leur smartphone. Un site rapide, qui indique vos horaires exacts et vos produits, fait toute la différence face à la concurrence."
+          },
+          {
+            "h": "Le juste prix pour un site vitrine",
+            "p": "Mes tarifs sont publics. Le site démarre à 390 € pour une page, 490 € pour trois pages, et 990 € pour cinq pages et plus avec gestion autonome."
+          },
+          {
+            "h": "Un accompagnement simple et direct",
+            "p": "Tout se fait en douceur par téléphone ou en visio, avec un interlocuteur unique qui connaît les besoins des commerçants et artisans. Une fois la maquette validée, votre site de 3 pages est en ligne en seulement sept jours."
+          },
+          {
+            "h": "Ce que vous conservez en propre",
+            "p": "Le nom de domaine vous appartient dès le premier jour car il est enregistré à votre nom. Vous restez libre de vos choix, sans engagement de durée contraignant pour la maintenance mensuelle."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie et pâtisserie"
+          },
+          {
+            "to": "/fr/commande-a-retirer",
+            "label": "Commande à retirer"
+          },
+          {
+            "to": "/fr/commande-avec-paiement-en-ligne",
+            "label": "Commande à retirer avec paiement en ligne"
+          },
+          {
+            "to": "/fr/site-restaurant",
+            "label": "Site pour restaurant"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour une boulangerie-pâtisserie",
+      "demo_text": "{{name}}, une boulangerie-pâtisserie fictive : le client compose sa commande à retirer et choisit son créneau, tandis que le boulanger gère sa carte et voit ce qu'il doit préparer chaque jour.",
+      "demo_points": [
+        "Carte modifiable, avec un produit « épuisé » en un clic",
+        "Commande à retirer sur créneau, sans compte",
+        "Liste des quantités à préparer chaque jour",
+        "Email de confirmation et horaires affichés"
+      ],
+      "demo_note": "Boulangerie fictive imaginée par ManDev Web : le vôtre portera votre nom, vos produits et vos prix.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La commande à retirer, avec ou sans paiement en ligne, s'ajoute en option.",
+      "faq": [
+        {
+          "q": "Travaillez-vous directement à Léguevin ?",
+          "a": "Oui. Je travaille surtout à distance, par téléphone ou en visioconférence, et je me déplace à Léguevin sur simple demande pour vous rencontrer."
+        },
+        {
+          "q": "Combien coûte un site internet pour mon commerce ?",
+          "a": "Le site 1 page + Contact démarre à 390 €, le site 3 pages à 490 € et le site 5 pages avec administration à 990 €."
+        },
+        {
+          "q": "En combien de temps mon site sera-t-il publié ?",
+          "a": "Un site de 3 pages est en ligne en 7 jours après validation de la maquette et réception de vos textes et photos."
+        },
+        {
+          "q": "Puis-je modifier mes prix et produits moi-même ?",
+          "a": "Oui, grâce à l'espace d'administration inclus dès la formule 5 pages, ou en me confiant les modifications selon vos besoins."
+        },
+        {
+          "q": "Le nom de domaine sera-t-il à mon nom ?",
+          "a": "Oui, le nom de domaine est enregistré directement à votre nom pour que vous puissiez le conserver en toutes circonstances."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "Vous ne payez rien. La maquette de votre page d'accueil est entièrement gratuite et sans aucun engagement de votre part."
+        }
+      ],
+      "final_title": "Recevez la maquette de votre site à Léguevin",
+      "final_text": "Gratuite et sans engagement. Je vous appelle pour comprendre votre activité, puis je vous envoie la maquette de votre page d'accueil."
+    },
+    "pibrac": {
+      "meta_title": "Création de site internet à Pibrac",
+      "seo_title": "Création de site internet à Pibrac dès 390 €",
+      "eyebrow": "Création de site internet à Pibrac",
+      "title_a": "Un site internet sur mesure pour les tables et les commerces de",
+      "title_em": "Pibrac",
+      "title_b": "et ses environs.",
+      "sub": "Commune résidentielle à l'ouest toulousain, Pibrac attire visiteurs et promeneurs autour de son château et du sanctuaire de Sainte-Germaine. Je conçois votre site pour valoriser vos assiettes et vos produits, à distance, avec déplacement sur demande. Maquette gratuite sous 48 h, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site taillé pour la clientèle et les visiteurs de Pibrac",
+      "points": [
+        {
+          "name": "Valoriser votre table",
+          "text": "Mettez en avant vos menus, vos spécialités et vos vins avec une mise en page soignée qui donne envie de réserver une table ou de venir déguster."
+        },
+        {
+          "name": "Accueil des visiteurs",
+          "text": "Pibrac reçoit des promeneurs et des pèlerins : votre site affiche clairement vos horaires, votre plan d'accès et vos menus de saison sur smartphone."
+        },
+        {
+          "name": "Prix et offres clairs",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Aucun frais caché."
+        },
+        {
+          "name": "Visibilité locale",
+          "text": "Votre établissement apparaît quand on cherche un bon restaurant ou un commerce dans votre commune. Sans promesse de position : le classement dépend de la concurrence."
+        },
+        {
+          "name": "Gardez le contrôle",
+          "text": "Modifiez vos plats du jour ou vos tarifs vous-même depuis un espace d'administration simple (compris dès 5 pages). Le nom de domaine est enregistré à votre nom."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous découvrez votre future page d'accueil sous 48 heures avant de vous engager. Si le rendu ne vous satisfait pas, vous ne payez strictement rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Créer son site à Pibrac : ce que recherchent vos clients",
+        "sections": [
+          {
+            "h": "Capter les visiteurs du week-end",
+            "p": "À Pibrac, des visiteurs viennent découvrir le château ou le sanctuaire. Un site rapide sur téléphone, affichant vos horaires d'ouverture et une carte lisible sans zoom, permet de transformer une simple promenade en table réservée."
+          },
+          {
+            "h": "Combien prévoir pour votre vitrine",
+            "p": "Mes tarifs sont transparents : dès 390 € pour une page contact, 490 € pour trois pages et 990 € pour cinq pages avec administration."
+          },
+          {
+            "h": "Un accompagnement sur mesure",
+            "p": "Je travaille à distance pour préserver votre temps en cuisine ou en boutique, avec déplacement possible à Pibrac sur demande. Votre nom de domaine reste votre propriété exclusive."
+          },
+          {
+            "h": "Pour quels commerces et activités",
+            "p": "Restaurants, salons de thé, boulangeries, artisans ou petites boutiques de Pibrac : chaque site est pensé pour refléter votre savoir-faire et faciliter les contacts avec les habitants."
+          },
+          {
+            "h": "Un site qui sert aussi hors saison",
+            "p": "Les visiteurs du sanctuaire et du château ne viennent pas toute l'année : votre site doit aussi rassurer les habitants du quartier, qui sont vos clients réguliers. Affichez vos jours de fermeture, vos menus de saison et un numéro d'appel bien visible, et mettez ces informations à jour vous-même dès qu'elles changent, sans attendre un prestataire."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-restaurant",
+            "label": "Site pour restaurant"
+          },
+          {
+            "to": "/fr/reservation-en-ligne",
+            "label": "Réservation en ligne"
+          },
+          {
+            "to": "/fr/paiement-reservation-en-ligne",
+            "label": "Paiement et acompte à la réservation"
+          },
+          {
+            "to": "/fr/blog/strategie-restaurant-remplir-salle",
+            "label": "Remplir sa salle quand on est restaurateur"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/site-boulangerie-patisserie",
+            "label": "Site pour boulangerie et pâtisserie"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour une table de village",
+      "demo_text": "{{name}}, un bistrot fictif : les clients réservent leur table en choisissant le service, l'heure et le nombre de couverts, pendant que le patron change lui-même l'ardoise du jour.",
+      "demo_points": [
+        "Réservation de table avec choix du service et des couverts",
+        "Ardoise et carte que le patron modifie lui-même",
+        "Allergènes écrits sous chaque plat",
+        "Demandes pour un anniversaire ou un repas de groupe"
+      ],
+      "demo_note": "Restaurant fictif imaginé par ManDev Web : le vôtre portera votre nom, vos plats et vos horaires.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La réservation de table en ligne s'ajoute en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous directement à Pibrac ?",
+          "a": "Oui. Je travaille surtout à distance, par téléphone ou visioconférence, et je me déplace à Pibrac sur demande pour faire connaissance."
+        },
+        {
+          "q": "Avez-vous un bureau où je peux venir ?",
+          "a": "Non, je n'ai pas de local ouvert au public. On échange à distance, et je me déplace sur votre lieu de travail si vous le souhaitez."
+        },
+        {
+          "q": "Quel est le coût d'un site internet pour mon commerce ?",
+          "a": "Le site 1 page démarre à 390 €, le 3 pages à 490 € et le 5 pages à 990 €. Le paiement en 24 mensualités est possible."
+        },
+        {
+          "q": "Combien de temps faut-il pour mettre en ligne ?",
+          "a": "Un site de trois pages est en ligne en 7 jours après validation de la maquette et réception de vos textes et photos."
+        },
+        {
+          "q": "Mon site sera-t-il bien visible sur Google à Pibrac ?",
+          "a": "Il est optimisé pour le référencement local dès sa conception, sans fausse promesse sur les classements qui dépendent de la concurrence."
+        },
+        {
+          "q": "À qui appartiendra mon nom de domaine ?",
+          "a": "Il est enregistré directement à votre nom pour que vous gardiez la pleine et entière propriété de votre adresse internet."
+        }
+      ],
+      "final_title": "Lancez la vitrine de votre établissement à Pibrac",
+      "final_text": "Parlons de votre projet dès aujourd'hui. Je vous rappelle pour écouter vos besoins et prépare la maquette gratuite de votre page d'accueil sous 48 h."
+    },
+    "escalquens": {
+      "meta_title": "Création de site internet à Escalquens",
+      "seo_title": "Site web à Escalquens dès 390 € : artisans et zones",
+      "eyebrow": "Création de site internet à Escalquens",
+      "title_a": "Votre vitrine numérique à",
+      "title_em": "Escalquens",
+      "title_b": "et dans sa zone d'activités.",
+      "sub": "Artisan d'Escalquens, gérant de petite entreprise ou installateur en zone d'activités : je conçois votre site à distance, avec déplacement possible sur demande. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site taillé pour les professionnels d'Escalquens",
+      "points": [
+        {
+          "name": "Artisans et zones d'activités",
+          "text": "Escalquens réunit une zone d'activités active et des quartiers résidentiels proches de Labège. Votre site met en avant vos prestations, vos réalisations et votre zone d'intervention."
+        },
+        {
+          "name": "Devis simplifiés et rapides",
+          "text": "Un formulaire de contact ou de demande de chiffrage bien pensé permet à vos clients potentiels de préciser leur besoin dès la première visite sur votre site."
+        },
+        {
+          "name": "Prix affichés et clairs",
+          "text": "Site 1 page dès 390 €, site 3 pages dès 490 €, site 5 pages dès 990 € avec panel d'administration compris. Pas de surprise sur le budget engagé."
+        },
+        {
+          "name": "Visibilité locale ciblée",
+          "text": "Le site est optimisé pour être trouvé par les clients qui cherchent un prestataire près de chez eux. Sans promesse de première position, arborescence propre et rapide."
+        },
+        {
+          "name": "Autonomie sur les contenus",
+          "text": "Vous modifiez vos textes, vos photos de chantiers ou vos tarifs vous-même grâce à un espace d'administration simple (inclus à partir de 5 pages)."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous découvrez le design de votre page d'accueil avant de valider quoi que ce soit. Si le résultat ne vous séduit pas, vous ne payez rien du tout."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Créer son site professionnel à Escalquens : l'essentiel",
+        "sections": [
+          {
+            "h": "Pourquoi les entreprises d'Escalquens ont besoin d'un site",
+            "p": "Située au sud-est de Toulouse et toute proche de Labège, la commune d'Escalquens accueille une zone d'activités. Lorsqu'un client cherche un professionnel pour un chantier ou un service, il tape une recherche locale sur son smartphone. Un site clair, rapide et professionnel fait toute la différence face à un simple numéro de téléphone perdu dans un annuaire."
+          },
+          {
+            "h": "Ce qui convainc un client dans la région",
+            "p": "Dans le secteur du bâtiment ou de la maintenance, la décision se prend sur des critères simples : des photos de réalisations authentiques, une zone d'intervention clairement affichée, des coordonnées directes et un moyen simple de demander un chiffrage. Votre site structure ces éléments pour transformer une visite en demande de devis."
+          },
+          {
+            "h": "Un fonctionnement souple et sans contrainte",
+            "p": "Je gère votre projet à distance par téléphone ou visio, tout en me déplaçant sur Escalquens à votre demande. Le nom de domaine est enregistré à votre nom pour que vous restiez propriétaire de votre adresse. La maintenance facultative à 19 € par mois couvre l'hébergement, les sauvegardes et la sécurité."
+          },
+          {
+            "h": "Tarifs transparents et délais maîtrisés",
+            "p": "Les prix sont affichés avant tout engagement : 390 € pour un site 1 page, 490 € pour 3 pages, 990 € pour 5 pages et plus. Après validation de la maquette gratuite sous 48 h, un site 3 pages est en ligne en 7 jours, et un site complet en 2 semaines."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-garage",
+            "label": "Site pour garage automobile"
+          },
+          {
+            "to": "/fr/site-artisan-batiment",
+            "label": "Site pour artisan du bâtiment"
+          },
+          {
+            "to": "/fr/demande-de-devis-en-ligne",
+            "label": "Demande de devis en ligne"
+          },
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/emails-professionnels",
+            "label": "Emails professionnels à votre nom"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un garage de zone d'activités",
+      "demo_text": "{{name}}, un garage fictif : chaque prestation affiche un prix de départ, le client prend rendez-vous sur un créneau libre sans risque de double réservation, ou envoie une demande de devis avec la marque, le modèle et le problème.",
+      "demo_points": [
+        "Prestations et prix de départ que vous modifiez",
+        "Rendez-vous sur créneaux, sans double réservation",
+        "Devis précisant la marque, le modèle et la panne",
+        "Réponse aux messages depuis l'administration"
+      ],
+      "demo_note": "Garage fictif imaginé par ManDev Web : le vôtre portera votre nom, vos photos et vos prix.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La demande de devis et la prise de rendez-vous en ligne s'ajoutent en option.",
+      "faq": [
+        {
+          "q": "Intervenez-vous directement à Escalquens ?",
+          "a": "Oui, je travaille principalement à distance et je me déplace sur Escalquens et ses environs à votre demande pour faire le point sur votre projet."
+        },
+        {
+          "q": "Combien de temps faut-il pour créer mon site ?",
+          "a": "Comptez 7 jours pour un site de 3 pages et environ 2 semaines pour un site de 5 pages et plus, après validation de la maquette et réception des contenus."
+        },
+        {
+          "q": "Quels sont les tarifs pratiqués pour une création ?",
+          "a": "Le site 1 page commence à 390 €, le site 3 pages à 490 € et le site 5 pages à 990 € avec administration comprise. Le paiement en 24 mensualités est possible."
+        },
+        {
+          "q": "Suis-je propriétaire de mon nom de domaine ?",
+          "a": "Absolument. Votre nom de domaine est enregistré directement à votre nom pour vous garantir une totale indépendance sur le long terme."
+        },
+        {
+          "q": "Puis-je modifier le contenu de mon site moi-même ?",
+          "a": "Oui, un espace d'administration simple est inclus à partir de 5 pages."
+        },
+        {
+          "q": "Que se passe-t-il si la maquette ne me plaît pas ?",
+          "a": "La maquette de votre page d'accueil est entièrement gratuite et sans engagement. Si elle ne correspond pas à vos attentes, vous ne payez rien."
+        }
+      ],
+      "final_title": "Lancez votre site internet à Escalquens",
+      "final_text": "Parlons de votre activité dès aujourd'hui. Je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h."
+    },
+    "montauban": {
+      "meta_title": "Création de site internet à Montauban",
+      "seo_title": "Création de site web à Montauban dès 390 €",
+      "eyebrow": "Création de site internet à Montauban",
+      "title_a": "Votre site internet indépendant à",
+      "title_em": "Montauban",
+      "title_b": "et dans sa région, sans intermédiaire.",
+      "sub": "Ville moyenne indépendante avec sa propre dynamique économique, Montauban a sa propre clientèle et ses propres habitudes. Je conçois votre site à distance, avec un dialogue direct et transparent. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement, dès 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Une démarche directe pour les professionnels montalbanais",
+      "points": [
+        {
+          "name": "Autonomie et proximité",
+          "text": "Montauban a son propre tissu d'indépendants et de commerces. Vous travaillez avec un seul interlocuteur, développeur indépendant, qui adapte le site à votre clientèle locale."
+        },
+        {
+          "name": "Entièrement à distance",
+          "text": "La création de votre site se déroule par téléphone, visioconférence et échanges numériques. Ce format fluide préserve votre temps de travail."
+        },
+        {
+          "name": "Transparence tarifaire",
+          "text": "Site 1 page dès 390 €, version 3 pages à partir de 490 €, et 990 € pour un format complet de 5 pages avec administration. Aucun coût caché ne vient alourdir la facture finale."
+        },
+        {
+          "name": "Visibilité locale ciblée",
+          "text": "Votre site est optimisé pour les requêtes des habitants du secteur cherchant un artisan, un commerce ou un service. Aucun classement garanti par avance, mais une base technique rigoureuse pour Google."
+        },
+        {
+          "name": "Maîtrise de vos contenus",
+          "text": "Dès la formule 5 pages, vous bénéficiez d'un panneau d'administration simple pour modifier vos textes, vos tarifs ou vos photos en quelques clics, sans compétence technique requise."
+        },
+        {
+          "name": "Essai sans engagement",
+          "text": "Je réalise gratuitement la maquette de votre page d'accueil sous 48 heures. Vous examinez le résultat avant de valider quoi que ce soit, en toute sérénité."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Faire créer son site web à Montauban : les repères clés",
+        "sections": [
+          {
+            "h": "La spécificité économique de Montauban",
+            "p": "Située au nord de Toulouse et préfecture du Tarn-et-Garonne, la cité montalbanaise possède son propre bassin d'activité. Vos clients potentiels vivent, consomment et cherchent des prestataires dans leur ville. Un site web clair, rapide sur smartphone et bien ancré dans la réalité de la commune vous permet de capter cette clientèle de proximité qui privilégie la réactivité et la confiance."
+          },
+          {
+            "h": "Travailler directement avec la personne qui fait le site",
+            "p": "Avec un développeur freelance, vous discutez directement avec la personne qui conçoit et met en ligne vos pages. Les modifications sont rapides et les tarifs affichés clairement dès le départ."
+          },
+          {
+            "h": "Un déroulement de projet simple et rapide",
+            "p": "Tout se fait à distance pour plus d'efficacité. On échange sur votre activité, je vous envoie une maquette gratuite sous 48 heures pour valider l'esprit du site. Dès son approbation et la réception de vos textes, un site vitrine de trois pages est mis en ligne en sept jours, tandis qu'un format plus large demande environ deux semaines de travail."
+          },
+          {
+            "h": "Ce que vous conservez en pleine propriété",
+            "p": "Votre nom de domaine est enregistré directement à votre nom dès le premier jour, vous garantissant une totale indépendance. La maintenance facultative à 19 euros par mois couvre l'hébergement, les sauvegardes et la sécurité, avec un simple préavis d'un mois si vous souhaitez reprendre la main."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-coiffeur-barbier",
+            "label": "Site pour coiffeur et barbier"
+          },
+          {
+            "to": "/fr/prise-de-rendez-vous-en-ligne",
+            "label": "Prise de rendez-vous en ligne"
+          },
+          {
+            "to": "/fr/avis-clients-site-internet",
+            "label": "Avis clients sur votre site"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/blog/agence-web-ou-freelance-toulouse",
+            "label": "Agence web ou freelance : comment choisir"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un salon",
+      "demo_text": "{{name}}, un coiffeur et barbier à Toulouse : les prestations avec leurs prix, une galerie, et la prise de rendez-vous en ligne sur des créneaux que le patron gère lui-même.",
+      "demo_points": [
+        "Prestations et tarifs modifiables depuis l'administration",
+        "Prise de rendez-vous en ligne sur des créneaux",
+        "Galerie photos que vous alimentez vous-même",
+        "Messages des clients et réponse depuis l'administration"
+      ],
+      "demo_note": "Site imaginé par ManDev pour un salon fictif : le vôtre portera votre nom, vos photos et vos tarifs.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La prise de rendez-vous en ligne s'ajoute en option.",
+      "faq": [
+        {
+          "q": "Travaillez-vous directement depuis Montauban ?",
+          "a": "Non, je conçois tous mes projets à distance depuis la région toulousaine."
+        },
+        {
+          "q": "Quels sont les tarifs pour un site web ?",
+          "a": "Le site 1 page commence à 390 €, la version 3 pages à 490 €, et l'offre 5 pages avec administration est à 990 €."
+        },
+        {
+          "q": "En combien de temps le site est-il prêt ?",
+          "a": "Comptez sept jours pour un site de 3 pages et deux semaines pour un format de 5 pages après validation de la maquette."
+        },
+        {
+          "q": "Puis-je modifier les textes moi-même ensuite ?",
+          "a": "Oui, un espace d'administration simple est inclus dès la formule 5 pages pour actualiser vos informations facilement."
+        },
+        {
+          "q": "Le nom de domaine m'appartient-il vraiment ?",
+          "a": "Absolument. Votre adresse web est enregistrée à votre nom propre pour que vous puissiez toujours la conserver."
+        },
+        {
+          "q": "Comment tester la qualité avant de payer ?",
+          "a": "Je crée la maquette gratuite de votre page d'accueil sous 48 heures. Si le rendu ne vous plaît pas, vous ne payez rien."
+        }
+      ],
+      "final_title": "Lancez votre site web à Montauban",
+      "final_text": "Discutons de votre activité sans engagement. Je prépare ensuite la maquette gratuite de votre page d'accueil sous 48 heures."
+    },
+    "albi": {
+      "meta_title": "Création de site internet à Albi",
+      "seo_title": "Création de site internet à Albi dès 390 €",
+      "eyebrow": "Création de site internet à Albi",
+      "title_a": "Un site internet sur mesure pour les professionnels de",
+      "title_em": "Albi",
+      "title_b": "et du Tarn.",
+      "sub": "Restaurateur dans la cité épiscopale, hôtelier ou artisan d'art : je construis votre site à distance, par téléphone et visioconférence, pour mettre en valeur votre savoir-faire. Maquette gratuite de votre page d'accueil sous 48 h, à partir de 390 €.",
+      "cta": "Recevoir ma maquette gratuite",
+      "points_eyebrow": "Pourquoi travailler avec moi",
+      "points_title": "Un site pensé pour les visiteurs et les clients d'Albi",
+      "points": [
+        {
+          "name": "Tourisme et patrimoine",
+          "text": "Albi attire chaque année de nombreux visiteurs grâce à sa cathédrale Sainte-Cécile et ses briques rouges. Votre site présente clairement vos cartes, vos menus ou vos créations pour donner envie de s'arrêter chez vous."
+        },
+        {
+          "name": "Collaboration à distance",
+          "text": "Je travaille depuis la région toulousaine avec une organisation fluide par téléphone et visio. Cela vous évite des rendez-vous perdus au milieu de votre service ou de votre atelier."
+        },
+        {
+          "name": "Des tarifs annoncés",
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €. Les prix sont affichés clairement avant toute validation de projet."
+        },
+        {
+          "name": "Visibilité locale",
+          "text": "Votre site est rapide sur mobile et structuré pour être bien lu par Google quand un client cherche une table ou un artisan dans la préfecture du Tarn. Sans promesse de position."
+        },
+        {
+          "name": "Autonomie complète",
+          "text": "Grâce à l'espace d'administration inclus dès 5 pages, vous modifiez vos menus, vos horaires et vos photos vous-même. Le nom de domaine est enregistré à votre nom."
+        },
+        {
+          "name": "La maquette d'abord",
+          "text": "Vous découvrez le rendu de votre page d'accueil sous 48 heures avant de vous engager. Si le visuel ne vous correspond pas, vous ne payez strictement rien."
+        }
+      ],
+      "demo_eyebrow": "Un exemple",
+      "guide": {
+        "eyebrow": "Le guide local",
+        "title": "Créer son site internet à Albi : ce qu'il faut savoir",
+        "sections": [
+          {
+            "h": "Pourquoi soigner votre présence en ligne à Albi",
+            "p": "Dans une ville touristique rythmée par la cathédrale et les berges du Tarn, les visiteurs cherchent une table ou une boutique depuis leur smartphone. Un site clair avec vos horaires, vos tarifs et une carte lisible fait toute la différence face à la concurrence."
+          },
+          {
+            "h": "Combien prévoir pour un site vitrine professionnel",
+            "p": "Mes tarifs de développeur indépendant démarrent à 390 € pour une page, 490 € pour trois pages et 990 € pour cinq pages avec administration. Vous profitez d'un interlocuteur unique pour un rendu soigné et sans intermédiaire."
+          },
+          {
+            "h": "Un fonctionnement simple et à distance",
+            "p": "Tout se règle par téléphone ou visioconférence pour respecter votre emploi du temps. Une fois la maquette validée sous 48 h et vos textes reçus, votre site est en ligne en 7 jours pour une formule trois pages."
+          },
+          {
+            "h": "Ce qui vous appartient vraiment",
+            "p": "Le nom de domaine est enregistré à votre nom propre. La maintenance mensuelle à 19 € inclut les sauvegardes et la sécurité, avec un simple préavis d'un mois si vous souhaitez arrêter."
+          },
+          {
+            "h": "Ce que cherche un visiteur qui arrive de loin",
+            "p": "Un visiteur d'Albi a souvent préparé son séjour à distance. Il regarde la carte, les horaires et les photos avant de choisir une table ou un atelier à visiter. Mettez ces informations en haut de page, écrites en toutes lettres, et indiquez clairement si vous prenez les réservations en ligne ou par téléphone, pour qu'il n'ait pas à chercher."
+          }
+        ],
+        "links_title": "Mes services en lien avec cette page",
+        "links": [
+          {
+            "to": "/fr/site-restaurant",
+            "label": "Site pour restaurant"
+          },
+          {
+            "to": "/fr/reservation-en-ligne",
+            "label": "Réservation en ligne"
+          },
+          {
+            "to": "/fr/paiement-reservation-en-ligne",
+            "label": "Paiement et acompte à la réservation"
+          },
+          {
+            "to": "/fr/referencement-local",
+            "label": "Référencement local"
+          },
+          {
+            "to": "/fr/blog/avis-google-comment-en-obtenir",
+            "label": "Avis Google : comment en obtenir"
+          },
+          {
+            "to": "/fr/formule-24-mois",
+            "label": "La formule 24 mois"
+          },
+          {
+            "to": "/fr/creation-site-internet-toulouse",
+            "label": "Création de site à Toulouse"
+          },
+          {
+            "to": "/fr/services",
+            "label": "Tous mes services"
+          }
+        ]
+      },
+      "demo_title": "Un exemple de site pour un restaurant",
+      "demo_text": "{{name}}, un restaurant fictif : la table se réserve en ligne selon le service et le nombre de couverts, la carte et l'ardoise se changent depuis l'administration, et les allergènes figurent sous chaque plat.",
+      "demo_points": [
+        "Réservation selon le service et la capacité de la salle",
+        "Carte du jour modifiable depuis l'administration",
+        "Allergènes précisés plat par plat",
+        "Demandes de groupe ou de privatisation"
+      ],
+      "demo_note": "Restaurant fictif imaginé par ManDev Web : le vôtre portera votre nom, vos plats, vos photos et vos horaires.",
+      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La réservation de table en ligne s'ajoute en option.",
+      "faq": [
+        {
+          "q": "Travaillez-vous avec des clients à Albi ?",
+          "a": "Oui. Je conçois des sites pour des professionnels d'Albi et du Tarn en privilégiant les échanges à distance."
+        },
+        {
+          "q": "Avez-vous un bureau physique sur place ?",
+          "a": "Non, je travaille depuis la région toulousaine par téléphone, WhatsApp et visioconférence."
+        },
+        {
+          "q": "Quel est le coût d'un site web ici ?",
+          "a": "Le site 1 page commence à 390 €, le 3 pages à 490 € et le 5 pages à 990 € avec administration."
+        },
+        {
+          "q": "En combien de jours mon site est-il prêt ?",
+          "a": "Comptez 7 jours pour un site 3 pages et 2 semaines pour un 5 pages après validation de la maquette."
+        },
+        {
+          "q": "Mon site sera-t-il bien référencé sur Google ?",
+          "a": "Il est optimisé pour les moteurs, mais le classement dépend de la concurrence locale et du temps."
+        },
+        {
+          "q": "Le nom de domaine m'appartient-il ?",
+          "a": "Oui, il est enregistré à votre nom pour que vous gardiez la pleine propriété de votre adresse."
+        }
+      ],
+      "final_title": "Lancez votre projet web à Albi",
+      "final_text": "Parlons de votre activité par téléphone et recevez la maquette gratuite de votre page d'accueil sous 48 h."
     },
     "coach": {
       "meta_title": "Site internet pour coach sportif",
@@ -7071,6 +8771,18 @@
     "site-institut-de-beaute": "Site pour institut de beauté à Toulouse : carte des soins, prix, rendez-vous en ligne et cartes cadeaux. Maquette gratuite sous 48 h, dès 390 €.",
     "site-massage-spa": "Site pour massage bien-être et spa à Toulouse : soins, prix, réservation en ligne et bons cadeaux. Maquette gratuite sous 48 h, dès 390 €.",
     "site-yoga-pilates": "Site pour studio de yoga ou pilates à Toulouse : planning, niveaux, tarifs et réservation de cours en ligne. Maquette gratuite sous 48 h, dès 390 €.",
-    "site-onglerie-cils": "Site pour onglerie et extensions de cils à Toulouse : galerie, tarifs, règles et rendez-vous en ligne. Maquette gratuite sous 48 h, dès 390 €."
+    "site-onglerie-cils": "Site pour onglerie et extensions de cils à Toulouse : galerie, tarifs, règles et rendez-vous en ligne. Maquette gratuite sous 48 h, dès 390 €.",
+    "creation-site-internet-labege": "Création de site internet à Labège pour PME, entreprises et indépendants : maquette gratuite sous 48 h dès 390 €. À distance, déplacement sur demande.",
+    "creation-site-internet-castanet-tolosan": "Création de site internet à Castanet-Tolosan : maquette gratuite 48 h, dès 390 €. Spécial instituts, bien-être et commerces locaux.",
+    "creation-site-internet-portet-sur-garonne": "Création de site internet à Portet-sur-Garonne : artisans, garages et bâtiments. Maquette gratuite sous 48 h, dès 390 €. Freelance à distance.",
+    "creation-site-internet-l-union": "Création de site internet à L'Union et ses alentours : maquette gratuite sous 48 h, dès 390 €. Freelance, devis rapide et artisans.",
+    "creation-site-internet-plaisance-du-touch": "Création de site internet à Plaisance-du-Touch pour familles et loisirs : maquette gratuite sous 48 h, dès 390 €. Freelance, échange à distance.",
+    "creation-site-internet-saint-orens-de-gameville": "Création de site internet à Saint-Orens-de-Gameville pour instituts et bien-être : maquette gratuite 48h, dès 390 €. Freelance, à distance.",
+    "creation-site-internet-fonsorbes": "Création de site internet à Fonsorbes pour artisans et pros du domicile : maquette 48 h dès 390 €. Freelance, devis et interventions simplifiés.",
+    "creation-site-internet-leguevin": "Création de site internet à Léguevin (ouest toulousain, route d'Auch) : boulangeries, restaurants et commerces. Maquette 48 h dès 390 €.",
+    "creation-site-internet-pibrac": "Création de site internet à Pibrac pour restaurants et commerces : cartes claires, réservations et référencement local dès 390 €. Maquette offerte en 48 h.",
+    "creation-site-internet-escalquens": "Création de site internet à Escalquens pour artisans et entreprises de zone d'activités : maquette gratuite sous 48 h, dès 390 €.",
+    "creation-site-internet-montauban": "Création de site internet à Montauban, au nord de Toulouse : maquette gratuite 48 h, dès 390 €. Freelance, travail entièrement à distance.",
+    "creation-site-internet-albi": "Création de site internet à Albi : maquette gratuite sous 48 h, dès 390 €. Freelance, je conçois votre site à distance pour votre restaurant ou atelier."
   }
 }
