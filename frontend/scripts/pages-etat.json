@@ -1,34 +1,50 @@
 {
   "https://mandev.fr/fr": {
-    "hash": "62c480e71eaf80bd",
+    "hash": "73db01e3f9d8e490",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/en": {
-    "hash": "4c3afe6b33d4489b",
+    "hash": "8d8af25f2013942e",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/it": {
-    "hash": "b855c0a4d82bc8c0",
+    "hash": "75bbf2ee68711a99",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/es": {
-    "hash": "774453dd810cadd1",
+    "hash": "a59c57bd2b3f2966",
+    "lastmod": "2027-01-01"
+  },
+  "https://mandev.fr/fr/projets": {
+    "hash": "a7b7deab7fd43857",
+    "lastmod": "2027-01-01"
+  },
+  "https://mandev.fr/en/projets": {
+    "hash": "b89efec4c86cfdf6",
+    "lastmod": "2027-01-01"
+  },
+  "https://mandev.fr/it/projets": {
+    "hash": "d56c3f05b4c1df62",
+    "lastmod": "2027-01-01"
+  },
+  "https://mandev.fr/es/projets": {
+    "hash": "6b56da8a2d6fcdb3",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/fr/a-propos": {
-    "hash": "b5db8d948ade7e40",
+    "hash": "eca6c1b2df0f3558",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/en/a-propos": {
-    "hash": "9417e808b5ba16d2",
+    "hash": "ba0d4f8a3fc55f23",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/it/a-propos": {
-    "hash": "1b0d90cb92100312",
+    "hash": "318d6a53bba27072",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/es/a-propos": {
-    "hash": "26a0d7cca7ef2d7b",
+    "hash": "e6f69379532ca0aa",
     "lastmod": "2027-01-01"
   },
   "https://mandev.fr/fr/contact": {
