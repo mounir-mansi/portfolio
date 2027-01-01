@@ -2869,7 +2869,7 @@
         },
         {
           "name": "Des prix affichés sans détour",
-          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 € avec panel admin inclus, maintenance à 19 € par mois. Tout est clair avant le premier échange pour respecter votre temps."
+          "text": "Prix annoncés dès le premier échange : site 1 page dès 390 €, 3 pages dès 490 €, 5 pages et plus dès 990 €."
         },
         {
           "name": "Visible pour vos futurs clients",
@@ -2899,11 +2899,11 @@
           },
           {
             "h": "Transparence et budget pour les entreprises",
-            "p": "Mes tarifs débutent à 390 € pour une page vitrine avec contact, 490 € pour trois pages et 990 € pour un site complet avec administration. Le paiement en 24 mensualités est possible, et la maintenance mensuelle optionnelle à 19 € inclut l'hébergement sécurisé."
+            "p": "Mes tarifs débutent à 390 € (une page avec contact), 490 € (trois pages) et 990 € (site complet avec administration), avec paiement possible en 24 mensualités."
           },
           {
             "h": "Organisation du projet et délais de réalisation",
-            "p": "Tout commence par un échange à distance ou une rencontre sur demande, suivi de la maquette gratuite de votre accueil sous 48 h. Après validation, un site de trois pages est mis en ligne en sept jours, et deux semaines suffisent pour cinq pages et plus."
+            "p": "Maquette gratuite de l'accueil sous 48 h, puis trois pages en ligne en sept jours après validation."
           }
         ],
         "links_title": "Mes services en lien avec cette page",
@@ -3275,7 +3275,7 @@
         },
         {
           "name": "Tarifs clairs affichés",
-          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Aucun frais caché avant notre premier échange."
+          "text": "Site 1 page + Contact dès 390 €, site 3 pages dès 490 €, site 5 pages et plus dès 990 €, maintenance à 19 € par mois. Aucun frais caché avant le premier échange."
         },
         {
           "name": "Visibilité locale ciblée",
@@ -3693,7 +3693,7 @@
         },
         {
           "name": "À distance ou en rendez-vous",
-          "text": "Je travaille par téléphone et visioconférence pour respecter vos horaires de terrain. Fonsorbes étant proche de Muret et de Toulouse, je me déplace également sur simple demande pour notre premier échange."
+          "text": "Je travaille par téléphone et visioconférence pour respecter vos horaires de terrain. Fonsorbes étant proche de Muret et de Toulouse, je me déplace également sur simple demande pour un premier échange."
         },
         {
           "name": "Votre nom de domaine vous appartient",
@@ -4173,7 +4173,7 @@
         "Réponse aux messages depuis l'administration"
       ],
       "demo_note": "Garage fictif imaginé par ManDev Web : le vôtre portera votre nom, vos photos et vos prix.",
-      "offer_plus": "Jusqu'à 5 pages, avec un espace d'administration pour modifier vos contenus vous-même. La demande de devis et la prise de rendez-vous en ligne s'ajoutent en option.",
+      "offer_plus": "Jusqu'à 5 pages et un espace d'administration pour changer vous-même vos textes, vos photos de chantiers et vos tarifs. Le formulaire de devis et le rendez-vous en ligne sont en option.",
       "faq": [
         {
           "q": "Intervenez-vous directement à Escalquens ?",
