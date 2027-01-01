@@ -6,7 +6,7 @@ export default function CgvPage() {
   const { lang = "fr" } = useParams();
 
   return (
-    <LegalPage titleKey="legal.terms" updated="16 décembre 2026">
+    <LegalPage titleKey="legal.terms" updated="16 décembre 2026" noindex>
       <h2>1. Objet</h2>
       <p>
         Les présentes conditions générales de vente s'appliquent aux prestations de création, de refonte et de

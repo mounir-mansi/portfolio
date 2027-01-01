@@ -538,7 +538,7 @@
   "meta": {
     "suffix": "ManDev Web",
     "home": "Création de site internet à Toulouse, dès 390 € — ManDev Web",
-    "description": "Création de site internet clé en main à Toulouse et partout en France, dès 390 €. Maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
+    "description": "Création de site internet et site vitrine à Toulouse, en Haute-Garonne et partout en France, par un développeur indépendant. Dès 390 €, maquette gratuite 48 h.",
     "projects": "Projets",
     "about": "À propos",
     "contact": "Contact",
@@ -704,6 +704,31 @@
       "final_title": "Gardez vos marges sur chaque fournée",
       "final_text": "Décrivez-moi votre pizzeria et votre rythme de service : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
       "seo_title": "Création site internet pizzeria Toulouse",
+      "sections_apres": [
+        {
+          "title": "Commande à retirer (click & collect) pour votre pizzeria",
+          "paragraphs": [
+            "Vos clients composent leur commande, choisissent leur créneau de retrait et paient au retrait. Pas de commission : les commandes arrivent chez vous directement."
+          ],
+          "items": [
+            {
+              "h": "Encaissez vos commandes à emporter directement en ligne",
+              "p": "Avec le paiement par carte sécurisé par Stripe, vos clients paient dès la commande. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/commande-a-retirer",
+              "label": "Commande à retirer pour votre site"
+            },
+            {
+              "to": "/fr/commande-avec-paiement-en-ligne",
+              "label": "Commande à retirer avec paiement en ligne"
+            }
+          ]
+        }
+      ],
       "guide": {
         "eyebrow": "Le guide",
         "title": "Un site de pizzeria : l'essentiel",
@@ -855,6 +880,44 @@
       "final_title": "Faites tourner votre fauteuil sans couper votre service",
       "final_text": "Décrivez-moi votre salon : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
       "seo_title": "Création site internet coiffeur barbier Toulouse",
+      "sections_apres": [
+        {
+          "title": "Prise de rendez-vous en ligne simplifiée pour vos clients",
+          "paragraphs": [
+            "Vos clients choisissent leur créneau parmi vos disponibilités en direct, sans double réservation, et reçoivent une confirmation par email."
+          ],
+          "items": [
+            {
+              "h": "Évitez les lapins grâce à l'acompte en ligne",
+              "p": "Un acompte par carte sécurisé par Stripe à la réservation limite les rendez-vous non honorés. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
+        {
+          "title": "Outil de fidélité clients intégré à votre site",
+          "paragraphs": [
+            "Carte de fidélité numérique, suivi des visites et offres envoyées par email ou WhatsApp : de quoi faire revenir vos clients sans outil en plus."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité clients et offres"
+            }
+          ]
+        }
+      ],
       "guide": {
         "eyebrow": "Le guide",
         "title": "Un site de salon de coiffure et de barbier : l'essentiel",
@@ -981,6 +1044,54 @@
       "final_title": "Donnez plus d'éclat à votre table",
       "final_text": "Décrivez-moi votre restaurant : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
       "seo_title": "Création site internet restaurant Toulouse",
+      "sections_apres": [
+        {
+          "title": "Système de commande à retirer (click & collect) pour votre restaurant",
+          "paragraphs": [
+            "Plats du jour, repas d'entreprise, commandes à emporter : vos clients commandent en ligne, choisissent leur créneau de retrait et paient au retrait, sans passer par une plateforme."
+          ],
+          "items": [
+            {
+              "h": "Encaissez vos commandes à emporter directement en ligne",
+              "p": "Avec le paiement par carte sécurisé par Stripe, la commande est payée dès qu'elle est passée. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/commande-a-retirer",
+              "label": "Commande à retirer pour votre site"
+            },
+            {
+              "to": "/fr/commande-avec-paiement-en-ligne",
+              "label": "Commande à retirer avec paiement en ligne"
+            }
+          ]
+        },
+        {
+          "title": "Réservation de table en ligne 24h/24",
+          "paragraphs": [
+            "Vos clients réservent une table ou un créneau sans vous appeler, même en plein service. Ils reçoivent une confirmation par email."
+          ],
+          "items": [
+            {
+              "h": "Limitez les absences avec un acompte en ligne",
+              "p": "Pour les groupes ou les soirées très demandées, un acompte par carte à la réservation réduit les tables qui ne viennent pas."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/reservation-en-ligne",
+              "label": "Réservation en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        }
+      ],
       "guide": {
         "eyebrow": "Le guide",
         "title": "Un site de restaurant : l'essentiel",
@@ -1115,6 +1226,31 @@
       "final_title": "Anticipez mieux vos fournées et vos fêtes",
       "final_text": "Décrivez-moi votre boutique : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
       "seo_title": "Création site boulangerie-pâtisserie Toulouse",
+      "sections_apres": [
+        {
+          "title": "Commande à retirer pour votre boulangerie-pâtisserie (click & collect)",
+          "paragraphs": [
+            "Gâteaux, galettes, bûches, plateaux pour les fêtes : vos clients commandent en ligne, choisissent leur créneau de retrait et paient au retrait, sans commission."
+          ],
+          "items": [
+            {
+              "h": "Payez les commandes de fêtes dès la commande",
+              "p": "Pour les grosses commandes, le paiement par carte sécurisé par Stripe dès la commande limite les commandes non retirées. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/commande-a-retirer",
+              "label": "Commande à retirer pour votre site"
+            },
+            {
+              "to": "/fr/commande-avec-paiement-en-ligne",
+              "label": "Commande à retirer avec paiement en ligne"
+            }
+          ]
+        }
+      ],
       "guide": {
         "eyebrow": "Le guide",
         "title": "Un site de boulangerie-pâtisserie : l'essentiel",
@@ -1261,6 +1397,34 @@
       "final_title": "Qualifiez mieux vos prochains chantiers",
       "final_text": "Décrivez-moi votre métier et votre zone d'intervention : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
       "seo_title": "Création site internet artisan bâtiment Toulouse",
+      "sections_apres": [
+        {
+          "title": "Formulaire de demande de devis en ligne rapide",
+          "paragraphs": [
+            "Un formulaire adapté à votre métier, avec photos jointes : vous recevez la demande par email avec les informations utiles pour chiffrer, sans aller-retour."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/demande-de-devis-en-ligne",
+              "label": "Demande de devis en ligne"
+            }
+          ]
+        },
+        {
+          "title": "Mettez en avant les avis de vos clients",
+          "paragraphs": [
+            "Un site d'artisan se choisit souvent sur la confiance : j'affiche sur votre site de vrais avis de clients (jamais de faux) et je vous donne un kit pour les collecter."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/avis-clients-site-internet",
+              "label": "Avis clients sur votre site"
+            }
+          ]
+        }
+      ],
       "guide": {
         "eyebrow": "Le guide",
         "title": "Un site d'artisan du bâtiment : l'essentiel",
@@ -1399,6 +1563,44 @@
       "final_title": "Cadrez mieux vos entrées atelier",
       "final_text": "Décrivez-moi votre garage et les demandes qui reviennent le plus : je vous rappelle, puis je vous envoie la maquette gratuite de votre page d'accueil sous 48 h, sans engagement.",
       "seo_title": "Création site garage automobile Toulouse",
+      "sections_apres": [
+        {
+          "title": "Formulaire de demande de devis en ligne rapide",
+          "paragraphs": [
+            "Un formulaire adapté à votre atelier, avec photos jointes : vous recevez la demande par email avec le véhicule et le besoin, prêts à chiffrer."
+          ],
+          "items": [
+            {
+              "h": "Prise de rendez-vous en ligne pour une révision ou des pneus",
+              "p": "Vos clients choisissent un créneau parmi vos disponibilités, sans double réservation, et reçoivent une confirmation par email."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/demande-de-devis-en-ligne",
+              "label": "Demande de devis en ligne"
+            },
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            }
+          ]
+        },
+        {
+          "title": "Mettez en avant les avis de vos clients",
+          "paragraphs": [
+            "Un garage se choisit sur la confiance : j'affiche sur votre site de vrais avis de clients (jamais de faux) et je vous donne un kit pour les collecter."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/avis-clients-site-internet",
+              "label": "Avis clients sur votre site"
+            }
+          ]
+        }
+      ],
       "guide": {
         "eyebrow": "Le guide",
         "title": "Un site de garage : l'essentiel",
@@ -2656,6 +2858,42 @@
       },
       "sections_apres": [
         {
+          "title": "Réservation de séances en ligne pour coach sportif",
+          "paragraphs": [
+            "Vos clients réservent une séance d'essai ou un créneau de coaching parmi vos disponibilités, sans échange de messages, avec une confirmation par email."
+          ],
+          "items": [
+            {
+              "h": "Évitez les séances non honorées grâce à l'acompte",
+              "p": "Un acompte par carte sécurisé par Stripe à la réservation limite les absences. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/reservation-en-ligne",
+              "label": "Réservation en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
+        {
+          "title": "Outil de fidélité clients intégré à votre site",
+          "paragraphs": [
+            "Carte de fidélité numérique, suivi des visites et offres envoyées par email ou WhatsApp pour installer la récurrence."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité clients et offres"
+            }
+          ]
+        },
+        {
           "title": "Les pages d'un site de coach sportif",
           "paragraphs": [
             "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser le visiteur : rassurer, présenter vos formules, faire réserver une séance d'essai. L'accueil donne votre promesse (type de coaching, public, zone), un bouton pour l'essai, un aperçu de vos formules et quelques avis si vous en avez. La page Formules et tarifs détaille chaque formule (durée, rythme, objectif, prix) avec une courte FAQ. La page Contact réunit le lieu d'entraînement, les horaires, le téléphone et la prise de contact.",
@@ -2931,6 +3169,42 @@
         "to": "/fr/formule-24-mois"
       },
       "sections_apres": [
+        {
+          "title": "Prise de rendez-vous en ligne pour votre auto-école",
+          "paragraphs": [
+            "Vos futurs élèves prennent rendez-vous parmi vos disponibilités en direct, sans double réservation, et reçoivent une confirmation par email : moins d'appels répétitifs au secrétariat."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            }
+          ]
+        },
+        {
+          "title": "Demande de devis ou de renseignements en ligne",
+          "paragraphs": [
+            "Un formulaire adapté à votre activité : le futur élève indique sa formule et ses questions, vous recevez la demande par email."
+          ],
+          "items": [
+            {
+              "h": "Un acompte en ligne pour réserver sa place",
+              "p": "Un acompte par carte sécurisé par Stripe peut être demandé à la réservation. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/demande-de-devis-en-ligne",
+              "label": "Demande de devis en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
         {
           "title": "Quelles pages pour le site d'une auto-école",
           "paragraphs": [
@@ -3208,6 +3482,42 @@
       },
       "sections_apres": [
         {
+          "title": "Prise de rendez-vous en ligne pour votre institut de beauté",
+          "paragraphs": [
+            "Vos clientes réservent leur soin sans téléphoner, parmi vos disponibilités en direct, sans double réservation. Elles reçoivent une confirmation par email."
+          ],
+          "items": [
+            {
+              "h": "Limitez les absences grâce à l'acompte en ligne",
+              "p": "Un acompte par carte sécurisé par Stripe à la réservation réduit les rendez-vous non honorés. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/prise-de-rendez-vous-en-ligne",
+              "label": "Prise de rendez-vous en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
+        {
+          "title": "Outil de fidélité clients intégré à votre site",
+          "paragraphs": [
+            "Carte de fidélité numérique, suivi des visites et offres envoyées par email ou WhatsApp pour faire revenir vos clientes."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité clients et offres"
+            }
+          ]
+        },
+        {
           "title": "Quelles pages pour le site d'un institut de beauté",
           "paragraphs": [
             "Pour un site 3 pages, l'objectif est de couvrir l'essentiel sans disperser la visiteuse : rassurer, présenter les soins, faire prendre rendez-vous. L'accueil montre votre institut, votre positionnement, deux ou trois soins phares et un bouton de rendez-vous. La Carte des soins détaille chaque prestation (durée, déroulé, prix), avec une courte FAQ sur l'annulation et la préparation. La page Contact réunit l'adresse, l'accès, les horaires, le téléphone et la prise de rendez-vous.",
@@ -3453,6 +3763,42 @@
         "to": "/fr/formule-24-mois"
       },
       "sections_apres": [
+        {
+          "title": "Réservation de massage en ligne, simple pour vos clients",
+          "paragraphs": [
+            "Vos clients choisissent leur soin et leur créneau à toute heure, sans vous appeler, avec une confirmation par email."
+          ],
+          "items": [
+            {
+              "h": "Évitez les rendez-vous non honorés grâce à l'acompte",
+              "p": "Un acompte par carte sécurisé par Stripe à la réservation limite les absences. Les frais de Stripe s'ajoutent."
+            }
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/reservation-en-ligne",
+              "label": "Réservation en ligne"
+            },
+            {
+              "to": "/fr/paiement-reservation-en-ligne",
+              "label": "Paiement et acompte en ligne pour les réservations"
+            }
+          ]
+        },
+        {
+          "title": "Outil de fidélité clients intégré à votre site",
+          "paragraphs": [
+            "Carte de fidélité numérique, suivi des visites et offres envoyées par email ou WhatsApp pour que vos clients reviennent."
+          ],
+          "links_title": "Cette fonction en détail",
+          "links": [
+            {
+              "to": "/fr/fidelite-clients",
+              "label": "Fidélité clients et offres"
+            }
+          ]
+        },
         {
           "title": "Les pages d'un site de massage",
           "paragraphs": [
@@ -6103,6 +6449,7 @@
     }
   },
   "seo": {
+    "projets": "Les sites réalisés par ManDev Web : démos pour restaurants, pizzerias, garages, coiffeurs et artisans, à Toulouse et partout en France.",
     "a-propos": "À propos de ManDev Web : qui je suis, comment je travaille et pourquoi je crée des sites pour les commerces et PME de Toulouse.",
     "contact": "Contactez ManDev Web à Toulouse : demandez votre maquette gratuite sous 48 h, sans engagement. Réponse par téléphone, WhatsApp ou email.",
     "mentions-legales": "Mentions légales du site mandev.fr : éditeur, hébergeur et informations légales de ManDev Web.",
@@ -6135,14 +6482,14 @@
     "site-boulangerie-patisserie": "Site internet pour boulangerie-pâtisserie à Toulouse : commandes de gâteaux, galettes et bûches, retrait sans commission et allergènes dès 390 €. Maquette 48 h.",
     "site-artisan-batiment": "Site pour artisan du bâtiment à Toulouse (maçonnerie, plomberie, électricité, rénovation) : preuves de chantier, devis qualifiés et SEO local dès 390 €.",
     "site-garage": "Site pour garage et atelier auto à Toulouse : prise de RDV révision/pneus, demande de devis rapide, cas concret et horaires dès 390 €. Maquette 48 h.",
-    "creation-site-internet-toulouse": "Création de site internet à Toulouse et dans l'agglomération : maquette gratuite sous 48 h, dès 390 €. Je me déplace pour vous rencontrer.",
-    "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
-    "creation-site-internet-colomiers": "Démarquez-vous des grandes enseignes à Colomiers : site vitrine, catalogue local et fidélité client dès 390 € avec ManDev Web.",
-    "creation-site-internet-blagnac": "Site internet à Blagnac pour restaurants, snacks et boutiques : commande à retirer, carte claire et SEO local dès 390 €.",
-    "creation-site-internet-tournefeuille": "Création de site à Tournefeuille pour professions de santé, bien-être et commerces : prise de RDV claire, accessibilité et SEO local dès 390 €.",
-    "creation-site-internet-balma": "Création de site à Balma pour entreprises, bureaux d'études et artisans : crédibilité B2B, pages de services et devis qualifiés dès 390 €.",
-    "creation-site-internet-cugnaux": "Site internet à Cugnaux axé prise de rendez-vous et mobile : maquette 48 h dès 390 €. Coiffeurs, ateliers et commerces locaux.",
-    "creation-site-internet-ramonville": "Création de site à Ramonville-Saint-Agne pour coachs, studios et commerces : offres d'essai, réservation et SEO local dès 390 €.",
+    "creation-site-internet-toulouse": "Création de site internet à Toulouse et en Haute-Garonne : maquette gratuite sous 48 h, dès 390 €. Freelance, je me déplace pour vous rencontrer.",
+    "creation-site-internet-muret": "Création de site internet à Muret et dans le Muretain, au sud toulousain : maquette gratuite sous 48 h, dès 390 €. Échanges à distance, déplacement sur demande.",
+    "creation-site-internet-colomiers": "Démarquez-vous des grandes enseignes à Colomiers (ouest toulousain) : site vitrine, catalogue local et fidélité client dès 390 € avec ManDev Web.",
+    "creation-site-internet-blagnac": "Site internet à Blagnac (ouest toulousain) pour restaurants, snacks et boutiques : commande à retirer, carte claire et SEO local dès 390 €.",
+    "creation-site-internet-tournefeuille": "Création de site à Tournefeuille (ouest toulousain) pour professions de santé, bien-être et commerces : prise de RDV claire, SEO local dès 390 €.",
+    "creation-site-internet-balma": "Création de site à Balma (est toulousain) pour entreprises, bureaux d'études et artisans : crédibilité B2B, pages de services et devis qualifiés dès 390 €.",
+    "creation-site-internet-cugnaux": "Site internet à Cugnaux (sud toulousain) axé prise de rendez-vous et mobile : maquette 48 h dès 390 €. Coiffeurs, ateliers et commerces locaux.",
+    "creation-site-internet-ramonville": "Création de site à Ramonville-Saint-Agne (sud toulousain) pour coachs, studios et commerces : offres d'essai, réservation et SEO local dès 390 €.",
     "site-coach-sportif": "Site internet pour coach sportif à Toulouse : séance d'essai, coaching individuel ou duo, suivi récurrent et preuves clients dès 390 €. Maquette 48 h.",
     "site-auto-ecole": "Site internet pour auto-école à Toulouse : comparatif permis B/AAC, checklist dossier, financements CPF et pré-inscription en ligne dès 390 €. Maquette 48 h.",
     "site-institut-de-beaute": "Site pour institut de beauté à Toulouse : carte des soins, prix, rendez-vous en ligne et cartes cadeaux. Maquette gratuite sous 48 h, dès 390 €.",

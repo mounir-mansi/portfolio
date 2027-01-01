@@ -12,7 +12,8 @@ const FICHIER_ETAT = new URL("./pages-etat.json", import.meta.url);
 const ETAT = existsSync(FICHIER_ETAT) ? JSON.parse(readFileSync(FICHIER_ETAT, "utf8")) : {};
 const lastmod = (loc) => (ETAT[loc] ? `\n    <lastmod>${ETAT[loc].lastmod}</lastmod>` : "");
 
-const PAGES = ["", "/projets", "/a-propos", "/contact", "/mentions-legales", "/confidentialite", "/cgv"];
+// CGV et confidentialité ne sont pas listées : ces pages sont en noindex (une page noindex n'a rien à faire dans un sitemap)
+const PAGES = ["", "/projets", "/a-propos", "/contact", "/mentions-legales"];
 
 const entry = (lang, page) => {
   const alternates = [

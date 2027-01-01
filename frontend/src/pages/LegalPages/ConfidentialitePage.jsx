@@ -3,7 +3,7 @@ import { LEGAL } from "../../data/legal";
 
 export default function ConfidentialitePage() {
   return (
-    <LegalPage titleKey="legal.privacy" updated="15 décembre 2026">
+    <LegalPage titleKey="legal.privacy" updated="15 décembre 2026" noindex>
       <h2>Responsable du traitement</h2>
       <p>
         Le responsable du traitement des données personnelles collectées sur ce site est{" "}

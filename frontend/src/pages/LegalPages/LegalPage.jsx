@@ -1,13 +1,16 @@
 import { useTranslation } from "react-i18next";
 import Layout from "../../components/Layout/Layout";
 import usePageTitle from "../../utils/usePageTitle";
+import useNoindex from "../../utils/useNoindex";
 import { LEGAL } from "../../data/legal";
 import "./LegalPage.css";
 
 // Gabarit commun des pages légales. Le contenu est en français (langue du contrat) pour toutes les langues du site.
-export default function LegalPage({ titleKey, updated = LEGAL.updated, children }) {
+// `noindex` : page à garder hors de Google (CGV, confidentialité) ; les mentions légales restent indexables.
+export default function LegalPage({ titleKey, updated = LEGAL.updated, noindex = false, children }) {
   const { t } = useTranslation();
   usePageTitle(t(titleKey));
+  useNoindex(noindex);
 
   return (
     <Layout>
