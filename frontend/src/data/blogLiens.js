@@ -66,6 +66,11 @@ export const BLOG_LIENS = {
     { to: "/fr/avis-clients-site-internet", label: "Avis clients sur votre site" },
     { to: "/fr/creation-site-internet-colomiers", label: "Création de site internet à Colomiers" },
   ],
+  "erreurs-seo-petits-commerces-toulouse": [
+    { to: "/fr/referencement-local", label: "Référencement local : fiche Google, avis et réglages du site" },
+    { to: "/fr/creation-site-internet-toulouse", label: "Création de site internet à Toulouse" },
+    { to: "/fr/offres", label: "Offres et prix : calculez le prix de votre site" },
+  ],
   "visiteurs-quittent-site-sans-contact": [
     { to: "/fr/demande-de-devis-en-ligne", label: "Demande de devis en ligne" },
     { to: "/fr/prise-de-rendez-vous-en-ligne", label: "Prise de rendez-vous en ligne" },
