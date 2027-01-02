@@ -128,6 +128,14 @@ export const BLOG_ARTICLES = [
     "description": "Fiche Google, site, réservation de table, acompte, avis, rappels, fidélité, Instagram : la méthode pour qu'un restaurant remplisse sa salle.",
     "keyword": "site internet restaurant",
     "date": "2026-12-27"
+  },
+  {
+    "slug": "erreurs-seo-petits-commerces-toulouse",
+    "title": "Les 7 erreurs SEO qui empêchent les sites de petits commerces de Toulouse d'avoir des clients",
+    "metaTitle": "7 erreurs SEO des commerces à Toulouse",
+    "description": "Découvrez les 7 erreurs SEO les plus fréquentes sur les sites de petits commerces à Toulouse et comment les corriger pour attirer des clients locaux.",
+    "keyword": "erreurs SEO petits commerces Toulouse",
+    "date": "2027-01-03"
   }
 ];
 
