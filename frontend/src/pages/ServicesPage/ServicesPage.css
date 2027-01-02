@@ -465,3 +465,10 @@
     line-height: 1.35;
   }
 }
+
+/* Page Refonte : 4 cartes, 2 colonnes sur grand écran (évite une carte seule sur la 2e ligne) */
+@media (min-width: 1000px) {
+  .svc-points--refonte .metier-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

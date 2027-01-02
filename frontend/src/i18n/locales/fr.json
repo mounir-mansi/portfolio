@@ -8149,34 +8149,34 @@
       "final_text": "Dites-moi les adresses dont vous avez besoin. Je vous réponds avec le prix exact, sans engagement."
     },
     "refonte": {
-      "meta_title": "Refonte de site sans perte SEO",
+      "meta_title": "Refonte de site sans perte SEO dès 590 €",
       "eyebrow": "Refonte de site",
       "title_a": "Votre site date ?",
       "title_em": "Reconstruisons-le",
       "title_b": "en préservant ce que Google connaît déjà.",
-      "sub": "Je refais votre site pour qu'il soit rapide, lisible sur téléphone et pensé pour vous apporter des demandes de clients, en gardant vos textes utiles, vos photos et vos adresses connues de Google.",
-      "hero_price": "Dès 590 € · Prix exact donné avant de commencer · Sans engagement",
-      "aside_title": "Quatre étapes",
+      "sub": "Je refais votre site pour qu'il soit rapide, lisible sur téléphone et pensé pour vous apporter des demandes de clients, en gardant vos textes utiles, vos photos et vos adresses déjà connues de Google.",
+      "hero_price": "Dès 590 € · Prix exact annoncé avant de commencer · Sans engagement",
+      "aside_title": "Ma méthode en quatre étapes",
       "steps": [
         {
-          "name": "Audit de l'existant",
-          "short": "Ce qui marche, ce qui bloque",
-          "text": "Je regarde votre site actuel : les pages qui amènent des visiteurs, ce qui est lent, ce qui manque sur téléphone. Ce qui fonctionne est conservé."
+          "name": "Audit et repérage",
+          "short": "Les pages à protéger",
+          "text": "Je relève toutes les adresses actuelles et j'identifie, dans la Search Console, les pages qui vous ramènent des visites. Ce sont elles qu'on protège en priorité."
         },
         {
-          "name": "Maquette",
+          "name": "Maquette et validation",
           "short": "La nouvelle page d'accueil",
-          "text": "Je vous montre la nouvelle page d'accueil avant de reconstruire le reste. Vous validez, ou vous demandez des changements."
+          "text": "Je vous présente la nouvelle page d'accueil avant de tout reconstruire. Vous validez, ou vous demandez des ajustements."
         },
         {
-          "name": "Reconstruction",
-          "short": "Textes, photos, redirections",
-          "text": "Je reprends vos textes et vos photos, j'allège les images et je dresse la liste de vos anciennes adresses pour les rediriger vers les nouvelles."
+          "name": "Reconstruction et redirections",
+          "short": "Titres, textes, redirections 301",
+          "text": "Je reprends les titres et textes qui fonctionnent, et je conserve les mêmes adresses dès que possible. Lorsqu'une adresse doit changer, je mets en place une redirection 301 vers la nouvelle page correspondante."
         },
         {
-          "name": "Mise en ligne",
-          "short": "Sans coupure, puis contrôle",
-          "text": "L'ancien site reste en ligne jusqu'au basculement. Ensuite je contrôle les redirections et j'informe Google du changement (via la Search Console)."
+          "name": "Mise en ligne et suivi",
+          "short": "Bascule, plan du site, Search Console",
+          "text": "Bascule sans interruption, vérification des redirections, mise à jour du plan du site (sitemap) et déclaration dans la Search Console. Les positions peuvent bouger légèrement le temps que Google relise le site : c'est normal."
         }
       ],
       "prices_eyebrow": "Prix",
@@ -8186,14 +8186,14 @@
           "name": "Refonte de site",
           "price": "dès 590 €",
           "unit": "une fois",
-          "tagline": "Prix exact donné avant de commencer, sans engagement.",
+          "tagline": "Le tarif dépend du nombre de pages et du volume de contenu à reprendre. Tout est annoncé clairement avant le lancement.",
           "items": [
-            "Audit de votre site actuel : ce que vous gardez, ce que vous changez",
+            "Audit de l'existant : ce qu'on garde, ce qu'on améliore, et pourquoi",
             "Maquette de la nouvelle page d'accueil, validée avant de reconstruire le reste",
-            "Design lisible sur téléphone, images allégées",
-            "Reprise de vos textes utiles et de vos photos",
-            "Redirection de vos anciennes adresses vers les nouvelles",
-            "Mise en ligne, puis contrôle des redirections"
+            "Design mobile-first et images allégées pour un chargement rapide",
+            "Reprise de vos textes utiles et photos (vous n'avez pas à tout réécrire)",
+            "Redirections des anciennes adresses vers les nouvelles pour limiter le risque SEO",
+            "Mise en ligne sans coupure, puis contrôle des redirections et du plan du site"
           ]
         }
       ],
@@ -8201,90 +8201,62 @@
       "points_title": "Un site refait, pas seulement repeint",
       "points": [
         {
-          "name": "Un état des lieux",
-          "text": "Un audit de votre site actuel : ce que vous gardez, ce que vous changez, et pourquoi."
+          "name": "Lisible sur mobile avant tout",
+          "text": "La majorité de vos visiteurs arrivent depuis un téléphone. La navigation et vos boutons de contact sont pensés pour eux."
         },
         {
-          "name": "Un design lisible sur mobile",
-          "text": "La plupart de vos visiteurs viennent d'un téléphone. Le nouveau site est pensé pour eux d'abord."
+          "name": "Plus rapide",
+          "text": "Images compressées et code propre : un critère essentiel pour vos visiteurs comme pour Google."
         },
         {
-          "name": "Vos anciennes adresses redirigées",
-          "text": "Chaque ancienne page renvoie vers sa nouvelle version, pour que Google comprenne le changement et que votre référencement soit préservé au mieux."
+          "name": "Vos contenus valorisés",
+          "text": "Vos textes qui fonctionnent et vos photos réelles sont repris, retouchés et mieux structurés."
         },
         {
-          "name": "Un site plus rapide",
-          "text": "Images allégées, code propre : le site s'affiche vite, ce qui compte pour vos visiteurs comme pour Google."
-        },
-        {
-          "name": "Vos contenus repris",
-          "text": "Vos textes utiles et vos photos sont repris et retouchés : vous n'avez pas à tout réécrire."
-        },
-        {
-          "name": "Une mise en ligne sans coupure",
-          "text": "L'ancien site reste visible pendant les travaux. Le changement se fait d'un coup, quand tout est prêt."
+          "name": "Zéro coupure",
+          "text": "Votre ancien site reste visible pendant toute la reconstruction. On bascule d'un coup quand tout est prêt et vérifié."
         }
       ],
       "faq": [
         {
           "q": "Combien coûte une refonte ?",
-          "a": "Dès 590 € pour un site vitrine de quelques pages (présentation, services, contact). Le prix exact dépend du nombre de pages et de ce qu'il y a à reprendre : je vous le donne avant de commencer. Prix en euros, TVA non applicable."
+          "a": "À partir de 590 € pour un site vitrine de quelques pages (présentation, services, contact). Le prix exact dépend du nombre de pages et des contenus à reprendre : je vous le confirme avant de commencer. Prix en euros, TVA non applicable."
         },
         {
           "q": "Vais-je perdre mon référencement sur Google ?",
-          "a": "Pas si la refonte est préparée. Je dresse la liste de vos anciennes adresses et je les redirige vers les nouvelles. C'est cette étape qui limite au maximum le risque de perdre vos positions."
+          "a": "Une refonte mal préparée (adresses modifiées sans redirection, pages supprimées, titres effacés) peut faire chuter un site sur Google. On limite fortement ce risque en préparant la refonte : inventaire des pages qui performent, conservation des titres utiles et redirections systématiques des anciennes adresses vers les nouvelles. Aucune refonte ne peut pour autant garantir de conserver exactement les mêmes positions : c'est pour cela que l'audit passe avant tout le reste."
         },
         {
           "q": "Mon site est sur Wix, WordPress ou une autre plateforme : c'est possible ?",
-          "a": "Oui. Je reprends vos contenus quelle que soit la plateforme d'origine. Je vous demande les accès nécessaires, que vous me communiquez de façon sécurisée, pour récupérer vos textes, vos photos et la liste de vos pages."
+          "a": "Oui. Je reprends vos contenus quelle que soit la plateforme d'origine. Pour récupérer vos textes, photos et la liste de vos pages, je vous guide pour me donner un accès temporaire ou un rôle limité (éditeur / invité) de manière sécurisée."
         },
         {
           "q": "Mon site restera-t-il en ligne pendant les travaux ?",
-          "a": "Oui. L'ancien site reste visible jusqu'au jour de la mise en ligne du nouveau. Le changement se fait d'un coup, quand tout est vérifié."
+          "a": "Oui. L'ancien site reste visible jusqu'au jour de la mise en ligne. Le changement se fait d'un coup, une fois que tout est testé."
         },
         {
           "q": "Combien de temps cela prend-il ?",
-          "a": "Une fois vos contenus récupérés et la maquette validée, comptez 7 jours à 2 semaines selon la taille du site, comme pour un nouveau site."
+          "a": "Une fois vos contenus récupérés et la maquette validée, comptez 7 jours à 2 semaines selon la taille du site."
         },
         {
           "q": "Pourquoi refaire le site plutôt que le corriger ?",
-          "a": "Quand le site repose sur un modèle ancien, qu'il est lent ou illisible sur téléphone, les corrections coûtent souvent plus cher qu'une reconstruction propre. Après l'audit, je vous le dis franchement : si quelques corrections suffisent, je vous les propose à la place."
+          "a": "Quand un site repose sur un modèle ancien, qu'il est lent ou difficile à lire sur téléphone, les correctifs finissent souvent par coûter plus cher qu'une reconstruction propre. Après l'audit, je vous le dis franchement : si quelques corrections suffisent, je vous les propose à la place."
         },
         {
           "q": "Puis-je garder mon nom de domaine et mes adresses email ?",
-          "a": "Oui. L'adresse de votre site et vos adresses email restent les mêmes : rien ne change pour vos clients."
+          "a": "Oui. L'adresse de votre site et vos emails restent identiques : rien ne change pour vos clients."
         },
         {
-          "q": "Combien de temps avant de retrouver ses positions après une refonte ?",
-          "a": "Cela dépend du site et de la concurrence : de quelques semaines à quelques mois. Je ne promets pas de résultat chiffré. Ce que je maîtrise, c'est de ne rien casser à la mise en ligne : adresses redirigées, titres et textes utiles conservés, plan du site à jour."
+          "q": "Combien de temps avant que les positions se stabilisent après une refonte ?",
+          "a": "Cela dépend du site et de la concurrence : généralement de quelques semaines à quelques mois. Je ne promets pas de chiffre artificiel. Ce que je maîtrise, c'est de ne rien casser au lancement : adresses redirigées, contenus utiles repris, plan du site à jour."
         },
         {
           "q": "Puis-je changer de nom de domaine sans perdre mon référencement ?",
-          "a": "C'est le cas le plus délicat. C'est possible avec une redirection de chaque ancienne adresse vers la nouvelle et une déclaration du changement d'adresse dans la Search Console, mais les positions mettent plus de temps à se stabiliser. Si ce n'est pas indispensable, je conseille de garder votre nom de domaine."
+          "a": "C'est le cas le plus délicat. C'est possible en redirigeant chaque ancienne adresse vers la nouvelle et en déclarant le changement d'adresse dans la Search Console, mais les positions mettent plus de temps à se stabiliser. Si ce n'est pas indispensable, je recommande de garder votre nom de domaine actuel."
         }
       ],
-      "timeline_title": "La méthode pour ne pas perdre son référencement",
-      "timeline": [
-        {
-          "when": "Avant",
-          "text": "Je relève toutes les adresses de votre site actuel et je repère, dans la Search Console, les pages qui amènent des visiteurs. Ce sont elles qu'on protège en priorité."
-        },
-        {
-          "when": "Pendant",
-          "text": "Je reprends les titres et les textes qui fonctionnent, et je garde les mêmes adresses quand c'est possible. Quand une adresse doit changer, elle est redirigée vers la nouvelle."
-        },
-        {
-          "when": "Le jour de la mise en ligne",
-          "text": "L'ancien site reste visible jusqu'au basculement. Ensuite je contrôle les redirections, je mets à jour le plan du site et je le déclare dans la Search Console."
-        },
-        {
-          "when": "Les semaines suivantes",
-          "text": "Les positions peuvent bouger un peu le temps que Google relise le site : c'est normal. Vous pouvez suivre vos pages dans la Search Console."
-        }
-      ],
-      "timeline_note": "Aucune refonte ne garantit de garder exactement ses positions : une page supprimée ou un texte très réduit peut en faire perdre. C'est pourquoi l'audit vient avant tout le reste.",
       "final_title": "Parlons de votre site actuel",
-      "final_text": "Envoyez-moi son adresse. Je le regarde et je vous dis honnêtement s'il faut le refaire ou le corriger, avec un prix."
+      "final_text": "Envoyez-moi son adresse. Je le regarde et je vous dis honnêtement s'il faut le refaire ou simplement le corriger, avec un prix clair avant tout engagement."
     },
     "maintenance": {
       "meta_title": "Maintenance de site internet",
@@ -8776,7 +8748,7 @@
     "formule-24-mois": "Payer son site internet en 24 mensualités : prix total affiché, site à vous après la dernière, rachat possible, domaine à votre nom.",
     "domaine-a-votre-nom": "Nom de domaine à votre nom : j'achète, je règle et je renouvelle votre adresse, vous restez propriétaire et vous en gardez l'accès sur simple demande.",
     "fonctions-sur-mesure": "Réservation en ligne, commande à retirer, paiement, devis, avis et fidélité : ajoutez à votre site les fonctions utiles. Prix affichés.",
-    "refonte-site-internet": "Refonte de site sans perte de référencement, dès 590 € : audit, redirections des anciennes adresses, plan du site déclaré à Google.",
+    "refonte-site-internet": "Refonte de site internet dès 590 € : audit, maquette, redirections 301 et mise en ligne sans coupure pour préserver votre référencement Google.",
     "maintenance-site-internet": "Maintenance de site internet à 19 € par mois : hébergement, sauvegardes, mises à jour de sécurité et une petite modification par mois.",
     "referencement-local": "Référencement local : fiche Google Business, réglages du site, avis clients et rapport chiffré. Mise en place 290 €. Aucune place sur Google n'est promise.",
     "services": "Maintenance et hébergement à 19 € par mois, refonte dès 590 €, mises à jour, emails professionnels, référencement local. Prix affichés.",
